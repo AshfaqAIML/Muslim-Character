@@ -45,6 +45,11 @@
 - **Translation Movement Map:** لسانی ماخذ اور عربی میں منتقلی کے ممکنہ راستوں کا غیر خطی خاکہ؛ تیر کسی ایک کتاب کے قطعی سفر کا دعویٰ نہیں کریں گے۔
 - **Translation Strategy Card:** ضرورت، انتخاب، ماخذ، ٹیم، ترجمہ، نظرثانی، تدریس اور اثرات کا مرحلہ وار خاکہ۔
 
+
+### SVG assets and lesson placements
+- **Lesson 07:** [یونانی، سریانی، فارسی اور ہندوستانی علمی مواد سے عربی تک ترجمے کے عمومی لسانی راستے](assets/VISUAL-TRANSLATION-MOVEMENT-MAP.svg)
+- **Lesson 12:** [علمی ترجمے کے منصوبے کے آٹھ مرحلے](assets/VISUAL-TRANSLATION-STRATEGY-CARD.svg)
+
 ## اسیسمنٹ
 
 - علمی سوالات: بنیادی اصطلاحات، سرپرست اور زبانیں۔

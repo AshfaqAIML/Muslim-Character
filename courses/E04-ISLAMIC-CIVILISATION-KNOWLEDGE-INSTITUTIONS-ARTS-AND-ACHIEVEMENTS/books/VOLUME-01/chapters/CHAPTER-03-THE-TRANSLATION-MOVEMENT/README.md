@@ -11,8 +11,8 @@
 - [اساتذہ کی رہنمائی اور جوابی کلید](INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md)
 - [ابتدائی ماخذ اور تصدیق رجسٹر](SOURCE-REGISTER.md) — تمام اندراجات UNVERIFIED
 - [زیرِ تکمیل کام](PENDING-WORK.md)
-- [ترجمہ تحریک کا لسانی نقشہ](VISUAL-TRANSLATION-MOVEMENT-MAP.svg)
-- [ترجمہ حکمتِ عملی کارڈ](VISUAL-TRANSLATION-STRATEGY-CARD.svg)
+- [ترجمہ تحریک کا لسانی نقشہ](assets/VISUAL-TRANSLATION-MOVEMENT-MAP.svg)
+- [ترجمہ حکمتِ عملی کارڈ](assets/VISUAL-TRANSLATION-STRATEGY-CARD.svg)
 
 ## بارہ اسباق
 
