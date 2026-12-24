@@ -133,7 +133,20 @@
 - **Read-back:** To be recorded after publication; repository read-back and structural SVG checks do not constitute visual rendering or browser approval.
 - **Review:** All source-register entries remain UNVERIFIED. No environmental impact assessment, legal compliance, ecological survey, energy/water saving, religious ruling or project approval is claimed. DOCX/PDF, browser/print visual QA, accessibility conformance and LMS/CMS integration remain open.
 
-### Chapters 10–16
+### Chapter 10 — Community Institutions and Voluntary Service
+
+- **Status:** Initial Urdu-first editorial working package; no religious, legal, governance, volunteer-safeguarding, educational or publication approval.
+- **Commit:** 78734b0a22ce38d16064662e1951f16b2f77e7bc
+- **Learner manuscript:** [Chapter 10](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/CHAPTER-10-COMMUNITY-INSTITUTIONS-AND-VOLUNTARY-SERVICE.md)
+- **Package README:** [Chapter 10 package](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/CHAPTER-10-README.md)
+- **Instructor answer key:** [Separate answer key](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/answer-keys/CHAPTER-10-ANSWER-KEY.md)
+- **Source register:** [Preliminary source register](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/source-registers/CHAPTER-10-SOURCE-REGISTER.md)
+- **Visuals:** [Institution life-cycle diagram](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/visuals/CHAPTER-10-INSTITUTION-LIFE-CYCLE.svg) · [Institution diagnosis sheet](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/visuals/CHAPTER-10-INSTITUTION-DIAGNOSIS-SHEET.svg)
+- **Pending work:** [Review and publication checklist](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/pending-work/CHAPTER-10-PENDING-WORK.md)
+- **Read-back:** Repository read-back and structural SVG checks are completed; these checks do not constitute browser, print or assistive-technology approval.
+- **Review:** All source-register entries remain UNVERIFIED. No waqf ruling, organisational legal advice, volunteer employment classification, safeguarding certification, financial audit or governance approval is claimed. DOCX/PDF, browser/print visual QA, accessibility conformance and LMS/CMS integration remain open.
+
+### Chapters 11–16
 
 Outline-only. Generate one complete chapter package at a time, in syllabus order, after reading its controlling outline and current course architecture.
 
