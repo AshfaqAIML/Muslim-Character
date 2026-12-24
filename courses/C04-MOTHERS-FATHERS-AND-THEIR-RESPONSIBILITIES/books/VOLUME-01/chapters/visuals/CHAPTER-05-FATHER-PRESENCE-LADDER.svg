@@ -11,31 +11,31 @@
     <circle cx="1220" cy="827" r="27" fill="#446577"/>
     <text x="1220" y="837" text-anchor="middle" font-family="sans-serif" font-size="27" font-weight="700" fill="#ffffff">1</text>
     <text x="1155" y="830" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, sans-serif" font-size="31" font-weight="700" fill="#173447">رکیں اور توجہ دیں</text>
-    <text x="260" y="830" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Sans Arabic, sans-serif" font-size="21" fill="#324c5a">موبائل ایک طرف، نظر اور دل بچے کی بات پر</text>
+    <text x="410" y="830" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Sans Arabic, sans-serif" font-size="18" fill="#324c5a">موبائل الگ، بچے کی بات پر پوری توجہ</text>
 
     <rect x="250" y="645" width="1030" height="95" rx="18" fill="#edf1e8" stroke="#58704f" stroke-width="3"/>
     <circle cx="1220" cy="692" r="27" fill="#58704f"/>
     <text x="1220" y="702" text-anchor="middle" font-family="sans-serif" font-size="27" font-weight="700" fill="#ffffff">2</text>
     <text x="1155" y="695" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, sans-serif" font-size="31" font-weight="700" fill="#243d2a">پوری بات سنیں</text>
-    <text x="370" y="695" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Sans Arabic, sans-serif" font-size="21" fill="#40553f">بات نہ کاٹیں، مناسب سوال کریں</text>
+    <text x="505" y="695" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Sans Arabic, sans-serif" font-size="18" fill="#40553f">بات نہ کاٹیں، مناسب سوال کریں</text>
 
     <rect x="340" y="510" width="940" height="95" rx="18" fill="#f5eee3" stroke="#927044" stroke-width="3"/>
     <circle cx="1220" cy="557" r="27" fill="#927044"/>
     <text x="1220" y="567" text-anchor="middle" font-family="sans-serif" font-size="27" font-weight="700" fill="#ffffff">3</text>
     <text x="1155" y="560" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, sans-serif" font-size="31" font-weight="700" fill="#594321">احساسات کو تسلیم کریں</text>
-    <text x="460" y="560" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Sans Arabic, sans-serif" font-size="21" fill="#66543c">فوراً فیصلہ یا نصیحت نہ کریں</text>
+    <text x="600" y="560" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Sans Arabic, sans-serif" font-size="18" fill="#66543c">احساسات تسلیم کریں، جلدی نصیحت نہ دیں</text>
 
     <rect x="430" y="375" width="850" height="95" rx="18" fill="#eeeaf4" stroke="#6a5c82" stroke-width="3"/>
     <circle cx="1220" cy="422" r="27" fill="#6a5c82"/>
     <text x="1220" y="432" text-anchor="middle" font-family="sans-serif" font-size="27" font-weight="700" fill="#ffffff">4</text>
     <text x="1155" y="425" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, sans-serif" font-size="31" font-weight="700" fill="#3d3350">بچے کی دنیا میں شریک ہوں</text>
-    <text x="565" y="425" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Sans Arabic, sans-serif" font-size="21" fill="#504965">اس کی پسند کا کھیل یا گفتگو</text>
+    <text x="690" y="425" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Sans Arabic, sans-serif" font-size="18" fill="#504965">بچے کی پسند کی سرگرمی میں شریک ہوں</text>
 
     <rect x="520" y="240" width="760" height="95" rx="18" fill="#e8edf0" stroke="#526b7a" stroke-width="3"/>
     <circle cx="1220" cy="287" r="27" fill="#526b7a"/>
     <text x="1220" y="297" text-anchor="middle" font-family="sans-serif" font-size="27" font-weight="700" fill="#ffffff">5</text>
     <text x="1155" y="290" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, sans-serif" font-size="31" font-weight="700" fill="#203c4b">وعدہ پورا کریں</text>
-    <text x="650" y="290" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Sans Arabic, sans-serif" font-size="21" fill="#3d5360">باقاعدہ وقت اور قابلِ اعتماد رابطہ</text>
+    <text x="780" y="290" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Sans Arabic, sans-serif" font-size="18" fill="#3d5360">وعدے کے مطابق باقاعدہ رابطہ رکھیں</text>
   </g>
   <rect x="130" y="925" width="1180" height="90" rx="18" fill="#173447"/>
   <text x="720" y="963" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, sans-serif" font-size="25" font-weight="700" fill="#ffffff">یہ عملی رہنما ہے، بچے کی جانچ کا پیمانہ نہیں۔</text>
