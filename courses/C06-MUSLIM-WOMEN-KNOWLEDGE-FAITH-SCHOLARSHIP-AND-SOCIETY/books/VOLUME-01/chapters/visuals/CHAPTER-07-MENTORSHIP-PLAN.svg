@@ -10,33 +10,33 @@
 <text x="800" y="122" class="ink sub muted" text-anchor="middle">A practical, respectful and safeguarded mentorship pathway</text>
 <rect x="120" y="185" width="570" height="170" rx="24" class="box"/>
 <circle cx="190" cy="245" r="32" class="step"/><text x="190" y="256" class="ink head" text-anchor="middle">1</text>
-<text x="625" y="250" class="ink head" text-anchor="end" direction="rtl">سنیں اور رضامندی لیں</text>
-<text x="625" y="300" class="ink body" text-anchor="end" direction="rtl">طالبہ کی بات اور ترجیح سمجھیں</text>
+<text x="625" y="250" class="ink head" text-anchor="start" direction="rtl">سنیں اور رضامندی لیں</text>
+<text x="625" y="300" class="ink body" text-anchor="start" direction="rtl">طالبہ کی بات اور ترجیح سمجھیں</text>
 <path d="M700 270 H875" class="line" marker-end="url(#arr)"/>
 <rect x="900" y="185" width="580" height="170" rx="24" class="box"/>
 <circle cx="970" cy="245" r="32" class="step"/><text x="970" y="256" class="ink head" text-anchor="middle">2</text>
-<text x="1415" y="250" class="ink head" text-anchor="end" direction="rtl">ایک ضرورت واضح کریں</text>
-<text x="1415" y="300" class="ink body" text-anchor="end" direction="rtl">کتاب، فیس، انٹرنیٹ یا رہنمائی؟</text>
+<text x="1415" y="250" class="ink head" text-anchor="start" direction="rtl">ایک ضرورت واضح کریں</text>
+<text x="1415" y="300" class="ink body" text-anchor="start" direction="rtl">کتاب، فیس، انٹرنیٹ یا رہنمائی؟</text>
 <path d="M1190 360 V420 H1080" class="line" marker-end="url(#arr)"/>
 <rect x="900" y="445" width="580" height="170" rx="24" class="box"/>
 <circle cx="970" cy="505" r="32" class="step"/><text x="970" y="516" class="ink head" text-anchor="middle">3</text>
-<text x="1415" y="510" class="ink head" text-anchor="end" direction="rtl">واضح ہدف طے کریں</text>
-<text x="1415" y="560" class="ink body" text-anchor="end" direction="rtl">چھوٹا، حقیقت پسندانہ اور قابلِ پیمائش</text>
+<text x="1415" y="510" class="ink head" text-anchor="start" direction="rtl">واضح ہدف طے کریں</text>
+<text x="1415" y="560" class="ink body" text-anchor="start" direction="rtl">چھوٹا، حقیقت پسندانہ اور قابلِ پیمائش</text>
 <path d="M890 530 H710" class="line" marker-end="url(#arr)"/>
 <rect x="120" y="445" width="570" height="170" rx="24" class="box"/>
 <circle cx="190" cy="505" r="32" class="step"/><text x="190" y="516" class="ink head" text-anchor="middle">4</text>
-<text x="625" y="510" class="ink head" text-anchor="end" direction="rtl">محفوظ وسیلہ منتخب کریں</text>
-<text x="625" y="560" class="ink body" text-anchor="end" direction="rtl">معتبر ادارہ، استاد یا اسکالرشپ</text>
+<text x="625" y="510" class="ink head" text-anchor="start" direction="rtl">محفوظ وسیلہ منتخب کریں</text>
+<text x="625" y="560" class="ink body" text-anchor="start" direction="rtl">معتبر ادارہ، استاد یا اسکالرشپ</text>
 <path d="M405 620 V690" class="line" marker-end="url(#arr)"/>
 <rect x="120" y="715" width="570" height="170" rx="24" class="box"/>
 <circle cx="190" cy="775" r="32" class="step"/><text x="190" y="786" class="ink head" text-anchor="middle">5</text>
-<text x="625" y="780" class="ink head" text-anchor="end" direction="rtl">ایک عملی قدم اٹھائیں</text>
-<text x="625" y="830" class="ink body" text-anchor="end" direction="rtl">مدد فراہم کریں یا درخواست جمع کریں</text>
+<text x="625" y="780" class="ink head" text-anchor="start" direction="rtl">ایک عملی قدم اٹھائیں</text>
+<text x="625" y="830" class="ink body" text-anchor="start" direction="rtl">مدد فراہم کریں یا درخواست جمع کریں</text>
 <path d="M700 800 H875" class="line" marker-end="url(#arr)"/>
 <rect x="900" y="715" width="580" height="170" rx="24" class="box"/>
 <circle cx="970" cy="775" r="32" class="step"/><text x="970" y="786" class="ink head" text-anchor="middle">6</text>
-<text x="1415" y="780" class="ink head" text-anchor="end" direction="rtl">جائزہ اور اگلا قدم</text>
-<text x="1415" y="830" class="ink body" text-anchor="end" direction="rtl">پوچھیں: کیا واقعی فائدہ ہوا؟</text>
+<text x="1415" y="780" class="ink head" text-anchor="start" direction="rtl">جائزہ اور اگلا قدم</text>
+<text x="1415" y="830" class="ink body" text-anchor="start" direction="rtl">پوچھیں: کیا واقعی فائدہ ہوا؟</text>
 <rect x="120" y="930" width="1360" height="110" rx="20" class="danger"/>
 <text x="800" y="972" class="ink head" text-anchor="middle" direction="rtl">نابالغ طالبات کے لیے حفاظتی اصول</text>
 <text x="800" y="1010" class="ink small" text-anchor="middle" direction="rtl">مناسب سرپرست کی شمولیت، vetted mentors، ادارے کے رسمی رابطے؛ خفیہ یا غیر نگرانی شدہ نجی رابطہ نہیں۔</text>
