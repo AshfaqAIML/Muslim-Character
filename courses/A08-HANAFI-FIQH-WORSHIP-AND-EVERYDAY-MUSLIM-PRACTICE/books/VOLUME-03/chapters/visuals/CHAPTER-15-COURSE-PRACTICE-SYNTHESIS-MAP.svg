@@ -4,7 +4,7 @@
 <text x="600" y="100" text-anchor="middle" font-family="sans-serif" font-size="40" font-weight="700" fill="#203a33">کورس کا عملی فقہی نقشہ</text>
 <g stroke="#8b9b91" stroke-width="4" fill="none"><path d="M600 420 L300 240 M600 420 L600 220 M600 420 L900 240 M600 420 L300 600 M600 420 L600 650 M600 420 L900 600 M600 420 L600 755"/></g>
 <g font-family="sans-serif" text-anchor="middle" fill="#203a33">
-<rect x="405" y="345" width="390" height="150" rx="25" fill="#e6f0eb" stroke="#6d8e7f" stroke-width="4"/><text x="600" y="405" font-size="34" font-weight="700">روزمرہ زندگی میں فقہ</text><text x="600" y="450" font-size="23">علم، عبادت اور ذمہ داری</text>
+<rect x="405" y="345" width="390" height="150" rx="25" fill="#e6f0eb" stroke="#6d8e7f" stroke-width="4"/><text x="600" y="405" font-size="27" font-weight="700">روزمرہ زندگی میں فقہ</text><text x="600" y="450" font-size="23">علم، عبادت اور ذمہ داری</text>
 <rect x="110" y="160" width="300" height="115" rx="18" fill="#f3eee2" stroke="#a28e61" stroke-width="3"/><text x="260" y="210" font-size="30" font-weight="700">طہارت</text><text x="260" y="245" font-size="20">پاکی، وضو، غسل</text>
 <rect x="450" y="130" width="300" height="115" rx="18" fill="#e9edf4" stroke="#7789a6" stroke-width="3"/><text x="600" y="180" font-size="30" font-weight="700">نماز</text><text x="600" y="215" font-size="20">شرائط، ادائیگی، جماعت</text>
 <rect x="790" y="160" width="300" height="115" rx="18" fill="#f4e9e7" stroke="#b58b83" stroke-width="3"/><text x="940" y="210" font-size="30" font-weight="700">روزہ</text><text x="940" y="245" font-size="20">رمضان اور بنیادی احکام</text>
