@@ -66,6 +66,16 @@ A01 Chapter 01, all 12 A02 learner chapters, and D03 Chapters 01 and 06–10 hav
 
 The remaining A04 item is manuscript production and review, not missing visual planning or a broken image link. No placeholder teaching chapters were created.
 
+## Representative rendering QA — 24 December 2026
+
+- Seven representative diagrams were exported to 1200-pixel-wide PNGs with Inkscape and visually inspected: A01 Chapter 01, A02 Chapter 01, A04 Chapters 01, 09 and 13, and D03 Chapters 06 and 07.
+- The inspected images showed Urdu/Arabic shaping with the installed Noto Naskh Arabic and Noto Sans Arabic fonts. The A01 and A02 samples showed no visible text overflow.
+- The first A04 renders exposed Urdu description lines overflowing their cards and a collision between the Chapter 13 tracker heading and its instruction. All 13 A04 outline diagrams were updated with explicit line wrapping; the tracker instruction was repositioned; compact five-row cards were given adjusted heading spacing.
+- The D03 sample exposed an overlong line in the Causality map. All six newly created D03 diagrams now use wrapped detail text, 16-pixel detail type, and reflowed row spacing.
+- GitHub read-back checks passed on all 13 A04 diagrams and all six new D03 diagrams. A04 detail lines are limited to 62 Unicode code points per line; D03 detail lines are limited to 35. A01/A02/D03/A04 files checked in this pass contain SVG title/description metadata and no scripts, embedded images, or foreign objects.
+
+**Scope limit:** This is representative raster QA plus static checks, not a complete render inspection of all 859 SVGs. A full browser, responsive-size and print review—including contrast, accessibility tooling, fallback-font behaviour and every diagram's legibility—remains outstanding.
+
 ## Technical and editorial status
 
 - New Markdown links use relative paths to the existing SVG files.
