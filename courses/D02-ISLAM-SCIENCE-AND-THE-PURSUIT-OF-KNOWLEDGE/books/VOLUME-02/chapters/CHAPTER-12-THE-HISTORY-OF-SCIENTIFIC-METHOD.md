@@ -421,3 +421,13 @@ Peer review کی تاریخ بھی اس سے زیادہ پیچیدہ ہے جتن
 ---
 
 *اگلا باب: اسلام، معاصر سائنس اور ٹیکنالوجی — باب 13۔*
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Method History Timeline](visuals/CHAPTER-12-METHOD-HISTORY-TIMELINE.svg)
+
+*بصری معاونت: Method History Timeline۔*
+
+![Diagram: Research Investment Framework](visuals/CHAPTER-12-RESEARCH-INVESTMENT-FRAMEWORK.svg)
+
+*بصری معاونت: Research Investment Framework۔*

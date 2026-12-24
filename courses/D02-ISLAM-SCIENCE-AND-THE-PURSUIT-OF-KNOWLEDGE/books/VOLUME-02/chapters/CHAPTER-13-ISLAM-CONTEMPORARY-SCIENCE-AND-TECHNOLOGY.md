@@ -498,3 +498,13 @@ COMSTECH کی سرکاری معلومات اس کے تعاون، تربیت او
 ---
 
 *اگلا باب: سائنسی غلط فہمیاں اور کمزور دلائل — باب 14۔*
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Controversial Topic Spectrum Framework](visuals/CHAPTER-13-CONTROVERSIAL-TOPIC-SPECTRUM-FRAMEWORK.svg)
+
+*بصری معاونت: Controversial Topic Spectrum Framework۔*
+
+![Diagram: Science Engagement Principles Card](visuals/CHAPTER-13-SCIENCE-ENGAGEMENT-PRINCIPLES-CARD.svg)
+
+*بصری معاونت: Science Engagement Principles Card۔*

@@ -477,3 +477,13 @@ National Academies کے مطابق تحقیق کے نتائج کی دوبارہ 
 ---
 
 *اگلا باب: سائنسی ذمہ داری اور انسانی فلاح — باب 15۔*
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Intellectual Honesty Code](visuals/CHAPTER-14-INTELLECTUAL-HONESTY-CODE.svg)
+
+*بصری معاونت: Intellectual Honesty Code۔*
+
+![Diagram: Misconception Catalogue](visuals/CHAPTER-14-MISCONCEPTION-CATALOGUE.svg)
+
+*بصری معاونت: Misconception Catalogue۔*

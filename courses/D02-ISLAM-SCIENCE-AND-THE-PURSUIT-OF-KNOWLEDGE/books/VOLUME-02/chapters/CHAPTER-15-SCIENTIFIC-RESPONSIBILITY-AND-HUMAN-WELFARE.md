@@ -503,3 +503,13 @@ D02 اس باب پر ختم ہوتا ہے، لیکن سائنسی ذمہ دار�
 
 **D02 — اسلام، سائنس اور حصولِ علم — ابتدائی 15 ابواب کا مسودہ سلسلہ مکمل۔**  
 *یہ ابتدائی مسودہ سلسلے کی تکمیل ہے؛ scholarly approval، source verification، educational review اور publication clearance ابھی باقی ہیں۔*
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Research Ethics Checklist](visuals/CHAPTER-15-RESEARCH-ETHICS-CHECKLIST.svg)
+
+*بصری معاونت: Research Ethics Checklist۔*
+
+![Diagram: Scientists Code Card](visuals/CHAPTER-15-SCIENTISTS-CODE-CARD.svg)
+
+*بصری معاونت: Scientists Code Card۔*
