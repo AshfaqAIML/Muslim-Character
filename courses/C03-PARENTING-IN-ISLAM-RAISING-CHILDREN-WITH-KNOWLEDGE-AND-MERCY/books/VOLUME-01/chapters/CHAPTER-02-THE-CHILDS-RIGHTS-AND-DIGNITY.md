@@ -176,6 +176,18 @@
 
 اپنے یا فرضی گھر میں ایک ایسا معمول شناخت کریں جس سے بچے کی عزت یا تحفظ بہتر ہو سکتا ہے۔ ذاتی واقعات، طبی معلومات یا بچوں کے نام بتانا ضروری نہیں۔
 
+
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Child Rights Charter](visuals/CHAPTER-02-CHILD-RIGHTS-CHARTER.svg)
+
+*بصری معاونت: Child Rights Charter۔*
+
+![Diagram: Home Rights Audit](visuals/CHAPTER-02-HOME-RIGHTS-AUDIT.svg)
+
+*بصری معاونت: Home Rights Audit۔*
+
 ## حوالہ جاتی نوٹ
 
 - Qur'an 23:12–14 — تخلیق کے مراحل کے لیے chapter-specific research anchor؛ exact text, translation, tafsir and intended use require verification.

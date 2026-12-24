@@ -140,6 +140,18 @@
 
 اس باب کے بعد اپنی سوچ میں ایک ایسی تبدیلی لکھیں جو آپ بچے کی عزت، سننے یا رہنمائی کرنے کے طریقے میں لانا چاہیں گے۔ ذاتی تجربہ بتانا لازم نہیں۔
 
+
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Amanah Framework](visuals/CHAPTER-01-AMANAH-FRAMEWORK.svg)
+
+*بصری معاونت: Amanah Framework۔*
+
+![Diagram: Family Mission Template](visuals/CHAPTER-01-FAMILY-MISSION-TEMPLATE.svg)
+
+*بصری معاونت: Family Mission Template۔*
+
 ## حوالہ جاتی نوٹ
 
 - Qur'an 25:74 — دعا برائے اہل و عیال؛ exact Arabic, translation, tafsir and context verification pending.

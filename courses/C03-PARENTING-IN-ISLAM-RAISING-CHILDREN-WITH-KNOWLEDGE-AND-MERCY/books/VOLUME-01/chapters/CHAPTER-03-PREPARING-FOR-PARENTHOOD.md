@@ -175,6 +175,18 @@ WHO کی postnatal guidance ماں اور نومولود کے لیے ولادت 
 
 اپنے یا فرضی خاندان کے birth plan میں ایک ایسی چیز منتخب کریں جسے پہلے سے منظم کرنے سے ماں یا بچے کو آسانی ہو۔ ذاتی حمل، صحت یا خاندانی تفصیلات بتانا ضروری نہیں۔
 
+
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Birth Traditions Card](visuals/CHAPTER-03-BIRTH-TRADITIONS-CARD.svg)
+
+*بصری معاونت: Birth Traditions Card۔*
+
+![Diagram: Postnatal Village Planner](visuals/CHAPTER-03-POSTNATAL-VILLAGE-PLANNER.svg)
+
+*بصری معاونت: Postnatal Village Planner۔*
+
 ## حوالہ جاتی نوٹ
 
 - Sahih al-Bukhari 5467 — Abu Musa report concerning naming, tahnik with a date and a supplication for blessing; research locator only pending selected printed-edition collation.

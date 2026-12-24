@@ -295,6 +295,18 @@ WHO کی 2023 کی complementary feeding رہنمائی میں 6 سے 23 ماہ 
 
 ایسا ایک روزمرہ موقع منتخب کریں جب آپ بچے سے بات کر سکتے ہیں—مثلاً کھانا، کپڑے بدلنا، چہل قدمی یا کتاب دیکھنا۔ سوچیں کہ اس موقع پر آپ بچے کے اشاروں کو کیسے دیکھیں گے، اس کے جواب کے لیے کیسے رکیں گے اور گفتگو کو کیسے خوش گوار رکھیں گے۔ ذاتی یا حساس خاندانی معلومات کسی گروپ میں بیان کرنا ضروری نہیں۔
 
+
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Daily Rituals Card](visuals/CHAPTER-05-DAILY-RITUALS-CARD.svg)
+
+*بصری معاونت: Daily Rituals Card۔*
+
+![Diagram: Infant Needs Map](visuals/CHAPTER-05-INFANT-NEEDS-MAP.svg)
+
+*بصری معاونت: Infant Needs Map۔*
+
 ## ماخذی حیثیت اور انسانی جائزے
 
 اس باب کے تمام دینی حوالہ جات preliminary research leads ہیں۔ قرآن کے عربی متن، Kanz-ul-Iman/منظور شدہ اردو ترجمے، تفسیر اور سیاق کی مطبوعہ نسخے سے جانچ؛ حدیث کے اصل متن، راوی، مطبوعہ edition، کتاب/باب، نمبرنگ، ترجمے، grading اور شرح کی تحقیق؛ اور اہلِ سنت حنفی/اہلِ سنت و جماعت کے اہلِ علم سے تشریحی جائزہ باقی ہے۔ طبی و نشوونمائی مواد کے لیے بچوں کے ماہر، developmental specialist، تعلیمی ماہر، safeguarding reviewer، اردو/عربی proofreader اور accessibility reviewer کی جانچ درکار ہے۔

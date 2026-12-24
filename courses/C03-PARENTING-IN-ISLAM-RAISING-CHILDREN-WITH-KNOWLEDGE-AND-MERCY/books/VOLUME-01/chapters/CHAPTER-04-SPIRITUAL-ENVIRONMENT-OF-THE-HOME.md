@@ -171,6 +171,18 @@
 
 اپنے یا فرضی گھرانے کے ماحول میں ایک ایسی تبدیلی منتخب کریں جو عبادت، سکون، رازداری یا باہمی گفتگو کو بہتر بنائے۔ ذاتی گھر کی تصاویر یا خاندان کی نجی تفصیلات جمع کرنا ضروری نہیں۔
 
+
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Bedtime Dua Ritual Card](visuals/CHAPTER-04-BEDTIME-DUA-RITUAL-CARD.svg)
+
+*بصری معاونت: Bedtime Dua Ritual Card۔*
+
+![Diagram: Home Environment Checklist](visuals/CHAPTER-04-HOME-ENVIRONMENT-CHECKLIST.svg)
+
+*بصری معاونت: Home Environment Checklist۔*
+
 ## حوالہ جاتی نوٹ
 
 - Qur'an 20:132 — اہلِ خانہ کو نماز کی یاددہانی اور اس پر ثابت قدمی؛ exact Arabic, Kanz-ul-Iman translation and tafsir require selected-edition verification.
