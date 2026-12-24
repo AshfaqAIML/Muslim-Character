@@ -9,9 +9,9 @@
 - **Volume:** II
 - **Chapter Number:** 9
 - **Target Learner:** 13–25
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Initial three-part, twelve-lesson Urdu-first working package committed; source collation and review remain OPEN
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial working manuscript package committed.** The learner package contains three parts and twelve Urdu-first lessons, an expanded reading edition, instructor guide, preliminary source register and two SVG source files. All 32 source-register leads remain UNVERIFIED; nothing on this page or in the package has been reviewed or approved by qualified scholars.
 
 ## Chapter Purpose
 
@@ -89,16 +89,17 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
-- Scholarly review: Not started
-- Educational review: Not started
-- Editorial review: Not started
-- Publication: Not started
+- Initial learner manuscript package: Committed — three Parts, twelve lessons and expanded Urdu-first reading edition
+- Source collation: OPEN — all 32 leads UNVERIFIED
+- Scholarly review: OPEN
+- Educational review: OPEN
+- Editorial review: OPEN
+- Publication: OPEN
 
 ## Editorial Notes
 
 - Educational, editorial and safeguarding review required; specialist scholarly review recommended for the subject matter.
 - This outline is a structural proposal; the manuscript writer may refine subtopic wording but must preserve the chapter's purpose, objectives and boundaries, or document the change.
 - Cross-references to other chapters in this course and to other courses must be preserved (see the course architecture's overlap register).
+- The working manuscript distinguishes the debated Jabirian corpus attribution from single-author claims; it treats the 751 CE Talas papermakers story as uncertain; it distinguishes tin-opacified glaze, stonepaste and lustreware; and separates wootz crucible steel from pattern-welded steel.
 - Urdu is the primary manuscript language; Arabic for revealed texts; English supplementary (Master Project Charter language policy).
