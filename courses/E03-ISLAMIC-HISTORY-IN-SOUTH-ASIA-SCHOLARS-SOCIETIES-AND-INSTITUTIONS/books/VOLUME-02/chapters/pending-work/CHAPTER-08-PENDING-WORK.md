@@ -120,4 +120,4 @@
 
 ## Present status
 
-**Initial package drafted and committed only after file creation; GitHub read-back is pending. All source entries remain UNVERIFIED.** Scholarly, educational, language, visual, accessibility, production, LMS and publication gates remain open. No DOCX/PDF production or LMS integration is claimed.
+**Initial package committed; all seven package files and three updated repository documents were successfully read back from GitHub.** All 23 source-register entries remain UNVERIFIED. XML parser validation and SVG visual rendering are not yet performed. Scholarly, educational, language, accessibility, production, LMS and publication gates remain open. No DOCX/PDF production or LMS integration is claimed.
