@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="970" viewBox="0 0 1500 970" role="img" aria-labelledby="title desc">
+<title id="title">Institutional change under colonial rule</title>
+<desc id="desc">A comparative matrix summarising six institutional fields—courts, land revenue, education and language, print, waqf and shrines—showing the colonial mechanism, possible change, and the evidence needed. It emphasises variation by region and institution.</desc>
+<defs><style>
+.h{font:700 34px sans-serif;fill:#0f172a}.sub{font:19px sans-serif;fill:#475569}
+.th{font:700 19px sans-serif;fill:#fff}.cell{font:17px sans-serif;fill:#1e293b}
+.head{fill:#1e3a8a}.row1{fill:#eff6ff}.row2{fill:#f8fafc}.grid{stroke:#94a3b8;stroke-width:1.5}
+.note{font:18px sans-serif;fill:#334155}
+</style></defs>
+<rect width="1500" height="970" fill="#fff"/>
+<text x="750" y="58" text-anchor="middle" class="h">Institutional Change under Colonial Rule</text>
+<text x="750" y="91" text-anchor="middle" class="sub">Compare mechanisms, effects and evidence — do not assume one outcome across all South Asia</text>
+
+<rect x="55" y="135" width="1390" height="58" class="head"/>
+<text x="75" y="171" class="th">Institution</text>
+<text x="340" y="171" class="th">Colonial mechanism</text>
+<text x="790" y="171" class="th">Possible institutional change</text>
+<text x="1190" y="171" class="th">Evidence to seek</text>
+
+<g class="grid" fill="none">
+<path d="M55 135 V825 M315 135 V825 M765 135 V825 M1165 135 V825 M1445 135 V825"/>
+<path d="M55 193 H1445 M55 298 H1445 M55 403 H1445 M55 508 H1445 M55 613 H1445 M55 718 H1445 M55 825 H1445"/>
+</g>
+
+<rect x="55" y="193" width="1390" height="105" class="row1"/>
+<text x="75" y="235" class="cell">Courts and law</text>
+<text x="340" y="225" class="cell">Court hierarchy, codes,</text><text x="340" y="250" class="cell">translations and precedent</text>
+<text x="790" y="225" class="cell">State-centred adjudication;</text><text x="790" y="250" class="cell">selected personal-law rules</text>
+<text x="1190" y="225" class="cell">Regulations, case files,</text><text x="1190" y="250" class="cell">translated legal texts</text>
+
+<rect x="55" y="298" width="1390" height="105" class="row2"/>
+<text x="75" y="340" class="cell">Land/revenue</text>
+<text x="340" y="330" class="cell">Regional settlement and</text><text x="340" y="355" class="cell">revenue-record systems</text>
+<text x="790" y="330" class="cell">Changed claims between</text><text x="790" y="355" class="cell">state, owners and cultivators</text>
+<text x="1190" y="330" class="cell">Settlement reports and</text><text x="1190" y="355" class="cell">district records</text>
+
+<rect x="55" y="403" width="1390" height="105" class="row1"/>
+<text x="75" y="445" class="cell">Education/language</text>
+<text x="340" y="435" class="cell">Schools, colleges, exams,</text><text x="340" y="460" class="cell">employment and language policy</text>
+<text x="790" y="435" class="cell">New pathways; older learning</text><text x="790" y="460" class="cell">continues in altered settings</text>
+<text x="1190" y="435" class="cell">Curricula, reports,</text><text x="1190" y="460" class="cell">biographies and syllabi</text>
+
+<rect x="55" y="508" width="1390" height="105" class="row2"/>
+<text x="75" y="550" class="cell">Print/press</text>
+<text x="340" y="540" class="cell">Lithography, publishers,</text><text x="340" y="565" class="cell">newspapers and book markets</text>
+<text x="790" y="540" class="cell">Wider circulation and new</text><text x="790" y="565" class="cell">public debate and textual risks</text>
+<text x="1190" y="540" class="cell">Dated editions, catalogues,</text><text x="1190" y="565" class="cell">press archives</text>
+
+<rect x="55" y="613" width="1390" height="105" class="row1"/>
+<text x="75" y="655" class="cell">Waqf/endowments</text>
+<text x="340" y="645" class="cell">Court definitions,</text><text x="340" y="670" class="cell">property and trustee litigation</text>
+<text x="790" y="645" class="cell">Changed rules for property,</text><text x="790" y="670" class="cell">beneficiaries and management</text>
+<text x="1190" y="645" class="cell">Waqf deeds, reported cases,</text><text x="1190" y="670" class="cell">institution records</text>
+
+<rect x="55" y="718" width="1390" height="107" class="row2"/>
+<text x="75" y="760" class="cell">Shrines/khanqahs</text>
+<text x="340" y="750" class="cell">Land records, patronage,</text><text x="340" y="775" class="cell">administrative and legal oversight</text>
+<text x="790" y="750" class="cell">Institution-specific changes;</text><text x="790" y="775" class="cell">no uniform regional outcome</text>
+<text x="1190" y="750" class="cell">Local histories, deeds,</text><text x="1190" y="775" class="cell">court and revenue files</text>
+
+<rect x="90" y="855" width="1320" height="74" rx="16" fill="#fffbeb" stroke="#d97706" stroke-width="2"/>
+<text x="750" y="885" text-anchor="middle" class="note">Research rule: identify the place, period, institution and exact source before claiming an outcome.</text>
+<text x="750" y="912" text-anchor="middle" class="note">The matrix is an analytical guide, not a claim that every institution changed in the same way.</text>
+</svg>
