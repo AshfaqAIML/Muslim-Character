@@ -106,6 +106,46 @@ A reusable Inkscape batch renderer and GitHub Actions workflow were added at scr
 
 **Review boundary:** The contact sheets were reviewed for all 58 assets, but this was not a full-size, element-by-element expert review of every diagram. Browser rendering, mobile/responsive sizes, print legibility, contrast testing with dedicated accessibility tools, screen-reader output, fallback-font behaviour and factual/source review remain separate pending gates. A render pass does not constitute scholarly, pedagogical or publication approval.
 
+
+## Batch 002 — A05–A08 first render, contact-sheet review and corrections — 24 December 2026
+
+**Scope:** 116 SVG assets across A05 (26), A06 (28), A07 (32) and A08 (30).
+
+### First-pass technical result
+
+- Inkscape parsed and rendered **114 of 116** files to 1200-pixel-wide PNGs.
+- Two files failed XML parsing because literal ampersands were not escaped in English labels: A06 Volume II Chapter 12 (line 34) and A07 Chapter 16 Shama'il Traits Gallery (line 15).
+- The same first-pass manifest recorded 2 invalid XML files, 2 missing viewBoxes (the two XML failures), 4 missing SVG titles and 4 missing SVG descriptions. The two renderable files without title/description were A07's Arabia Regional Orientation and Tribal Society and Trade diagrams.
+- Twenty-nine contact sheets were generated from the batch and visually reviewed. Targeted full-size inspection confirmed layout and contrast defects in multiple A05 diagrams, an A06 Companion gallery, A07's Arabia note and Sahifah card, and A08's prayer checklist and course-practice map.
+
+### Source corrections committed
+
+The two malformed XML files were corrected by escaping ampersands. The two A07 diagrams without accessibility metadata received titles, descriptions, and image semantics. Additional visual defects were corrected in these 18 source files:
+
+- **A05:** Chapter 02 Ayah Meaning Card; Chapter 04 Four Pillars of Success; Chapter 05 Social Ethics Code and Verify News Flowchart; Chapter 06 Luqman Counsel Ladder and Parent–Child Conversation Guide; Chapter 07 Al-Isra Ethical Charges; Chapter 08 Blessings Catalogue and Surah Structure; Chapter 09 Prophetic Study Pattern and Prophets Named in Qur'an Map; Chapter 10 Justice–Mercy Balance Diagram; Chapter 13 Qur'an-Centred Programme Planner.
+- **A06:** Chapter 03 Companion Transmitters Gallery.
+- **A07:** Chapter 01 Arabia Regional Orientation; Chapter 10 Sahifah Themes.
+- **A08:** Chapter 06 Conditions and Obligations Checklist; Chapter 15 Course Practice Synthesis Map.
+
+The corrections address: group shadow filters that caused dark panels to disappear in Inkscape; RTL labels expanding in the wrong direction and overlapping adjacent cards; text contrast where panel fills failed to render; an overlong route note; a crowded Sahifah heading; an overflowing checklist footer; and a central Urdu heading wider than its card. These are source-file edits, not annotations on screenshots.
+
+The per-file source fixes are committed individually to main. Relevant representative commits include:
+- [A05 Ayah card](https://github.com/AshfaqAIML/Muslim-Character/commit/c1534a8085d598fb3d8bde97a4a1f84850059406)
+- [A05 Four Pillars](https://github.com/AshfaqAIML/Muslim-Character/commit/8185e62d272efc6940b1c7b01218799e4e78c98a)
+- [A05 Social Ethics Code](https://github.com/AshfaqAIML/Muslim-Character/commit/f12c90e42a794b9480ac47d43c941cc43a6a9d15)
+- [A05 Verify News Flowchart](https://github.com/AshfaqAIML/Muslim-Character/commit/d4562152164a74bfcf0ae2e25de032d11610b8f9)
+- [A05 Al-Isra RTL layout](https://github.com/AshfaqAIML/Muslim-Character/commit/39a2d71ad712b1a16159860d3e90bb7ee6c7ff2b)
+- [A05 Surah Structure RTL layout](https://github.com/AshfaqAIML/Muslim-Character/commit/e633ebf4996f37d0f07c9fd0a6a2f87a99cdee49)
+- [A06 Companion gallery](https://github.com/AshfaqAIML/Muslim-Character/commit/3cdf154631bedc1ef69c96a9e15a260797f49122)
+- [A07 Arabia schematic](https://github.com/AshfaqAIML/Muslim-Character/commit/34a639fc8bfceb449c733e825fdb16fa5d3066ce)
+- [A07 Sahifah themes](https://github.com/AshfaqAIML/Muslim-Character/commit/b5ed83a67f6bc8ee80aeaca693a486607c36ccd7)
+- [A08 Conditions and Obligations checklist](https://github.com/AshfaqAIML/Muslim-Character/commit/b767c1cb6f608916c83029101a3c4f7631b9415d)
+- [A08 Course Practice Synthesis map](https://github.com/AshfaqAIML/Muslim-Character/commit/b9ca7e55806760feaf3fc730c505ae605d8557c7)
+
+**Retest status:** The initial batch's full render and contact sheets exist. A rerun against the corrected source revision has been queued, but the last checked GitHub Actions run was still installing Inkscape and Arabic fonts. Therefore, the corrections are committed but their complete 116-file post-fix render has not yet been recorded as passed. Do not mark Batch 002 complete until the rerun produces a current manifest and the corrected contact sheets are checked again.
+
+**Review boundary:** Contact-sheet review is not a full-size expert inspection of every SVG. Browser rendering, mobile/responsive sizes, print legibility, contrast testing with dedicated accessibility tools, screen-reader output, fallback-font behaviour and factual/source accuracy remain separate pending gates.
+
 ## Technical and editorial status
 
 - New Markdown links use relative paths to the existing SVG files.
