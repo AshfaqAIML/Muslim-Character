@@ -248,7 +248,7 @@ Why it belongs here: the chapter carries its part's purpose — civilisation, tr
 - Urdu-first chapter manuscript following the chapter template and this outline; Arabic only for verified revealed texts, with Urdu translation underneath; English sparingly and explained at first use.
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
-- Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
+- Two original non-depicting SVG visuals as specified above (the existing production standard; 2 source assets committed; render/accessibility checks pending).
 - Cross-references to preserve: D02 (Science in Muslim civilisation).
 - Current production state: learner reading edition and twelve lessons — committed; instructor guide and answer key — committed; preliminary source register — committed (all entries UNVERIFIED); two SVG source assets — committed (XML/render/accessibility checks pending); source collation, scholarly review, educational review, editorial/Urdu review, DOCX/PDF, LMS integration and publication — OPEN / not completed.
 
