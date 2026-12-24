@@ -9,9 +9,9 @@
 - **Volume:** II
 - **Chapter Number:** 8
 - **Target Learner:** 14–25
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Initial Urdu-first editorial package committed — review pending
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial detailed Urdu-first editorial package committed.** The seven-file working package is available in the Volume II chapter workspace. This is not scholarly approval or publication release. All 23 source-register entries remain UNVERIFIED; primary-source collation, Hadith and translation-history review, specialist review, Urdu proofreading and educational review remain open.
 
 ## Chapter Purpose
 
@@ -79,6 +79,16 @@ The manuscript writer must verify editions and page numbers against printed sour
 
 All visuals non-depictive of Allah, the Prophets, angels or the unseen; original or properly licensed; with accessibility text.
 
+## Current Package Links
+
+- [Urdu-first learner manuscript](../chapters/CHAPTER-08-SHAH-WALIULLAH-AND-INTELLECTUAL-RENEWAL.md)
+- [Separate instructor answer key](../chapters/answer-keys/CHAPTER-08-ANSWER-KEY.md)
+- [Preliminary source and verification register](../chapters/source-registers/CHAPTER-08-SOURCE-REGISTER.md) — all 23 entries UNVERIFIED
+- [Chapter production README](../chapters/CHAPTER-08-README.md)
+- [Pending-work checklist](../chapters/pending-work/CHAPTER-08-PENDING-WORK.md)
+- [Waliullah project map](../chapters/visuals/CHAPTER-08-WALIULLAH-PROJECT-MAP.svg)
+- [Renewal pattern card](../chapters/visuals/CHAPTER-08-RENEWAL-PATTERN-CARD.svg)
+
 ## Assessment Plan
 
 - **Knowledge questions:** based on the chapter's key terms and facts.
@@ -89,11 +99,11 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
-- Scholarly review: Not started
-- Educational review: Not started
-- Editorial review: Not started
+- Full manuscript: Detailed Urdu-first working package committed
+- Source collation: 10 primary/classical and 13 secondary research leads registered; all 23 UNVERIFIED
+- Scholarly review: Pending
+- Educational review: Pending
+- Editorial review: Pending
 - Publication: Not started
 
 ## Editorial Notes
