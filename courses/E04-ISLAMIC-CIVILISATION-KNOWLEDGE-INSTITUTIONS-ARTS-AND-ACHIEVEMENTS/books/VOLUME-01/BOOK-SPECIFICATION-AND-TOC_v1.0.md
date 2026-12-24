@@ -65,7 +65,8 @@ Every chapter manuscript must verify its own sources through the approved regist
 
 - Chapter 01 — *Understanding Civilisation*: initial three-part, twelve-lesson Urdu-first package committed.
 - Chapter 02 — *The Foundations of Islamic Civilisation*: initial three-part, twelve-lesson Urdu-first package committed.
-- Chapter 03 — *The Translation Movement*: initial three-part, twelve-lesson Urdu-first package committed; source and review gates pending.\n- Chapters 04–07: outline-only; no learner manuscript packages committed.
+- Chapter 03 — *The Translation Movement*: initial three-part, twelve-lesson Urdu-first package committed; source and review gates pending.
+- Chapters 04–07: outline-only; no learner manuscript packages committed.
 - Volume I: 3/7 initial working packages; 0 approved manuscripts.
 
 All source collation and review gates remain open. These working drafts do not approve the proposed Volume I allocation (D-03) or Part 1 grouping (D-04).
