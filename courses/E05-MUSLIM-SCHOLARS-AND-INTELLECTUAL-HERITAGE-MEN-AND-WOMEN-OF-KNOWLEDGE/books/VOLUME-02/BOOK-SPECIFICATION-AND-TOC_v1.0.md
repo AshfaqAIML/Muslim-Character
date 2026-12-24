@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: First working manuscript packages generated (Chapters 11–12 of 3).** No chapter has been reviewed or approved by qualified scholars. Chapter-specific sources remain unverified; religious quotations have not been included pending source collation.
+**Status: First working manuscript packages generated (Chapters 11–13 of 3).** No chapter has been reviewed or approved by qualified scholars. Chapter-specific sources remain unverified; religious quotations have not been included pending source collation.
 
 ## Book Identity
 
@@ -44,7 +44,7 @@ Chapter titles are carried verbatim from the Master Curriculum Catalogue v1.0 an
 
 - Chapter 11 — Women Companions and Early Knowledge Transmitters: working package generated (12 Urdu-first lessons, 35,448-character expanded edition, instructor guide, separate answer key, 30-entry preliminary source register and two SVGs linked in the reading edition).
 - Chapter 12 — Women Hadith Scholars: working package generated (12 Urdu-first lessons, 13,737-character expanded reading edition, instructor guide, separate answer key, 30-entry preliminary source register and two SVGs linked in the reading edition). All sources remain UNVERIFIED.
-- Chapter 13: outline only; manuscript not generated.
+- Chapter 13 — Women Jurists, Teachers and Educators: working package generated (12 Urdu-first lessons, 16,488-character expanded reading edition, instructor guide, separate answer key, 30-entry preliminary source register and two SVGs linked in the reading edition). All sources remain UNVERIFIED.
 - No chapter is approved or publication-ready. Review gates remain open.
 
 ## Source and Reference Requirements
