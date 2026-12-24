@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" aria-labelledby="title desc">
+  <title id="title">عدالتی انصاف کے سات اصول</title>
+  <desc id="desc">ایک تعلیمی پوسٹر جو قاضی کی اہلیت، غیرجانبداری، منصفانہ سماعت، ثبوت کی جانچ، وجہ دار فیصلہ، رازداری اور جائز نگرانی کے سات اصول دکھاتا ہے۔</desc>
+  <defs>
+    <style>
+      .bg{fill:#f7f4ed}.ink{fill:#1c2a35}.muted{fill:#52616b}.card{fill:#fff;stroke:#9aa8ae;stroke-width:3}
+      .accent{fill:#dfe9e5;stroke:#5b786d;stroke-width:3}.num{fill:#23483f}
+      .line{stroke:#8c9b9d;stroke-width:4;fill:none;stroke-linecap:round}
+      .urdu{font-family:"Noto Naskh Arabic","Noto Sans Arabic",serif;fill:#1c2a35}
+      .en{font-family:Arial,sans-serif;fill:#52616b}
+    </style>
+  </defs>
+  <rect class="bg" width="1600" height="1100"/>
+  <text x="800" y="92" text-anchor="middle" class="urdu" font-size="50" font-weight="700">عدالتی انصاف کے سات اصول</text>
+  <text x="800" y="140" text-anchor="middle" class="en" font-size="24">A practical principles map for fair adjudication</text>
+  <rect x="390" y="185" width="820" height="125" rx="24" class="accent"/>
+  <text x="800" y="238" text-anchor="middle" class="urdu" font-size="34" font-weight="700">مرکز: حقائق، قانون اور غیرجانبدار سماعت</text>
+  <text x="800" y="278" text-anchor="middle" class="en" font-size="21">A reasoned decision — not status, wealth, pressure or rumour</text>
+  <path class="line" d="M800 310 V365 M240 365 H1360 M240 365 V405 M680 365 V405 M1120 365 V405 M480 365 V700 M920 365 V700 M240 700 H1360 M240 700 V740 M680 700 V740 M1120 700 V740"/>
+  <rect x="65" y="405" width="350" height="230" rx="20" class="card"/>
+  <circle cx="112" cy="452" r="28" class="num"/><text x="112" y="462" text-anchor="middle" fill="#fff" font-size="27">1</text>
+  <text x="240" y="490" text-anchor="middle" class="urdu" font-size="34" font-weight="700">اہلیت</text>
+  <text x="240" y="540" text-anchor="middle" class="urdu" font-size="24">علم، قانون اور طریقۂ کار</text>
+  <text x="240" y="580" text-anchor="middle" class="en" font-size="19">Competence and preparation</text>
+  <rect x="485" y="405" width="350" height="230" rx="20" class="card"/>
+  <circle cx="532" cy="452" r="28" class="num"/><text x="532" y="462" text-anchor="middle" fill="#fff" font-size="27">2</text>
+  <text x="660" y="490" text-anchor="middle" class="urdu" font-size="34" font-weight="700">غیرجانبداری</text>
+  <text x="660" y="540" text-anchor="middle" class="urdu" font-size="24">تعلق، تحفہ اور تعصب سے احتیاط</text>
+  <text x="660" y="580" text-anchor="middle" class="en" font-size="19">Impartiality and conflict checks</text>
+  <rect x="905" y="405" width="350" height="230" rx="20" class="card"/>
+  <circle cx="952" cy="452" r="28" class="num"/><text x="952" y="462" text-anchor="middle" fill="#fff" font-size="27">3</text>
+  <text x="1080" y="490" text-anchor="middle" class="urdu" font-size="34" font-weight="700">منصفانہ سماعت</text>
+  <text x="1080" y="540" text-anchor="middle" class="urdu" font-size="24">دونوں فریقوں کو موقع</text>
+  <text x="1080" y="580" text-anchor="middle" class="en" font-size="19">Hear both sides fairly</text>
+  <rect x="65" y="740" width="350" height="230" rx="20" class="card"/>
+  <circle cx="112" cy="787" r="28" class="num"/><text x="112" y="797" text-anchor="middle" fill="#fff" font-size="27">4</text>
+  <text x="240" y="825" text-anchor="middle" class="urdu" font-size="34" font-weight="700">ثبوت کی جانچ</text>
+  <text x="240" y="875" text-anchor="middle" class="urdu" font-size="24">اصالت، سیاق اور متعلقہ وزن</text>
+  <text x="240" y="915" text-anchor="middle" class="en" font-size="19">Check evidence and context</text>
+  <rect x="485" y="740" width="350" height="230" rx="20" class="card"/>
+  <circle cx="532" cy="787" r="28" class="num"/><text x="532" y="797" text-anchor="middle" fill="#fff" font-size="27">5</text>
+  <text x="660" y="825" text-anchor="middle" class="urdu" font-size="34" font-weight="700">وجہ دار فیصلہ</text>
+  <text x="660" y="875" text-anchor="middle" class="urdu" font-size="24">واضح بنیاد اور قابلِ جانچ ریکارڈ</text>
+  <text x="660" y="915" text-anchor="middle" class="en" font-size="19">Reasoned and recorded judgment</text>
+  <rect x="905" y="740" width="350" height="230" rx="20" class="card"/>
+  <circle cx="952" cy="787" r="28" class="num"/><text x="952" y="797" text-anchor="middle" fill="#fff" font-size="27">6</text>
+  <text x="1080" y="825" text-anchor="middle" class="urdu" font-size="34" font-weight="700">عزت و رازداری</text>
+  <text x="1080" y="875" text-anchor="middle" class="urdu" font-size="24">فریقین کی حرمت محفوظ</text>
+  <text x="1080" y="915" text-anchor="middle" class="en" font-size="19">Respect and privacy</text>
+  <rect x="1275" y="540" width="260" height="245" rx="20" class="accent"/>
+  <circle cx="1320" cy="585" r="27" class="num"/><text x="1320" y="595" text-anchor="middle" fill="#fff" font-size="26">7</text>
+  <text x="1405" y="650" text-anchor="middle" class="urdu" font-size="30" font-weight="700">نگرانی</text>
+  <text x="1405" y="700" text-anchor="middle" class="urdu" font-size="22">غلطی اور بدعنوانی</text>
+  <text x="1405" y="738" text-anchor="middle" class="urdu" font-size="22">کے خلاف جائزہ</text>
+  <text x="800" y="1035" text-anchor="middle" class="urdu" font-size="22">یہ جدید اصولی چارٹ ہے؛ تاریخی عدالتی ادارے ہر دور میں ایک جیسے نہیں تھے۔</text>
+</svg>

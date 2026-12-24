@@ -208,3 +208,28 @@ Qur'anic references 4:58, 4:135 and 16:90 are locators only. No unverified Arabi
 - DOCX/PDF and website/CMS integration: not performed.
 
 **E06 repository first-draft count after Chapter 08:** 7/16 learner manuscripts; 7/16 instructor keys; 7/16 preliminary source registers; 14 SVG working assets; 0 approved manuscripts. Chapter 01 remains outside the count until its earlier handoff package is integrated and read back from main.
+
+## Chapter 09 deliverables
+
+- Learner manuscript: [CHAPTER-09-JUSTICE-AND-LEGAL-RESPONSIBILITIES.md](CHAPTER-09-JUSTICE-AND-LEGAL-RESPONSIBILITIES.md)
+- Instructor answer key: [CHAPTER-09-ANSWER-KEY.md](answer-keys/CHAPTER-09-ANSWER-KEY.md)
+- Preliminary source register: [CHAPTER-09-SOURCE-REGISTER.md](source-registers/CHAPTER-09-SOURCE-REGISTER.md)
+- Visuals: [Judiciary Principles Poster](visuals/CHAPTER-09-JUDICIARY-PRINCIPLES-POSTER.svg) and [Case Evidence Worksheet](visuals/CHAPTER-09-CASE-EVIDENCE-WORKSHEET.svg)
+- Package README: [CHAPTER-09-README.md](CHAPTER-09-README.md)
+- Pending-work checklist: [CHAPTER-09-PENDING-WORK.md](pending-work/CHAPTER-09-PENDING-WORK.md)
+
+## Chapter 09 scope controls
+
+Chapter 09 focuses on qadi standards and ethics, fair hearing, evidence, judicial review and historically bounded examples of litigants before courts. It differs from Chapter 03's wider moral justice discussion and Chapter 08's institutional history. Qadi, mufti, ḥakam and maẓālim are distinguished; classical doctrine and actual court records are not conflated. Non-Muslim access and testimony rules differed by legal school, region and period. The 1881 Fez case is a specific Moroccan/Mālikī example, not universal evidence of equality. The ʿAlī/Shurayḥ shield story remains a source-critical lead. The outline's Abu Yusuf example and “letter tradition” remain unidentified; neither is quoted or confidently attributed.
+
+## Chapter 09 production state
+
+- Learner manuscript and instructor key: initial Urdu-first drafts committed.
+- Preliminary source register: 11 substantive source records and 4 Qur'anic locators; all UNVERIFIED.
+- Two original SVG working assets: both embedded in learner manuscript.
+- Approved manuscripts: 0.
+- Printed-source collation and qualified review: open.
+- SVG browser/RTL/mobile/print/accessibility QA: open.
+- DOCX/PDF and website/CMS integration: not performed.
+
+**E06 repository first-draft count after Chapter 09:** 8/16 learner manuscripts; 8/16 instructor keys; 8/16 preliminary source registers; 16 SVG working assets; 0 approved manuscripts. Chapter 01 remains outside the count until integrated and verified from main.

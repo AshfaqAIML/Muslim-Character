@@ -1,3 +1,23 @@
+# E06 — Chapter 09 source, scholarly and production work
+
+**Justice and Legal Responsibilities — عدالتی انصاف اور قانونی ذمہ داریاں** now has an initial seven-file Urdu-first working package in the proposed E06 Volume I workspace. The learner manuscript embeds the Judiciary Principles Poster and Case Evidence Worksheet; separate instructor key, preliminary source register, README and pending-work checklist are present.
+
+The chapter distinguishes qadi, mufti, arbitrator and maẓālim; separates legal doctrine from surviving court records; and treats qadi autonomy and review as historically varied. Non-Muslim litigation and testimony differed among legal schools and periods. The 1881 Fez case is a bounded Moroccan/Mālikī example, not universal proof. The ʿAlī/Shurayḥ shield account remains a source-critical lead; the outline's Abu Yusuf example and “letter tradition” require exact identification.
+
+**E06 progress after Chapter 09:** 8/16 learner manuscripts, 8/16 instructor keys, 8/16 preliminary source registers, 16 SVG working assets and 0 approved manuscripts. Chapter 01 remains outside the count until integrated/read back from main. All 11 substantive source records and four Qur'anic locators remain UNVERIFIED; source collation, Hanafi/Ahl-e-Sunnat and legal-history review, educational/Urdu/safeguarding review, SVG browser RTL/mobile/print/accessibility QA, DOCX/PDF and website/CMS integration remain open.
+
+- [ ] Collate all four Qur'anic locators against a selected printed Mushaf, Urdu translation and tafsir.
+- [ ] Identify the exact Abu Yusuf bias-disqualification example and the “letter tradition” from primary/classical sources before attribution.
+- [ ] Trace the ʿAlī/Shurayḥ shield account through earliest identifiable sources and variants.
+- [ ] Review al-Khaṣṣāf's *Adab al-Qāḍī*, Abu Yusuf, al-Mawardi and all academic records in the Chapter09 source register against selected full/printed editions.
+- [ ] Obtain qualified Hanafi/Ahl-e-Sunnat, Islamic legal-history and comparative-law review, especially testimony rules and the Fez case.
+- [ ] Complete educational, Urdu, safeguarding/privacy and editorial review.
+- [ ] Render both SVGs and inspect RTL shaping, font fallback, mobile, print, contrast and assistive access.
+- [ ] Integrate into DOCX/PDF and website/CMS only through the approved pipelines; run real tests and record evidence.
+- [ ] Keep the chapter as an unapproved working draft until human reviewers record decisions.
+
+---
+
 # E04 — Chapter 13 initial working book package — 24 December 2026
 
 **Calligraphy and Islamic Art (خطاطی اور اسلامی فنون)** now has an initial 20-file Urdu-first package under Volume III, committed to `main`: twelve substantial lessons across three Parts, a 71,800-character expanded reading edition, detailed book plan/TOC, separate instructor guide and answer key, preliminary 32-entry source register, chapter README, pending-work checklist and two original SVG source assets.

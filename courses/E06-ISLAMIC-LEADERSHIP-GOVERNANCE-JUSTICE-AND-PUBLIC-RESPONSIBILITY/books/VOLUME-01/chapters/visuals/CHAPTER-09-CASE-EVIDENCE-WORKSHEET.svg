@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1200" viewBox="0 0 1600 1200" role="img" aria-labelledby="title desc">
+  <title id="title">مقدمے کی ثبوتی شیٹ</title>
+  <desc id="desc">ایک خالی تعلیمی worksheet جس میں دعویٰ، جواب، دستاویز، اصالت، تعارض مفاد، سماعت، غیر یقینی امور اور اگلا منصفانہ قدم درج کرنے کی جگہ ہے۔</desc>
+  <defs>
+    <style>
+      .bg{fill:#f7f4ed}.panel{fill:#fff;stroke:#87999e;stroke-width:3}.head{fill:#dfe9e5;stroke:#5b786d;stroke-width:3}
+      .ink{fill:#1c2a35}.muted{fill:#52616b}.urdu{font-family:"Noto Naskh Arabic","Noto Sans Arabic",serif;fill:#1c2a35}
+      .en{font-family:Arial,sans-serif;fill:#52616b}.rule{stroke:#b7c0c0;stroke-width:2}
+    </style>
+  </defs>
+  <rect class="bg" width="1600" height="1200"/>
+  <text x="800" y="86" text-anchor="middle" class="urdu" font-size="50" font-weight="700">مقدمے کی ثبوتی شیٹ</text>
+  <text x="800" y="132" text-anchor="middle" class="en" font-size="24">A structured case-review worksheet — fictional learning exercise only</text>
+  <rect x="75" y="180" width="1450" height="105" rx="18" class="head"/>
+  <text x="800" y="222" text-anchor="middle" class="urdu" font-size="30" font-weight="700">ابتدائی شناخت</text>
+  <text x="1400" y="263" text-anchor="end" class="urdu" font-size="22">مقدمہ نمبر / فرضی عنوان: _________________________</text>
+  <text x="790" y="263" text-anchor="end" class="urdu" font-size="22">تاریخ: _______________</text>
+  <g>
+    <rect x="75" y="325" width="690" height="150" rx="16" class="panel"/>
+    <text x="720" y="370" text-anchor="end" class="urdu" font-size="29" font-weight="700">1 — دعویٰ</text>
+    <text x="720" y="416" text-anchor="end" class="urdu" font-size="22">مدعی کون سا حق یا مطالبہ پیش کرتا ہے؟</text>
+    <path d="M110 445 H720" class="rule"/>
+    <rect x="835" y="325" width="690" height="150" rx="16" class="panel"/>
+    <text x="1480" y="370" text-anchor="end" class="urdu" font-size="29" font-weight="700">2 — جواب</text>
+    <text x="1480" y="416" text-anchor="end" class="urdu" font-size="22">مدعا علیہ کیا تسلیم یا رد کرتا ہے؟</text>
+    <path d="M870 445 H1480" class="rule"/>
+    <rect x="75" y="505" width="690" height="150" rx="16" class="panel"/>
+    <text x="720" y="550" text-anchor="end" class="urdu" font-size="29" font-weight="700">3 — دستاویز یا گواہی</text>
+    <text x="720" y="596" text-anchor="end" class="urdu" font-size="22">کون سا متعلقہ ثبوت پیش کیا گیا؟</text>
+    <path d="M110 625 H720" class="rule"/>
+    <rect x="835" y="505" width="690" height="150" rx="16" class="panel"/>
+    <text x="1480" y="550" text-anchor="end" class="urdu" font-size="29" font-weight="700">4 — اصالت اور سیاق</text>
+    <text x="1480" y="596" text-anchor="end" class="urdu" font-size="22">ماخذ، تاریخ اور صداقت کیسے جانچی جائے؟</text>
+    <path d="M870 625 H1480" class="rule"/>
+    <rect x="75" y="685" width="690" height="150" rx="16" class="panel"/>
+    <text x="720" y="730" text-anchor="end" class="urdu" font-size="29" font-weight="700">5 — تعارضِ مفاد</text>
+    <text x="720" y="776" text-anchor="end" class="urdu" font-size="22">کیا فیصلہ ساز کا کوئی ذاتی تعلق ہے؟</text>
+    <path d="M110 805 H720" class="rule"/>
+    <rect x="835" y="685" width="690" height="150" rx="16" class="panel"/>
+    <text x="1480" y="730" text-anchor="end" class="urdu" font-size="29" font-weight="700">6 — منصفانہ سماعت</text>
+    <text x="1480" y="776" text-anchor="end" class="urdu" font-size="22">کیا دونوں فریقوں کو جواب کا موقع ملا؟</text>
+    <path d="M870 805 H1480" class="rule"/>
+    <rect x="75" y="865" width="690" height="150" rx="16" class="panel"/>
+    <text x="720" y="910" text-anchor="end" class="urdu" font-size="29" font-weight="700">7 — غیر یقینی امور</text>
+    <text x="720" y="956" text-anchor="end" class="urdu" font-size="22">کون سی حقیقت ابھی ثابت یا واضح نہیں؟</text>
+    <path d="M110 985 H720" class="rule"/>
+    <rect x="835" y="865" width="690" height="150" rx="16" class="head"/>
+    <text x="1480" y="910" text-anchor="end" class="urdu" font-size="29" font-weight="700">8 — اگلا منصفانہ قدم</text>
+    <text x="1480" y="956" text-anchor="end" class="urdu" font-size="22">مزید ثبوت، علیحدہ فیصلہ ساز یا جائزہ؟</text>
+    <path d="M870 985 H1480" class="rule"/>
+  </g>
+  <text x="800" y="1085" text-anchor="middle" class="urdu" font-size="24">صرف فرضی تعلیمی معلومات استعمال کریں؛ کسی کی نجی یا حقیقی مقدماتی تفصیل درج نہ کریں۔</text>
+  <text x="800" y="1128" text-anchor="middle" class="en" font-size="19">This worksheet is not a legal form, verdict, or substitute for local law.</text>
+</svg>

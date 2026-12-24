@@ -1,3 +1,18 @@
+## 25 December 2026 — E06 Chapter 09 initial Urdu-first working package
+
+- Added **Justice and Legal Responsibilities (عدالتی انصاف اور قانونی ذمہ داریاں)** as an initial Urdu-first learner manuscript, separate instructor answer key, preliminary source register, package README, pending-work checklist and two original non-depictive SVG working assets: **Judiciary Principles Poster** and **Case Evidence Worksheet**. Both SVGs are stored under `visuals/` and embedded in the learner manuscript with relative paths, descriptive alt text and captions.
+- Followed the controlling outline: qadi manuals and judicial standards; evidentiary care; review and oversight; qadi ethics, bias, gifts and conflict of interest; and historical examples of litigants appearing before courts.
+- Distinguished qadi, mufti, arbitrator and maẓālim; separated normative legal manuals from empirical court records and judicial independence in decision-making from institutional appointment/removal.
+- Kept the history of review nuanced: maẓālim and other forms of review varied by time/place and are not equated with a modern hierarchical appeal court.
+- Presented non-Muslim litigation and testimony as historically varied across schools and regions. Marglin's 1881 Fez case is a bounded Moroccan/Mālikī example, not universal proof of equal legal experience.
+- Treated the popular ʿAlī/Shurayḥ shield account as a source-critical lead. The outline's Abu Yusuf bias example and “letter tradition” remain unidentified; no unsourced letter or anecdote is quoted or confidently attributed.
+- Used Qur'anic locators 4:58, 4:135, 5:8 and 16:90 without reproducing unverified Arabic or translated text. No word-for-word Hadith is included. All 11 substantive source records and all four Qur'anic locators remain **UNVERIFIED**.
+- Updated the Chapter 09 outline, Volume I chapter index, E06 README and architecture, book specification, consolidated chapters outline, root courses directory, central course-status dashboard, architecture tracker, pending-work ledger, master architecture and changelog.
+- **E06 repository first-draft count after Chapter 09:** 8/16 learner manuscripts, 8/16 instructor keys, 8/16 preliminary source registers and 16 SVG working assets; approved manuscripts: **0**. Chapter 01 remains unintegrated and excluded from the count.
+- Qualified Hanafi/Ahl-e-Sunnat, Islamic legal history, comparative law, Qur'an/tafsir, educational, Urdu proofreading, safeguarding/privacy, SVG browser RTL/mobile/print/accessibility, editorial and publication reviews remain OPEN. No DOCX/PDF or website/CMS integration is claimed. This is an initial working draft, not scholarly approval.
+
+---
+
 ## 25 December 2026 — E06 Chapter 08 initial Urdu-first working package
 
 - Added **Administration and Public Institutions (انتظامیہ اور عوامی ادارے)** as an initial Urdu-first learner manuscript, separate instructor answer key, preliminary source register, package README, pending-work checklist and two original non-depictive SVG working assets: **Classical Institutions Map** and **Appointment Charter Template**. Both SVGs are stored under `visuals/` and embedded in the learner manuscript with relative paths, descriptive alt text and captions.

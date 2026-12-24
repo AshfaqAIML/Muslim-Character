@@ -819,7 +819,7 @@ Why it belongs here: the chapter carries its part's purpose — rule of law, pub
 - Volume assignment: Volume I — Complete single-volume core textbook (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 2 — Institutions of Good Governance (mid-part chapter; proposed grouping, decision D-04 open).
 - Target learner: 17+.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial Urdu-first working package generated; review gates open.
 
 **Educational purpose**
 
@@ -892,6 +892,8 @@ Why it belongs here: the chapter carries its part's purpose — rule of law, pub
 - Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
 
 ---
+
+**Chapter 09 production state:** Initial Urdu-first learner manuscript, separate instructor key, preliminary source register, two SVG working assets, README and pending-work checklist are committed. Both SVGs are embedded in the learner manuscript. All 11 substantive source records and four Qur'anic locators remain UNVERIFIED; printed-source collation, scholarly/educational/editorial review, safeguarding, Urdu proofreading, SVG browser RTL/mobile/print/accessibility QA and publication remain open. No DOCX/PDF or website/CMS integration is claimed.
 
 ### Chapter 10 — Financial Accountability and Public Resources
 

@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Initial Urdu-first working drafts exist for Chapters 02–08; the book remains in progress.** Each chapter has a learner manuscript, separate instructor key, preliminary source register, two SVG working assets, README and pending-work checklist. Other chapters remain at their documented planning stages. Nothing on this page or in either chapter package has been approved by qualified scholars; religious references require printed-source collation and human review.
+**Status: Initial Urdu-first working drafts exist for Chapters 02–09; the book remains in progress.** Each chapter has a learner manuscript, separate instructor key, preliminary source register, two SVG working assets, README and pending-work checklist. Other chapters remain at their documented planning stages. Nothing on this page or in either chapter package has been approved by qualified scholars; religious references require printed-source collation and human review.
 
 ## Book Identity
 
@@ -85,3 +85,9 @@ This is the only planned core volume of the course.
 ## Volume Boundary Proposal
 
 The chapter-to-volume allocation above is a **new editorial proposal** (decision D-03 in the inspection report) requiring curriculum-owner approval before manuscript commissioning. Volume themes are quoted from the Books & Manuscript Catalogue §2.
+
+## Chapter 09 scope and production status
+
+Chapter 09 concentrates on judicial standards, the qadi's ethics, fair hearing, evidence, oversight and historically bounded case studies. It distinguishes the qadi from a mufti and an arbitrator; separates judicial independence in decision-making from institutional appointment and removal; and does not equate maẓālim or medieval review with a modern appeal hierarchy. Non-Muslim court access and testimony rules varied among schools, regions and periods. The Fez 1881 case is one specific Moroccan/Mālikī example. The ʿAlī/Shurayḥ shield narrative remains a source-critical lead, while the outline's Abu Yusuf example and “letter tradition” require exact source identification.
+
+The Chapter 09 learner manuscript, separate instructor key, preliminary source register, two embedded SVG working assets, README and pending-work checklist are committed as an initial package. All 11 substantive source records and four Qur'anic locators remain UNVERIFIED. Printed-source collation, qualified review, SVG rendering/accessibility QA, DOCX/PDF generation and website/CMS integration remain open. No manuscript is approved.

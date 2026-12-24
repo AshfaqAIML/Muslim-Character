@@ -2,7 +2,7 @@
 
 **School E — Islamic Civilisation, Leadership and the Future** · Permanent course ID E06
 
-This is the E06 course architecture and manuscript workspace. The course has 16 controlling chapter outlines. **Chapters 02–08 now have initial Urdu-first working packages**; the other chapters remain at their documented planning stages. No manuscript has been approved or published.
+This is the E06 course architecture and manuscript workspace. The course has 16 controlling chapter outlines. **Chapters 02–09 now have initial Urdu-first working packages**; the other chapters remain at their documented planning stages. No manuscript has been approved or published.
 
 ## Documents
 
@@ -18,7 +18,7 @@ This is the E06 course architecture and manuscript workspace. The course has 16 
 - Planned volumes: 1 · Planned chapters: 16
 - Target age: 17+ · Prerequisites: A03, B01, D01 and E01
 - Language: Urdu-first; Arabic source text only after verification; limited English support
-- Current first-draft repository count: 7/16 learner manuscripts; 0 approved manuscripts
+- Current first-draft repository count: 8/16 learner manuscripts; 0 approved manuscripts
 - Chapter 02 package: learner manuscript, separate answer key, preliminary source register, two SVG working assets, README and pending-work checklist
 - Chapter 03 package: learner manuscript, separate answer key, preliminary source register, two SVG working assets, README and pending-work checklist
 - Chapter 04 package: learner manuscript, separate answer key, preliminary source register, two SVG working assets embedded in the learner manuscript, README and pending-work checklist
@@ -27,7 +27,7 @@ This is the E06 course architecture and manuscript workspace. The course has 16 
 - Chapter 07 package: learner manuscript, separate answer key, preliminary source register, two SVG working assets embedded in the learner manuscript, README and pending-work checklist
 - Chapter 08 package: learner manuscript, separate answer key, preliminary source register, two SVG working assets embedded in the learner manuscript, README and pending-work checklist
 - Chapter 01: previously reported as prepared in the conversation handoff, but no committed package was found in the master-branch read-back; it is not included in repository counts until integrated and verified.
-- Status: **In progress — initial Chapter 02–08 working packages; all source and review gates remain open**
+- Status: **In progress — initial Chapter 02–09 working packages; all source and review gates remain open**
 
 ## Writing and review rules
 
@@ -111,4 +111,16 @@ This is the E06 course architecture and manuscript workspace. The course has 16 
 - All source-register entries remain UNVERIFIED. Primary Arabic historical sources, printed classical editions, papyri/epigraphy and full academic studies require collation.
 - Qualified Qur'an/tafsir, early Islamic institutional history, Abbasid administration, classical governance and Hanafi/Ahl-e-Sunnat review remain open.
 - Educational, Urdu proofreading, safeguarding/privacy, SVG browser RTL/mobile/print/accessibility and publication review remain open.
+- DOCX/PDF and website/CMS integration have not been performed.
+
+## Chapter 09 review state
+
+- Chapter 09 treats qadi standards, evidence, fair hearing, judicial review and historical litigation; it does not duplicate Chapter 03's wider ethics of justice or Chapter 08's institutional survey.
+- The qadi, mufti, ḥakam and maẓālim forum are distinguished; classical doctrine is separated from empirical court records.
+- Review and oversight arrangements varied by period; maẓālim is not equated with a modern appellate court.
+- Non-Muslim court access and testimony rules differed among schools and regions. The 1881 Fez case is a bounded Moroccan/Mālikī record, not universal proof.
+- The ʿAlī/Shurayḥ shield account remains a source-critical lead; the Abu Yusuf outline example and “letter tradition” await exact source identification.
+- All 11 substantive source records and four Qur'anic locators remain UNVERIFIED. No Hadith wording is quoted.
+- Specialist Hanafi/Ahl-e-Sunnat, Islamic legal history, comparative law, educational, Urdu, safeguarding, visual accessibility and publication review remain open.
+- SVGs are embedded in the learner manuscript; actual browser RTL/mobile/print/accessibility QA remains open.
 - DOCX/PDF and website/CMS integration have not been performed.
