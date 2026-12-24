@@ -180,7 +180,7 @@ This section consolidates all 18 planned chapters in their official order. Chapt
 - Volume assignment: Volume I — Science, Mathematics and Medicine (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 1 — Science, Mathematics and Medicine (opening chapter; proposed grouping, decision D-04 open).
 - Target learner: 13–25.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial Urdu-first working package committed — review pending.
 
 **Educational purpose**
 
@@ -250,7 +250,7 @@ Why it belongs here: the chapter carries its part's purpose — civilisation, tr
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
 - Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
 - Cross-references to preserve: D02 (Science in Muslim civilisation).
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+- Current production state: learner reading edition and twelve lessons — committed; instructor guide and answer key — committed; preliminary source register — committed (all entries UNVERIFIED); two SVG source assets — committed (XML/render/accessibility checks pending); source collation, scholarly review, educational review, editorial/Urdu review, DOCX/PDF, LMS integration and publication — OPEN / not completed.
 
 ---
 
