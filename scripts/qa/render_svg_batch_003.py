@@ -8,6 +8,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 PREFIXES = ("B01-", "B02-", "B03-", "B04-", "B05-", "B06-")
 OUT = Path("qa-output/svg-batch-003")
+EXPECTED_FILES = 154
 RENDERS = OUT / "renders"
 SHEETS = OUT / "contact-sheets"
 RENDERS.mkdir(parents=True, exist_ok=True)
@@ -91,6 +92,8 @@ def main() -> int:
         "batch": "003",
         "scope": "B01-B06",
         "files_found": len(files),
+        "expected_files": EXPECTED_FILES,
+        "count_matches": len(files) == EXPECTED_FILES,
         "render_success": sum(r["render"] == "success" for r in records),
         "render_failed": len(render_errors),
         "xml_invalid": sum(not r.get("xml_valid", False) for r in records),
@@ -108,7 +111,8 @@ def main() -> int:
     lines = [
         "# SVG Visual QA — Batch 003 (B01–B06)",
         "",
-        f'- Files discovered: **{len(files)}**',
+        f'- Files discovered: **{len(files)} / {EXPECTED_FILES} expected**',
+        f'- Scope count matches: **{summary["count_matches"]}**',
         f'- Inkscape renders successful: **{summary["render_success"]}**',
         f'- Inkscape renders failed: **{summary["render_failed"]}**',
         f'- Invalid XML: **{summary["xml_invalid"]}**',
@@ -128,7 +132,7 @@ def main() -> int:
         lines.append("- No structural warnings or render failures recorded.")
     (OUT / "report.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
     print(json.dumps({k:v for k,v in summary.items() if k not in ("records","render_errors")}, ensure_ascii=False))
-    return 1 if render_errors else 0
+    return 1 if render_errors or len(files) != EXPECTED_FILES else 0
 
 if __name__ == "__main__":
     sys.exit(main())
