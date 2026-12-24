@@ -3,7 +3,7 @@
 
 **Course:** E04 — Islamic Civilisation: Knowledge, Institutions, Arts and Achievements  
 **Volume:** I of 3 — proposed allocation (D-03 remains open)  
-**Status:** Chapters 01–07 have initial Urdu-first working packages; Chapters 08?; 0 approved manuscripts.
+**Status:** Chapters 01–07 have initial Urdu-first working packages; 0 approved manuscripts.
 
 ## Chapter 01 — Understanding Civilisation
 
@@ -219,7 +219,7 @@ This chapter covers the bimaristan as a medical and charitable institution, pati
 
 **Status:** Twelve individual Urdu-first lesson readings, continuous edition, instructor guide, 32-entry preliminary source register, pending checklist and two SVG source files committed. All source entries remain UNVERIFIED; historical, technical, specialist, educational, Urdu, accessibility and publication reviews remain open. No DOCX/PDF or LMS integration is claimed.
 
-## Remaining Chapter Outlines
+## Outline references
 
 - [Chapter 06 — Astronomy and Observatories](CHAPTER-06-ASTRONOMY-AND-OBSERVATORIES/README.md) — initial three-part, twelve-lesson working package; see also [outline](../../chapter-outlines/CHAPTER-06-OUTLINE.md)
 - [Chapter 07 — Medicine and Hospitals](CHAPTER-07-MEDICINE-AND-HOSPITALS/README.md) — initial three-part, twelve-lesson working package; see also [outline](../../chapter-outlines/CHAPTER-07-OUTLINE.md)
