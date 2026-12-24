@@ -4,7 +4,7 @@
 
 **School:** School E — Islamic Civilisation, Leadership and the Future · **Planned core textbook:** *Islam in South Asia: Intellectual Heritage, Society and Historical Transformation* (2 planned volumes) · **Planned chapters:** 14 across 2 volume(s)
 
-> **Status:** consolidated course outline and planning reference — not a manuscript, not scholarly approval, not a publication release. Chapter-level working packages now exist for Chapters 01–12; this does not imply source verification or approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogue v1.0 and are unchanged by this document. This is the course-level planning reference that a future writing agent must consult, together with the course architecture, the volume specification, the exact individual chapter outline, the source framework and the pending-work records, before drafting any chapter.
+> **Status:** consolidated course outline and planning reference — not a manuscript, not scholarly approval, not a publication release. Chapter-level working packages now exist for Chapters 01–13; this does not imply source verification or approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogue v1.0 and are unchanged by this document. This is the course-level planning reference that a future writing agent must consult, together with the course architecture, the volume specification, the exact individual chapter outline, the source framework and the pending-work records, before drafting any chapter.
 
 ---
 
@@ -17,10 +17,10 @@
 | School | School E — Islamic Civilisation, Leadership and the Future |
 | Planned core textbook | *Islam in South Asia: Intellectual Heritage, Society and Historical Transformation* (2 planned volumes) |
 | Document name | `chapters_outline.md` (consolidated chapters outline) |
-| Document version | 1.1 |
+| Document version | 1.2 |
 | Preparation date | 24 December 2026 |
 | Document status | Consolidated planning document. It is not a manuscript, not scholarly approval, and not a publication release. |
-| Repository branch / source state | `main` — working package and status reconciliation updated 24 December 2026 |
+| Repository branch / source state | `main` — Chapter 13 package and status reconciliation updated 24 December 2026 |
 
 **Exact source documents consulted for this consolidation**
 
@@ -29,7 +29,7 @@
 - `courses/E03-ISLAMIC-HISTORY-IN-SOUTH-ASIA-SCHOLARS-SOCIETIES-AND-INSTITUTIONS/books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md`
 - `courses/E03-ISLAMIC-HISTORY-IN-SOUTH-ASIA-SCHOLARS-SOCIETIES-AND-INSTITUTIONS/books/VOLUME-01/chapter-outlines/CHAPTER-01-OUTLINE.md` through `CHAPTER-04-OUTLINE.md` (4 outline files)
 - `courses/E03-ISLAMIC-HISTORY-IN-SOUTH-ASIA-SCHOLARS-SOCIETIES-AND-INSTITUTIONS/books/VOLUME-02/BOOK-SPECIFICATION-AND-TOC_v1.0.md`
-- `courses/E03-ISLAMIC-HISTORY-IN-SOUTH-ASIA-SCHOLARS-SOCIETIES-AND-INSTITUTIONS/books/VOLUME-02/chapter-outlines/CHAPTER-01-OUTLINE.md` through `CHAPTER-12-OUTLINE.md` (12 outline files)
+- `courses/E03-ISLAMIC-HISTORY-IN-SOUTH-ASIA-SCHOLARS-SOCIETIES-AND-INSTITUTIONS/books/VOLUME-02/chapter-outlines/CHAPTER-01-OUTLINE.md` through `CHAPTER-13-OUTLINE.md` (13 outline files)
 - `progress-status/01-curriculum-architecture/catalogue/MASTER_CURRICULUM_CATALOGUE_v1.0.md` (controlling course identity, chapter titles, source mapping, assessment design, Parts VII, IX and XII)
 - `progress-status/01-curriculum-architecture/MASTER-COURSE-AND-BOOK-ARCHITECTURE_v1.0.md` (principal architecture index, overlap register, decisions D-01…D-06)
 - `progress-status/01-curriculum-architecture/COURSE-AND-BOOK-ARCHITECTURE-INSPECTION_v1.0.md` (decision register and authority rules)
@@ -58,7 +58,7 @@
 | Prerequisites | E01; E02 recommended |
 | Primary discipline | South Asian Islamic history |
 | Primary explanatory language | Urdu (Arabic for verified revealed texts; English supplementary) |
-| Current production state | Initial working manuscript packages in development; Chapters 01–12 have working packages, 0 approved manuscripts |
+| Current production state | Initial working manuscript packages in development; Chapters 01–13 have working packages, 0 approved manuscripts |
 
 ### Course description (Master Curriculum Catalogue, verbatim)
 
@@ -1153,7 +1153,7 @@ Why it belongs here: the chapter carries its part's purpose — institutions, su
 - Volume assignment: Volume II — Scholarship, Colonial Transformation and Modern South Asia (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 2 — Scholarship, Colonial Transformation and Modern South Asia (mid-part chapter; proposed grouping, decision D-04 open).
 - Target learner: 14–25.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Expanded Urdu-first working book package committed — review pending.
 
 **Educational purpose**
 
@@ -1221,9 +1221,9 @@ Why it belongs here: the chapter carries its part's purpose — institutions, su
 - Urdu-first chapter manuscript following the chapter template and this outline; Arabic only for verified revealed texts, with Urdu translation underneath; English sparingly and explained at first use.
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
-- Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
+- Two original SVG source files are committed; XML validation, browser/print rendering and accessibility inspection remain pending.
 - Cross-references to preserve: E05 (South Asian scholarship).
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+- Current production state: expanded three-part, twelve-lesson Urdu-first reading edition and individual lessons committed; source entries UNVERIFIED; Partition, regional, constitutional, diaspora, educational, Urdu, accessibility and publication review pending.
 
 ---
 
@@ -1486,8 +1486,8 @@ The following remain open. None of them is settled by the existence of this plan
 | The modern academic research on South Asian Islamic history named in the catalogue is not yet assembled. | Open | Resolve through the owner, reviewers or production workflow as appropriate. |
 | No pathway edition is currently mapped to this course in its architecture. | Open | Resolve through the owner, reviewers or production workflow as appropriate. |
 
-Current production state of this course: initial working manuscript packages exist for Chapters 01–12; Chapters 13–14 remain outline-only. Chapter-level source collation, specialist scholarly review, educational review, Urdu/Arabic editing, accessibility, editorial and publication gates remain open; 0 manuscripts are approved. The architecture and volume allocations remain planning proposals, not publication approval.
+Current production state of this course: initial working manuscript packages exist for Chapters 01–13; Chapter 14 remains outline-only. Chapter-level source collation, specialist scholarly review, educational review, Urdu/Arabic editing, accessibility, editorial and publication gates remain open; 0 manuscripts are approved. The architecture and volume allocations remain planning proposals, not publication approval.
 
 ---
 
-**End of E03 Consolidated Chapters Outline — Version 1.1 (24 December 2026).**
+**End of E03 Consolidated Chapters Outline — Version 1.2 (24 December 2026).**
