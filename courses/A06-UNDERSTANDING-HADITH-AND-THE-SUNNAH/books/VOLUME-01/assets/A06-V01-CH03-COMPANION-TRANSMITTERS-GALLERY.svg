@@ -20,8 +20,8 @@
   <g transform="translate(70,140)">
     <rect width="600" height="300" rx="22" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
     <circle cx="52" cy="52" r="28" fill="#2563eb"/><text x="52" y="59" text-anchor="middle" class="num">01</text>
-    <text x="96" y="55" class="name">Abu Hurairah رضي الله عنه</text>
-    <text x="570" y="102" text-anchor="end" class="ur" direction="rtl">حضرت ابو ہریرہ رضی اللہ عنہ</text>
+    <text x="96" y="55" class="name">Abu Hurairah</text>
+    <text x="570" y="102" text-anchor="start" class="ur" direction="rtl">حضرت ابو ہریرہ رضی اللہ عنہ</text>
     <text x="38" y="150" class="desc">Theme: close attendance, listening and memorisation.</text>
     <text x="38" y="183" class="desc">Bukhari 118 records his explanation of different</text>
     <text x="38" y="210" class="desc">Companions' daily responsibilities and learning access.</text>
@@ -31,8 +31,8 @@
   <g transform="translate(730,140)">
     <rect width="600" height="300" rx="22" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
     <circle cx="52" cy="52" r="28" fill="#0f766e"/><text x="52" y="59" text-anchor="middle" class="num">02</text>
-    <text x="96" y="55" class="name">Abdullah ibn Amr رضي الله عنهما</text>
-    <text x="570" y="102" text-anchor="end" class="ur" direction="rtl">حضرت عبداللہ بن عمرو رضی اللہ عنہما</text>
+    <text x="96" y="55" class="name">Abdullah ibn Amr</text>
+    <text x="570" y="102" text-anchor="start" class="ur" direction="rtl">حضرت عبداللہ بن عمرو رضی اللہ عنہما</text>
     <text x="38" y="150" class="desc">Theme: written preservation alongside memorisation.</text>
     <text x="38" y="183" class="desc">Bukhari 113 names him as a Companion who wrote</text>
     <text x="38" y="210" class="desc">hadith, as reported by Abu Hurairah.</text>
@@ -42,8 +42,8 @@
   <g transform="translate(70,490)">
     <rect width="600" height="300" rx="22" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
     <circle cx="52" cy="52" r="28" fill="#7c3aed"/><text x="52" y="59" text-anchor="middle" class="num">03</text>
-    <text x="96" y="55" class="name">Aisha رضي الله عنها</text>
-    <text x="570" y="102" text-anchor="end" class="ur" direction="rtl">حضرت عائشہ رضی اللہ عنہا</text>
+    <text x="96" y="55" class="name">Aisha</text>
+    <text x="570" y="102" text-anchor="start" class="ur" direction="rtl">حضرت عائشہ رضی اللہ عنہا</text>
     <text x="38" y="150" class="desc">Theme: knowledge, explanation and precision of wording.</text>
     <text x="38" y="183" class="desc">Bukhari 3567–3568 preserves her observation about</text>
     <text x="38" y="210" class="desc">the Prophet's clear speech and accurate delivery.</text>
@@ -53,8 +53,8 @@
   <g transform="translate(730,490)">
     <rect width="600" height="300" rx="22" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
     <circle cx="52" cy="52" r="28" fill="#b45309"/><text x="52" y="59" text-anchor="middle" class="num">04</text>
-    <text x="96" y="55" class="name">Umm Salama رضي الله عنها</text>
-    <text x="570" y="102" text-anchor="end" class="ur" direction="rtl">حضرت ام سلمہ رضی اللہ عنہا</text>
+    <text x="96" y="55" class="name">Umm Salama</text>
+    <text x="570" y="102" text-anchor="start" class="ur" direction="rtl">حضرت ام سلمہ رضی اللہ عنہا</text>
     <text x="38" y="150" class="desc">Theme: women's firsthand transmission and teaching.</text>
     <text x="38" y="183" class="desc">Bukhari 875 is transmitted from her through Hind</text>
     <text x="38" y="210" class="desc">bint al-Harith, a later-generation female narrator.</text>
@@ -64,8 +64,8 @@
   <g transform="translate(400,820)">
     <rect width="600" height="85" rx="18" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
     <circle cx="52" cy="42" r="26" fill="#1d4ed8"/><text x="52" y="49" text-anchor="middle" class="num">05</text>
-    <text x="96" y="36" class="name">Abdullah ibn Umar رضي الله عنهما</text>
-    <text x="570" y="67" text-anchor="end" class="ur" direction="rtl">حضرت عبداللہ بن عمر رضی اللہ عنہما</text>
+    <text x="96" y="36" class="name">Abdullah ibn Umar</text>
+    <text x="570" y="67" text-anchor="start" class="ur" direction="rtl">حضرت عبداللہ بن عمر رضی اللہ عنہما</text>
     <text x="570" y="28" text-anchor="end" class="ref">Bukhari 8 — five foundations of Islam</text>
   </g>
   <text x="700" y="927" text-anchor="middle" class="sub">اصل مجموعے اور مطبوعہ نسخے سے حوالہ جات کا مقابلہ اشاعت سے پہلے ضروری ہے۔</text>
