@@ -9,9 +9,9 @@
 - **Volume:** I
 - **Chapter Number:** 11
 - **Target Learner:** 10–18
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** First Draft — Learner manuscript, teacher key and source register prepared; review pending
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: FIRST DRAFT.** Chapter 11 now has a learner manuscript, separate teacher answer key and preliminary source register. Printed-source collation, specialist Hadith/tafsir review, educational review, language review and publication approval remain pending. No part of this chapter is represented as scholar-approved.
 
 ## Chapter Purpose
 
@@ -36,7 +36,7 @@ By the end of this chapter, learners should be able to:
 ### Topic 02 — How occasions guide meaning
 
 1. Clarifying the verse's intent
-2. Distinguading general and specific application
+2. Distinguishing general and specific application
 3. Historical context respected without freezing meaning
 
 ### Topic 03 — Caution and method
@@ -77,13 +77,13 @@ The manuscript writer must verify editions and page numbers against printed sour
 - Occasion-to-verse mapping diagram
 - Authenticity traffic-light worksheet
 
-### Planning-stage visual preview
+### Visual resource preview and learner integration
 
 ![اسباب النزول کی روایت کو آیت سے جوڑنے اور روایت کی صحت جانچنے کا تعلیمی خاکہ](visuals/CHAPTER-11-ASBAB-AL-NUZUL-METHOD.svg)
 
-*منصوبہ جاتی بصری خاکہ: سببِ نزول کی تحقیق، روایت کی جانچ اور آیت کے عمومی مفہوم میں احتیاط۔*
+*یہ بصری خاکہ learner manuscript میں بھی شامل کیا گیا ہے؛ rendering اور accessibility QA الگ سے باقی ہے۔*
 
-> **منصوبہ جاتی حیثیت:** یہ خاکہ chapter outline کے لیے ہے، learner manuscript نہیں۔ جب تدریسی مسودہ تیار ہو تو اس بصری مواد، حوالوں اور اصطلاحات کو متعلقہ باب میں منتقل کرکے اہلِ اختصاص سے جانچنا ہوگا۔
+> **نظرِ ثانی کی حیثیت:** یہی SVG learner manuscript میں relative Markdown image link کے ذریعے شامل ہے۔ اس کی اصل rendering، اردو RTL، متن کے overflow، print اور accessibility کی جانچ باقی ہے؛ اسے approved visual نہ سمجھا جائے۔
 
 All visuals non-depictive of Allah, the Prophets, angels or the unseen; original or properly licensed; with accessibility text.
 
@@ -95,14 +95,20 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 - **Reflection activity:** personal response connecting the chapter to the learner's life.
 - **Assessment weightings:** follow the Master Curriculum Catalogue's recommended distribution for the course level.
 
+## Chapter 11 package
+
+- [Learner manuscript](../chapters/CHAPTER-11-ASBAB-AL-NUZUL.md)
+- [Separate teacher answer key](../chapters/answer-keys/CHAPTER-11-ANSWER-KEY.md)
+- [Preliminary source register](../reviews/CHAPTER-11-SOURCE-REGISTER_v1.0.md)
+
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
-- Scholarly review: Not started
-- Educational review: Not started
-- Editorial review: Not started
-- Publication: Not started
+- Full manuscript: First learner draft prepared
+- Source collation: Preliminary register prepared; printed-source collation pending
+- Scholarly review: Pending
+- Educational review: Pending
+- Editorial review: Pending
+- Publication: Not approved
 
 ## Editorial Notes
 
