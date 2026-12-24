@@ -4,7 +4,7 @@
 
 **School:** School E — Islamic Civilisation, Leadership and the Future · **Planned core textbook:** *The Islamic Civilisation: Knowledge, Discoveries, Institutions and Human Contributions* (3 planned volumes) · **Planned chapters:** 18 across 3 volume(s)
 
-> **Status:** consolidated planning reference. Chapters 01–06 now have initial Urdu-first working packages; Chapters 07–18 remain outline-only. This file itself is not a manuscript, not scholarly approval, and not a publication release. Chapter titles are quoted verbatim from the Master Curriculum Catalogue v1.0 and are unchanged by this document. This is the course-level planning reference that a future writing agent must consult, together with the course architecture, the volume specification, the exact individual chapter outline, the source framework and the pending-work records, before drafting any chapter.
+> **Status:** consolidated planning reference. Chapters 01–07 now have initial Urdu-first working packages; Chapters 08–18 remain outline-only. This file itself is not a manuscript, not scholarly approval, and not a publication release. Chapter titles are quoted verbatim from the Master Curriculum Catalogue v1.0 and are unchanged by this document. This is the course-level planning reference that a future writing agent must consult, together with the course architecture, the volume specification, the exact individual chapter outline, the source framework and the pending-work records, before drafting any chapter.
 
 ---
 
@@ -243,6 +243,19 @@ Why it belongs here: the chapter carries its part's purpose — civilisation, tr
 - Visual 2: **Uniting features map** — an original, non-depictive educational visual. It should communicate the chapter's core content (Civilisation defined; Islamic civilisation's uniting features; The whole-civilisation lens) in an accessible diagrammatic form, with Urdu labels and descriptive alt-text.
 - All visuals must be non-depictive of Allah, the Prophets, angels or the unseen; original or properly licensed; accessibility-checked (alt-text, contrast, no meaning carried by colour alone).
 
+**Current working package**
+
+- [Standalone chapter README](CHAPTER-07-MEDICINE-AND-HOSPITALS/README.md)
+- [Book plan and detailed contents](CHAPTER-07-MEDICINE-AND-HOSPITALS/BOOK-PLAN-AND-TOC.md)
+- [Expanded Urdu-first reading edition — three Parts, twelve lessons](CHAPTER-07-MEDICINE-AND-HOSPITALS/EXPANDED-URDU-FIRST-READING-EDITION.md)
+- [Instructor guide and answer key](CHAPTER-07-MEDICINE-AND-HOSPITALS/INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md)
+- [Preliminary source and verification register](CHAPTER-07-MEDICINE-AND-HOSPITALS/SOURCE-REGISTER.md) — all 32 entries UNVERIFIED
+- [Pending-work checklist](CHAPTER-07-MEDICINE-AND-HOSPITALS/PENDING-WORK.md)
+- [Bimaristan model SVG](CHAPTER-07-MEDICINE-AND-HOSPITALS/VISUAL-BIMARISTAN-MODEL.svg)
+- [Canon five-book structure SVG](CHAPTER-07-MEDICINE-AND-HOSPITALS/VISUAL-CANON-FIVE-BOOKS.svg)
+
+**Status:** Twelve individual Urdu-first lesson readings, continuous edition, instructor guide, 32-entry preliminary source register, pending checklist and two SVG source files committed. All source entries remain UNVERIFIED; historical, technical, specialist, educational, Urdu, accessibility and publication reviews remain open. No DOCX/PDF or LMS integration is claimed.
+
 **Chapter production requirements**
 
 - Urdu-first chapter manuscript following the chapter template and this outline; Arabic only for verified revealed texts, with Urdu translation underneath; English sparingly and explained at first use.
@@ -416,7 +429,7 @@ Why it belongs here: the chapter carries its part's purpose — civilisation, tr
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
 - Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
 - Cross-references to preserve: D02 (Science in Muslim civilisation).
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+- Current production state: initial manuscript package committed; source collation — OPEN; scholarly review — OPEN; educational review — OPEN; editorial review — OPEN; publication — OPEN.
 
 ---
 
@@ -642,7 +655,7 @@ All 32 preliminary source-register leads remain UNVERIFIED. Historical astronomy
 - Volume assignment: Volume I — Science, Mathematics and Medicine (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 1 — Science, Mathematics and Medicine (closing chapter; proposed grouping, decision D-04 open).
 - Target learner: 13–25.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial three-part, twelve-lesson Urdu-first working package committed; source collation and review remain OPEN.
 
 **Educational purpose**
 
