@@ -22,7 +22,7 @@
 <text x="810" y="325" font-family="Arial" font-size="18" fill="#52616b">Towards Iraq</text>
 <path d="M455 390 Q520 280 630 185" stroke="#b06b2c" stroke-width="4" stroke-dasharray="12 10" fill="none"/>
 <path d="M470 420 Q510 520 560 590" stroke="#b06b2c" stroke-width="4" stroke-dasharray="12 10" fill="none"/>
-<text x="830" y="650" font-family="Arial" font-size="17" fill="#6c5638">Dashed lines: broad illustrative directions only</text>
-<text x="830" y="678" font-family="Arial" font-size="17" fill="#6c5638">Exact routes and stops varied and require source study.</text>
+<text x="830" y="650" font-family="Arial" font-size="15" fill="#6c5638">Dashed lines: illustrative directions only</text>
+<text x="830" y="678" font-family="Arial" font-size="15" fill="#6c5638">Exact routes vary; consult source studies.</text>
 <text x="600" y="790" text-anchor="middle" font-family="Arial" font-size="16" fill="#52616b">A07 · Volume I · Chapter 01 | Original schematic visual</text>
 </svg>
