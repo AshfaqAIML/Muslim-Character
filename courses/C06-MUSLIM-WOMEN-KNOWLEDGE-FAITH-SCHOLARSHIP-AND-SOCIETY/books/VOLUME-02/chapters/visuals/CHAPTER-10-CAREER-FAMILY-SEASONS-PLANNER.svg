@@ -23,30 +23,30 @@
 
   <g>
     <rect x="65" y="220" width="510" height="76" rx="14" class="panel"/>
-    <text x="540" y="251" class="body" text-anchor="end" direction="rtl">تعلیم اور بنیادی مہارت</text>
-    <text x="540" y="279" class="small" text-anchor="end" direction="rtl">مطالعہ، تربیت، رہنمائی اور تجربہ</text>
+    <text x="540" y="251" class="body" text-anchor="start" direction="rtl">تعلیم اور بنیادی مہارت</text>
+    <text x="540" y="279" class="small" text-anchor="start" direction="rtl">مطالعہ، تربیت، رہنمائی اور تجربہ</text>
     <rect x="65" y="310" width="510" height="76" rx="14" class="panel"/>
-    <text x="540" y="341" class="body" text-anchor="end" direction="rtl">ملازمت، کاروبار یا تحقیق</text>
-    <text x="540" y="369" class="small" text-anchor="end" direction="rtl">کام، آمدنی، ٹیم اور پیشہ ورانہ ترقی</text>
+    <text x="540" y="341" class="body" text-anchor="start" direction="rtl">ملازمت، کاروبار یا تحقیق</text>
+    <text x="540" y="369" class="small" text-anchor="start" direction="rtl">کام، آمدنی، ٹیم اور پیشہ ورانہ ترقی</text>
     <rect x="65" y="400" width="510" height="76" rx="14" class="panel"/>
-    <text x="540" y="431" class="body" text-anchor="end" direction="rtl">خاندانی یا نگہداشت کی ذمہ داریاں</text>
-    <text x="540" y="459" class="small" text-anchor="end" direction="rtl">بچوں، بزرگوں یا ضرورت مندوں کی خدمت</text>
+    <text x="540" y="431" class="body" text-anchor="start" direction="rtl">خاندانی یا نگہداشت کی ذمہ داریاں</text>
+    <text x="540" y="459" class="small" text-anchor="start" direction="rtl">بچوں، بزرگوں یا ضرورت مندوں کی خدمت</text>
     <rect x="65" y="490" width="510" height="76" rx="14" class="panel"/>
-    <text x="540" y="521" class="body" text-anchor="end" direction="rtl">وقفہ، صحت یا نئی سمت</text>
-    <text x="540" y="549" class="small" text-anchor="end" direction="rtl">آرام، علاج، دوبارہ تربیت یا کام میں واپسی</text>
+    <text x="540" y="521" class="body" text-anchor="start" direction="rtl">وقفہ، صحت یا نئی سمت</text>
+    <text x="540" y="549" class="small" text-anchor="start" direction="rtl">آرام، علاج، دوبارہ تربیت یا کام میں واپسی</text>
 
     <rect x="625" y="220" width="510" height="76" rx="14" class="panel"/>
-    <text x="1100" y="251" class="body" text-anchor="end" direction="rtl">ایمان اور عبادت</text>
-    <text x="1100" y="279" class="small" text-anchor="end" direction="rtl">فرض عبادت، علم اور عملی سہولت</text>
+    <text x="1100" y="251" class="body" text-anchor="start" direction="rtl">ایمان اور عبادت</text>
+    <text x="1100" y="279" class="small" text-anchor="start" direction="rtl">فرض عبادت، علم اور عملی سہولت</text>
     <rect x="625" y="310" width="510" height="76" rx="14" class="panel"/>
-    <text x="1100" y="341" class="body" text-anchor="end" direction="rtl">خاندان اور تعلقات</text>
-    <text x="1100" y="369" class="small" text-anchor="end" direction="rtl">مشاورت، تعاون اور منصفانہ تقسیم</text>
+    <text x="1100" y="341" class="body" text-anchor="start" direction="rtl">خاندان اور تعلقات</text>
+    <text x="1100" y="369" class="small" text-anchor="start" direction="rtl">مشاورت، تعاون اور منصفانہ تقسیم</text>
     <rect x="625" y="400" width="510" height="76" rx="14" class="panel"/>
-    <text x="1100" y="431" class="body" text-anchor="end" direction="rtl">صحت اور آرام</text>
-    <text x="1100" y="459" class="small" text-anchor="end" direction="rtl">علاج، آرام، حفاظت اور حدود</text>
+    <text x="1100" y="431" class="body" text-anchor="start" direction="rtl">صحت اور آرام</text>
+    <text x="1100" y="459" class="small" text-anchor="start" direction="rtl">علاج، آرام، حفاظت اور حدود</text>
     <rect x="625" y="490" width="510" height="76" rx="14" class="panel"/>
-    <text x="1100" y="521" class="body" text-anchor="end" direction="rtl">مہارت اور مدد کا نظام</text>
-    <text x="1100" y="549" class="small" text-anchor="end" direction="rtl">استاد، مینٹور، خاندان، ساتھی اور ادارہ</text>
+    <text x="1100" y="521" class="body" text-anchor="start" direction="rtl">مہارت اور مدد کا نظام</text>
+    <text x="1100" y="549" class="small" text-anchor="start" direction="rtl">استاد، مینٹور، خاندان، ساتھی اور ادارہ</text>
   </g>
 
   <rect x="65" y="610" width="1070" height="145" rx="20" fill="#e2e8f0" stroke="#94a3b8" stroke-width="2"/>
