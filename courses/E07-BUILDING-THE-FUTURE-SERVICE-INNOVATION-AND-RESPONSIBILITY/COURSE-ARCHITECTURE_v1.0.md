@@ -14,7 +14,7 @@ approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogu
 - **Target age:** 16–30
 - **Prerequisites:** School A foundations, B01, D01, D02 and E06
 - **Primary discipline:** Leadership, social development and applied ethics
-- **Course status:** Initial Urdu-first editorial draft packages for Chapters 01–09; all review gates open; 7 outlines remain
+- **Course status:** Initial Urdu-first editorial draft packages for Chapters 01–10; all review gates open; 6 outlines remain
 
 ## Course Description
 
@@ -107,3 +107,8 @@ An initial Urdu-first package for Poverty Reduction and Social Welfare is commit
 ## Chapter 09 production note — 25 December 2026
 
 An initial Urdu-first package for Environmental Responsibility is committed. It follows the official trusteeship, community action and greening topics, including an environmental screen for the learner's build project. Religious concepts are presented as bounded ethical research questions, not a fatwa or exclusive tafsir. Climate science, local ecology, legal requirements and project engineering are kept distinct. Two original SVGs are embedded in the learner manuscript. All sources remain UNVERIFIED; no local site assessment, legal compliance or project approval is claimed. Scholarly, scientific, technical, educational, safeguarding, language, visual/accessibility, DOCX/PDF and LMS/CMS gates remain open.
+
+
+## Chapter 10 production note — 25 December 2026
+
+An initial Urdu-first package for Community Institutions and Voluntary Service is committed. It follows the official institutional continuity, waqf/association forms, life-cycle, skills-based volunteering, volunteer care, recognition, institutional diagnosis, contribution and succession/documentation strands. Waqf and association are distinguished conceptually, not treated as interchangeable legal forms. All sources remain UNVERIFIED; no religious, legal, financial, governance or volunteer-safeguarding approval is claimed. Scholarly, legal, educational, safeguarding, language, visual/accessibility, DOCX/PDF and LMS/CMS gates remain open.

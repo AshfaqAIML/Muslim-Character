@@ -56,7 +56,7 @@
 | Prerequisites | School A foundations, B01, D01, D02 and E06 |
 | Primary discipline | Leadership, social development and applied ethics |
 | Primary explanatory language | Urdu (Arabic for verified revealed texts; English supplementary) |
-| Current production state | Initial Urdu-first draft packages for Chapters 01–09; Chapters 10–16 outline-only; 0 approved manuscripts |
+| Current production state | Initial Urdu-first draft packages for Chapters 01–10; Chapters 11–16 outline-only; 0 approved manuscripts |
 
 ### Course description (Master Curriculum Catalogue, verbatim)
 
@@ -154,7 +154,7 @@ This section consolidates all 16 planned chapters in their official order. Chapt
 - Volume assignment: Volume I — Complete single-volume core textbook (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 1 — Vision and Foundations for the Future (opening chapter; proposed grouping, decision D-04 open).
 - Target learner: 16–30.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial Urdu-first editorial working package — committed 25 December 2026.
 
 **Educational purpose**
 
@@ -641,7 +641,7 @@ Why it belongs here: the chapter carries its part's purpose — knowledge, innov
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
 - Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
 - Cross-references to preserve: E06 (Leadership and the future).
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+- Current production state: initial learner manuscript, instructor answer key, preliminary source register, README, pending-work checklist and two SVG source assets committed; all source, scholarly, legal, educational, safeguarding, language, visual, accessibility and publication reviews remain open.
 
 ---
 
@@ -1676,3 +1676,8 @@ Chapter 08 now has an initial Urdu-first editorial working package following the
 ### E07 Chapter 09 — Environmental Responsibility (25 December 2026)
 
 Initial Urdu-first editorial package committed in the E07 workspace. It follows the official trusteeship, community action and practical greening strands: khilafah/amanah/mizan as bounded ethical research concepts; mosque operations, community gardens, cleanup and tree campaigns; project environmental screening, household footprint reduction and green-team organisation. The learner manuscript embeds two original SVGs; a separate instructor key, preliminary source register, package README and pending-work checklist are included. All religious, scientific and institutional references remain UNVERIFIED. No local environmental assessment, legal compliance, ecological survey, religious ruling or project approval is claimed. Browser/print/assistive visual QA, DOCX/PDF production and LMS/CMS integration remain open. E07 is now 9/16 initial packages, 7 outline-only, 18 SVG assets and 0 approved manuscripts; Chapter 10 — Community Institutions and Voluntary Service — is next. D-03/D-04 remain open.
+
+
+### E07 Chapter 10 — Community Institutions and Voluntary Service (25 December 2026)
+
+Initial Urdu-first editorial package committed in the E07 workspace. It follows the official container, volunteer corps and institutional strengthening strands: institutions outliving founders; distinct waqf and association concepts; non-linear institutional life-cycle stages; skills-based volunteer matching, care, development and recognition without burnout; institutional strength diagnosis; a one-contribution commitment; and succession/documentation. The learner manuscript embeds two original SVGs; separate instructor key, preliminary source register, package README and pending-work checklist are included. All religious and modern source leads remain UNVERIFIED. No waqf ruling, organisational legal advice, employment classification, volunteer safeguarding certification or governance approval is claimed. Browser/print/assistive visual QA, DOCX/PDF production and LMS/CMS integration remain open. E07 is now 10/16 initial packages, 6 outline-only, 20 SVG source assets and 0 approved manuscripts; Chapter 11 — Research and Evidence-Based Decision-Making — is next. D-03/D-04 remain open.

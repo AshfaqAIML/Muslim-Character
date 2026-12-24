@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="940" viewBox="0 0 1200 940" role="img" aria-labelledby="title desc">
+<title id="title">ادارے کی طاقت کا تشخیصی شیٹ</title>
+<desc id="desc">آٹھ شعبوں میں ادارے کی طاقت اور خلا جانچنے کا شیٹ: مقصد، حکمرانی، لوگ، مالیات، پروگرام، عمل و معلومات، اعتماد اور جانشینی۔ ہر شعبے میں ثبوت، خلا اور ایک بہتری درج کی جائے۔</desc>
+<rect x="12" y="12" width="1176" height="916" rx="26" fill="#F8F8F3" stroke="#526B5B" stroke-width="3"/>
+<text x="600" y="64" text-anchor="middle" font-family="Noto Nastaliq Urdu, Noto Naskh Arabic, sans-serif" font-size="31" fill="#1E3529" direction="rtl">ادارے کی طاقت کا تشخیصی شیٹ</text>
+<text x="600" y="101" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="17" fill="#51665B">INSTITUTION STRENGTH DIAGNOSIS · ثبوت، خلا، ترجیح اور ذمہ داری</text>
+<g font-family="Noto Nastaliq Urdu, Noto Naskh Arabic, sans-serif" text-anchor="middle" direction="rtl">
+<rect x="55" y="140" width="525" height="142" rx="17" fill="#E9F1E8" stroke="#6E9075" stroke-width="2"/>
+<text x="317" y="180" font-size="24" fill="#203C2B">1 — مقصد اور ضرورت</text>
+<text x="317" y="218" font-size="18" fill="#385342">خدمت واضح؟ کمیونٹی کی رائے؟</text>
+<text x="317" y="251" font-size="16" fill="#52665A">ثبوت: تعارف، مشاورت، ضرورت</text>
+<rect x="620" y="140" width="525" height="142" rx="17" fill="#E5F0F4" stroke="#6A91A2" stroke-width="2"/>
+<text x="882" y="180" font-size="24" fill="#1F3D4C">2 — حکمرانی اور جواب دہی</text>
+<text x="882" y="218" font-size="18" fill="#314D5A">اختیار، نگرانی، مفادات کا ٹکراؤ؟</text>
+<text x="882" y="251" font-size="16" fill="#526A74">ثبوت: دستور، فیصلے، شکایت</text>
+<rect x="55" y="310" width="525" height="142" rx="17" fill="#F4EEDC" stroke="#A68B4B" stroke-width="2"/>
+<text x="317" y="350" font-size="24" fill="#594824">3 — لوگ اور مہارت</text>
+<text x="317" y="388" font-size="18" fill="#6A5631">تربیت، ذمہ داری، متبادل؟</text>
+<text x="317" y="421" font-size="16" fill="#76643C">ثبوت: کردار، تربیت، نگرانی</text>
+<rect x="620" y="310" width="525" height="142" rx="17" fill="#F4E8E1" stroke="#A67A65" stroke-width="2"/>
+<text x="882" y="350" font-size="24" fill="#533528">4 — مالیات اور اثاثے</text>
+<text x="882" y="388" font-size="18" fill="#684737">حساب، اجازت، ریکارڈ؟</text>
+<text x="882" y="421" font-size="16" fill="#806050">ثبوت: بجٹ، رسید، اثاثہ فہرست</text>
+<rect x="55" y="480" width="525" height="142" rx="17" fill="#ECE9F5" stroke="#8A7AA9" stroke-width="2"/>
+<text x="317" y="520" font-size="24" fill="#40365D">5 — پروگرام اور خدمت</text>
+<text x="317" y="558" font-size="18" fill="#51466F">معیار، رسائی، ضرورت سے مطابقت؟</text>
+<text x="317" y="591" font-size="16" fill="#6B6084">ثبوت: پروگرام جائزہ، رائے</text>
+<rect x="620" y="480" width="525" height="142" rx="17" fill="#E5EFEA" stroke="#6C9283" stroke-width="2"/>
+<text x="882" y="520" font-size="24" fill="#203C2B">6 — عمل اور معلومات</text>
+<text x="882" y="558" font-size="18" fill="#395543">طریقہ، محفوظ ریکارڈ، ورژن؟</text>
+<text x="882" y="591" font-size="16" fill="#527064">ثبوت: رہنما، نظام، اجازت</text>
+<rect x="55" y="650" width="525" height="142" rx="17" fill="#F2E8EA" stroke="#A87D87" stroke-width="2"/>
+<text x="317" y="690" font-size="24" fill="#56313A">7 — کمیونٹی کا اعتماد</text>
+<text x="317" y="728" font-size="18" fill="#6C4850">سوال، شکایت، شمولیت؟</text>
+<text x="317" y="761" font-size="16" fill="#865F68">ثبوت: عوامی رپورٹ، feedback</text>
+<rect x="620" y="650" width="525" height="142" rx="17" fill="#E6ECE4" stroke="#7A897C" stroke-width="2"/>
+<text x="882" y="690" font-size="24" fill="#25382A">8 — تسلسل اور جانشینی</text>
+<text x="882" y="728" font-size="18" fill="#34483A">متبادل، دستاویز، حوالگی؟</text>
+<text x="882" y="761" font-size="16" fill="#52665A">ثبوت: تربیت، منصوبہ، ریکارڈ</text>
+</g>
+<rect x="55" y="820" width="1090" height="70" rx="15" fill="#294737"/>
+<text x="600" y="850" text-anchor="middle" font-family="Noto Nastaliq Urdu, Noto Naskh Arabic, sans-serif" font-size="20" fill="#FFFFFF" direction="rtl">ہر شعبے میں لکھیں: مضبوطی · خلا · ثبوت · ایک ممکنہ بہتری</text>
+<text x="600" y="877" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="14" fill="#E2EEE4">Do not use private records without permission. Mark unknown information as unknown.</text>
+</svg>

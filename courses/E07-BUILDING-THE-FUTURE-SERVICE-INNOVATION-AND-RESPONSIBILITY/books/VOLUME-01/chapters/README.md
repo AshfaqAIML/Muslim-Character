@@ -2,7 +2,7 @@
 ## Building the Muslim Future: Service, Innovation, Knowledge and Human Development
 
 **Volume status:** One planned core volume · 16 official chapters · D-03 volume allocation remains an owner decision.  
-**Production status:** Chapters 01–09 have initial Urdu-first working packages; Chapters 10–16 remain outline-only. **Approved manuscripts: 0.**
+**Production status:** Chapters 01–10 have initial Urdu-first working packages; Chapters 11–16 remain outline-only. **Approved manuscripts: 0.**
 
 ## Chapter 01 — What Does It Mean to Build the Future?
 
@@ -121,12 +121,24 @@
 
 **Chapter status:** Initial Urdu-first editorial draft; religious, scientific, local ecology, technical, educational, safeguarding, language, visual, accessibility and publication reviews remain open.
 
-## Chapters 09–16 — Outline-only
+## Chapter 10 — Community Institutions and Voluntary Service
+
+- [Chapter package README](CHAPTER-10-README.md)
+- [Learner manuscript](CHAPTER-10-COMMUNITY-INSTITUTIONS-AND-VOLUNTARY-SERVICE.md)
+- [Instructor answer key](answer-keys/CHAPTER-10-ANSWER-KEY.md)
+- [Preliminary source register](source-registers/CHAPTER-10-SOURCE-REGISTER.md)
+- [Institution life-cycle diagram SVG](visuals/CHAPTER-10-INSTITUTION-LIFE-CYCLE.svg)
+- [Institution diagnosis sheet SVG](visuals/CHAPTER-10-INSTITUTION-DIAGNOSIS-SHEET.svg)
+- [Pending-work checklist](pending-work/CHAPTER-10-PENDING-WORK.md)
+- [Controlling chapter outline](../chapter-outlines/CHAPTER-10-OUTLINE.md)
+
+**Chapter status:** Initial Urdu-first editorial draft; scholarly, waqf/fiqh, legal, governance, volunteer-safeguarding, educational, language, visual, accessibility and publication reviews remain open.
+
+## Chapters 11–16 — Outline-only
 
 | Chapter | Official title | Status |
 |---:|---|---|
 
-| 10 | Community Institutions and Voluntary Service | Outline only |
 | 11 | Research and Evidence-Based Decision-Making | Outline only |
 | 12 | Youth Leadership and Mentorship | Outline only |
 | 13 | Collaboration Across Communities | Outline only |

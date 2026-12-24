@@ -2,7 +2,7 @@
 
 **School E — Islamic Civilisation, Leadership and the Future** · Permanent course ID E07
 
-This is the E07 course architecture workspace. Initial Urdu-first editorial draft packages now exist for Chapters 01–09; Chapters 10–16 remain outline-only. These drafts are not scholarly, educational or publication-approved teaching material.
+This is the E07 course architecture workspace. Initial Urdu-first editorial draft packages now exist for Chapters 01–10; Chapters 11–16 remain outline-only. These drafts are not scholarly, educational or publication-approved teaching material.
 
 ## Documents
 
@@ -10,14 +10,14 @@ This is the E07 course architecture workspace. Initial Urdu-first editorial draf
 - [E07 progress tracker](../../progress-status/09-progress-tracking/E07-PROGRESS.md) — chapter frontier, package counts and open review gates
 - Volume specifications and chapter outlines:
 
-- [Volume I — Complete single-volume core textbook](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (16 official chapters; initial working drafts for Chapters 01–09)
+- [Volume I — Complete single-volume core textbook](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (16 official chapters; initial working drafts for Chapters 01–10)
 
 ## Quick facts
 
 - Core textbook: *Building the Muslim Future: Service, Innovation, Knowledge and Human Development*
 - Planned volumes: 1 · Planned chapters: 16
 - Target age: 16–30 · Prerequisites: School A foundations, B01, D01, D02 and E06
-- Status: **Chapters 01–09 drafted for review; 7 outlines remain; no approved manuscripts**
+- Status: **Chapters 01–10 drafted for review; 6 outlines remain; no approved manuscripts**
 
 ## How to write a chapter here
 
@@ -46,3 +46,8 @@ This is the E07 course architecture workspace. Initial Urdu-first editorial draf
 ## Chapter 09 package update
 
 - [Chapter 09 — Environmental Responsibility](books/VOLUME-01/chapters/CHAPTER-09-README.md) — Urdu-first learner manuscript, separate instructor key, preliminary source register, two original SVG assets embedded in Markdown and pending-work checklist. Religious, scientific, technical, local ecology, educational, accessibility and publication gates remain open.
+
+
+## Chapter 10 package update
+
+- [Chapter 10 — Community Institutions and Voluntary Service](books/VOLUME-01/chapters/CHAPTER-10-README.md) — Urdu-first learner manuscript, separate instructor key, preliminary source register, two original SVG assets embedded in Markdown and pending-work checklist. All religious, legal, governance, volunteer-safeguarding and publication gates remain open.
