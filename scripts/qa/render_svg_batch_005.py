@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Render D01-D08 SVGs after XML, RTL anchor and unsupported group-shadow corrections; never auto-approve."""
+"""Render D01-D08 SVGs after XML, RTL, group-shadow and D08 card text-layout corrections; never auto-approve."""
 from __future__ import annotations
 
 import json
