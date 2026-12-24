@@ -7,19 +7,19 @@
   <text x="720" y="112" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, Noto Sans Arabic, sans-serif" font-size="42" font-weight="700" fill="#173447">ہمارا والدین کا تربیتی عہد</text>
   <text x="720" y="154" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Sans Arabic, sans-serif" font-size="22" fill="#49606d">محبت، ذمہ داری، انصاف اور بچے کی عزت کے لیے</text>
   <rect x="110" y="190" width="1220" height="100" rx="18" fill="#e8f0f2" stroke="#446577" stroke-width="2"/>
-  <text x="1285" y="230" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, sans-serif" font-size="25" font-weight="700" fill="#173447">ہمارا مشترکہ مقصد</text>
-  <text x="1285" y="268" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Sans Arabic, sans-serif" font-size="21" fill="#324c5a">ہم بچے کی بھلائی، حفاظت، عزت اور تعلیم کو اپنی بنیادی ذمہ داری سمجھتے ہیں۔</text>
+  <text x="1285" y="230" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, sans-serif" font-size="25" font-weight="700" fill="#173447">ہمارا مشترکہ مقصد</text>
+  <text x="1285" y="268" text-anchor="start" direction="rtl" unicode-bidi="plaintext" font-family="Noto Sans Arabic, sans-serif" font-size="21" fill="#324c5a">ہم بچے کی بھلائی، حفاظت، عزت اور تعلیم کو اپنی بنیادی ذمہ داری سمجھتے ہیں۔</text>
   <g font-family="Noto Sans Arabic, sans-serif" fill="#324c5a" font-size="22" direction="rtl" unicode-bidi="plaintext">
     <rect x="115" y="330" width="30" height="30" rx="5" fill="#ffffff" stroke="#446577" stroke-width="3"/>
-    <text x="1285" y="355" text-anchor="end">ہم بچے کی بات سنیں گے اور اس کی عمر و سمجھ کے مطابق اسے شریک کریں گے۔</text>
+    <text x="1285" y="355" text-anchor="start">ہم بچے کی بات سنیں گے اور اس کی عمر و سمجھ کے مطابق اسے شریک کریں گے۔</text>
     <rect x="115" y="410" width="30" height="30" rx="5" fill="#ffffff" stroke="#446577" stroke-width="3"/>
-    <text x="1285" y="435" text-anchor="end">ہم حفاظت، نگہداشت اور انصاف میں اپنی ذمہ داریاں ادا کرنے کی کوشش کریں گے۔</text>
+    <text x="1285" y="435" text-anchor="start">ہم حفاظت، نگہداشت اور انصاف میں اپنی ذمہ داریاں ادا کرنے کی کوشش کریں گے۔</text>
     <rect x="115" y="490" width="30" height="30" rx="5" fill="#ffffff" stroke="#446577" stroke-width="3"/>
-    <text x="1285" y="515" text-anchor="end">ہم اختلاف کو تذلیل، دھمکی یا تشدد کے ذریعے حل نہیں کریں گے۔</text>
+    <text x="1285" y="515" text-anchor="start">ہم اختلاف کو تذلیل، دھمکی یا تشدد کے ذریعے حل نہیں کریں گے۔</text>
     <rect x="115" y="570" width="30" height="30" rx="5" fill="#ffffff" stroke="#446577" stroke-width="3"/>
-    <text x="1285" y="595" text-anchor="end">ہم اپنی غلطی تسلیم کریں گے اور ضرورت پر اصلاح و مدد حاصل کریں گے۔</text>
+    <text x="1285" y="595" text-anchor="start">ہم اپنی غلطی تسلیم کریں گے اور ضرورت پر اصلاح و مدد حاصل کریں گے۔</text>
     <rect x="115" y="650" width="30" height="30" rx="5" fill="#ffffff" stroke="#446577" stroke-width="3"/>
-    <text x="1285" y="675" text-anchor="end">ہم بچے کی نئی ضروریات اور خاندانی حالات کے مطابق اس عہد کا جائزہ لیں گے۔</text>
+    <text x="1285" y="675" text-anchor="start">ہم بچے کی نئی ضروریات اور خاندانی حالات کے مطابق اس عہد کا جائزہ لیں گے۔</text>
   </g>
   <g stroke="#9aabb1" stroke-width="2" fill="none">
     <path d="M125 755 H1310"/>
@@ -27,9 +27,9 @@
     <path d="M125 885 H1310"/>
   </g>
   <g font-family="Noto Sans Arabic, sans-serif" font-size="19" fill="#425968" direction="rtl" unicode-bidi="plaintext">
-    <text x="1290" y="744" text-anchor="end">ہماری ایک اضافی خاندانی ذمہ داری:</text>
-    <text x="1290" y="809" text-anchor="end">نظرثانی کی مناسب تاریخ / مرحلہ:</text>
-    <text x="1290" y="874" text-anchor="end">والدین / سرپرست کے نام (اختیاری):</text>
+    <text x="1290" y="744" text-anchor="start">ہماری ایک اضافی خاندانی ذمہ داری:</text>
+    <text x="1290" y="809" text-anchor="start">نظرثانی کی مناسب تاریخ / مرحلہ:</text>
+    <text x="1290" y="874" text-anchor="start">والدین / سرپرست کے نام (اختیاری):</text>
   </g>
   <rect x="110" y="915" width="1220" height="58" rx="14" fill="#f5eee3" stroke="#927044" stroke-width="2"/>
   <text x="720" y="951" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Noto Naskh Arabic, sans-serif" font-size="20" font-weight="700" fill="#594321">وضاحت: یہ رضاکارانہ خاندانی یادداشت ہے؛ شرعی قسم، نذر یا قانونی معاہدہ نہیں۔</text>
