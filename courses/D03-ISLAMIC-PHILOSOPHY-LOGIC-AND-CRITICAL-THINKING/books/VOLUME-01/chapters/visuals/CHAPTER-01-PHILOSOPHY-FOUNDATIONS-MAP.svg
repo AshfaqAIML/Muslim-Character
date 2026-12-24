@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="svg-title svg-desc">
+<title id="svg-title">What Is Philosophy? | فلسفہ کیا ہے؟</title>
+<desc id="svg-desc">A six-part map of philosophical questions, clarification, argument, methods of inquiry, Islamic intellectual engagement and scholarly conduct.</desc>
+<defs>
+<style>
+.bg{fill:#f5f7fb}.head{font-family:Arial,sans-serif;font-size:29px;font-weight:700;fill:#15243b}.sub{font-family:Arial,sans-serif;font-size:20px;fill:#45566f}
+.card{fill:#fff;stroke:#aabbd0;stroke-width:2}.eyebrow{font-family:Arial,sans-serif;font-size:15px;letter-spacing:1.1px;font-weight:700;fill:#315c82}
+.urduHead{font-family:"Noto Naskh Arabic","Noto Sans Arabic","Arial",sans-serif;font-size:26px;font-weight:700;fill:#182d44}
+.detail{font-family:"Noto Naskh Arabic","Noto Sans Arabic","Arial",sans-serif;font-size:18px;fill:#34465b}
+.note{font-family:"Noto Naskh Arabic","Noto Sans Arabic","Arial",sans-serif;font-size:17px;fill:#5a6677}
+</style>
+</defs>
+<rect class="bg" width="1200" height="760"/>
+<text class="head" x="600" y="58" text-anchor="middle">What Is Philosophy? | فلسفہ کیا ہے؟</text>
+<text class="sub" x="600" y="103" text-anchor="middle" direction="rtl">سوال، دلیل، طریقۂ تحقیق اور علمی ذمہ داری</text>
+<g><rect class="card" x="35" y="160" width="360" height="235" rx="22"/><text class="eyebrow" x="215" y="200" text-anchor="middle">CORE QUESTIONS</text><text class="urduHead" x="215" y="238" text-anchor="middle" direction="rtl">بنیادی سوالات</text><text class="detail" x="215" y="283" text-anchor="middle">وجود: حقیقت اور کائنات</text><text class="detail" x="215" y="312" text-anchor="middle">علم: جاننے کے ذرائع اور حدود</text><text class="detail" x="215" y="341" text-anchor="middle">اخلاق: قدر، انصاف، ذمہ داری</text></g>
+<g><rect class="card" x="425" y="160" width="360" height="235" rx="22"/><text class="eyebrow" x="605" y="200" text-anchor="middle">CLARIFY THE QUESTION</text><text class="urduHead" x="605" y="238" text-anchor="middle" direction="rtl">سوال کی وضاحت</text><text class="detail" x="605" y="283" text-anchor="middle">اصل سوال اور اصطلاح متعین کریں</text><text class="detail" x="605" y="312" text-anchor="middle">مفروضے اور دعوے الگ پہچانیں</text><text class="detail" x="605" y="341" text-anchor="middle">سوال کی نوعیت کے مطابق طریقہ چنیں</text></g>
+<g><rect class="card" x="815" y="160" width="360" height="235" rx="22"/><text class="eyebrow" x="995" y="200" text-anchor="middle">CLAIM AND ARGUMENT</text><text class="urduHead" x="995" y="238" text-anchor="middle" direction="rtl">دعویٰ اور دلیل</text><text class="detail" x="995" y="283" text-anchor="middle">مقدمات سے نتیجہ اخذ ہوتا ہے</text><text class="detail" x="995" y="312" text-anchor="middle">شواہد اور مفروضے جانچیں</text><text class="detail" x="995" y="341" text-anchor="middle">مضبوط اعتراض کو منصفانہ سمجھیں</text></g>
+<g><rect class="card" x="35" y="425" width="360" height="235" rx="22"/><text class="eyebrow" x="215" y="465" text-anchor="middle">METHODS OF INQUIRY</text><text class="urduHead" x="215" y="503" text-anchor="middle" direction="rtl">تحقیق کے طریقے</text><text class="detail" x="215" y="548" text-anchor="middle">مشاہدہ اور تجربہ</text><text class="detail" x="215" y="577" text-anchor="middle">تاریخی خبر اور دستاویزی شہادت</text><text class="detail" x="215" y="606" text-anchor="middle">منطق، برہان اور فلسفیانہ تجزیہ</text></g>
+<g><rect class="card" x="425" y="425" width="360" height="235" rx="22"/><text class="eyebrow" x="605" y="465" text-anchor="middle">ISLAMIC INTELLECTUAL LIFE</text><text class="urduHead" x="605" y="503" text-anchor="middle" direction="rtl">اسلامی علمی تعامل</text><text class="detail" x="605" y="548" text-anchor="middle">فلسفہ، فَلْسَفَہ اور حکمت</text><text class="detail" x="605" y="577" text-anchor="middle">علمِ کلام اور دینی علوم</text><text class="detail" x="605" y="606" text-anchor="middle">استفادہ، اصلاح، تنقید اور اختلاف</text></g>
+<g><rect class="card" x="815" y="425" width="360" height="235" rx="22"/><text class="eyebrow" x="995" y="465" text-anchor="middle">INTELLECTUAL ETHICS</text><text class="urduHead" x="995" y="503" text-anchor="middle" direction="rtl">فکری ذمہ داری</text><text class="detail" x="995" y="548" text-anchor="middle">فکری تواضع اور درست نسبت</text><text class="detail" x="995" y="577" text-anchor="middle">ادبِ اختلاف اور انصاف</text><text class="detail" x="995" y="606" text-anchor="middle">یقین، گمان اور لاعلمی میں فرق</text></g>
+<text class="note" x="600" y="724" text-anchor="middle" direction="rtl">یہ تعلیمی خاکہ ہے؛ تفصیلی مباحث، اختلافات اور حوالہ جات کے لیے مکمل باب کا مطالعہ کریں۔</text>
+</svg>

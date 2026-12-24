@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="svg-title svg-desc">
+<title id="svg-title">Soul, Consciousness and Human Nature | نفس اور شعور</title>
+<desc id="svg-desc">A careful map of terminology, personal identity, the suspended-man argument, philosophy of mind, consciousness and Islamic discussions of body and soul.</desc>
+<defs>
+<style>
+.bg{fill:#f5f7fb}.head{font-family:Arial,sans-serif;font-size:29px;font-weight:700;fill:#15243b}.sub{font-family:Arial,sans-serif;font-size:20px;fill:#45566f}
+.card{fill:#fff;stroke:#aabbd0;stroke-width:2}.eyebrow{font-family:Arial,sans-serif;font-size:15px;letter-spacing:1.1px;font-weight:700;fill:#315c82}
+.urduHead{font-family:"Noto Naskh Arabic","Noto Sans Arabic","Arial",sans-serif;font-size:26px;font-weight:700;fill:#182d44}
+.detail{font-family:"Noto Naskh Arabic","Noto Sans Arabic","Arial",sans-serif;font-size:18px;fill:#34465b}
+.note{font-family:"Noto Naskh Arabic","Noto Sans Arabic","Arial",sans-serif;font-size:17px;fill:#5a6677}
+</style>
+</defs>
+<rect class="bg" width="1200" height="760"/>
+<text class="head" x="600" y="58" text-anchor="middle">Soul, Consciousness and Human Nature | نفس اور شعور</text>
+<text class="sub" x="600" y="103" text-anchor="middle" direction="rtl">ذات، شخصی شناخت، ذہن، شعور اور انسانی فطرت</text>
+<g><rect class="card" x="35" y="160" width="360" height="235" rx="22"/><text class="eyebrow" x="215" y="200" text-anchor="middle">KEY TERMS</text><text class="urduHead" x="215" y="238" text-anchor="middle" direction="rtl">بنیادی اصطلاحات</text><text class="detail" x="215" y="283" text-anchor="middle">نفس، روح، قلب اور عقل</text><text class="detail" x="215" y="312" text-anchor="middle">ذہن اور شخصی شناخت</text><text class="detail" x="215" y="341" text-anchor="middle">ہر اصطلاح کا مطلب سیاق کے ساتھ سمجھیں</text></g>
+<g><rect class="card" x="425" y="160" width="360" height="235" rx="22"/><text class="eyebrow" x="605" y="200" text-anchor="middle">PERSONAL IDENTITY</text><text class="urduHead" x="605" y="238" text-anchor="middle" direction="rtl">شخصی شناخت</text><text class="detail" x="605" y="283" text-anchor="middle">جسمانی تسلسل اور تبدیلی</text><text class="detail" x="605" y="312" text-anchor="middle">یادداشت اور نفسیاتی تسلسل</text><text class="detail" x="605" y="341" text-anchor="middle">نفس یا روح کے تسلسل کا فلسفیانہ سوال</text></g>
+<g><rect class="card" x="815" y="160" width="360" height="235" rx="22"/><text class="eyebrow" x="995" y="200" text-anchor="middle">IBN SINA</text><text class="urduHead" x="995" y="238" text-anchor="middle" direction="rtl">ابنِ سینا کا استدلال</text><text class="detail" x="995" y="283" text-anchor="middle">انسانِ معلّق کا تصور</text><text class="detail" x="995" y="312" text-anchor="middle">خود آگاہی کے سوال پر توجہ</text><text class="detail" x="995" y="341" text-anchor="middle">اس سے ہر غیرمادی دعویٰ خود بخود ثابت نہیں</text></g>
+<g><rect class="card" x="35" y="425" width="360" height="235" rx="22"/><text class="eyebrow" x="215" y="465" text-anchor="middle">THEORIES OF MIND</text><text class="urduHead" x="215" y="503" text-anchor="middle" direction="rtl">نظریاتِ ذہن</text><text class="detail" x="215" y="548" text-anchor="middle">جوہری ثنویت</text><text class="detail" x="215" y="577" text-anchor="middle">طبعیت پسندی</text><text class="detail" x="215" y="606" text-anchor="middle">فعلیت اور مادّہ و صورت کی تعبیرات</text></g>
+<g><rect class="card" x="425" y="425" width="360" height="235" rx="22"/><text class="eyebrow" x="605" y="465" text-anchor="middle">CONSCIOUSNESS</text><text class="urduHead" x="605" y="503" text-anchor="middle" direction="rtl">شعور کا مسئلہ</text><text class="detail" x="605" y="548" text-anchor="middle">محسوس کیفیتیں اور کوالیا</text><text class="detail" x="605" y="577" text-anchor="middle">دماغی عمل اور باطنی تجربہ</text><text class="detail" x="605" y="606" text-anchor="middle">تشریحی خلا اور تجرباتی تحقیق</text></g>
+<g><rect class="card" x="815" y="425" width="360" height="235" rx="22"/><text class="eyebrow" x="995" y="465" text-anchor="middle">ISLAMIC DISCUSSION</text><text class="urduHead" x="995" y="503" text-anchor="middle" direction="rtl">اسلامی علمی مباحث</text><text class="detail" x="995" y="548" text-anchor="middle">جسم، نفس، روح اور عقل کے تعلقات</text><text class="detail" x="995" y="577" text-anchor="middle">مصنف اور روایت کے مطابق اصطلاحات</text><text class="detail" x="995" y="606" text-anchor="middle">موت، بقا اور بعث کے سوال الگ رکھیں</text></g>
+<text class="note" x="600" y="724" text-anchor="middle" direction="rtl">یہ تعلیمی خاکہ ہے؛ تفصیلی مباحث، اختلافات اور حوالہ جات کے لیے مکمل باب کا مطالعہ کریں۔</text>
+</svg>

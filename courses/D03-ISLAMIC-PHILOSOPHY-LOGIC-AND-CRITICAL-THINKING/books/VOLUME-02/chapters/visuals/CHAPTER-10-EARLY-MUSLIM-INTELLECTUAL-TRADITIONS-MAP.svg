@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="svg-title svg-desc">
+<title id="svg-title">Early Muslim Philosophical Traditions | ابتدائی مسلم علمی روایات</title>
+<desc id="svg-desc">A non-linear historical map of early intellectual networks, translation, disciplines, scholarly engagement and source criticism.</desc>
+<defs>
+<style>
+.bg{fill:#f5f7fb}.head{font-family:Arial,sans-serif;font-size:29px;font-weight:700;fill:#15243b}.sub{font-family:Arial,sans-serif;font-size:20px;fill:#45566f}
+.card{fill:#fff;stroke:#aabbd0;stroke-width:2}.eyebrow{font-family:Arial,sans-serif;font-size:15px;letter-spacing:1.1px;font-weight:700;fill:#315c82}
+.urduHead{font-family:"Noto Naskh Arabic","Noto Sans Arabic","Arial",sans-serif;font-size:26px;font-weight:700;fill:#182d44}
+.detail{font-family:"Noto Naskh Arabic","Noto Sans Arabic","Arial",sans-serif;font-size:18px;fill:#34465b}
+.note{font-family:"Noto Naskh Arabic","Noto Sans Arabic","Arial",sans-serif;font-size:17px;fill:#5a6677}
+</style>
+</defs>
+<rect class="bg" width="1200" height="760"/>
+<text class="head" x="600" y="58" text-anchor="middle">Early Muslim Philosophical Traditions | ابتدائی مسلم علمی روایات</text>
+<text class="sub" x="600" y="103" text-anchor="middle" direction="rtl">متعدد علمی راستے، ترجمہ، مکالمہ اور تاریخی تحقیق</text>
+<g><rect class="card" x="35" y="160" width="360" height="235" rx="22"/><text class="eyebrow" x="215" y="200" text-anchor="middle">DIVERSE NETWORKS</text><text class="urduHead" x="215" y="238" text-anchor="middle" direction="rtl">متنوع علمی حلقے</text><text class="detail" x="215" y="283" text-anchor="middle">مختلف شہر، زبانیں اور ادارے</text><text class="detail" x="215" y="312" text-anchor="middle">مسلمان اور غیرمسلم اہلِ علم</text><text class="detail" x="215" y="341" text-anchor="middle">سرپرست، مترجم، مصنف اور شارح کے الگ کردار</text></g>
+<g><rect class="card" x="425" y="160" width="360" height="235" rx="22"/><text class="eyebrow" x="605" y="200" text-anchor="middle">TRANSLATION MOVEMENT</text><text class="urduHead" x="605" y="238" text-anchor="middle" direction="rtl">تحریکِ ترجمہ</text><text class="detail" x="605" y="283" text-anchor="middle">یونانی، سریانی اور عربی متون</text><text class="detail" x="605" y="312" text-anchor="middle">ترجمہ، نظرِ ثانی اور اصطلاح سازی</text><text class="detail" x="605" y="341" text-anchor="middle">متن کی نسبت اور اصل ماخذ کی تحقیق</text></g>
+<g><rect class="card" x="815" y="160" width="360" height="235" rx="22"/><text class="eyebrow" x="995" y="200" text-anchor="middle">INTELLECTUAL FIELDS</text><text class="urduHead" x="995" y="238" text-anchor="middle" direction="rtl">علمی میدان</text><text class="detail" x="995" y="283" text-anchor="middle">فلسفہ اور فَلْسَفَہ</text><text class="detail" x="995" y="312" text-anchor="middle">علمِ کلام اور اہلِ حدیث</text><text class="detail" x="995" y="341" text-anchor="middle">فقہ، اصولِ فقہ اور علومِ زبان</text></g>
+<g><rect class="card" x="35" y="425" width="360" height="235" rx="22"/><text class="eyebrow" x="215" y="465" text-anchor="middle">FORMS OF ENGAGEMENT</text><text class="urduHead" x="215" y="503" text-anchor="middle" direction="rtl">فکری تعامل</text><text class="detail" x="215" y="548" text-anchor="middle">استفادہ اور انتخابی قبولیت</text><text class="detail" x="215" y="577" text-anchor="middle">شرح، تطبیق اور بازتشکیل</text><text class="detail" x="215" y="606" text-anchor="middle">تنقید اور متبادل استدلال</text></g>
+<g><rect class="card" x="425" y="425" width="360" height="235" rx="22"/><text class="eyebrow" x="605" y="465" text-anchor="middle">TEXTUAL CRITICISM</text><text class="urduHead" x="605" y="503" text-anchor="middle" direction="rtl">متنی تحقیق</text><text class="detail" x="605" y="548" text-anchor="middle">مصنف، مترجم اور ناسخ الگ پہچانیں</text><text class="detail" x="605" y="577" text-anchor="middle">نسخہ، عنوان اور نسبت کی جانچ</text><text class="detail" x="605" y="606" text-anchor="middle">بعد کی روایت کو اصل متن نہ سمجھیں</text></g>
+<g><rect class="card" x="815" y="425" width="360" height="235" rx="22"/><text class="eyebrow" x="995" y="465" text-anchor="middle">ETHICS OF HISTORY</text><text class="urduHead" x="995" y="503" text-anchor="middle" direction="rtl">تاریخی انصاف</text><text class="detail" x="995" y="548" text-anchor="middle">سیاق اور زمانے کا لحاظ</text><text class="detail" x="995" y="577" text-anchor="middle">مختلف مکاتب کو یکساں نہ سمجھیں</text><text class="detail" x="995" y="606" text-anchor="middle">درست نسبت اور ادبِ اختلاف</text></g>
+<text class="note" x="600" y="724" text-anchor="middle" direction="rtl">یہ تعلیمی خاکہ ہے؛ تفصیلی مباحث، اختلافات اور حوالہ جات کے لیے مکمل باب کا مطالعہ کریں۔</text>
+</svg>
