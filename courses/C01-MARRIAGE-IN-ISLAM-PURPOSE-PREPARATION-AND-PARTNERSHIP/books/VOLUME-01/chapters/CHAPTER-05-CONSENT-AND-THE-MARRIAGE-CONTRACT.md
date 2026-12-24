@@ -126,6 +126,18 @@
 | شرط | معاہدے میں درج کیا گیا مخصوص التزام |
 | جبر | خوف، دھمکی یا ناجائز دباؤ سے مجبور کرنا |
 
+
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Contract Anatomy Diagram](visuals/CHAPTER-05-CONTRACT-ANATOMY-DIAGRAM.svg)
+
+*بصری معاونت: Contract Anatomy Diagram۔*
+
+![Diagram: Sample Nikah Certificate](visuals/CHAPTER-05-SAMPLE-NIKAH-CERTIFICATE.svg)
+
+*بصری معاونت: Sample Nikah Certificate۔*
+
 ## حوالہ جاتی حیثیت اور نظرثانی
 
 اس مسودے میں کسی آیت یا حدیث کا براہِ راست متن نقل نہیں کیا گیا۔ نکاح میں اجازت و رضامندی سے متعلق روایات، فقہی تفصیلات اور نکاح نامے کے قانونی تقاضے ابتدائی تحقیق کے موضوعات ہیں۔ تمام حوالہ جات **UNVERIFIED** ہیں۔ منتخب مطبوعہ نسخوں، اصل عربی عبارت، ترجمے، شرح، فقہی سیاق اور موجودہ مقامی قانون کی جانچ باقی ہے۔

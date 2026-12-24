@@ -179,6 +179,18 @@
 - فرضی مثالوں اور نجی reflection کو ترجیح دیں؛ ذاتی vision statement جمع کرانا لازم نہ ہو۔
 - دینی، قانونی یا نفسیاتی مسئلے میں استاد خود کو متعلقہ اہلِ تخصص کا متبادل نہ بنائے۔
 
+
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Marriage Purpose Poster](visuals/CHAPTER-01-MARRIAGE-PURPOSE-POSTER.svg)
+
+*بصری معاونت: Marriage Purpose Poster۔*
+
+![Diagram: Vision Statement Template](visuals/CHAPTER-01-VISION-STATEMENT-TEMPLATE.svg)
+
+*بصری معاونت: Vision Statement Template۔*
+
 ## ماخذ اور نظرثانی کی حیثیت
 
 قرآنی حوالہ جات 2:187، 4:1، 4:19، 4:21، 24:32 اور 30:21 تحقیقی رہنما کے طور پر درج ہیں؛ عربی متن یا لفظی ترجمہ نقل نہیں کیا گیا۔ “نصف دین” کے الفاظ کو غیر مصدقہ حدیثی lead کے طور پر رکھا گیا ہے، نہ کہ ثابت شدہ قول کے طور پر۔ تمام مصادر کی مطبوعہ نسخوں، exact locators، ترجمہ، تفسیر/شرح اور سیاق کے ساتھ جانچ باقی ہے۔ حنفی خاندانی فقہ کے ماہر، اہلِ سنت/بریلوی علمی نظرثانی، قانونی و safeguarding، تعلیمی، اردو/عربی، اداری اور accessibility جائزے لازم ہیں۔ یہ ابتدائی مسودہ ہے، فتویٰ یا اشاعت کی منظوری نہیں۔

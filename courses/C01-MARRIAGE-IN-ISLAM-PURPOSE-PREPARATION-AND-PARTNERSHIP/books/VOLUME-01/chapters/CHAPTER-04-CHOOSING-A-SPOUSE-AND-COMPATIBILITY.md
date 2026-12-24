@@ -204,3 +204,13 @@
 - خوف، جبر، دھمکی یا تشدد میں متاثرہ فرد کو سامنا، مصالحت یا تعلق جاری رکھنے کا ذمہ دار نہ بنائیں۔
 - قانونی عمر، نکاح کی شرائط، ولی، رضامندی اور دیگر فقہی تفصیلات کے بارے میں عمومی فیصلہ نہ دیں؛ متعلقہ اہلِ علم اور قانونی ماہر سے رجوع کریں۔
 - یہ ابتدائی تعلیمی مسودہ ہے؛ اشاعت سے پہلے متخصص علمی، قانونی، تعلیمی اور حفاظتی جائزہ ضروری ہے۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Criteria Ladder Diagram](visuals/CHAPTER-04-CRITERIA-LADDER-DIAGRAM.svg)
+
+*بصری معاونت: Criteria Ladder Diagram۔*
+
+![Diagram: Question Bank For Meetings](visuals/CHAPTER-04-QUESTION-BANK-FOR-MEETINGS.svg)
+
+*بصری معاونت: Question Bank For Meetings۔*
