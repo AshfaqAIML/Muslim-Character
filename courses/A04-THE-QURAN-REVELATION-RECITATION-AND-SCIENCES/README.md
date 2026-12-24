@@ -18,7 +18,7 @@ This workspace began as a planning-only course architecture. **The first twelve 
 - Core textbook: *The Qur'an: Its Revelation, Preservation, Structure and Sciences*
 - Planned volumes: 1 · Planned chapters: 13
 - Target age: 10–18 · Prerequisites: Ability to read or receive guided support in Arabic
-- Status: **First manuscript draft started — 12 / 13 chapters drafted; review gates open**
+- Status: **First manuscript draft started — 13 / 13 chapters drafted; review gates open**
 
 ## Current manuscript
 
@@ -62,6 +62,10 @@ This workspace began as a planning-only course architecture. **The first twelve 
 - [Chapter 12 separate answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-12-ANSWER-KEY.md)
 - [Chapter 12 source register](books/VOLUME-01/reviews/CHAPTER-12-SOURCE-REGISTER_v1.0.md)
 - [Chapter 12 field-map visual embedded in learner chapter](books/VOLUME-01/chapter-outlines/visuals/CHAPTER-12-ULUM-AL-QURAN-FIELD-MAP.svg)
+- [Chapter 13 — Respect, Adab and Everyday Relationship With the Qur'an](books/VOLUME-01/chapters/CHAPTER-13-RESPECT-ADAB-AND-EVERYDAY-RELATIONSHIP-WITH-THE-QURAN.md)
+- [Chapter 13 separate answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-13-ANSWER-KEY.md)
+- [Chapter 13 preliminary source register](books/VOLUME-01/reviews/CHAPTER-13-SOURCE-REGISTER_v1.0.md)
+- [Chapter 13 adab checklist and 30-day tracker](books/VOLUME-01/chapter-outlines/visuals/CHAPTER-13-QURAN-ADAB-30-DAY-RELATIONSHIP.svg)
 - [Chapter 11 method visual embedded in learner chapter](books/VOLUME-01/chapter-outlines/visuals/CHAPTER-11-ASBAB-AL-NUZUL-METHOD.svg)
 - [Chapter 10 planning visual embedded in the learner chapter](books/VOLUME-01/chapter-outlines/visuals/CHAPTER-10-TRANSLATION-TAFSIR-TADABBUR.svg)
 

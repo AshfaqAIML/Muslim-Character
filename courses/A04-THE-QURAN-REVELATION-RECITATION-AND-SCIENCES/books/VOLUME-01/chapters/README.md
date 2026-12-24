@@ -4,7 +4,7 @@
 **کورس:** A04 — The Qur'an: Revelation, Recitation and Sciences  
 **جلد:** I of 1 · منصوبہ بند ابواب: 13  
 **زبان:** اردو اول؛ اصل قرآنی عربی؛ معاون انگریزی  
-**حیثیت:** ابواب 01–12 کے learner manuscripts، الگ جوابی کلیدیں اور source registers کے پہلے drafts موجود؛ review gates کھلے ہیں۔
+**حیثیت:** ابواب 01–13 کے learner manuscripts، الگ جوابی کلیدیں اور ابتدائی source registers موجود؛ تمام review gates کھلے ہیں۔
 
 ## باب وار فہرست
 
@@ -22,9 +22,9 @@
 | 10 | ترجمہ، تفسیر اور تدبر | [مسودہ](CHAPTER-10-TRANSLATION-TAFSIR-AND-TADABBUR.md) | [جوابی کلید](answer-keys/CHAPTER-10-ANSWER-KEY.md) | [ماخذی رجسٹر](../reviews/CHAPTER-10-SOURCE-REGISTER_v1.0.md) | پہلا اداریاتی مسودہ؛ جائزے باقی |
 | 11 | اسباب النزول | [مسودہ](CHAPTER-11-ASBAB-AL-NUZUL.md) | [جوابی کلید](answer-keys/CHAPTER-11-ANSWER-KEY.md) | [ماخذی رجسٹر](../reviews/CHAPTER-11-SOURCE-REGISTER_v1.0.md) | پہلا اداریاتی مسودہ؛ جائزے باقی |
 | 12 | علوم القرآن کا تعارف | [مسودہ](CHAPTER-12-INTRODUCTION-TO-ULUM-AL-QURAN.md) | [جوابی کلید](answer-keys/CHAPTER-12-ANSWER-KEY.md) | [ماخذی رجسٹر](../reviews/CHAPTER-12-SOURCE-REGISTER_v1.0.md) | پہلا اداریاتی مسودہ؛ جائزے باقی |
-| 13 | [قرآن کا ادب اور روزمرہ تعلق](../chapter-outlines/CHAPTER-13-OUTLINE.md) | ابھی تحریر نہیں ہوا | — | — | صرف خاکہ |
+| 13 | [قرآن کا ادب اور روزمرہ تعلق](CHAPTER-13-RESPECT-ADAB-AND-EVERYDAY-RELATIONSHIP-WITH-THE-QURAN.md) | [مسودہ](CHAPTER-13-RESPECT-ADAB-AND-EVERYDAY-RELATIONSHIP-WITH-THE-QURAN.md) | [جوابی کلید](answer-keys/CHAPTER-13-ANSWER-KEY.md) | [ماخذی رجسٹر](../reviews/CHAPTER-13-SOURCE-REGISTER_v1.0.md) | پہلا اداریاتی مسودہ؛ جائزے باقی |
 
-## ابواب 01–12 کے وسائل
+## ابواب 01–13 کے وسائل
 
 ### باب 01 — قرآنِ کریم کیا ہے؟
 - [Learner manuscript](CHAPTER-01-WHAT-IS-THE-QURAN.md)
@@ -100,12 +100,19 @@
 
 ## ترقی کی موجودہ حالت
 
-- learner manuscripts: 12 / 13
-- الگ جوابی کلیدیں: 12 / 13
-- ماخذی رجسٹر: 12 / 13
+- learner manuscripts: 13 / 13
+- الگ جوابی کلیدیں: 13 / 13
+- ماخذی رجسٹر: 13 / 13
 - مطبوعہ ماخذ سے مکمل تطبیق: 0 / 13
 - تخصصی علمی جائزہ: 0 / 13
 - تعلیمی پائلٹ اور جائزہ: 0 / 13
 - اشاعت کے لیے منظور شدہ ابواب: 0 / 13
 
 **اہم:** "مسودہ تیار" کا مطلب یہ نہیں کہ باب ماخذی طور پر مکمل، علمی طور پر منظور شدہ یا اشاعت کے لیے تیار ہے۔
+
+
+### باب 13 — قرآن کا ادب اور روزمرہ تعلق
+- [Learner manuscript](CHAPTER-13-RESPECT-ADAB-AND-EVERYDAY-RELATIONSHIP-WITH-THE-QURAN.md)
+- [جوابی کلید](answer-keys/CHAPTER-13-ANSWER-KEY.md)
+- [ماخذی رجسٹر](../reviews/CHAPTER-13-SOURCE-REGISTER_v1.0.md)
+- [Adab checklist and 30-day wird tracker — embedded in learner chapter](../chapter-outlines/visuals/CHAPTER-13-QURAN-ADAB-30-DAY-RELATIONSHIP.svg)

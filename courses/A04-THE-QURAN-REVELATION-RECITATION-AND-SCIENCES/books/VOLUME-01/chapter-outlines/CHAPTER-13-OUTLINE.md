@@ -9,9 +9,9 @@
 - **Volume:** I
 - **Chapter Number:** 13
 - **Target Learner:** 10–18
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** First Draft Package — Manuscript, Key and Preliminary Source Register
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: FIRST DRAFT PACKAGE.** The learner manuscript, separate teacher answer key and preliminary source register are present. Printed-source collation and qualified scholarly review have not been completed. The SVG passed one initial Inkscape render/visual inspection only; browser, print, mobile and accessibility QA remain open.
 
 ## Chapter Purpose
 
@@ -78,13 +78,13 @@ The manuscript writer must verify editions and page numbers against printed sour
 - Adab checklist card
 - Thirty-day wird tracker
 
-### Planning-stage visual preview
+### Existing visual asset — initial render inspected
 
 ![قرآن کے آداب کی تعلیمی فہرست اور تیس روزہ تلاوت و تدبر کے معمول کا خالی ٹریکر](visuals/CHAPTER-13-QURAN-ADAB-30-DAY-RELATIONSHIP.svg)
 
-*منصوبہ جاتی بصری خاکہ: قرآن کے آداب اور ۳۰ روزہ مطالعہ و تلاوت کی منصوبہ بندی۔*
+*ابتدائی بصری معائنہ مکمل: 1600px Inkscape render میں متن اپنے cards میں رہا؛ browser، print اور accessibility QA باقی ہے۔*
 
-> **منصوبہ جاتی حیثیت:** یہ خاکہ chapter outline کے لیے ہے، learner manuscript نہیں۔ جب تدریسی مسودہ تیار ہو تو اس بصری مواد، حوالوں اور اصطلاحات کو متعلقہ باب میں منتقل کرکے اہلِ اختصاص سے جانچنا ہوگا۔
+> **بصری حیثیت:** یہی SVG learner manuscript میں relative link کے ذریعے شامل ہے۔ یہ ابتدائی rendering check ہے، حتمی بصری یا اشاعتی منظوری نہیں۔
 
 All visuals non-depictive of Allah, the Prophets, angels or the unseen; original or properly licensed; with accessibility text.
 
@@ -98,12 +98,14 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
+- Full manuscript: First editorial draft committed; not approved
+- Separate teacher answer key: First draft committed
+- Preliminary source register: Created; printed-source collation open
 - Scholarly review: Not started
 - Educational review: Not started
-- Editorial review: Not started
-- Publication: Not started
+- Editorial and Urdu/Arabic proofreading: Not started
+- Visual QA: Initial 1600px Inkscape inspection only; browser/print/accessibility open
+- Publication: Not approved
 
 ## Editorial Notes
 
@@ -111,3 +113,12 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 - This outline is a structural proposal; the manuscript writer may refine subtopic wording but must preserve the chapter's purpose, objectives and boundaries, or document the change.
 - Cross-references to other chapters in this course and to other courses must be preserved (see the course architecture's overlap register).
 - Urdu is the primary manuscript language; Arabic for revealed texts; English supplementary (Master Project Charter language policy).
+
+
+## Manuscript package links
+
+- [Learner manuscript](chapters/CHAPTER-13-RESPECT-ADAB-AND-EVERYDAY-RELATIONSHIP-WITH-THE-QURAN.md)
+- [Separate teacher answer key](chapters/answer-keys/CHAPTER-13-ANSWER-KEY.md)
+- [Preliminary source register](reviews/CHAPTER-13-SOURCE-REGISTER_v1.0.md)
+
+**Review gates:** printed-source collation, Hanafi fiqh review, Qur'anic/Hadith review, educational pilot, safeguarding, Urdu/Arabic proofreading, browser/print/mobile/accessibility QA and publication approval remain open.

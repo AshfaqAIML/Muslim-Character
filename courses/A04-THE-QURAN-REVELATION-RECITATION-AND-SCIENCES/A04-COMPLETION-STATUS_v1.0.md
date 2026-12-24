@@ -5,16 +5,16 @@
 **جلد:** I of 1  
 **کل منصوبہ بند ابواب:** 13  
 **آخری ریکارڈ کی تازہ کاری:** 24 دسمبر 2026  
-**حیثیت:** پہلا اداریاتی مسودہ تیار؛ نظرِ ثانی کے مراحل کھلے ہیں۔
+**حیثیت:** تمام 13 ابواب کے پہلے اداریاتی مسودے، الگ جوابی کلیدیں اور ابتدائی source registers تیار؛ نظرِ ثانی کے مراحل کھلے ہیں۔
 
 ## موجودہ پیش رفت
 
 | کام | تعداد | حیثیت |
 |---|---:|---|
 | منصوبہ بند ابواب | 13 | مقررہ TOC کے مطابق |
-| تفصیلی learner manuscripts | 12 / 13 | باب 01 تا 12 کے پہلے مسودے موجود |
-| الگ teacher answer keys | 12 / 13 | باب 01 تا 12 کی الگ کلیدیں موجود |
-| باب وار source registers | 12 / 13 | باب 01 تا 12 کے ابتدائی رجسٹر موجود |
+| تفصیلی learner manuscripts | 13 / 13 | باب 01 تا 13 کے پہلے مسودے موجود |
+| الگ teacher answer keys | 13 / 13 | باب 01 تا 13 کی الگ کلیدیں موجود |
+| باب وار source registers | 13 / 13 | باب 01 تا 13 کے ابتدائی رجسٹر موجود |
 | منتخب مطبوعہ مصحف سے تطبیق | 0 / 13 | ایڈیشن لاک باقی |
 | کنز الایمان کی طباعتی تطبیق | 0 / 13 | مخصوص ایڈیشن درج ہونا باقی |
 | تخصصی علمی جائزہ | 0 / 13 | نامزد reviewer اور تحریری فیصلہ درکار |
@@ -114,13 +114,17 @@
 - [Planning-stage field map embedded in learner chapter](books/VOLUME-01/chapter-outlines/visuals/CHAPTER-12-ULUM-AL-QURAN-FIELD-MAP.svg)
 - [Updated chapter outline](books/VOLUME-01/chapter-outlines/CHAPTER-12-OUTLINE.md)
 
-## اگلا باب
+### باب 13 — قرآن کا ادب اور روزمرہ تعلق
 
-**باب 13 — Respect, Adab and Everyday Relationship With the Qur'an / قرآن کا ادب اور روزمرہ تعلق**
+- [Learner manuscript](books/VOLUME-01/chapters/CHAPTER-13-RESPECT-ADAB-AND-EVERYDAY-RELATIONSHIP-WITH-THE-QURAN.md)
+- [Separate answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-13-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-01/reviews/CHAPTER-13-SOURCE-REGISTER_v1.0.md)
+- [Adab checklist and 30-day tracker](books/VOLUME-01/chapter-outlines/visuals/CHAPTER-13-QURAN-ADAB-30-DAY-RELATIONSHIP.svg)
+- [Updated chapter outline](books/VOLUME-01/chapter-outlines/CHAPTER-13-OUTLINE.md)
 
-مقررہ outline: [CHAPTER-13-OUTLINE.md](books/VOLUME-01/chapter-outlines/CHAPTER-13-OUTLINE.md)
+## اگلا مرحلہ
 
-باب 13 میں قرآن کے احترام، آداب اور روزمرہ تعلق کے لیے ذمہ دارانہ عملی رہنمائی تیار کی جائے۔
+**باب 13 سمیت A04 کے تمام 13 ابتدائی manuscript packages تیار ہیں۔** اب اگلا مرحلہ مزید chapter drafting نہیں بلکہ منتخب مطبوعہ مصادر سے تطبیق، اہلِ تخصص کی تحریری نظرِ ثانی، تعلیمی پائلٹ، اردو/عربی proofreading، SVG/browser/print/accessibility QA اور اشاعتی gates کی تکمیل ہے۔
 
 ## کھلے کام
 
@@ -159,4 +163,4 @@
 - **EDUCATIONAL REVIEW:** عمر، فہم، سرگرمیوں اور تدریسی نتائج کی جانچ مکمل ہوئی ہے۔
 - **APPROVED FOR PUBLICATION:** تمام مقررہ اشاعتی gates مکمل اور منظوری ریکارڈ کی گئی ہے۔
 
-ابواب 01–12 صرف **FIRST DRAFT** ہیں؛ باقی تمام gates کھلے ہیں۔
+ابواب 01–13 صرف **FIRST DRAFT** ہیں؛ باقی تمام gates کھلے ہیں۔
