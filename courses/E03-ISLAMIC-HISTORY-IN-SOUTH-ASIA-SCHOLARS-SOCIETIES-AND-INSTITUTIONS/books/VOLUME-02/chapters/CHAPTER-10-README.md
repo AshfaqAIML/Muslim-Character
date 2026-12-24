@@ -69,8 +69,8 @@ The learner manuscript contains key terms, knowledge and analytical questions, a
 - D08 Chapter 12 outline and learner manuscript consulted for the required adab cross-reference.
 - Seven target package paths checked as absent before creation.
 - Historical framing cross-checked against institutional, Oxford, Cambridge, Princeton and peer-reviewed research leads.
-- GitHub read-back: pending until commit.
-- SVG XML parser/render checks: pending.
+- GitHub read-back: passed for all seven package files and all three updated repository documents (10/10).
+- SVG XML parsing, PNG rendering and visual inspection: passed for both original visuals.
 - Primary-source and printed-edition collation: pending.
 - Qualified Deobandi, Ahl-e Sunnat/Hanafi, historical and theological specialist review: pending.
 - Urdu proofreading and RTL rendering: pending.
