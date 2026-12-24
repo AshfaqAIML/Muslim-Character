@@ -23,32 +23,32 @@
 
   <g>
     <rect x="625" y="215" width="510" height="105" rx="16" class="box"/>
-    <text x="1100" y="255" class="body" text-anchor="end" direction="rtl">مہر اور جہیز ایک ہی چیز ہیں</text>
-    <text x="1100" y="289" class="small" text-anchor="end" direction="rtl">یا دلہن کے گھر سے سامان مانگنا لازم ہے</text>
+    <text x="1100" y="255" class="body" text-anchor="start" direction="rtl">مہر اور جہیز ایک ہی چیز ہیں</text>
+    <text x="1100" y="289" class="small" text-anchor="start" direction="rtl">یا دلہن کے گھر سے سامان مانگنا لازم ہے</text>
     <rect x="65" y="215" width="510" height="105" rx="16" class="box"/>
-    <text x="540" y="255" class="body" text-anchor="end" direction="rtl">مہر بیوی کا حق ہے؛ جہیز الگ معاشرتی تصور ہے</text>
-    <text x="540" y="289" class="small" text-anchor="end" direction="rtl">تحفہ رضاکارانہ ہو؛ مطالبہ اور تحقیر نہ ہو</text>
+    <text x="540" y="255" class="body" text-anchor="start" direction="rtl">مہر بیوی کا حق ہے؛ جہیز الگ معاشرتی تصور ہے</text>
+    <text x="540" y="289" class="small" text-anchor="start" direction="rtl">تحفہ رضاکارانہ ہو؛ مطالبہ اور تحقیر نہ ہو</text>
 
     <rect x="625" y="340" width="510" height="105" rx="16" class="box"/>
-    <text x="1100" y="380" class="body" text-anchor="end" direction="rtl">خاندان کی عزت کے لیے عورت پر دباؤ درست ہے</text>
-    <text x="1100" y="414" class="small" text-anchor="end" direction="rtl">خاموشی کو ہر حال میں خوش دلی نہ سمجھا جائے</text>
+    <text x="1100" y="380" class="body" text-anchor="start" direction="rtl">خاندان کی عزت کے لیے عورت پر دباؤ درست ہے</text>
+    <text x="1100" y="414" class="small" text-anchor="start" direction="rtl">خاموشی کو ہر حال میں خوش دلی نہ سمجھا جائے</text>
     <rect x="65" y="340" width="510" height="105" rx="16" class="box"/>
-    <text x="540" y="380" class="body" text-anchor="end" direction="rtl">رائے، عزت اور رضامندی کو سنجیدگی سے لیا جائے</text>
-    <text x="540" y="414" class="small" text-anchor="end" direction="rtl">تفصیلی فقہی سوال C01 اور مستند عالم سے پوچھیں</text>
+    <text x="540" y="380" class="body" text-anchor="start" direction="rtl">رائے، عزت اور رضامندی کو سنجیدگی سے لیا جائے</text>
+    <text x="540" y="414" class="small" text-anchor="start" direction="rtl">تفصیلی فقہی سوال C01 اور مستند عالم سے پوچھیں</text>
 
     <rect x="625" y="465" width="510" height="105" rx="16" class="box"/>
-    <text x="1100" y="505" class="body" text-anchor="end" direction="rtl">گھر کے تمام کام صرف عورت کی ذمہ داری ہیں</text>
-    <text x="1100" y="539" class="small" text-anchor="end" direction="rtl">اس کی تعلیم، صحت اور آرام اہم نہیں</text>
+    <text x="1100" y="505" class="body" text-anchor="start" direction="rtl">گھر کے تمام کام صرف عورت کی ذمہ داری ہیں</text>
+    <text x="1100" y="539" class="small" text-anchor="start" direction="rtl">اس کی تعلیم، صحت اور آرام اہم نہیں</text>
     <rect x="65" y="465" width="510" height="105" rx="16" class="box"/>
-    <text x="540" y="505" class="body" text-anchor="end" direction="rtl">گھریلو محنت قابلِ قدر؛ تعاون باہمی ہو</text>
-    <text x="540" y="539" class="small" text-anchor="end" direction="rtl">ذمہ داریاں حالات، وقت اور صلاحیت کے مطابق بانٹیں</text>
+    <text x="540" y="505" class="body" text-anchor="start" direction="rtl">گھریلو محنت قابلِ قدر؛ تعاون باہمی ہو</text>
+    <text x="540" y="539" class="small" text-anchor="start" direction="rtl">ذمہ داریاں حالات، وقت اور صلاحیت کے مطابق بانٹیں</text>
 
     <rect x="625" y="590" width="510" height="105" rx="16" class="box"/>
-    <text x="1100" y="630" class="body" text-anchor="end" direction="rtl">بیوگی یا طلاق عورت کی بے عزتی کی وجہ ہے</text>
-    <text x="1100" y="664" class="small" text-anchor="end" direction="rtl">اسے بدنام یا سماجی طور پر الگ کیا جائے</text>
+    <text x="1100" y="630" class="body" text-anchor="start" direction="rtl">بیوگی یا طلاق عورت کی بے عزتی کی وجہ ہے</text>
+    <text x="1100" y="664" class="small" text-anchor="start" direction="rtl">اسے بدنام یا سماجی طور پر الگ کیا جائے</text>
     <rect x="65" y="590" width="510" height="105" rx="16" class="box"/>
-    <text x="540" y="630" class="body" text-anchor="end" direction="rtl">ہر عورت کا وقار اور بنیادی حقوق برقرار ہیں</text>
-    <text x="540" y="664" class="small" text-anchor="end" direction="rtl">احترام، رازداری اور مدد فراہم کریں</text>
+    <text x="540" y="630" class="body" text-anchor="start" direction="rtl">ہر عورت کا وقار اور بنیادی حقوق برقرار ہیں</text>
+    <text x="540" y="664" class="small" text-anchor="start" direction="rtl">احترام، رازداری اور مدد فراہم کریں</text>
   </g>
   <text x="600" y="755" class="small" text-anchor="middle" direction="rtl">خطرہ یا تشدد ہو تو اکیلے مقابلہ نہ کریں؛ محفوظ بالغ اور متعلقہ حفاظتی مدد سے رابطہ کریں۔</text>
 </svg>
