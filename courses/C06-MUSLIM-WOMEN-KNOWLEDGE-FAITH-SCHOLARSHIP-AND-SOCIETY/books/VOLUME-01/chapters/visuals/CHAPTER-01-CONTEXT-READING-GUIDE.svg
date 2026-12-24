@@ -8,7 +8,7 @@
 </defs>
 <rect width="1400" height="1750" rx="40" fill="url(#bg)"/>
 <rect x="40" y="40" width="1320" height="220" rx="30" fill="url(#head)"/>
-<g font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" text-anchor="end" direction="rtl" unicode-bidi="plaintext">
+<g font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" text-anchor="start" direction="rtl" unicode-bidi="plaintext">
  <text x="1290" y="118" font-size="48" font-weight="700" fill="#FFFFFF">سیاق کے بغیر فیصلہ نہ کریں</text>
  <text x="1290" y="179" font-size="29" fill="#E3ECEE">آیت، حدیث اور تاریخی واقعے کو مکمل پڑھنے کے چار اصول</text>
  <text x="1290" y="220" font-size="20" fill="#D6E4E5">متن، مخاطب، موقع، شرح اور نتیجہ</text>
@@ -16,23 +16,23 @@
 <g filter="url(#shadow)" font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif">
  <rect x="80" y="310" width="1240" height="170" rx="24" fill="#FFFFFF"/>
  <circle cx="1230" cy="395" r="42" fill="#DCE8E8"/><text x="1230" y="410" font-size="35" font-weight="700" text-anchor="middle" fill="#315D62">۱</text>
- <text x="1150" y="375" font-size="31" font-weight="700" fill="#294C50" text-anchor="end" direction="rtl" unicode-bidi="plaintext">پورا متن اور آس پاس کا حصہ پڑھیں</text>
- <text x="1150" y="425" font-size="23" fill="#52676A" text-anchor="end" direction="rtl" unicode-bidi="plaintext">آیت یا روایت سے پہلے اور بعد کا مضمون دیکھیں؛ ایک جملہ الگ نہ کریں۔</text>
+ <text x="1150" y="375" font-size="31" font-weight="700" fill="#294C50" text-anchor="start" direction="rtl" unicode-bidi="plaintext">پورا متن اور آس پاس کا حصہ پڑھیں</text>
+ <text x="1150" y="425" font-size="23" fill="#52676A" text-anchor="start" direction="rtl" unicode-bidi="plaintext">آیت یا روایت سے پہلے اور بعد کا مضمون دیکھیں؛ ایک جملہ الگ نہ کریں۔</text>
  <rect x="80" y="510" width="1240" height="170" rx="24" fill="#FFFFFF"/>
  <circle cx="1230" cy="595" r="42" fill="#E7E4D8"/><text x="1230" y="610" font-size="35" font-weight="700" text-anchor="middle" fill="#75623C">۲</text>
- <text x="1150" y="575" font-size="31" font-weight="700" fill="#294C50" text-anchor="end" direction="rtl" unicode-bidi="plaintext">مخاطب، موضوع اور موقع پہچانیں</text>
- <text x="1150" y="625" font-size="23" fill="#52676A" text-anchor="end" direction="rtl" unicode-bidi="plaintext">کس سے خطاب ہے؟ کس مسئلے یا واقعے کا ذکر ہے؟</text>
+ <text x="1150" y="575" font-size="31" font-weight="700" fill="#294C50" text-anchor="start" direction="rtl" unicode-bidi="plaintext">مخاطب، موضوع اور موقع پہچانیں</text>
+ <text x="1150" y="625" font-size="23" fill="#52676A" text-anchor="start" direction="rtl" unicode-bidi="plaintext">کس سے خطاب ہے؟ کس مسئلے یا واقعے کا ذکر ہے؟</text>
  <rect x="80" y="710" width="1240" height="170" rx="24" fill="#FFFFFF"/>
  <circle cx="1230" cy="795" r="42" fill="#E3E0EE"/><text x="1230" y="810" font-size="35" font-weight="700" text-anchor="middle" fill="#62557C">۳</text>
- <text x="1150" y="775" font-size="31" font-weight="700" fill="#294C50" text-anchor="end" direction="rtl" unicode-bidi="plaintext">معتبر تفسیر، شرح اور فقہ دیکھیں</text>
- <text x="1150" y="825" font-size="23" fill="#52676A" text-anchor="end" direction="rtl" unicode-bidi="plaintext">ترجمہ، تفسیر، حدیث کی تخریج اور فقہی حدود الگ رکھیں۔</text>
+ <text x="1150" y="775" font-size="31" font-weight="700" fill="#294C50" text-anchor="start" direction="rtl" unicode-bidi="plaintext">معتبر تفسیر، شرح اور فقہ دیکھیں</text>
+ <text x="1150" y="825" font-size="23" fill="#52676A" text-anchor="start" direction="rtl" unicode-bidi="plaintext">ترجمہ، تفسیر، حدیث کی تخریج اور فقہی حدود الگ رکھیں۔</text>
  <rect x="80" y="910" width="1240" height="170" rx="24" fill="#FFFFFF"/>
  <circle cx="1230" cy="995" r="42" fill="#E5EADB"/><text x="1230" y="1010" font-size="35" font-weight="700" text-anchor="middle" fill="#577148">۴</text>
- <text x="1150" y="975" font-size="31" font-weight="700" fill="#294C50" text-anchor="end" direction="rtl" unicode-bidi="plaintext">صرف وہی نتیجہ لکھیں جو ثابت ہو</text>
- <text x="1150" y="1025" font-size="23" fill="#52676A" text-anchor="end" direction="rtl" unicode-bidi="plaintext">ایک خاص مثال کو ہر فرد یا ہر قانونی مسئلے پر لاگو نہ کریں۔</text>
+ <text x="1150" y="975" font-size="31" font-weight="700" fill="#294C50" text-anchor="start" direction="rtl" unicode-bidi="plaintext">صرف وہی نتیجہ لکھیں جو ثابت ہو</text>
+ <text x="1150" y="1025" font-size="23" fill="#52676A" text-anchor="start" direction="rtl" unicode-bidi="plaintext">ایک خاص مثال کو ہر فرد یا ہر قانونی مسئلے پر لاگو نہ کریں۔</text>
 </g>
 <rect x="80" y="1120" width="1240" height="300" rx="26" fill="#F4F0E5" stroke="#B59A65" stroke-width="3"/>
-<g font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" text-anchor="end" direction="rtl" unicode-bidi="plaintext">
+<g font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" text-anchor="start" direction="rtl" unicode-bidi="plaintext">
  <text x="1260" y="1180" font-size="32" font-weight="700" fill="#70562C">آدم علیہ السلام اور ان کی زوجہ — متعلقہ قرآنی مقامات</text>
  <text x="1260" y="1240" font-size="25" font-weight="700" fill="#4F5548">البقرہ 2:35–37</text>
  <text x="1260" y="1280" font-size="21" fill="#5F6256">دونوں کا ذکر؛ مشترک ممانعت اور شیطان کا بہکانا؛ آدم علیہ السلام کی توبہ قبول ہونا۔</text>
@@ -41,7 +41,7 @@
  <text x="1260" y="1410" font-size="21" fill="#5F6256">طٰہٰ 20:115–123 میں آدم علیہ السلام کے عہد اور ہدایت کا الگ پہلو بھی دیکھیں۔</text>
 </g>
 <rect x="80" y="1460" width="1240" height="200" rx="26" fill="#E8EEF0" stroke="#6F8F98" stroke-width="3"/>
-<g font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" text-anchor="end" direction="rtl" unicode-bidi="plaintext">
+<g font-family="Noto Naskh Arabic, Noto Sans Arabic, Arial, sans-serif" text-anchor="start" direction="rtl" unicode-bidi="plaintext">
  <text x="1260" y="1520" font-size="31" font-weight="700" fill="#31545C">صحیح بخاری 304 — مطالعے کی احتیاط</text>
  <text x="1260" y="1570" font-size="22" fill="#435F65">عید کا موقع، صدقہ کی ترغیب، خواتین کا سوال اور روایت میں دی گئی مخصوص مثالیں مکمل پڑھیں۔</text>
  <text x="1260" y="1615" font-size="21" fill="#435F65">شہادت اور حیض کے احکام کو فقہ و شرح کے ساتھ سمجھیں؛ کسی خاتون کی اہلیت پر عمومی فیصلہ نہ بنائیں۔</text>
