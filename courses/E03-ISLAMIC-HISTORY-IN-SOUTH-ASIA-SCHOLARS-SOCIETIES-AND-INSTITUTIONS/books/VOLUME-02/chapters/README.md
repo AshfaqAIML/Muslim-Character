@@ -3,7 +3,7 @@
 
 **Course:** E03 — Islamic History in South Asia: Scholars, Societies and Institutions  
 **Volume:** II (proposed allocation; D-03 remains open)  
-**Status:** 5/10 initial chapter packages committed; 0 approved manuscripts.
+**Status:** 6/10 initial chapter packages committed; 0 approved manuscripts.
 
 ## Chapter 05 — Muslim Educational and Intellectual Institutions
 
@@ -67,9 +67,22 @@
 
 **Status:** Initial detailed Urdu-first editorial package committed. All 30 source-register entries remain UNVERIFIED. Historical and colonial legal-history specialist review, exact source collation, Urdu proofreading, educational/accessibility review and publication approval remain open. No DOCX/PDF production or LMS integration is claimed.
 
+
+## Chapter 10 — The Development of Deobandi and Ahl-e-Sunnat/Barelvi Traditions
+
+- [Learner manuscript](CHAPTER-10-THE-DEVELOPMENT-OF-DEOBANDI-AND-AHL-E-SUNNAT-BARELVI-TRADITIONS.md)
+- [Instructor answer key](answer-keys/CHAPTER-10-ANSWER-KEY.md)
+- [Preliminary source register](source-registers/CHAPTER-10-SOURCE-REGISTER.md) — all 35 entries UNVERIFIED
+- [Production README](CHAPTER-10-README.md)
+- [Pending-work checklist](pending-work/CHAPTER-10-PENDING-WORK.md)
+- [Traditions map](visuals/CHAPTER-10-TRADITIONS-MAP.svg)
+- [Fair presentation guide](visuals/CHAPTER-10-FAIR-PRESENTATION-GUIDE.svg)
+
+**Status:** Initial detailed Urdu-first editorial package committed. All 35 source-register entries remain UNVERIFIED. Historical, Hanafi and theological specialist review, primary-source collation, Urdu proofreading, educational/accessibility review and publication approval remain open. No DOCX/PDF production or LMS integration is claimed.
+
 ## Remaining chapters
 
-Chapters 09–14 remain at their existing planning/outline stage. Their titles and sequence must be taken from the Volume II book specification and individual outlines; do not infer or renumber them.
+Chapters 11–14 remain at their existing planning/outline stage. Their titles and sequence must be taken from the Volume II book specification and individual outlines; do not infer or renumber them.
 
 ## Governance
 
