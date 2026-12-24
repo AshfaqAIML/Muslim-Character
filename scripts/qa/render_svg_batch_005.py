@@ -21,7 +21,6 @@ COURSE_EXPECTED = {
     "D06": 30,
     "D07": 28,
     "D08": 28,
-    "D08": 28,
 }
 EXPECTED_FILES = sum(COURSE_EXPECTED.values())
 OUT = Path("qa-output/svg-batch-005")
@@ -166,7 +165,7 @@ def main() -> int:
     )
 
     lines = [
-        "# SVG Visual QA — Batch 005 (C01–C07)",
+        "# SVG Visual QA — Batch 005 (D01–D08)",
         "",
         f"- Files discovered: **{len(files)} / {EXPECTED_FILES} expected**",
         f"- Strict total and per-course count check: **{count_matches}**",
