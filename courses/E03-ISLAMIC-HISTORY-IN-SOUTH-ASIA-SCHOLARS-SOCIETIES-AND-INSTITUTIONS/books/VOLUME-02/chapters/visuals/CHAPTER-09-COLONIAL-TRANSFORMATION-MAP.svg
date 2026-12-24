@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="920" viewBox="0 0 1500 920" role="img" aria-labelledby="title desc">
+<title id="title">Colonial transformation in South Asia</title>
+<desc id="desc">A non-depictive educational flow diagram showing the gradual movement from East India Company trade to revenue and territorial authority, the 1857 uprising, the 1858 transfer to Crown rule, and institutional changes in law, land, education, print and endowments. It cautions that regional experiences differed.</desc>
+<defs>
+  <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0 L12 6 L0 12 z" fill="#334155"/></marker>
+  <style>
+    .h{font:700 34px sans-serif;fill:#0f172a}.sub{font:20px sans-serif;fill:#475569}
+    .year{font:700 23px sans-serif;fill:#0f172a}.txt{font:18px sans-serif;fill:#1e293b}
+    .small{font:16px sans-serif;fill:#334155}.box{fill:#f8fafc;stroke:#64748b;stroke-width:2;rx:18}
+    .blue{fill:#eff6ff;stroke:#2563eb;stroke-width:2;rx:18}.amber{fill:#fffbeb;stroke:#d97706;stroke-width:2;rx:18}
+    .green{fill:#f0fdf4;stroke:#15803d;stroke-width:2;rx:18}.line{stroke:#334155;stroke-width:3;fill:none;marker-end:url(#arrow)}
+  </style>
+</defs>
+<rect width="1500" height="920" fill="#ffffff"/>
+<text x="750" y="60" text-anchor="middle" class="h">Colonial Transformation in South Asia</text>
+<text x="750" y="94" text-anchor="middle" class="sub">A sequence of political transitions and institutional changes — not one uniform regional story</text>
+
+<rect x="60" y="155" width="300" height="150" class="blue"/>
+<text x="210" y="195" text-anchor="middle" class="year">1600 onward</text>
+<text x="210" y="232" text-anchor="middle" class="txt">East India Company</text>
+<text x="210" y="262" text-anchor="middle" class="small">Commercial charter, trading</text>
+<text x="210" y="285" text-anchor="middle" class="small">settlements and negotiations</text>
+
+<path d="M360 230 H405" class="line"/>
+<rect x="415" y="155" width="300" height="150" class="amber"/>
+<text x="565" y="195" text-anchor="middle" class="year">1757–1765</text>
+<text x="565" y="232" text-anchor="middle" class="txt">Territorial and fiscal power</text>
+<text x="565" y="262" text-anchor="middle" class="small">Plassey, Buxar and Diwani</text>
+<text x="565" y="285" text-anchor="middle" class="small">in Bengal, Bihar, Orissa</text>
+
+<path d="M715 230 H760" class="line"/>
+<rect x="770" y="155" width="300" height="150" class="blue"/>
+<text x="920" y="195" text-anchor="middle" class="year">18th–19th centuries</text>
+<text x="920" y="232" text-anchor="middle" class="txt">Company government expands</text>
+<text x="920" y="262" text-anchor="middle" class="small">Revenue, courts, alliances,</text>
+<text x="920" y="285" text-anchor="middle" class="small">annexations and administration</text>
+
+<path d="M1070 230 H1115" class="line"/>
+<rect x="1125" y="155" width="315" height="150" class="amber"/>
+<text x="1282" y="195" text-anchor="middle" class="year">1857–1858</text>
+<text x="1282" y="232" text-anchor="middle" class="txt">Uprising and aftermath</text>
+<text x="1282" y="262" text-anchor="middle" class="small">Regionally varied resistance,</text>
+<text x="1282" y="285" text-anchor="middle" class="small">repression and dislocation</text>
+
+<path d="M1282 305 V365 H1120" class="line"/>
+<rect x="780" y="365" width="340" height="140" class="green"/>
+<text x="950" y="405" text-anchor="middle" class="year">1858</text>
+<text x="950" y="442" text-anchor="middle" class="txt">Crown rule begins</text>
+<text x="950" y="472" text-anchor="middle" class="small">Company's governing authority</text>
+<text x="950" y="495" text-anchor="middle" class="small">transferred to the British Crown</text>
+
+<path d="M780 435 H730" class="line"/>
+<rect x="390" y="365" width="340" height="140" class="box"/>
+<text x="560" y="405" text-anchor="middle" class="year">Continuity + change</text>
+<text x="560" y="442" text-anchor="middle" class="txt">Institutions are reorganised</text>
+<text x="560" y="472" text-anchor="middle" class="small">Some structures persist;</text>
+<text x="560" y="495" text-anchor="middle" class="small">authority and procedures shift</text>
+
+<path d="M560 505 V565" class="line"/>
+<text x="750" y="592" text-anchor="middle" class="year">Institutional fields transformed in different ways</text>
+
+<rect x="70" y="640" width="250" height="125" class="blue"/>
+<text x="195" y="682" text-anchor="middle" class="txt">Courts and law</text>
+<text x="195" y="716" text-anchor="middle" class="small">Translations, precedent,</text>
+<text x="195" y="740" text-anchor="middle" class="small">personal-law categories</text>
+
+<rect x="350" y="640" width="250" height="125" class="amber"/>
+<text x="475" y="682" text-anchor="middle" class="txt">Land and revenue</text>
+<text x="475" y="716" text-anchor="middle" class="small">Different regional</text>
+<text x="475" y="740" text-anchor="middle" class="small">settlement systems</text>
+
+<rect x="630" y="640" width="250" height="125" class="green"/>
+<text x="755" y="682" text-anchor="middle" class="txt">Education and language</text>
+<text x="755" y="716" text-anchor="middle" class="small">New curricula, exams,</text>
+<text x="755" y="740" text-anchor="middle" class="small">continuing older learning</text>
+
+<rect x="910" y="640" width="250" height="125" class="blue"/>
+<text x="1035" y="682" text-anchor="middle" class="txt">Print and press</text>
+<text x="1035" y="716" text-anchor="middle" class="small">Lithography, books,</text>
+<text x="1035" y="740" text-anchor="middle" class="small">new reading publics</text>
+
+<rect x="1190" y="640" width="250" height="125" class="amber"/>
+<text x="1315" y="682" text-anchor="middle" class="txt">Waqf and shrines</text>
+<text x="1315" y="716" text-anchor="middle" class="small">Property, trusteeship,</text>
+<text x="1315" y="740" text-anchor="middle" class="small">regional legal experiences</text>
+
+<text x="750" y="830" text-anchor="middle" class="small">Interpretation note: Company expansion had several milestones; 1858 marks Crown takeover, not the beginning of all British power.</text>
+<text x="750" y="860" text-anchor="middle" class="small">Educational visual • Not to scale • Verify dates and regional claims against the chapter source register</text>
+</svg>
