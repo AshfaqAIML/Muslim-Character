@@ -48,6 +48,7 @@
 | A04-SUR-CH04-04 | البقرہ (2) | مدنی | https://quran.com/al-baqarah/info | Quran.com Surah Info، adapted from Tafsir Ibn Ashur؛ print reference pending |
 | A04-SUR-CH04-05 | آل عمران (3) | مدنی | https://quran.com/ali-imran/info | Quran.com Surah Info، adapted from Tafsir Ibn Ashur؛ print reference pending |
 | A04-SUR-CH04-06 | الحجرات (49) | مدنی | https://quran.com/al-hujurat | Quran.com full surah page؛ print reference pending |
+| A04-SUR-CH04-07 | النصر (110) | مدنی | https://quran.com/an-nasr/info | Quran.com Surah Info؛ تین آیات پر مشتمل مختصر مدنی سورت کی مثال |
 
 ## موضوعاتی دعوے اور ان کے استعمال کی حد
 
