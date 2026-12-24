@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: First manuscript draft started.** Volume I, Chapter 01 now has an Urdu-first learner draft, a separate answer key and a source register. Chapters 02–13 remain outline-only. No chapter is represented as scholar-approved or publication-ready; religious quotations must be verified against the selected printed sources before insertion.
+**Status: First manuscript draft started.** Volume I, Chapters 01–02 now have Urdu-first learner drafts, separate answer keys and source registers. Chapters 03–13 remain outline-only. No chapter is represented as scholar-approved or publication-ready; religious quotations must be verified against the selected printed sources before insertion.
 
 ## Book Identity
 
@@ -64,7 +64,7 @@ Every chapter manuscript must verify its own sources through the approved regist
 - **Final assessment (course level):** Oral recitation assessment, Qur'anic structure examination, reference-identification exercise and a research portfolio.
 - **Practical assignments (course level):** Prepare a timeline of Qur'anic revelation., Identify Makki and Madani surahs., Complete guided recitation and Tajwid practice., Prepare a comparison between translation, Tafsir and Tadabbur..
 - **Chapter-level assessments:** defined per outline following the catalogue's recommended weightings.  
-- **Current draft progress:** Chapter 01 first draft, separate answer key and source register exist; see [chapter index](chapters/README.md) and [A04 completion status](../../A04-COMPLETION-STATUS_v1.0.md).
+- **Current draft progress:** Chapters 01–02 first drafts, separate answer keys and source registers exist; see [chapter index](chapters/README.md) and [A04 completion status](../../A04-COMPLETION-STATUS_v1.0.md).
 
 ## Illustration and Visual-Resource Requirements
 
