@@ -299,3 +299,13 @@ B04 کے بعد طالب علم کا سفر ختم نہیں ہوتا۔ اگلے 
 - **اردو و عربی پروف ریڈنگ:** باقی۔
 - **رسائی اور حفاظتی نظرثانی:** باقی؛ نجی سرگرمیاں اختیاری رہیں، کسی کا روحانی مقام نہ ناپا جائے۔
 - **ادارتی و اشاعتی منظوری:** باقی؛ یہ مسودہ اشاعت کے لیے منظور شدہ نہیں۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Course Synthesis Poster](visuals/CHAPTER-12-COURSE-SYNTHESIS-POSTER.svg)
+
+*بصری معاونت: Course Synthesis Poster۔*
+
+![Diagram: Routine Blueprint](visuals/CHAPTER-12-ROUTINE-BLUEPRINT.svg)
+
+*بصری معاونت: Routine Blueprint۔*

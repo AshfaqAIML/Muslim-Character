@@ -286,3 +286,13 @@
 - اشاعت کی منظوری: نہیں دی گئی۔
 
 **اس باب کی حیثیت:** ابتدائی اردو اداری مسودہ؛ علمی تصدیق، فقہی و خاندانی نظرِ ثانی، مکمل پروف ریڈنگ اور اشاعتی اجازت کے بغیر اسے حتمی نصابی کتاب نہ سمجھا جائے۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Integrated Life Wheel](visuals/CHAPTER-11-INTEGRATED-LIFE-WHEEL.svg)
+
+*بصری معاونت: Integrated Life Wheel۔*
+
+![Diagram: Weekly Schedule Template](visuals/CHAPTER-11-WEEKLY-SCHEDULE-TEMPLATE.svg)
+
+*بصری معاونت: Weekly Schedule Template۔*
