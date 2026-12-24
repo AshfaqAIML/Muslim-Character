@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""Render the A01-A04 SVG set for human visual QA; do not auto-approve artwork."""
+"""Render the A05-A08 SVG set for human visual QA; do not auto-approve artwork."""
 from __future__ import annotations
 import json, re, subprocess, sys, traceback
 from pathlib import Path
 from xml.etree import ElementTree as ET
 from PIL import Image, ImageDraw, ImageFont
 
-PREFIXES = ("A01-", "A02-", "A03-", "A04-")
+PREFIXES = ("A05-", "A06-", "A07-", "A08-")
 OUT = Path("qa-output/svg-batch-002")
 RENDERS = OUT / "renders"
 SHEETS = OUT / "contact-sheets"
