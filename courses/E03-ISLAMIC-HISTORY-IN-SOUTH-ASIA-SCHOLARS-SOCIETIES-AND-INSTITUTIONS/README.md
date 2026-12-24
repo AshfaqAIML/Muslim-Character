@@ -139,11 +139,12 @@ This is the E03 course architecture and manuscript workspace. **Chapters 01–11
 
 ## Chapter 11 — Imam Ahmad Raza Khan and His Intellectual Heritage
 
-Chapter 11 is developed as a standalone five-part Urdu-first book with twelve lessons.
+Chapter 11 is developed as a standalone five-part Urdu-first book with twelve expanded lessons and a continuous extended reading edition.
 
 - [Book README](books/VOLUME-02/chapters/CHAPTER-11-IMAM-AHMAD-RAZA-KHAN-AND-HIS-INTELLECTUAL-HERITAGE/README.md)
 - [Book plan and detailed contents](books/VOLUME-02/chapters/CHAPTER-11-IMAM-AHMAD-RAZA-KHAN-AND-HIS-INTELLECTUAL-HERITAGE/BOOK-PLAN-AND-TOC.md)
 - [Complete learner manuscript](books/VOLUME-02/chapters/CHAPTER-11-IMAM-AHMAD-RAZA-KHAN-AND-HIS-INTELLECTUAL-HERITAGE/BOOK-MANUSCRIPT.md)
+- [Expanded Urdu-first multi-page reading edition](books/VOLUME-02/chapters/CHAPTER-11-IMAM-AHMAD-RAZA-KHAN-AND-HIS-INTELLECTUAL-HERITAGE/EXPANDED-URDU-FIRST-READING-EDITION.md)
 - [Source register](books/VOLUME-02/chapters/CHAPTER-11-IMAM-AHMAD-RAZA-KHAN-AND-HIS-INTELLECTUAL-HERITAGE/SOURCE-REGISTER.md)
 - [Instructor guide](books/VOLUME-02/chapters/CHAPTER-11-IMAM-AHMAD-RAZA-KHAN-AND-HIS-INTELLECTUAL-HERITAGE/INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md)
 - [Pending work](books/VOLUME-02/chapters/CHAPTER-11-IMAM-AHMAD-RAZA-KHAN-AND-HIS-INTELLECTUAL-HERITAGE/PENDING-WORK.md)
