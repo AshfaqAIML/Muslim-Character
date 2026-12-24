@@ -40,6 +40,7 @@
 | S10 | Academic studies of Urdu print, colonial public sphere and South Asian fatwa literature; exact titles to be selected | Publishing and public debate | UNVERIFIED |
 | S11 | Academic studies of famine, relief and charitable institutions in colonial Rohilkhand | Service claims and social history | UNVERIFIED |
 | S12 | Catalogue and library records for editions of *Fatawa Razawiyya*, *Kanz al-Iman* and *Hada'iq-e Bakhshish* | Bibliographic control | UNVERIFIED |
+| S13 | Mohammed Ali, *The heresies of Indian Wahhabis as understood by Imam Ahmed Raza Khan Barelwi al-Hanafi (1856–1921)*, PhD thesis, University of Leeds, 2024 | Recent specialist study of polemical fatwas and their historical framing; use as one scholarly perspective, not as a religious verdict | Full thesis, methodology, bibliography, exact arguments and primary citations to be reviewed | UNVERIFIED |
 
 ## Claim-to-source mapping
 
@@ -53,6 +54,7 @@
 - Famine relief and service: P16, S11.
 - Translation and poetry: P02–P03, S01, S12.
 - Succession and global legacy: P13–P15, S02–S03.
+- Polemical fatwas and contested classifications: P04, P07, S01–S02, S05, S13; all require full-text comparison and qualified review.
 
 ## Required record for every final citation
 
