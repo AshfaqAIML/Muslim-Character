@@ -82,7 +82,20 @@
 - **Read-back:** The learner Markdown and both SVG assets were fetched from main. Both SVG tag structures passed a basic balance check, and both relative Markdown image references were confirmed. This is structural checking, not visual rendering or browser approval.
 - **Review:** Source collation, qualified scholarly review, ABCD/needs-assessment research review, educational/safeguarding/Urdu proofing and visual/accessibility QA remain open. No DOCX/PDF or platform integration is claimed.
 
-### Chapters 06–16
+### Chapter 06 — Social Entrepreneurship
+
+- **Status:** Initial Urdu-first editorial working package; no scholarly, legal/financial, educational or publication approval.
+- **Commit:** [388bddc29cd8663f53ca5e979ca30d1c47b6fc29](https://github.com/AshfaqAIML/Muslim-Character/commit/388bddc29cd8663f53ca5e979ca30d1c47b6fc29)
+- **Learner manuscript:** [Chapter 06](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/CHAPTER-06-SOCIAL-ENTREPRENEURSHIP.md)
+- **Package README:** [Chapter 06 package](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/CHAPTER-06-README.md)
+- **Instructor answer key:** [Separate answer key](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/answer-keys/CHAPTER-06-ANSWER-KEY.md)
+- **Source register:** [Preliminary source register](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/source-registers/CHAPTER-06-SOURCE-REGISTER.md)
+- **Visuals:** [Social enterprise model](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/visuals/CHAPTER-06-SOCIAL-ENTERPRISE-MODEL.svg) · [One-page venture plan](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/visuals/CHAPTER-06-ONE-PAGE-VENTURE-PLAN.svg)
+- **Pending work:** [Review and publication checklist](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/pending-work/CHAPTER-06-PENDING-WORK.md)
+- **Read-back:** All 15 package, index, outline, architecture and tracker files were fetched from main. The two SVGs have title/description elements and balanced opening/closing tag counts; both relative Markdown image references resolve to committed files. This is structural checking, not XML parser, browser render, print or assistive-technology approval.
+- **Review:** All source-register entries remain UNVERIFIED. No waqf, zakat, financial contract, organisational form or Shariah ruling is approved. Scholarly, legal/financial, educational, safeguarding, Urdu, visual/accessibility, DOCX/PDF and LMS/CMS gates remain open.
+
+### Chapters 07–16
 
 Outline-only. Generate one complete chapter package at a time, in syllabus order, after reading its controlling outline and the current course architecture.
 

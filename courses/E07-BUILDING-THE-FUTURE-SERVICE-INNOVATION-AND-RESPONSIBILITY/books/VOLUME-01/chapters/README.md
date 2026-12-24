@@ -73,7 +73,6 @@
 
 | Chapter | Official title | Status |
 |---:|---|---|
-| 06 | Social Entrepreneurship | Outline only |
 | 07 | Ethical Technology and Innovation | Outline only |
 | 08 | Poverty Reduction and Social Welfare | Outline only |
 | 09 | Environmental Responsibility | Outline only |
