@@ -618,3 +618,13 @@
 - منظوری: کسی ہندو عالم/تنظیم، اسلامی عالم، مؤرخ، ذات پات کے محقق یا تعلیمی reviewer کی منظوری اس مسودے کے ساتھ منسوب نہیں۔
 
 **حیثیت:** ابتدائی تعلیمی مسودہ؛ اشاعت یا حتمی تدریس کے لیے منظوری نہیں۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Engagement Frame Card](../visuals/CHAPTER-06-ENGAGEMENT-FRAME-CARD.svg)
+
+*بصری معاونت: Engagement Frame Card۔*
+
+![Diagram: Hindu Traditions Map](../visuals/CHAPTER-06-HINDU-TRADITIONS-MAP.svg)
+
+*بصری معاونت: Hindu Traditions Map۔*

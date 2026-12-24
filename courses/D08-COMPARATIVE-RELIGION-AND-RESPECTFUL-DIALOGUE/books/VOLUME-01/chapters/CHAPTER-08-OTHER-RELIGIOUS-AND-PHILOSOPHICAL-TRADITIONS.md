@@ -316,3 +316,13 @@
 اس باب کے ماخذی اندراجات الگ CHAPTER-08-SOURCE-REGISTER.md میں درج ہیں۔ تمام حوالہ جات فی الحال UNVERIFIED ہیں۔ دستیاب ویب خلاصہ یا سرچ نتیجہ اصل مطبوعہ ماخذ، درست صفحہ، مکمل ترجمے یا دینی تعبیر کی تصدیق کا بدل نہیں۔ حتمی نسخے سے پہلے سکھ، چینی/مشرقی ایشیائی، مقامی و Indigenous، انسانی فلسفے اور نئی مذہبی تحریکوں کے متعلقہ ماہرین یا برادری نمائندوں سے جائزہ ضروری ہے۔
 
 **اشاعتی حالت:** ابتدائی اردو مسودہ؛ علمی، شرعی، تاریخی، تعلیمی، حفاظتی، لسانی اور اشاعتی منظوری باقی ہے۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Comparison Frame](../visuals/CHAPTER-08-COMPARISON-FRAME.svg)
+
+*بصری معاونت: Comparison Frame۔*
+
+![Diagram: Traditions Survey](../visuals/CHAPTER-08-TRADITIONS-SURVEY.svg)
+
+*بصری معاونت: Traditions Survey۔*

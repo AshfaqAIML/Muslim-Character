@@ -608,3 +608,13 @@
 - منظوری: کسی بدھ راہب/راہبہ، بدھ مطالعات کے عالم، اسلامی عالم، مؤرخ، تعلیمی reviewer یا curriculum owner کی منظوری اس مسودے کے ساتھ منسوب نہیں۔
 
 **حیثیت:** ابتدائی تعلیمی مسودہ؛ اشاعت یا حتمی تدریس کے لیے منظوری نہیں۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Buddhism Reference Sheet](../visuals/CHAPTER-07-BUDDHISM-REFERENCE-SHEET.svg)
+
+*بصری معاونت: Buddhism Reference Sheet۔*
+
+![Diagram: Goals Comparison](../visuals/CHAPTER-07-GOALS-COMPARISON.svg)
+
+*بصری معاونت: Goals Comparison۔*
