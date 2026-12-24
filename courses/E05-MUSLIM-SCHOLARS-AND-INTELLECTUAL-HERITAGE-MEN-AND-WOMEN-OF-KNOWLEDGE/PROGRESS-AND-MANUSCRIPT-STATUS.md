@@ -1,17 +1,17 @@
 # E05 — Manuscript production progress
 
 **Course:** Muslim Scholars and Intellectual Heritage: Men and Women of Knowledge  
-**As of:** 24 December 2026  
-**Status:** Five working chapter packages generated; no chapter approved.
+**As of:** 25 December 2026  
+**Status:** Six working chapter packages generated; no chapter approved.
 
 ## Chapter frontier
 
 | Volume | Course chapters | Working packages | Approved manuscripts |
 |---|---:|---:|---:|
-| I — Classical Sunni Scholars and Schools | 1–10 | 5 / 10 | 0 |
+| I — Classical Sunni Scholars and Schools | 1–10 | 6 / 10 | 0 |
 | II — Women Scholars and Islamic Educational Heritage | 11–13 | 0 / 3 | 0 |
 | III — South Asian Scholars, Spiritual Traditions and Modern Scholarship | 14–19 | 0 / 6 | 0 |
-| **Total** | **1–19** | **5 / 19** | **0 / 19** |
+| **Total** | **1–19** | **6 / 19** | **0 / 19** |
 
 ## Generated packages
 
@@ -27,15 +27,15 @@
 - Historical cautions: oral/aural and written practices coexisted; regional circles remained connected; the isnad's increasing scrutiny is not assigned a single invention date; Ibn Sirin's fitnah report is not over-interpreted.
 
 ### Chapter 03 — The Four Sunni Imams
-- 12 Urdu-first lessons; 51k-character expanded reading edition; book plan; instructor guide and answer key.
+- 12 Urdu-first lessons; expanded reading edition; book plan; instructor guide and answer key.
 - Preliminary source register: 38 entries; all UNVERIFIED.
-- Pending-work checklist; two original non-depictive SVGs embedded as links in the expanded reading edition.
+- Pending-work checklist; two original non-depictive SVGs.
 - Historical cautions: distinguish each Imam from the later formation of the madhhab; avoid simplistic reason-versus-hadith labels; treat attributed mutual-praise quotations as unverified until their original source and transmission are checked.
 
 ### Chapter 04 — Foundational Hanafi Scholars
-- 12 Urdu-first lessons; 52k-character expanded reading edition; book plan; instructor guide and answer key.
+- 12 Urdu-first lessons; expanded reading edition; book plan; instructor guide and answer key.
 - Preliminary source register: 18 entries; all UNVERIFIED.
-- Pending-work checklist; two original non-depictive SVGs embedded as links in the expanded reading edition.
+- Pending-work checklist; two original non-depictive SVGs.
 - Historical cautions: distinguish author, transmitter and compiler; the transmission to South Asia is a multi-route network, not a single linear chain; separate traditional teaching from colonial translation and court usage.
 
 ### Chapter 05 — The Development of Tafsir Scholarship
@@ -44,10 +44,16 @@
 - Pending-work checklist; two original non-depictive SVGs embedded as links in the expanded reading edition.
 - Historical cautions: separate attributed reports from authored compilations; distinguish translation from tafsir; treat early text transmission as a source-critical problem; represent South Asian and Ahl-e-Sunnat tafsir contributions without flattening different traditions.
 
+### Chapter 06 — The Development of Hadith Scholarship
+- 12 Urdu-first lessons; 56k-character expanded reading edition; book plan; instructor guide and answer key.
+- Preliminary source register: 30 entries; all UNVERIFIED.
+- Pending-work checklist; two original non-depictive SVGs embedded as relative links in the expanded reading edition.
+- Historical cautions: oral and written transmission are treated as coexisting practices; kuttub al-sittah are described as a received canon rather than the whole hadith corpus; narrations in Sunan/Jami collections are not assigned a single automatic grade; the huffaz are not reduced to a universal numeric threshold; South Asian hadith scholarship is presented as diverse transregional networks; digital catalog records and AI outputs are not substitutes for primary-source verification.
+
 ## Open gates
 
-All selected editions/page references, hadith matn/isnad/grading review, early Islamic history specialist review, manuscript/textual-history checks, educational pilot, Urdu proofreading, safeguarding review, SVG visual QA, DOCX/PDF production, LMS/CMS integration and publication approval remain open. These are first working drafts only.
+All selected editions/page references, hadith matn/isnad/grading review, early Islamic history specialist review, manuscript/textual-history checks, South Asian scholarly-history review, educational pilot, Urdu proofreading, safeguarding review, SVG visual QA, DOCX/PDF production, LMS/CMS integration and publication approval remain open. These are first working drafts only.
 
 ## Continuation rule
 
-Before producing Chapter 06, re-read the live course architecture, Volume I book specification, Chapter 03 outline, this progress file and current repository tree. Do not regenerate completed working packages or mark them approved.
+Before producing Chapter 07, re-read the live course architecture, Volume I book specification, Chapter 07 outline, this progress file and current repository tree. Do not regenerate completed working packages or mark them approved.

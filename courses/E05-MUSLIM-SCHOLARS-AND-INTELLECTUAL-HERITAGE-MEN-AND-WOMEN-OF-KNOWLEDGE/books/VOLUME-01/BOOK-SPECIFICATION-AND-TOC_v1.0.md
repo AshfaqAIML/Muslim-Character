@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Five working chapter packages generated (Chapters 01–05); review and publication gates remain open.** Nothing on this page or in the manuscripts has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Six working chapter packages generated (Chapters 01–06); review and publication gates remain open.** Nothing on this page or in the manuscripts has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
 
 ## Book Identity
 
@@ -15,11 +15,7 @@
 
 ## Purpose and Scope
 
-This volume implements the E05 course within School E — Islamic Civilisation, Leadership and the Future. The course's purpose from the Master Curriculum Catalogue:
-
-> Provides a systematic study of the development of Islamic scholarly traditions through biographies, intellectual contributions, books, educational networks, methodology and scholarly reception.
-
-The volume's teaching boundaries are set by the course architecture's parts and the chapter outlines; nothing beyond those boundaries may be added without a documented curriculum decision.
+This volume implements the E05 course within School E — Islamic Civilisation, Leadership and the Future. The course purpose is to provide a systematic study of the development of Islamic scholarly traditions through biographies, intellectual contributions, books, educational networks, methodology and scholarly reception.
 
 ## Learner Profile
 
@@ -49,12 +45,9 @@ Chapter titles are carried verbatim from the Master Curriculum Catalogue v1.0 an
 
 ## Manuscript production status
 
-- Chapter 01 — The Concept of Islamic Scholarship: working package generated (12 lessons and supporting files).
-- Chapter 02 — The Transmission of Knowledge in Early Islam: working package generated (12 lessons and supporting files).
-- Chapter 03 — The Four Sunni Imams: working package generated (12 lessons, expanded reading edition, instructor guide, preliminary source register, pending-work checklist and two SVGs).
-- Chapter 04 — Foundational Hanafi Scholars: working package generated (12 lessons, expanded reading edition, instructor guide, preliminary source register, pending-work checklist and two SVGs).
-- Chapter 05 — The Development of Tafsir Scholarship: working package generated (12 lessons, expanded reading edition, instructor guide, preliminary source register, pending-work checklist and two SVGs).
-- Chapters 06–10: outlines only; manuscripts not generated.
+- Chapters 01–06: working packages generated (12 lessons and supporting files per chapter).
+- Chapter 06 adds a 56k-character Urdu-first reading edition, instructor guide, 30-entry preliminary source register and two SVG assets linked from the reading edition.
+- Chapters 07–10: outlines only; manuscripts not generated.
 - No generated package is approved or publication-ready. See [E05 progress](../../PROGRESS-AND-MANUSCRIPT-STATUS.md).
 
 ## Source and Reference Requirements
@@ -64,13 +57,7 @@ Chapter titles are carried verbatim from the Master Curriculum Catalogue v1.0 an
 - **Relevant scholars:** Abu Hanifa, Abu Yusuf, Muhammad al-Shaybani, Malik, al-Shafi'i, Ahmad ibn Hanbal, al-Ghazali, al-Nawawi, Ibn Hajar, al-Dhahabi, al-Maturidi, al-Ash'ari, Shah Waliullah, Ahmad Sirhindi and Ahmad Raza Khan.
 - **Supplementary reading:** *Siyar A'lam al-Nubala*, *Al-Isabah*, *Al-Daw al-Lami*, *Al-Jawahir al-Mudiyya*, *Al-Muhaddithat* and Asma Sayeed's *Women and the Transmission of Religious Knowledge in Islam*.
 
-Every chapter manuscript must verify its own sources through the approved register (Prompt 2) before editorial review.
-
-## Assessment Structure
-
-- **Final assessment (course level):** Biographical research paper, source verification exercise, scholarly tradition map and oral presentation.
-- **Practical assignments (course level):** Prepare a documented scholar biography., Trace the intellectual lineage of a scholarly discipline., Analyse a classical scholar's contribution., Create a women's Islamic scholarship research presentation., Identify the scholarly reception and limitations of an attributed work..
-- **Chapter-level assessments:** defined per outline following the catalogue's recommended weightings.
+Every chapter manuscript must verify its own sources before editorial review.
 
 ## Illustration and Visual-Resource Requirements
 
@@ -88,4 +75,4 @@ This course plans 3 core volumes. The complete volume architecture is documented
 
 ## Volume Boundary Proposal
 
-The chapter-to-volume allocation above is a **new editorial proposal** (decision D-03 in the inspection report) requiring curriculum-owner approval before manuscript commissioning. Volume themes are quoted from the Books & Manuscript Catalogue §2.
+The chapter-to-volume allocation is an editorial proposal requiring curriculum-owner approval. Volume themes are quoted from the Books & Manuscript Catalogue.

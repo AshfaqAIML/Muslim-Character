@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1060" viewBox="0 0 1600 1060" role="img" aria-labelledby="title desc">
+<title id="title">حدیثی روایت، تدوین اور تحقیق کا نقشہ</title>
+<desc id="desc">درس، سماع، حفظ، تحریر، اسناد، سفر، مختلف اقسام کے مجموعے، شروح و رجال، مخطوطاتی اور ڈیجیٹل تحقیق کے باہمی تعلق کا تعلیمی خاکہ۔ یہ واحد خطی ترتیب نہیں۔</desc>
+<rect width="1600" height="1060" rx="30" fill="#f7f6f1"/>
+<text x="800" y="68" text-anchor="middle" font-size="40" font-family="Noto Nastaliq Urdu, Noto Naskh Arabic, serif" fill="#14243a" direction="rtl">حدیثی علم: روایت سے تحقیق تک</text>
+<text x="800" y="111" text-anchor="middle" font-size="19" font-family="Arial, sans-serif" fill="#64748b">A network of practices and scholarly genres — not a single linear chain</text>
+<g stroke="#8392a5" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M270 310 V370 H800 V420"/>
+<path d="M800 310 V420"/>
+<path d="M1330 310 V370 H800"/>
+<path d="M800 580 V640"/>
+<path d="M270 580 V640 H800"/>
+<path d="M1330 580 V640 H800"/>
+<path d="M800 800 V850"/>
+</g>
+<g font-family="Noto Nastaliq Urdu, Noto Naskh Arabic, serif" text-anchor="middle" direction="rtl">
+<rect x="70" y="160" width="400" height="150" rx="24" fill="#e6eefc" stroke="#9ab4e4" stroke-width="3"/>
+<text x="270" y="220" font-size="31" fill="#1e3a8a">درس اور سماع</text>
+<text x="270" y="265" font-size="20" fill="#334155">استاد · شاگرد · قراءت</text>
+<rect x="600" y="160" width="400" height="150" rx="24" fill="#eaf6ef" stroke="#a5d2b6" stroke-width="3"/>
+<text x="800" y="220" font-size="31" fill="#166534">حفظ اور مذاکرہ</text>
+<text x="800" y="265" font-size="20" fill="#334155">یادداشت · تقابل · مراجعت</text>
+<rect x="1130" y="160" width="400" height="150" rx="24" fill="#fff1df" stroke="#eac38b" stroke-width="3"/>
+<text x="1330" y="220" font-size="31" fill="#92400e">تحریر اور نسخے</text>
+<text x="1330" y="265" font-size="20" fill="#334155">صحیفہ · نوٹ · املاء</text>
+<rect x="70" y="420" width="400" height="160" rx="24" fill="#edf5f7" stroke="#a7c8d1" stroke-width="3"/>
+<text x="270" y="480" font-size="31" fill="#164e63">اسناد اور رجال</text>
+<text x="270" y="525" font-size="20" fill="#334155">راوی · استاد · شاگرد</text>
+<rect x="600" y="420" width="400" height="160" rx="24" fill="#f0ebff" stroke="#c4b4ec" stroke-width="3"/>
+<text x="800" y="480" font-size="31" fill="#5b21b6">سفر اور تقابل</text>
+<text x="800" y="525" font-size="20" fill="#334155">طرق · متون · سماع</text>
+<rect x="1130" y="420" width="400" height="160" rx="24" fill="#faeaf0" stroke="#e5b2c3" stroke-width="3"/>
+<text x="1330" y="480" font-size="31" fill="#9d174d">تدوین اور ابواب</text>
+<text x="1330" y="525" font-size="20" fill="#334155">مصنف · مسند · سنن · جامع</text>
+<rect x="70" y="640" width="400" height="160" rx="24" fill="#eaf6ef" stroke="#a5d2b6" stroke-width="3"/>
+<text x="270" y="700" font-size="31" fill="#166534">حدیثی مجموعے</text>
+<text x="270" y="745" font-size="20" fill="#334155">صحیحین · سنن · مسانید</text>
+<rect x="600" y="640" width="400" height="160" rx="24" fill="#fff1df" stroke="#eac38b" stroke-width="3"/>
+<text x="800" y="700" font-size="31" fill="#92400e">شرح اور تخریج</text>
+<text x="800" y="745" font-size="20" fill="#334155">فقہ · لغت · طرق · مراجع</text>
+<rect x="1130" y="640" width="400" height="160" rx="24" fill="#f0ebff" stroke="#c4b4ec" stroke-width="3"/>
+<text x="1330" y="700" font-size="31" fill="#5b21b6">رجال اور علل</text>
+<text x="1330" y="745" font-size="20" fill="#334155">جرح و تعدیل · نقد</text>
+<rect x="250" y="850" width="1100" height="140" rx="24" fill="#e8edf1" stroke="#acbac7" stroke-width="3"/>
+<text x="800" y="905" font-size="31" fill="#243b53">مخطوطات اور ڈیجیٹل تحقیق</text>
+<text x="800" y="950" font-size="20" fill="#334155">کیٹلاگ · نسخوں کا تقابل · searchable متن · source verification</text>
+</g>
+<text x="800" y="1030" text-anchor="middle" font-size="16" font-family="Arial, sans-serif" fill="#64748b">Oral and written practices coexisted; each book and report requires its own source-critical reading.</text>
+</svg>

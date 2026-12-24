@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1700" height="1370" viewBox="0 0 1700 1370" role="img" aria-labelledby="title desc">
+<title id="title">حدیث کے بڑے مصنفین اور موسوعی علما</title>
+<desc id="desc">چھ معروف حدیثی مجموعوں کے مصنفین، کتابوں اور عمومی خدمات کا تقابلی جدول، اس کے بعد ابن حجر، نووی، مزّی، ذہبی اور شاہ ولی اللہ کے علمی کام کی مثالیں۔</desc>
+<rect width="1700" height="1370" rx="28" fill="#f8f7f2"/>
+<text x="850" y="60" text-anchor="middle" font-size="38" font-family="Noto Nastaliq Urdu, Noto Naskh Arabic, serif" fill="#14243a" direction="rtl">حدیث کے بڑے مصنفین اور موسوعی علما</text>
+<text x="850" y="102" text-anchor="middle" font-size="18" font-family="Arial, sans-serif" fill="#64748b">A study map — not a ranking and not a complete bibliography</text>
+<g font-family="Noto Nastaliq Urdu, Noto Naskh Arabic, serif" text-anchor="middle" direction="rtl">
+<rect x="80" y="145" width="1540" height="70" rx="14" fill="#223a57"/>
+<text x="1350" y="190" font-size="27" fill="#ffffff">مصنف</text>
+<text x="850" y="190" font-size="27" fill="#ffffff">مشہور مجموعہ</text>
+<text x="350" y="190" font-size="27" fill="#ffffff">عمومی علمی پہلو</text>
+<g stroke="#cbd5e1" stroke-width="2">
+<rect x="80" y="215" width="1540" height="105" rx="8" fill="#e8efff"/>
+<rect x="80" y="320" width="1540" height="105" rx="8" fill="#f0f5f7"/>
+<rect x="80" y="425" width="1540" height="105" rx="8" fill="#e8efff"/>
+<rect x="80" y="530" width="1540" height="105" rx="8" fill="#f0f5f7"/>
+<rect x="80" y="635" width="1540" height="105" rx="8" fill="#e8efff"/>
+<rect x="80" y="740" width="1540" height="105" rx="8" fill="#f0f5f7"/>
+</g>
+<g font-size="25" fill="#172b45">
+<text x="1350" y="260">امام بخاریؒ</text><text x="850" y="260">الجامع الصحیح</text><text x="350" y="250">انتخاب · ابواب · تکرار</text><text x="350" y="286" font-size="18">Sahih al-Bukhari</text>
+<text x="1350" y="365">امام مسلمؒ</text><text x="850" y="365">المسند الصحیح</text><text x="350" y="355">طرق · الفاظ · ترتیب</text><text x="350" y="391" font-size="18">Sahih Muslim</text>
+<text x="1350" y="470">ابوداؤدؒ</text><text x="850" y="470">السنن</text><text x="350" y="460">فقہی ابواب · احکام</text><text x="350" y="496" font-size="18">Sunan Abi Dawud</text>
+<text x="1350" y="575">ترمذیؒ</text><text x="850" y="575">الجامع / السنن</text><text x="350" y="565">اصطلاحات · فقہی اقوال</text><text x="350" y="601" font-size="18">Jami' al-Tirmidhi</text>
+<text x="1350" y="680">نسائیؒ</text><text x="850" y="680">السنن الکبریٰ / المجتبیٰ</text><text x="350" y="670">انتخاب · فقہی ترتیب</text><text x="350" y="706" font-size="18">Sunan al-Nasa'i</text>
+<text x="1350" y="785">ابن ماجہؒ</text><text x="850" y="785">السنن</text><text x="350" y="775">مخصوص ابواب · انفرادی نقد</text><text x="350" y="811" font-size="18">Sunan Ibn Majah</text>
+</g>
+<text x="850" y="892" text-anchor="middle" font-size="20" font-family="Noto Nastaliq Urdu, Noto Naskh Arabic, serif" fill="#7c2d12" direction="rtl">کتبِ ستہ ایک معروف canon ہے؛ ہر روایت کی grading اور فہرست کی تاریخی صورت الگ تحقیق چاہتی ہے۔</text>
+<rect x="80" y="930" width="1540" height="65" rx="14" fill="#223a57"/>
+<text x="850" y="973" text-anchor="middle" font-size="28" font-family="Noto Nastaliq Urdu, Noto Naskh Arabic, serif" fill="#ffffff" direction="rtl">بعد کے موسوعی علما — شروح، رجال، اصول اور عالمی علمی روابط</text>
+<g font-family="Noto Nastaliq Urdu, Noto Naskh Arabic, serif" text-anchor="middle" direction="rtl">
+<rect x="80" y="1020" width="290" height="245" rx="18" fill="#e8efff" stroke="#9ab4e4" stroke-width="2"/>
+<text x="225" y="1075" font-size="27" fill="#1e3a8a">ابن حجرؒ</text>
+<text x="225" y="1120" font-size="21" fill="#334155">فتح الباری</text><text x="225" y="1160" font-size="19" fill="#334155">نخبة الفكر</text><text x="225" y="1200" font-size="19" fill="#334155">رجال و تاریخ</text>
+<rect x="400" y="1020" width="290" height="245" rx="18" fill="#eaf6ef" stroke="#a5d2b6" stroke-width="2"/>
+<text x="545" y="1075" font-size="27" fill="#166534">امام نوویؒ</text>
+<text x="545" y="1120" font-size="21" fill="#334155">شرح صحیح مسلم</text><text x="545" y="1160" font-size="19" fill="#334155">ریاض الصالحین</text><text x="545" y="1200" font-size="19" fill="#334155">اربعین · اذکار</text>
+<rect x="720" y="1020" width="290" height="245" rx="18" fill="#fff1df" stroke="#eac38b" stroke-width="2"/>
+<text x="865" y="1075" font-size="27" fill="#92400e">امام مزّیؒ</text>
+<text x="865" y="1120" font-size="21" fill="#334155">تہذیب الکمال</text><text x="865" y="1160" font-size="19" fill="#334155">رجال و رواۃ</text><text x="865" y="1200" font-size="19" fill="#334155">اساتذہ و شاگرد</text>
+<rect x="1040" y="1020" width="290" height="245" rx="18" fill="#f0ebff" stroke="#c4b4ec" stroke-width="2"/>
+<text x="1185" y="1075" font-size="27" fill="#5b21b6">امام ذہبیؒ</text>
+<text x="1185" y="1120" font-size="21" fill="#334155">سیر اعلام النبلاء</text><text x="1185" y="1160" font-size="19" fill="#334155">میزان الاعتدال</text><text x="1185" y="1200" font-size="19" fill="#334155">تذکرۃ الحفاظ</text>
+<rect x="1360" y="1020" width="260" height="245" rx="18" fill="#faeaf0" stroke="#e5b2c3" stroke-width="2"/>
+<text x="1490" y="1075" font-size="27" fill="#9d174d">شاہ ولی اللہ</text>
+<text x="1490" y="1120" font-size="21" fill="#334155">المسوّیٰ / المصفّیٰ</text><text x="1490" y="1160" font-size="19" fill="#334155">اسناد و حرمین</text><text x="1490" y="1200" font-size="19" fill="#334155">حجۃ اللہ البالغہ</text>
+</g>
+<text x="850" y="1320" text-anchor="middle" font-size="17" font-family="Arial, sans-serif" fill="#64748b">Titles and subject groupings are indicative; verify each attribution and edition before formal citation.</text>
+</svg>

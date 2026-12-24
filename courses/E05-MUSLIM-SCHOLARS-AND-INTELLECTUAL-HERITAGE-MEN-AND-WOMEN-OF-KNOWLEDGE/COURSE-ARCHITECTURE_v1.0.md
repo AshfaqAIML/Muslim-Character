@@ -14,7 +14,7 @@ approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogu
 - **Target age:** 13–25
 - **Prerequisites:** A06, E01 and E02
 - **Primary discipline:** Islamic intellectual history and biographies
-- **Course status:** First working manuscript packages generated for Chapters 01–05; scholarly, educational, language and publication reviews remain pending
+- **Course status:** First working manuscript packages generated for Chapters 01–06; scholarly, educational, language and publication reviews remain pending
 
 ## Course Description
 
@@ -41,13 +41,12 @@ The parts grouping is a **new editorial proposal** (decision D-04 in the inspect
 ## Volume Architecture
 
 | # | Volume | Theme | Chapters | Course chapters | Specification |
-|---|---|---|---|---|---|
-| 1 | I | Classical Sunni Scholars and Schools | 10 | chapters 1–10 | [Specification](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) |
-| 2 | II | Women Scholars and Islamic Educational Heritage | 3 | chapters 11–13 | [Specification](books/VOLUME-02/BOOK-SPECIFICATION-AND-TOC_v1.0.md) |
-| 3 | III | South Asian Scholars, Spiritual Traditions and Modern Scholarship | 6 | chapters 14–19 | [Specification](books/VOLUME-03/BOOK-SPECIFICATION-AND-TOC_v1.0.md) |
+|---|---|---|---:|---:|---|
+| 1 | I | Classical Sunni Scholars and Schools | 10 | 1–10 | [Specification](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) |
+| 2 | II | Women Scholars and Islamic Educational Heritage | 3 | 11–13 | [Specification](books/VOLUME-02/BOOK-SPECIFICATION-AND-TOC_v1.0.md) |
+| 3 | III | South Asian Scholars, Spiritual Traditions and Modern Scholarship | 6 | 14–19 | [Specification](books/VOLUME-03/BOOK-SPECIFICATION-AND-TOC_v1.0.md) |
 
-Volume themes are quoted from the Books & Manuscript Catalogue §2; the chapter-to-volume
-allocation is a new editorial proposal (decision D-03).
+The chapter-to-volume allocation is an editorial proposal pending curriculum-owner approval.
 
 ## Source and Reference Requirements
 
@@ -57,12 +56,11 @@ allocation is a new editorial proposal (decision D-03).
 - **Supplementary reading:** *Siyar A'lam al-Nubala*, *Al-Isabah*, *Al-Daw al-Lami*, *Al-Jawahir al-Mudiyya*, *Al-Muhaddithat* and Asma Sayeed's *Women and the Transmission of Religious Knowledge in Islam*.
 
 These are course-level anchors. Every chapter must register its own verified sources
-(Prompt 2 framework) before review. **No religious quotation may be invented, and no
-weak or fabricated narration may be used.**
+before review. **No religious quotation may be invented, and no weak or fabricated narration may be used.**
 
 ## Assessment Design
 
-- **Practical assignments:** Prepare a documented scholar biography., Trace the intellectual lineage of a scholarly discipline., Analyse a classical scholar's contribution., Create a women's Islamic scholarship research presentation., Identify the scholarly reception and limitations of an attributed work..
+- **Practical assignments:** Prepare a documented scholar biography; trace the intellectual lineage of a scholarly discipline; analyse a classical scholar's contribution; create a women's Islamic scholarship research presentation; identify the scholarly reception and limitations of an attributed work.
 - **Final assessment:** Biographical research paper, source verification exercise, scholarly tradition map and oral presentation.
 - **Recommended weightings:** per the Master Curriculum Catalogue Part XII.
 
@@ -70,9 +68,7 @@ weak or fabricated narration may be used.**
 
 - **YA-14** — Islamic History and Scholarly Heritage (Young Adult Muslims (18–24))
 
-Existing manuscript editions:
-
-None documented.
+Existing manuscript editions: none documented.
 
 ## Cross-Course Relationships
 
@@ -86,15 +82,15 @@ Full dependency and overlap register: [MASTER-COURSE-AND-BOOK-ARCHITECTURE_v1.0.
 
 - Chapter 01 — The Concept of Islamic Scholarship: first working package generated (12 lessons, expanded reading edition, instructor guide, preliminary source register, pending-work checklist and two SVGs).
 - Chapter 02 — The Transmission of Knowledge in Early Islam: first working package generated (12 lessons, expanded reading edition, instructor guide, preliminary source register, pending-work checklist and two SVGs).
-- Chapter 03 — The Four Sunni Imams: working package generated (12 lessons, 51k-character expanded reading edition, instructor guide, preliminary source register, pending-work checklist and two SVGs).
-- Chapter 04 — Foundational Hanafi Scholars: working package generated (12 lessons, 52k-character expanded reading edition, instructor guide, preliminary source register, pending-work checklist and two SVGs).
+- Chapter 03 — The Four Sunni Imams: working package generated (12 lessons, expanded reading edition, instructor guide, preliminary source register, pending-work checklist and two SVGs).
+- Chapter 04 — Foundational Hanafi Scholars: working package generated (12 lessons, expanded reading edition, instructor guide, preliminary source register, pending-work checklist and two SVGs).
 - Chapter 05 — The Development of Tafsir Scholarship: working package generated (12 lessons, 54k-character expanded reading edition, instructor guide, preliminary source register, pending-work checklist and two SVGs).
-- Chapters 06–19: planning outlines only; not generated.
+- Chapter 06 — The Development of Hadith Scholarship: working package generated (12 lessons, 56k-character expanded reading edition, instructor guide, 30-entry preliminary source register, pending-work checklist and two SVGs).
+- Chapters 07–19: planning outlines only; not generated.
 - No chapter is approved or publication-ready. See [PROGRESS-AND-MANUSCRIPT-STATUS.md](PROGRESS-AND-MANUSCRIPT-STATUS.md).
 
 ## Review Requirements Before Any Manuscript
 
 Educational, editorial and safeguarding review required; specialist scholarly review recommended for the subject matter.
 
-Publication gates: Books & Manuscript Catalogue §8 (nine gates). A coding agent may
-never declare religious content approved.
+Publication gates follow the Books & Manuscript Catalogue section 8 (nine gates) without exception.
