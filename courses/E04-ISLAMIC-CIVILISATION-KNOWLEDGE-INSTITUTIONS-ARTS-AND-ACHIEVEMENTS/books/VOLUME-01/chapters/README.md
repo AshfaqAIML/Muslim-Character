@@ -3,7 +3,7 @@
 
 **Course:** E04 — Islamic Civilisation: Knowledge, Institutions, Arts and Achievements  
 **Volume:** I of 3 — proposed allocation (D-03 remains open)  
-**Status:** Chapters 01–06 have initial Urdu-first working packages; Chapter 07 remains at outline stage; 0 approved manuscripts.
+**Status:** Chapters 01–07 have initial Urdu-first working packages; Chapters 08?; 0 approved manuscripts.
 
 ## Chapter 01 — Understanding Civilisation
 
@@ -188,10 +188,41 @@ This chapter covers observational astronomy, research institutions, the Maragha 
 
 **Status:** Twelve individual Urdu-first lesson readings, continuous edition, instructor guide, 32-entry preliminary source register, pending checklist and two SVG source files committed. All source entries remain UNVERIFIED; historical, technical, specialist, educational, Urdu, accessibility and publication reviews remain open. No DOCX/PDF or LMS integration is claimed.
 
+## Chapter 07 — Medicine and Hospitals
+
+This chapter covers the bimaristan as a medical and charitable institution, patient care, medical learning and professional oversight, waqf finance, Ibn Sina’s Canon, al-Razi’s clinical observations, al-Zahrawi’s surgical text, pharmacy, epidemics and public health.
+
+- [Standalone chapter README](CHAPTER-07-MEDICINE-AND-HOSPITALS/README.md)
+- [Book plan and detailed contents](CHAPTER-07-MEDICINE-AND-HOSPITALS/BOOK-PLAN-AND-TOC.md)
+- [Expanded Urdu-first reading edition — three Parts, twelve lessons](CHAPTER-07-MEDICINE-AND-HOSPITALS/EXPANDED-URDU-FIRST-READING-EDITION.md)
+- [Instructor guide and answer key](CHAPTER-07-MEDICINE-AND-HOSPITALS/INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md)
+- [Preliminary source and verification register](CHAPTER-07-MEDICINE-AND-HOSPITALS/SOURCE-REGISTER.md) — all 32 entries UNVERIFIED
+- [Pending-work checklist](CHAPTER-07-MEDICINE-AND-HOSPITALS/PENDING-WORK.md)
+- [Bimaristan model SVG](CHAPTER-07-MEDICINE-AND-HOSPITALS/VISUAL-BIMARISTAN-MODEL.svg)
+- [Canon five-book structure SVG](CHAPTER-07-MEDICINE-AND-HOSPITALS/VISUAL-CANON-FIVE-BOOKS.svg)
+
+### Individual lessons
+
+1. [Medical Traditions and Intellectual Context](CHAPTER-07-MEDICINE-AND-HOSPITALS/LESSON-01-MEDICAL-TRADITIONS-AND-INTELLECTUAL-CONTEXT.md)
+2. [The Bimaristan as Institution](CHAPTER-07-MEDICINE-AND-HOSPITALS/LESSON-02-BIMARISTAN-AS-INSTITUTION.md)
+3. [Patient Care, Wards and Clinical Practice](CHAPTER-07-MEDICINE-AND-HOSPITALS/LESSON-03-PATIENT-CARE-WARDS-AND-CLINICAL-PRACTICE.md)
+4. [Medical Training and Learning](CHAPTER-07-MEDICINE-AND-HOSPITALS/LESSON-04-MEDICAL-TRAINING-AND-LEARNING.md)
+5. [Physician Licensing and Ethics](CHAPTER-07-MEDICINE-AND-HOSPITALS/LESSON-05-PHYSICIAN-LICENSING-AND-ETHICS.md)
+6. [Waqf and Hospital Finance](CHAPTER-07-MEDICINE-AND-HOSPITALS/LESSON-06-WAQF-AND-HOSPITAL-FINANCE.md)
+7. [Ibn Sina’s Canon: Structure](CHAPTER-07-MEDICINE-AND-HOSPITALS/LESSON-07-IBN-SINA-CANON-STRUCTURE.md)
+8. [The Canon’s European Afterlife](CHAPTER-07-MEDICINE-AND-HOSPITALS/LESSON-08-CANON-TRANSMISSION-AND-EUROPE.md)
+9. [Al-Razi and Clinical Observation](CHAPTER-07-MEDICINE-AND-HOSPITALS/LESSON-09-AL-RAZI-CLINICAL-OBSERVATION.md)
+10. [Al-Zahrawi: Surgery and Instruments](CHAPTER-07-MEDICINE-AND-HOSPITALS/LESSON-10-AL-ZAHRAWI-SURGERY-AND-INSTRUMENTS.md)
+11. [Pharmacy and Medical Regulation](CHAPTER-07-MEDICINE-AND-HOSPITALS/LESSON-11-PHARMACY-AND-MEDICINE-REGULATION.md)
+12. [Public Health, Epidemics and Hospital Diet](CHAPTER-07-MEDICINE-AND-HOSPITALS/LESSON-12-PUBLIC-HEALTH-EPIDEMICS-AND-HOSPITAL-DIET.md)
+
+
+**Status:** Twelve individual Urdu-first lesson readings, continuous edition, instructor guide, 32-entry preliminary source register, pending checklist and two SVG source files committed. All source entries remain UNVERIFIED; historical, technical, specialist, educational, Urdu, accessibility and publication reviews remain open. No DOCX/PDF or LMS integration is claimed.
+
 ## Remaining Chapter Outlines
 
 - [Chapter 06 — Astronomy and Observatories](CHAPTER-06-ASTRONOMY-AND-OBSERVATORIES/README.md) — initial three-part, twelve-lesson working package; see also [outline](../../chapter-outlines/CHAPTER-06-OUTLINE.md)
-- [Chapter 07 — Medicine and Hospitals](../chapter-outlines/CHAPTER-07-OUTLINE.md) — outline only
+- [Chapter 07 — Medicine and Hospitals](CHAPTER-07-MEDICINE-AND-HOSPITALS/README.md) — initial three-part, twelve-lesson working package; see also [outline](../../chapter-outlines/CHAPTER-07-OUTLINE.md)
 
 ## Governance
 
