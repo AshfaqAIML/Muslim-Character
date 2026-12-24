@@ -273,6 +273,18 @@
 
 اس باب میں ہم نے اللہ تعالیٰ کی رحمت، شکر، امید اور محبت کا مطالعہ کیا۔ اگلے باب میں ہم اللہ تعالیٰ کے خوف، خشیت، تقویٰ اور جواب دہی کو سمجھیں گے۔ دونوں ابواب ایک دوسرے کی تکمیل کرتے ہیں: رحمت سے امید انسان کو مایوسی سے بچاتی ہے، اور جواب دہی کا احساس اسے بے فکری سے محفوظ رکھتا ہے۔
 
+
+
+## بصری معاونت — Visual learning aids
+
+![تعلیمی خاکہ: Gratitude Wheel Activity Sheet](visuals/CHAPTER-08-GRATITUDE-WHEEL-ACTIVITY-SHEET.svg)
+
+*بصری معاونت: Gratitude Wheel Activity Sheet۔*
+
+![تعلیمی خاکہ: Heart To Actions Diagram](visuals/CHAPTER-08-HEART-TO-ACTIONS-DIAGRAM.svg)
+
+*بصری معاونت: Heart To Actions Diagram۔*
+
 ## ماخذی اور علمی حیثیت
 
 - تمام قرآنی مقامات تحقیقی locators ہیں؛ عربی متن، کنز الایمان، معتبر تفسیر، سیاق اور مطبوعہ حوالہ کی تصدیق باقی ہے۔

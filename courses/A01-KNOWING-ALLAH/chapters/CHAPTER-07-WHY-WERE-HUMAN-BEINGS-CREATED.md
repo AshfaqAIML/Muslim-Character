@@ -243,6 +243,18 @@
 
 اس باب میں ہم نے زندگی کے مقصد، عبادت، امانت اور ذمہ داری کا مطالعہ کیا۔ اگلے باب میں ہم اللہ تعالیٰ کی رحمت، شکر، امید اور محبت کے موضوعات کو مزید تفصیل سے دیکھیں گے۔ اس باب میں حاصل ہونے والی باتیں ہمیں یہ سمجھنے میں مدد دیتی ہیں کہ مقصدِ زندگی صرف ایک خیال نہیں؛ یہ شکر، حسنِ اخلاق، دعا، امید اور ذمہ دارانہ عمل میں بھی ظاہر ہوتا ہے۔
 
+
+
+## بصری معاونت — Visual learning aids
+
+![تعلیمی خاکہ: Flow Diagram From Creation To Purpose](visuals/CHAPTER-07-FLOW-DIAGRAM-FROM-CREATION-TO-PURPOSE.svg)
+
+*بصری معاونت: Flow Diagram From Creation To Purpose۔*
+
+![تعلیمی خاکہ: Illustration Amanah Of Responsibility](visuals/CHAPTER-07-ILLUSTRATION-AMANAH-OF-RESPONSIBILITY.svg)
+
+*بصری معاونت: Illustration Amanah Of Responsibility۔*
+
 ## ماخذی اور علمی حیثیت
 
 - تمام قرآنی مقامات تحقیقی locators ہیں؛ عربی متن، کنز الایمان، معتبر تفسیر، سیاق اور مطبوعہ حوالہ کی تصدیق باقی ہے۔

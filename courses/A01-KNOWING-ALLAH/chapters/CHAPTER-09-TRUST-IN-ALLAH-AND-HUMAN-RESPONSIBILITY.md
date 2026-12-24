@@ -225,6 +225,18 @@
 - تقدیر، کسب، استطاعت، ذمہ داری اور اسباب کے تعلق پر حنفی ماتریدی/اہلِ سنت کے اہلِ علم سے خصوصی نظرثانی لازم ہے۔
 - یہ باب روزمرہ اخلاقی رہنمائی ہے، کسی مخصوص معاملے کا شرعی فیصلہ نہیں۔
 
+
+
+## بصری معاونت — Visual learning aids
+
+![تعلیمی خاکہ: My Effort And Allahs Decree](visuals/CHAPTER-09-MY-EFFORT-AND-ALLAHS-DECREE.svg)
+
+*بصری معاونت: My Effort And Allahs Decree۔*
+
+![تعلیمی خاکہ: Worry To Action To Trust](visuals/CHAPTER-09-WORRY-TO-ACTION-TO-TRUST.svg)
+
+*بصری معاونت: Worry To Action To Trust۔*
+
 ## ماخذی رہنمائی
 
 اس باب کے ابتدائی قرآنی مقامات، حدیثی تحقیقی موضوعات اور کلاسیکی مطالعے کی فہرست الگ [ابتدائی ماخذ و تصدیقی رجسٹر](../reviews/CHAPTER-09-SOURCE-REGISTER.md) میں ہے۔ تمام اندراجات فی الحال **UNVERIFIED** ہیں۔ [زیرِ التوا کام اور جائزے کی فہرست](../reviews/CHAPTER-09-PENDING-WORK.md) میں مطبوعہ ماخذ، تخریج، علمی و تعلیمی نظرثانی اور اشاعتی مراحل درج ہیں۔
