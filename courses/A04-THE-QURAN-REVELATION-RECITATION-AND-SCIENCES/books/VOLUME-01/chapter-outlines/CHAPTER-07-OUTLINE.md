@@ -9,9 +9,9 @@
 - **Volume:** I
 - **Chapter Number:** 7
 - **Target Learner:** 10–18
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** First learner manuscript drafted — Review pending
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: First learner manuscript drafted — review pending.** The learner manuscript, separate teacher answer key and preliminary source register now exist. Nothing has been reviewed or approved by qualified scholars; source collation and all educational/editorial review gates remain open.
 
 ## Chapter Purpose
 
@@ -98,8 +98,9 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
+- Full learner manuscript: First draft completed; review pending
+- Separate teacher answer key: First draft completed; review pending
+- Source register: Preliminary; source collation pending
 - Scholarly review: Not started
 - Educational review: Not started
 - Editorial review: Not started
