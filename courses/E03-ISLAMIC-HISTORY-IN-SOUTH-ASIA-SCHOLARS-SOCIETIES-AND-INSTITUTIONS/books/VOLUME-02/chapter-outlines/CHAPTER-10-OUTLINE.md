@@ -109,7 +109,7 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Current Package Status
 
-Initial Urdu-first package committed. Historical, Hanafi and theological source collation, specialist review, Urdu proofreading, educational review, SVG parser/render checks, DOCX/PDF production, LMS integration and publication approval remain pending. No scholarly approval is implied.
+Initial Urdu-first package committed. Historical, Hanafi and theological source collation, specialist review, Urdu proofreading, educational review, DOCX/PDF production, LMS integration and publication approval remain pending. Both SVG visuals passed XML parsing, PNG rendering and visual inspection. No scholarly approval is implied.
 
 ## Editorial Notes
 
