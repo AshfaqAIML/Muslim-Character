@@ -15,43 +15,43 @@
   </defs>
   <rect class="bg" width="1200" height="1500"/>
   <rect class="accent" x="0" y="0" width="1200" height="190"/>
-  <text class="heading" x="1140" y="82" text-anchor="end" direction="rtl">میرا ذمہ دارانہ زندگی کا عہد</text>
-  <text class="sub" x="1140" y="132" text-anchor="end" direction="rtl">ایک نجی، سادہ اور قابلِ نظرثانی منصوبہ</text>
+  <text class="heading" x="1140" y="82" text-anchor="start" direction="rtl">میرا ذمہ دارانہ زندگی کا عہد</text>
+  <text class="sub" x="1140" y="132" text-anchor="start" direction="rtl">ایک نجی، سادہ اور قابلِ نظرثانی منصوبہ</text>
 
   <rect class="card" x="75" y="225" width="1050" height="150" rx="20"/>
-  <text class="label" x="1080" y="275" text-anchor="end" direction="rtl">میری بنیادی سمت</text>
-  <text class="small" x="1080" y="315" text-anchor="end" direction="rtl">میں کس قسم کا ذمہ دار، سچا اور مفید انسان بننے کی کوشش کرنا چاہتا ہوں؟</text>
+  <text class="label" x="1080" y="275" text-anchor="start" direction="rtl">میری بنیادی سمت</text>
+  <text class="small" x="1080" y="315" text-anchor="start" direction="rtl">میں کس قسم کا ذمہ دار، سچا اور مفید انسان بننے کی کوشش کرنا چاہتا ہوں؟</text>
   <line class="rule" x1="115" y1="350" x2="1085" y2="350"/>
 
   <rect class="card" x="75" y="400" width="1050" height="285" rx="20"/>
-  <text class="label" x="1080" y="450" text-anchor="end" direction="rtl">پانچ میدان — میری ایک ترجیح</text>
-  <text class="small" x="1080" y="505" text-anchor="end" direction="rtl">ایمان اور دینی شعور:</text><line class="rule" x1="115" y1="525" x2="800" y2="525"/>
-  <text class="small" x="1080" y="555" text-anchor="end" direction="rtl">علم اور فہم:</text><line class="rule" x1="115" y1="575" x2="800" y2="575"/>
-  <text class="small" x="1080" y="605" text-anchor="end" direction="rtl">کردار اور تعلقات:</text><line class="rule" x1="115" y1="625" x2="800" y2="625"/>
-  <text class="small" x="1080" y="655" text-anchor="end" direction="rtl">عملی مہارت اور خدمت:</text><line class="rule" x1="115" y1="675" x2="800" y2="675"/>
+  <text class="label" x="1080" y="450" text-anchor="start" direction="rtl">پانچ میدان — میری ایک ترجیح</text>
+  <text class="small" x="1080" y="505" text-anchor="start" direction="rtl">ایمان اور دینی شعور:</text><line class="rule" x1="115" y1="525" x2="800" y2="525"/>
+  <text class="small" x="1080" y="555" text-anchor="start" direction="rtl">علم اور فہم:</text><line class="rule" x1="115" y1="575" x2="800" y2="575"/>
+  <text class="small" x="1080" y="605" text-anchor="start" direction="rtl">کردار اور تعلقات:</text><line class="rule" x1="115" y1="625" x2="800" y2="625"/>
+  <text class="small" x="1080" y="655" text-anchor="start" direction="rtl">عملی مہارت اور خدمت:</text><line class="rule" x1="115" y1="675" x2="800" y2="675"/>
 
   <rect class="card" x="75" y="710" width="1050" height="175" rx="20"/>
-  <text class="label" x="1080" y="760" text-anchor="end" direction="rtl">اگلے تین ماہ کا ایک قابلِ عمل قدم</text>
-  <text class="small" x="1080" y="800" text-anchor="end" direction="rtl">میں کیا کروں گا، کب شروع کروں گا، اور کیسے جانچوں گا کہ قدم مکمل ہوا؟</text>
+  <text class="label" x="1080" y="760" text-anchor="start" direction="rtl">اگلے تین ماہ کا ایک قابلِ عمل قدم</text>
+  <text class="small" x="1080" y="800" text-anchor="start" direction="rtl">میں کیا کروں گا، کب شروع کروں گا، اور کیسے جانچوں گا کہ قدم مکمل ہوا؟</text>
   <line class="rule" x1="115" y1="850" x2="1085" y2="850"/>
 
   <rect class="card" x="75" y="910" width="510" height="170" rx="20"/>
-  <text class="label" x="550" y="960" text-anchor="end" direction="rtl">میرا مددگار / رہنما</text>
-  <text class="small" x="550" y="1005" text-anchor="end" direction="rtl">مناسب اور محفوظ مدد کہاں سے مل سکتی ہے؟</text>
+  <text class="label" x="550" y="960" text-anchor="start" direction="rtl">میرا مددگار / رہنما</text>
+  <text class="small" x="550" y="1005" text-anchor="start" direction="rtl">مناسب اور محفوظ مدد کہاں سے مل سکتی ہے؟</text>
   <line class="rule" x1="115" y1="1050" x2="535" y2="1050"/>
 
   <rect class="card" x="615" y="910" width="510" height="170" rx="20"/>
-  <text class="label" x="1090" y="960" text-anchor="end" direction="rtl">میری جائزے کی تاریخ</text>
-  <text class="small" x="1090" y="1005" text-anchor="end" direction="rtl">میں منصوبہ کب دوبارہ دیکھوں گا؟</text>
+  <text class="label" x="1090" y="960" text-anchor="start" direction="rtl">میری جائزے کی تاریخ</text>
+  <text class="small" x="1090" y="1005" text-anchor="start" direction="rtl">میں منصوبہ کب دوبارہ دیکھوں گا؟</text>
   <line class="rule" x1="655" y1="1050" x2="1075" y2="1050"/>
 
   <rect class="card" x="75" y="1105" width="1050" height="165" rx="20"/>
-  <text class="label" x="1080" y="1155" text-anchor="end" direction="rtl">میری حدود اور ضروریات</text>
-  <text class="small" x="1080" y="1200" text-anchor="end" direction="rtl">صحت، آرام، تعلیم، خاندان، حفاظت یا وسائل میں کن باتوں کا خیال رکھنا ہے؟</text>
+  <text class="label" x="1080" y="1155" text-anchor="start" direction="rtl">میری حدود اور ضروریات</text>
+  <text class="small" x="1080" y="1200" text-anchor="start" direction="rtl">صحت، آرام، تعلیم، خاندان، حفاظت یا وسائل میں کن باتوں کا خیال رکھنا ہے؟</text>
   <line class="rule" x1="115" y1="1245" x2="1085" y2="1245"/>
 
   <rect class="soft" x="75" y="1295" width="1050" height="125" rx="20"/>
-  <text class="label" x="1080" y="1342" text-anchor="end" direction="rtl">گواہی / دستخط — صرف مناسب اور محفوظ صورت میں</text>
-  <text class="tiny" x="1080" y="1382" text-anchor="end" direction="rtl">mentor کی گواہی اختیاری ہے۔ دستخط نہ ہونا ناکامی نہیں۔ ذاتی یا حساس معلومات ظاہر کرنا ضروری نہیں۔</text>
+  <text class="label" x="1080" y="1342" text-anchor="start" direction="rtl">گواہی / دستخط — صرف مناسب اور محفوظ صورت میں</text>
+  <text class="tiny" x="1080" y="1382" text-anchor="start" direction="rtl">mentor کی گواہی اختیاری ہے۔ دستخط نہ ہونا ناکامی نہیں۔ ذاتی یا حساس معلومات ظاہر کرنا ضروری نہیں۔</text>
   <text class="tiny" x="600" y="1465" text-anchor="middle" direction="rtl">یہ تعلیمی منصوبہ ہے، شرعی نذر، قانونی دستاویز یا ایمان کا امتحان نہیں۔</text>
 </svg>
