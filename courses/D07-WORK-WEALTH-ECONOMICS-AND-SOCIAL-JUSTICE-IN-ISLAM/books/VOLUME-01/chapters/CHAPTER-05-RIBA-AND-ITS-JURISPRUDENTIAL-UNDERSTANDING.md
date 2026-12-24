@@ -263,3 +263,12 @@ Chapter 04 میں تجارت، معاہدے اور عمومی شرائط کی و
 
 قرآنی، حدیثی، حنفی فقہی اور معاصر فقہی اداروں کے ابتدائی حوالہ جاتی مقامات [Chapter 05 Source Register](source-registers/CHAPTER-05-SOURCE-REGISTER.md) میں موجود ہیں۔ یہ آن لائن/کتابی تحقیقی سراغ ہیں؛ مطبوعہ نسخوں، مخصوص تراجم، فقہی اطلاق اور qualified human review کی تکمیل ابھی باقی ہے۔ زیرِ بحث موضوعات کے لیے [Pending Work](pending-work/CHAPTER-05-PENDING-WORK.md) بھی دیکھیے۔
 
+## بصری معاونت — Visual learning aids
+
+![Diagram: Modern Finance Reality Check](visuals/CHAPTER-05-MODERN-FINANCE-REALITY-CHECK.svg)
+
+*بصری معاونت: Modern Finance Reality Check۔*
+
+![Diagram: Riba Categories Card](visuals/CHAPTER-05-RIBA-CATEGORIES-CARD.svg)
+
+*بصری معاونت: Riba Categories Card۔*

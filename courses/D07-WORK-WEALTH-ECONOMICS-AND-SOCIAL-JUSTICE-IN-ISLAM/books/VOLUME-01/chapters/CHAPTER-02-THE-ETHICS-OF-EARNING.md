@@ -303,3 +303,13 @@
 ## اختیاری ذاتی غوروفکر
 
 اپنے لیے سوچیں: میری روزمرہ کمائی یا مالی معاملات میں کون سا ایک اصول—سچائی، وقت کی امانت، معاہدے کی پابندی، حق کی ادائیگی یا ماہر سے رجوع—مزید بہتر ہو سکتا ہے؟ اس جواب کو جماعت میں بیان کرنا لازم نہیں اور اسے کسی طالب علم کی دینداری ناپنے کے لیے استعمال نہیں کیا جائے گا۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Earning Spectrum Chart](visuals/CHAPTER-02-EARNING-SPECTRUM-CHART.svg)
+
+*بصری معاونت: Earning Spectrum Chart۔*
+
+![Diagram: Halal Income Audit Sheet](visuals/CHAPTER-02-HALAL-INCOME-AUDIT-SHEET.svg)
+
+*بصری معاونت: Halal Income Audit Sheet۔*

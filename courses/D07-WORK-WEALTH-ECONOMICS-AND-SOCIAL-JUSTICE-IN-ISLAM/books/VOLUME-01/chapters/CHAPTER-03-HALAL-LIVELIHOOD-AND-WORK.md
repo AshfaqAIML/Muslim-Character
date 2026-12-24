@@ -160,3 +160,13 @@
 ### ماخذی احتیاط
 
 اس ابتدائی مسودے میں قرآنِ کریم یا حدیث کا کوئی عربی متن، ترجمہ یا لفظی اقتباس شامل نہیں۔ متعلقہ آیات، احادیث، فقہی عبارات اور تاریخی واقعات کو منتخب مطبوعہ مصادر سے جانچنے اور اہلِ علم سے نظرثانی کے بعد ہی شامل کیا جائے۔ اس باب کا مقصد عمومی اخلاقی و تعلیمی رہنمائی ہے، کسی مخصوص ملازمت، ادارے، معاہدے یا فرد کے بارے میں فتویٰ دینا نہیں۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Career Values Map](visuals/CHAPTER-03-CAREER-VALUES-MAP.svg)
+
+*بصری معاونت: Career Values Map۔*
+
+![Diagram: Work Dignity Gallery](visuals/CHAPTER-03-WORK-DIGNITY-GALLERY.svg)
+
+*بصری معاونت: Work Dignity Gallery۔*

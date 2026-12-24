@@ -344,3 +344,13 @@
 ## اختیاری ذاتی غوروفکر
 
 اپنے لیے سوچیں: اگر میرے وسائل میں اضافہ ہو تو میں کون سی ذمہ داری زیادہ سنجیدگی سے ادا کرنا چاہوں گا؟ اور اگر میرے وسائل محدود ہوں تو میں اپنی عزت، دیانت اور جائز کوشش کو کیسے برقرار رکھ سکتا ہوں؟ اس غوروفکر کو جماعت میں بیان کرنا لازم نہیں اور اسے کسی طالب علم کی دینداری ناپنے کے لیے استعمال نہیں کیا جائے گا۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Ownership And Stewardship Diagram](visuals/CHAPTER-01-OWNERSHIP-AND-STEWARDSHIP-DIAGRAM.svg)
+
+*بصری معاونت: Ownership And Stewardship Diagram۔*
+
+![Diagram: Wealth Stewardship Statement Guide](visuals/CHAPTER-01-WEALTH-STEWARDSHIP-STATEMENT-GUIDE.svg)
+
+*بصری معاونت: Wealth Stewardship Statement Guide۔*

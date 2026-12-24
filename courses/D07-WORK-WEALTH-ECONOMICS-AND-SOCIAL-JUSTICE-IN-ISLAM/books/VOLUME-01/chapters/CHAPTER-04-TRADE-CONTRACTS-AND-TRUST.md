@@ -292,3 +292,12 @@
 
 اس باب کے لیے قرآنی اور حدیثی مقامات کو ابتدائی ماخذی رجسٹر میں درج کیا گیا ہے۔ ان کے مطبوعہ نسخے، ترجمے، تشریح، فقہی اطلاق اور اہلِ علم کی منظوری باقی ہے۔ مکمل تفصیل کے لیے [Chapter 04 Source Register](source-registers/CHAPTER-04-SOURCE-REGISTER.md) اور [Pending Work](pending-work/CHAPTER-04-PENDING-WORK.md) دیکھیں۔
 
+## بصری معاونت — Visual learning aids
+
+![Diagram: Contract Ethics Card](visuals/CHAPTER-04-CONTRACT-ETHICS-CARD.svg)
+
+*بصری معاونت: Contract Ethics Card۔*
+
+![Diagram: Traders Code Template](visuals/CHAPTER-04-TRADERS-CODE-TEMPLATE.svg)
+
+*بصری معاونت: Traders Code Template۔*
