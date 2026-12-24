@@ -221,3 +221,13 @@ Usha Sanyal کی نسل در نسل قیادت پر تحقیق بیسویں صد
 - مدارس، مطابع، علمی نیٹ ورک اور سماجی خدمت کی تاریخ کے لیے معاصر دستاویزات درکار ہیں۔
 - کنز الایمان ترجمہ ہے؛ عربی قرآن اور تفسیر سے اس کا فرق واضح رہنا چاہیے۔
 - عالمی ورثہ متنوع ہے؛ ہر ادارہ یا پیروکار ایک ہی تنظیمی یا فکری صورت کا نمائندہ نہیں۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Visual Corpus Map](VISUAL-CORPUS-MAP.svg)
+
+*بصری معاونت: Visual Corpus Map۔*
+
+![Diagram: Visual Legacy Ecosystem](VISUAL-LEGACY-ECOSYSTEM.svg)
+
+*بصری معاونت: Visual Legacy Ecosystem۔*

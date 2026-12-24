@@ -209,3 +209,13 @@ E01 میں سکھائے گئے ماخذی اصول یہاں جنوبی ایشی�
 ## اشاعتی نوٹ
 
 یہ edition ابتدائی تعلیمی مسودہ ہے۔ اس میں مذکورہ مقامات اور علمی کاموں کے لیے ایک علیحدہ preliminary source register فراہم کیا گیا ہے۔ کسی مخصوص تاریخ، نسبت، تعمیراتی مرحلے، مذہبی عمل یا ادارہ جاتی تعلق کو حتمی سمجھنے سے پہلے اصل ماخذ اور متعلقہ ماہر کی جانچ ضروری ہے۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Visual Memory Sites Regional Research Map](VISUAL-MEMORY-SITES-REGIONAL-RESEARCH-MAP.svg)
+
+*بصری معاونت: Visual Memory Sites Regional Research Map۔*
+
+![Diagram: Visual Responsible Memory Charter Template](VISUAL-RESPONSIBLE-MEMORY-CHARTER-TEMPLATE.svg)
+
+*بصری معاونت: Visual Responsible Memory Charter Template۔*
