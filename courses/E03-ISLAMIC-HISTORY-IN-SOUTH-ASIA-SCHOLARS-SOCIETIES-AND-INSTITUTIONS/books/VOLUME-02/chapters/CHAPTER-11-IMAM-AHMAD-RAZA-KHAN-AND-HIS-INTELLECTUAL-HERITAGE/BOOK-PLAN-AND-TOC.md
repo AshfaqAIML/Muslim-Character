@@ -7,6 +7,10 @@ E03 · Chapter 11 · **Imam Ahmad Raza Khan and His Intellectual Heritage** · �
 ## Why a standalone book?
 The official outline's three broad topics are expanded into a sequence suitable for an intermediate–advanced textbook. The fixed objectives remain: present Ahmad Raza's life and scholarship; present institutions and humanitarian work; assess the continuing legacy.
 
+## Extended learner edition
+
+The [Expanded Urdu-first Reading Edition](EXPANDED-URDU-FIRST-READING-EDITION.md) is the continuous, long-form learner text. It develops all twelve lessons through narrative explanation, historical method, key distinctions, research activities, a chronology and a glossary. The twelve `LESSON-*.md` files reproduce the corresponding lesson as individually usable reading units. The five `PART-*.md` files provide part-level framing and synthesis.
+
 ## Opening matter
 How to use the book; research and source policy; timeline; glossary; regional context; reading a fatwa as a historical source.
 
@@ -32,6 +36,10 @@ How to use the book; research and source policy; timeline; glossary; regional co
 
 ## Part V — Living legacy and responsibility
 Succession; family and students; scholarly continuation; institutions and diaspora; global Ahl-e Sunnat presence; regional diversity; historical memory; critical assessment; responsibilities for the project's orientation.
+
+## Expanded lesson architecture
+
+Each of the twelve lessons is developed beyond a short outline. The reading units include historical setting, key concepts, explanation of evidence, distinctions between genres and claims, a lesson synthesis and a practical research activity. The fifth part supplies the cross-cutting legacy assessment and capstone rather than adding a thirteenth numbered lesson.
 
 ## End matter
 Chronology; glossary; major works by genre; verified institutional directory; research essay; corpus map; source-comparison exercise; assessment; bibliography; errata and open research questions.
