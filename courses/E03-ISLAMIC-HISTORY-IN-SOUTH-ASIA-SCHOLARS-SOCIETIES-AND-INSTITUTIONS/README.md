@@ -2,7 +2,7 @@
 
 **School E — Islamic Civilisation, Leadership and the Future** · Permanent course ID E03
 
-This is the E03 course architecture and manuscript workspace. **Chapters 01–09 now have initial Urdu-first editorial packages.** Chapters 01–04 are in Volume I's working allocation; Chapters 05–08 are the first four packages in Volume II's working allocation. No scholarly approval or publication release is implied.
+This is the E03 course architecture and manuscript workspace. **Chapters 01–10 now have initial Urdu-first editorial packages.** Chapters 01–04 are in Volume I's working allocation; Chapters 05–10 are the first six packages in Volume II's working allocation. No scholarly approval or publication release is implied.
 
 ## Documents
 
@@ -123,12 +123,25 @@ This is the E03 course architecture and manuscript workspace. **Chapters 01–09
 
 **Chapter 09 status:** Initial detailed Urdu-first package committed. All 30 source-register entries remain UNVERIFIED. Historical and colonial legal-history specialist review, source collation, Urdu proofreading, educational/accessibility review and publication gates remain open. No DOCX/PDF production or LMS integration is claimed.
 
+
+## Chapter 10 — The Development of Deobandi and Ahl-e-Sunnat/Barelvi Traditions
+
+- [Urdu-first learner manuscript](books/VOLUME-02/chapters/CHAPTER-10-THE-DEVELOPMENT-OF-DEOBANDI-AND-AHL-E-SUNNAT-BARELVI-TRADITIONS.md)
+- [Separate instructor answer key](books/VOLUME-02/chapters/answer-keys/CHAPTER-10-ANSWER-KEY.md)
+- [Preliminary source register](books/VOLUME-02/chapters/source-registers/CHAPTER-10-SOURCE-REGISTER.md) — all 35 entries UNVERIFIED
+- [Chapter production README](books/VOLUME-02/chapters/CHAPTER-10-README.md)
+- [Pending-work and review checklist](books/VOLUME-02/chapters/pending-work/CHAPTER-10-PENDING-WORK.md)
+- [Traditions map](books/VOLUME-02/chapters/visuals/CHAPTER-10-TRADITIONS-MAP.svg)
+- [Fair presentation guide](books/VOLUME-02/chapters/visuals/CHAPTER-10-FAIR-PRESENTATION-GUIDE.svg)
+
+**Chapter 10 status:** Initial detailed Urdu-first package committed. All 35 source-register entries remain UNVERIFIED. Historical, Hanafi and theological specialist review, exact source collation, Urdu proofreading, educational/accessibility review and publication gates remain open. No DOCX/PDF production or LMS integration is claimed.
+
 ## Quick facts
 
 - Core textbook: *Islam in South Asia: Intellectual Heritage, Society and Historical Transformation*
 - Planned volumes: 2 · Planned chapters: 14
 - Target age: 14–25 · Prerequisites: E01; E02 recommended
-- Course status: **Initial manuscript packages begun; 9/14 chapters have initial working packages; 0 approved manuscripts.**
+- Course status: **Initial manuscript packages begun; 10/14 chapters have initial working packages; 0 approved manuscripts.**
 
 ## Governance and open decisions
 
