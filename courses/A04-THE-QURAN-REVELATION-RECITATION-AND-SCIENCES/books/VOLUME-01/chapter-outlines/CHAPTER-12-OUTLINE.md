@@ -77,6 +77,14 @@ The manuscript writer must verify editions and page numbers against printed sour
 - Ulum al-Qur'an tree diagram
 - Classical works reference list
 
+### Planning-stage visual preview
+
+![علوم القرآن کی بنیادی شاخوں اور کلاسیکی مراجع کا تعارفی نقشہ](visuals/CHAPTER-12-ULUM-AL-QURAN-FIELD-MAP.svg)
+
+*منصوبہ جاتی بصری خاکہ: علومِ قرآن کی شاخیں اور منتخب کلاسیکی مراجع؛ تفصیلی مباحث اپنے اہلِ فن سے پڑھیں۔*
+
+> **منصوبہ جاتی حیثیت:** یہ خاکہ chapter outline کے لیے ہے، learner manuscript نہیں۔ جب تدریسی مسودہ تیار ہو تو اس بصری مواد، حوالوں اور اصطلاحات کو متعلقہ باب میں منتقل کرکے اہلِ اختصاص سے جانچنا ہوگا۔
+
 All visuals non-depictive of Allah, the Prophets, angels or the unseen; original or properly licensed; with accessibility text.
 
 ## Assessment Plan

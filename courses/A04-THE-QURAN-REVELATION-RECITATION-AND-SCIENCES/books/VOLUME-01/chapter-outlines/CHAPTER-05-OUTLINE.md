@@ -77,6 +77,14 @@ The manuscript writer must verify editions and page numbers against printed sour
 - Mushaf structure diagram
 - Surah names reference card
 
+### Planning-stage visual preview
+
+![قرآن، سورت، آیت اور تلاوتی تقسیمات کی ساخت اور سورت کے مطالعے کا حوالہ جاتی کارڈ](visuals/CHAPTER-05-MUSHAF-STRUCTURE-REFERENCE.svg)
+
+*منصوبہ جاتی بصری خاکہ: مصحف کی بنیادی ساخت اور سورت کے بارے میں معلومات درج کرنے کا نمونہ۔*
+
+> **منصوبہ جاتی حیثیت:** یہ خاکہ chapter outline کے لیے ہے، learner manuscript نہیں۔ جب تدریسی مسودہ تیار ہو تو اس بصری مواد، حوالوں اور اصطلاحات کو متعلقہ باب میں منتقل کرکے اہلِ اختصاص سے جانچنا ہوگا۔
+
 All visuals non-depictive of Allah, the Prophets, angels or the unseen; original or properly licensed; with accessibility text.
 
 ## Assessment Plan

@@ -77,6 +77,14 @@ The manuscript writer must verify editions and page numbers against printed sour
 - Cave of Hira narrative illustration (no depiction of the Prophet ﷺ)
 - First-revelation timeline
 
+### Planning-stage visual preview
+
+![غار حرا سے پہلی وحی اور ابتدائی تعلیمات تک کا غیرتصویری زمانی خاکہ، کسی نبی یا فرشتے کی تصویر کے بغیر](visuals/CHAPTER-02-FIRST-REVELATION-TIMELINE.svg)
+
+*منصوبہ جاتی بصری خاکہ: آغازِ وحی کے اہم مراحل؛ کوئی نبی، فرشتہ یا غیبی منظر نہیں دکھایا گیا۔*
+
+> **منصوبہ جاتی حیثیت:** یہ خاکہ chapter outline کے لیے ہے، learner manuscript نہیں۔ جب تدریسی مسودہ تیار ہو تو اس بصری مواد، حوالوں اور اصطلاحات کو متعلقہ باب میں منتقل کرکے اہلِ اختصاص سے جانچنا ہوگا۔
+
 All visuals non-depictive of Allah, the Prophets, angels or the unseen; original or properly licensed; with accessibility text.
 
 ## Assessment Plan

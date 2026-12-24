@@ -77,6 +77,14 @@ The manuscript writer must verify editions and page numbers against printed sour
 - Revelation chain diagram
 - Qur'an/Hadith Qudsi/Hadith comparison table
 
+### Planning-stage visual preview
+
+![قرآن کے نزول و ابلاغ کی غیرتصویری ترتیب اور قرآن، حدیث قدسی، حدیث نبوی کا تقابلی تعلیمی خاکہ](visuals/CHAPTER-01-REVELATION-AND-QURAN-HADITH-DISTINCTION.svg)
+
+*منصوبہ جاتی بصری خاکہ: وحی و ابلاغ کی ترتیب اور قرآن و حدیث کی بنیادی اصطلاحی تمیز۔*
+
+> **منصوبہ جاتی حیثیت:** یہ خاکہ chapter outline کے لیے ہے، learner manuscript نہیں۔ جب تدریسی مسودہ تیار ہو تو اس بصری مواد، حوالوں اور اصطلاحات کو متعلقہ باب میں منتقل کرکے اہلِ اختصاص سے جانچنا ہوگا۔
+
 All visuals non-depictive of Allah, the Prophets, angels or the unseen; original or properly licensed; with accessibility text.
 
 ## Assessment Plan

@@ -78,6 +78,14 @@ The manuscript writer must verify editions and page numbers against printed sour
 - Preservation timeline
 - Scribes-and-reciters diagram
 
+### Planning-stage visual preview
+
+![قرآن کی حفاظت اور جمع کے تاریخی مراحل اور کتابت و حفظ کی باہمی معاونت کا خاکہ](visuals/CHAPTER-07-PRESERVATION-AND-COMPILATION.svg)
+
+*منصوبہ جاتی بصری خاکہ: حفاظت و جمع کے تاریخی مراحل؛ تفصیلات مستند تاریخی و حدیثی مصادر سے جانچیں۔*
+
+> **منصوبہ جاتی حیثیت:** یہ خاکہ chapter outline کے لیے ہے، learner manuscript نہیں۔ جب تدریسی مسودہ تیار ہو تو اس بصری مواد، حوالوں اور اصطلاحات کو متعلقہ باب میں منتقل کرکے اہلِ اختصاص سے جانچنا ہوگا۔
+
 All visuals non-depictive of Allah, the Prophets, angels or the unseen; original or properly licensed; with accessibility text.
 
 ## Assessment Plan

@@ -78,6 +78,14 @@ The manuscript writer must verify editions and page numbers against printed sour
 - Qira'at tree diagram
 - Authenticity conditions checklist
 
+### Planning-stage visual preview
+
+![قراءات کے مطالعے کے درجے اور قراءت کی صحت کے بنیادی اصولوں کا تعلیمی خاکہ](visuals/CHAPTER-08-QIRAAT-MAP-AUTHENTICITY.svg)
+
+*منصوبہ جاتی بصری خاکہ: قراءات کی اصطلاحی ساخت اور معروف صحت کے اصول؛ ناموں کی فہرست مستند مرجع سے مکمل کی جائے۔*
+
+> **منصوبہ جاتی حیثیت:** یہ خاکہ chapter outline کے لیے ہے، learner manuscript نہیں۔ جب تدریسی مسودہ تیار ہو تو اس بصری مواد، حوالوں اور اصطلاحات کو متعلقہ باب میں منتقل کرکے اہلِ اختصاص سے جانچنا ہوگا۔
+
 All visuals non-depictive of Allah, the Prophets, angels or the unseen; original or properly licensed; with accessibility text.
 
 ## Assessment Plan

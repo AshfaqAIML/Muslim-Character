@@ -78,6 +78,14 @@ The manuscript writer must verify editions and page numbers against printed sour
 - Adab checklist card
 - Thirty-day wird tracker
 
+### Planning-stage visual preview
+
+![قرآن کے آداب کی تعلیمی فہرست اور تیس روزہ تلاوت و تدبر کے معمول کا خالی ٹریکر](visuals/CHAPTER-13-QURAN-ADAB-30-DAY-RELATIONSHIP.svg)
+
+*منصوبہ جاتی بصری خاکہ: قرآن کے آداب اور ۳۰ روزہ مطالعہ و تلاوت کی منصوبہ بندی۔*
+
+> **منصوبہ جاتی حیثیت:** یہ خاکہ chapter outline کے لیے ہے، learner manuscript نہیں۔ جب تدریسی مسودہ تیار ہو تو اس بصری مواد، حوالوں اور اصطلاحات کو متعلقہ باب میں منتقل کرکے اہلِ اختصاص سے جانچنا ہوگا۔
+
 All visuals non-depictive of Allah, the Prophets, angels or the unseen; original or properly licensed; with accessibility text.
 
 ## Assessment Plan

@@ -83,6 +83,14 @@ The manuscript writer must verify editions and page numbers against printed sour
 - Two-column themes chart
 - Revelation timeline with phases
 
+### Planning-stage visual preview
+
+![مکی اور مدنی وحی کی درجہ بندی، عمومی موضوعات اور ہجرت کی بنیاد پر زمانی خاکہ](visuals/CHAPTER-04-MAKKI-MADANI-CLASSIFICATION.svg)
+
+*منصوبہ جاتی بصری خاکہ: مکی و مدنی درجہ بندی کے اصول اور عمومی رجحانات؛ ہر سورت پر اطلاق الگ جانچا جائے۔*
+
+> **منصوبہ جاتی حیثیت:** یہ خاکہ chapter outline کے لیے ہے، learner manuscript نہیں۔ جب تدریسی مسودہ تیار ہو تو اس بصری مواد، حوالوں اور اصطلاحات کو متعلقہ باب میں منتقل کرکے اہلِ اختصاص سے جانچنا ہوگا۔
+
 All visuals non-depictive of Allah, the Prophets, angels or the unseen; original or properly licensed; with accessibility text.
 
 ## Assessment Plan

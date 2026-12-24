@@ -77,6 +77,14 @@ The manuscript writer must verify editions and page numbers against printed sour
 - Occasion-to-verse mapping diagram
 - Authenticity traffic-light worksheet
 
+### Planning-stage visual preview
+
+![اسباب النزول کی روایت کو آیت سے جوڑنے اور روایت کی صحت جانچنے کا تعلیمی خاکہ](visuals/CHAPTER-11-ASBAB-AL-NUZUL-METHOD.svg)
+
+*منصوبہ جاتی بصری خاکہ: سببِ نزول کی تحقیق، روایت کی جانچ اور آیت کے عمومی مفہوم میں احتیاط۔*
+
+> **منصوبہ جاتی حیثیت:** یہ خاکہ chapter outline کے لیے ہے، learner manuscript نہیں۔ جب تدریسی مسودہ تیار ہو تو اس بصری مواد، حوالوں اور اصطلاحات کو متعلقہ باب میں منتقل کرکے اہلِ اختصاص سے جانچنا ہوگا۔
+
 All visuals non-depictive of Allah, the Prophets, angels or the unseen; original or properly licensed; with accessibility text.
 
 ## Assessment Plan

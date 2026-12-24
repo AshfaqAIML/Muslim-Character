@@ -78,6 +78,14 @@ The manuscript writer must verify editions and page numbers against printed sour
 - Articulation points diagram
 - Tajwid rules reference table
 
+### Planning-stage visual preview
+
+![عربی حروف کے مخارج کے پانچ عمومی مقامات اور نون ساکن و تنوین کے بنیادی قواعد کا تعارفی چارٹ](visuals/CHAPTER-09-TAJWID-MAKHARIJ-REFERENCE.svg)
+
+*منصوبہ جاتی بصری خاکہ: مخارج کے عمومی مقامات اور تجوید کے بنیادی قواعد؛ درست ادائیگی استاد سے سیکھی جائے۔*
+
+> **منصوبہ جاتی حیثیت:** یہ خاکہ chapter outline کے لیے ہے، learner manuscript نہیں۔ جب تدریسی مسودہ تیار ہو تو اس بصری مواد، حوالوں اور اصطلاحات کو متعلقہ باب میں منتقل کرکے اہلِ اختصاص سے جانچنا ہوگا۔
+
 All visuals non-depictive of Allah, the Prophets, angels or the unseen; original or properly licensed; with accessibility text.
 
 ## Assessment Plan

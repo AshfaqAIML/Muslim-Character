@@ -77,6 +77,14 @@ The manuscript writer must verify editions and page numbers against printed sour
 - Translation-tafsir-tadabbur ladder diagram
 - Tadabbur worksheet template
 
+### Planning-stage visual preview
+
+![ترجمہ، تفسیر اور تدبر کے فرق اور ذمہ دارانہ تدبر کی مطالعاتی ورک شیٹ](visuals/CHAPTER-10-TRANSLATION-TAFSIR-TADABBUR.svg)
+
+*منصوبہ جاتی بصری خاکہ: ترجمہ، تفسیر اور تدبر کے الگ کردار اور تدبر کا محتاط مطالعہ طریقہ۔*
+
+> **منصوبہ جاتی حیثیت:** یہ خاکہ chapter outline کے لیے ہے، learner manuscript نہیں۔ جب تدریسی مسودہ تیار ہو تو اس بصری مواد، حوالوں اور اصطلاحات کو متعلقہ باب میں منتقل کرکے اہلِ اختصاص سے جانچنا ہوگا۔
+
 All visuals non-depictive of Allah, the Prophets, angels or the unseen; original or properly licensed; with accessibility text.
 
 ## Assessment Plan

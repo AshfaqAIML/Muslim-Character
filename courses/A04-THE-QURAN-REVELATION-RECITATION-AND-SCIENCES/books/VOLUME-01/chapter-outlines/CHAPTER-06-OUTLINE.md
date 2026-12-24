@@ -77,6 +77,14 @@ The manuscript writer must verify editions and page numbers against printed sour
 - Thematic mind-map
 - Theme-to-surah grid
 
+### Planning-stage visual preview
+
+![قرآنی موضوعات کا ذہن نقشہ اور سورت، آیت، موضوع اور معتبر ماخذ درج کرنے کا مطالعاتی جدول](visuals/CHAPTER-06-SURAH-AYAH-THEMES-MAP.svg)
+
+*منصوبہ جاتی بصری خاکہ: قرآنی موضوعات اور مستند مطالعے کے لیے سورت-موضوع جدول۔*
+
+> **منصوبہ جاتی حیثیت:** یہ خاکہ chapter outline کے لیے ہے، learner manuscript نہیں۔ جب تدریسی مسودہ تیار ہو تو اس بصری مواد، حوالوں اور اصطلاحات کو متعلقہ باب میں منتقل کرکے اہلِ اختصاص سے جانچنا ہوگا۔
+
 All visuals non-depictive of Allah, the Prophets, angels or the unseen; original or properly licensed; with accessibility text.
 
 ## Assessment Plan

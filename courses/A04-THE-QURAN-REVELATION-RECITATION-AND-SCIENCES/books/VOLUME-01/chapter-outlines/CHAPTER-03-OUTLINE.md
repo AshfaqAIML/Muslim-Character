@@ -77,6 +77,14 @@ The manuscript writer must verify editions and page numbers against printed sour
 - Revelation-and-teaching flow diagram
 - Companions' learning circle illustration
 
+### Planning-stage visual preview
+
+![وحی، تلاوت، تعلیم، سنت اور صحابہ کے علمی تعامل کا تجریدی خاکہ، کسی مقدس شخصیت کی تصویر کے بغیر](visuals/CHAPTER-03-REVELATION-AND-TEACHING-FLOW.svg)
+
+*منصوبہ جاتی بصری خاکہ: ابلاغِ وحی اور صحابہ کے سیکھنے کے حلقے کی تجریدی ترتیب۔*
+
+> **منصوبہ جاتی حیثیت:** یہ خاکہ chapter outline کے لیے ہے، learner manuscript نہیں۔ جب تدریسی مسودہ تیار ہو تو اس بصری مواد، حوالوں اور اصطلاحات کو متعلقہ باب میں منتقل کرکے اہلِ اختصاص سے جانچنا ہوگا۔
+
 All visuals non-depictive of Allah, the Prophets, angels or the unseen; original or properly licensed; with accessibility text.
 
 ## Assessment Plan
