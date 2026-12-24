@@ -20,16 +20,16 @@
 
 ## Repository verification
 
-- [ ] Read back learner manuscript from GitHub.
-- [ ] Read back instructor answer key from GitHub.
-- [ ] Read back source register from GitHub.
-- [ ] Read back Chapter README from GitHub.
-- [ ] Read back this pending-work checklist from GitHub.
-- [ ] Read back both SVG files from GitHub.
-- [ ] Read back updated official Chapter 08 outline.
-- [ ] Read back updated Volume II chapter index.
-- [ ] Read back updated E03 course README.
-- [ ] Confirm all repository links and relative paths resolve.
+- [x] Read back learner manuscript from GitHub.
+- [x] Read back instructor answer key from GitHub.
+- [x] Read back source register from GitHub.
+- [x] Read back Chapter README from GitHub.
+- [x] Read back this pending-work checklist from GitHub.
+- [x] Read back both SVG files from GitHub.
+- [x] Read back updated official Chapter 08 outline.
+- [x] Read back updated Volume II chapter index.
+- [x] Read back updated E03 course README.
+- [x] Confirm all repository links and relative paths resolve.
 
 ## Historical and intellectual-history review
 
@@ -95,7 +95,7 @@
 ## Visual and accessibility review
 
 - [ ] Parse both SVG files as valid XML.
-- [ ] Check root title, description and labelled accessibility metadata.
+- [x] Text-check both SVGs for root `<svg>`, `<title>`, `<desc>` and `aria-labelledby` metadata.
 - [ ] Render both visuals and inspect layout, text clipping, contrast and connector meaning.
 - [ ] Verify that the family/network map distinguishes documented family or teaching links from later influence.
 - [ ] Check both visuals at classroom/projector scale.
