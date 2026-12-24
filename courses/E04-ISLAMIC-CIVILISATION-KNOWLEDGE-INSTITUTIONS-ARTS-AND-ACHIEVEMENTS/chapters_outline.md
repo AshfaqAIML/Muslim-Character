@@ -4,7 +4,7 @@
 
 **School:** School E — Islamic Civilisation, Leadership and the Future · **Planned core textbook:** *The Islamic Civilisation: Knowledge, Discoveries, Institutions and Human Contributions* (3 planned volumes) · **Planned chapters:** 18 across 3 volume(s)
 
-> **Status:** consolidated planning reference. Chapter 01 now has an initial working manuscript package; Chapters 02–18 remain outline-only. This file itself is not a manuscript, not scholarly approval, and not a publication release. Chapter titles are quoted verbatim from the Master Curriculum Catalogue v1.0 and are unchanged by this document. This is the course-level planning reference that a future writing agent must consult, together with the course architecture, the volume specification, the exact individual chapter outline, the source framework and the pending-work records, before drafting any chapter.
+> **Status:** consolidated planning reference. Chapters 01–04 now have initial Urdu-first working packages; Chapters 05–18 remain outline-only. This file itself is not a manuscript, not scholarly approval, and not a publication release. Chapter titles are quoted verbatim from the Master Curriculum Catalogue v1.0 and are unchanged by this document. This is the course-level planning reference that a future writing agent must consult, together with the course architecture, the volume specification, the exact individual chapter outline, the source framework and the pending-work records, before drafting any chapter.
 
 ---
 
@@ -346,7 +346,7 @@ Why it belongs here: the chapter carries its part's purpose — civilisation, tr
 - Volume assignment: Volume I — Science, Mathematics and Medicine (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 1 — Science, Mathematics and Medicine (mid-part chapter; proposed grouping, decision D-04 open).
 - Target learner: 13–25.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial Urdu-first working package committed — review pending.
 
 **Educational purpose**
 
@@ -429,7 +429,7 @@ Why it belongs here: the chapter carries its part's purpose — civilisation, tr
 - Volume assignment: Volume I — Science, Mathematics and Medicine (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 1 — Science, Mathematics and Medicine (mid-part chapter; proposed grouping, decision D-04 open).
 - Target learner: 13–25.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial Urdu-first working package committed — review pending.
 
 **Educational purpose**
 
@@ -499,7 +499,7 @@ Why it belongs here: the chapter carries its part's purpose — civilisation, tr
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
 - Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
 - Cross-references to preserve: D02 (Science in Muslim civilisation).
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+- Current production state: three-part, twelve-lesson learner edition, instructor key, 24-entry preliminary source register and two SVG source assets — committed; all source entries UNVERIFIED; specialist historical/legal review, educational review, Urdu editorial review, SVG checks, DOCX/PDF, LMS and publication — OPEN / not completed.
 
 ---
 
