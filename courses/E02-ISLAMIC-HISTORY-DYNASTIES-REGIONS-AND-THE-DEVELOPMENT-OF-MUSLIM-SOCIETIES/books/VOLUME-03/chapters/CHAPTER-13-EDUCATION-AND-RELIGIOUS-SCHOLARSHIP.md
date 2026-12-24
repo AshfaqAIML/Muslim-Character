@@ -511,3 +511,13 @@
 ## اختتامی سوال
 
 اگر ایک سلطنت ختم ہو جائے لیکن اس کے علماء کی کتابیں دوسرے علاقوں میں پڑھائی جاتی رہیں، شاگرد نئے مدرسے قائم کریں اور وقف کسی ادارے کو مالی مدد دیتا رہے، تو کیا ہم کہہ سکتے ہیں کہ اس معاشرے کی علمی روایت بھی ختم ہو گئی؟ اپنے جواب میں ادارے، نصاب، استاد شاگرد اور سیاسی سرپرستی کے فرق کو واضح کریں۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Curriculum Structure](../visuals/CHAPTER-13-CURRICULUM-STRUCTURE.svg)
+
+*بصری معاونت: Curriculum Structure۔*
+
+![Diagram: Madrasa Evolution Timeline](../visuals/CHAPTER-13-MADRASA-EVOLUTION-TIMELINE.svg)
+
+*بصری معاونت: Madrasa Evolution Timeline۔*

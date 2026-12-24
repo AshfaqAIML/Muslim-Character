@@ -437,3 +437,13 @@
 ## اختتامی سوال
 
 اگر مختلف خطوں کے لوگ تجارت، حج، سفر، کتابوں اور خطوط کے ذریعے ایک دوسرے سے جڑے ہوئے تھے، تو ان کے درمیان سیاسی، لسانی اور مذہبی فرق کے باوجود اعتماد اور علم کی ترسیل کن طریقوں سے ممکن ہوئی؟ اپنے جواب میں کم از کم ایک راستے، ایک مسافر اور ایک تحریری ماخذ کی مثال شامل کریں۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Ijazah And Book Circulation](../visuals/CHAPTER-12-IJAZAH-AND-BOOK-CIRCULATION.svg)
+
+*بصری معاونت: Ijazah And Book Circulation۔*
+
+![Diagram: Trade Routes Network](../visuals/CHAPTER-12-TRADE-ROUTES-NETWORK.svg)
+
+*بصری معاونت: Trade Routes Network۔*

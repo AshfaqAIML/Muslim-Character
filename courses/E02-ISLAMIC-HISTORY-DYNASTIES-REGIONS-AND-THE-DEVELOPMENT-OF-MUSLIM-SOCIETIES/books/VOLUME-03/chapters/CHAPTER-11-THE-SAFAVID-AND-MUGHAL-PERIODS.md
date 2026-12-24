@@ -442,3 +442,13 @@
 ## اختتامی سوال
 
 صفوی اور مغل سلطنتوں نے اپنی سیاسی و مذہبی شناخت قائم رکھنے کے لیے کون سے مختلف راستے اختیار کیے؟ اپنے جواب میں مذہبی اداروں، فوجی تنظیم، محصولی نظام، مقامی اشرافیہ، فنون اور عام آبادی کے تجربات سے کم از کم چھ تاریخی مثالیں پیش کریں۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Mughal Expansion Map](../visuals/CHAPTER-11-MUGHAL-EXPANSION-MAP.svg)
+
+*بصری معاونت: Mughal Expansion Map۔*
+
+![Diagram: Safavid Mughal Comparison](../visuals/CHAPTER-11-SAFAVID-MUGHAL-COMPARISON.svg)
+
+*بصری معاونت: Safavid Mughal Comparison۔*
