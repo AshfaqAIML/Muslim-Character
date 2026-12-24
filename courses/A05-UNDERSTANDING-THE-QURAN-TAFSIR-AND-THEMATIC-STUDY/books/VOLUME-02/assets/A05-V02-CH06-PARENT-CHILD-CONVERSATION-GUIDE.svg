@@ -10,7 +10,7 @@
 <rect width="1500" height="1100" rx="28" fill="url(#bg)"/>
 <text x="750" y="70" text-anchor="middle" font-family="Noto Sans Arabic, Arial, sans-serif" font-size="42" font-weight="700" fill="#1e463b" direction="rtl">والدین اور بچے کی گفتگو: ایک رہنما</text>
 <text x="750" y="115" text-anchor="middle" font-family="Noto Sans Arabic, Arial, sans-serif" font-size="21" fill="#5c7167" direction="rtl">سورۃ لقمان کے مکالمے سے اخذ کردہ تعلیمی تطبیق — صریح قرآنی حکم کی فہرست نہیں</text>
-<g filter="url(#shadow)">
+<g>
  <rect x="240" y="160" width="1020" height="100" rx="18" fill="url(#box)"/>
  <rect x="240" y="305" width="1020" height="100" rx="18" fill="url(#box)"/>
  <rect x="240" y="450" width="1020" height="100" rx="18" fill="url(#box)"/>
