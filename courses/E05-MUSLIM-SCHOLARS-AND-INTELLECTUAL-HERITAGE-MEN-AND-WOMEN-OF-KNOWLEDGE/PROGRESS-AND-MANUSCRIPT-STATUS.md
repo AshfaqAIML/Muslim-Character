@@ -69,7 +69,7 @@
 - Historical cautions: philosophy, kalam, fiqh and tasawwuf are not collapsed into one category; al-Ghazali's critique is not presented as the end of philosophy or science; Ibn Rushd is not anachronistically described as a modern secular thinker; al-Biruni's comparative inquiry and Ibn Khaldun's science of civilization are treated with historical limits; observatory work is presented as collaborative and multi-generational.
 
 ### Chapter 10 — Sufi Scholars and Spiritual Authorities
-- 12 Urdu-first lessons; 40,435-character expanded reading edition; book plan; instructor guide and separate answer key.
+- 12 Urdu-first lessons; 71,084-byte expanded reading edition (GitHub file size; UTF-8 character count not yet verified); book plan; instructor guide and separate answer key.
 - Preliminary source register: 30 entries; all UNVERIFIED.
 - Pending-work checklist; two original SVGs linked from the expanded reading edition.
 - Historical cautions: early Sufi circles are distinguished from later organised tariqa institutions; law and Sufism are not treated as timeless opposing camps; jurist-Sufi scholars are identified with their distinct legal affiliations; manuals, letters and hagiographies are treated as different textual genres; saint biographies and karamat reports are source-critically discussed; spiritual authority is not made a license for coercion or abuse.
