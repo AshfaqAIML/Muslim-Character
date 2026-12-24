@@ -451,3 +451,13 @@
 8. ڈیجیٹل دور میں کتابی بازار، ورّاق اور کتب خانہ کن نئی صورتوں میں موجود ہیں؟
 9. diaspora نیٹ ورک کو مقامی تعلیمی ضرورتوں کے ساتھ ہم آہنگ کیسے رکھا جا سکتا ہے؟
 10. کسی تاریخی علمی تعلق کو ڈایاگرام میں دکھانے سے پہلے کون سا ثبوت ضروری ہے؟
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Patronage And Knowledge Ecosystem](visuals/CHAPTER-10-PATRONAGE-AND-KNOWLEDGE-ECOSYSTEM.svg)
+
+*بصری معاونت: Patronage And Knowledge Ecosystem۔*
+
+![Diagram: Tusi Scholarly Network Map](visuals/CHAPTER-10-TUSI-SCHOLARLY-NETWORK-MAP.svg)
+
+*بصری معاونت: Tusi Scholarly Network Map۔*

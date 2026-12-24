@@ -924,3 +924,13 @@ D. موجودہ اصطلاحات کو ماضی پر بلاوضاحت لاگو ک
 ## تدریسی و ماخذی نوٹ
 
 اس expanded draft میں قرآنِ مجید یا حدیث کا عربی متن، اردو ترجمہ یا لفظی اقتباس شامل نہیں۔ قرآنی مقامات صرف ممکنہ تحقیقی رہنما ہیں؛ کسی آیت کو جدید فلکیاتی مساوات یا کسی مخصوص تاریخی ایجاد کا لفظی ثبوت قرار نہیں دیا گیا۔ اس باب میں فلکیاتی حساب اور فقہی فیصلہ الگ رکھے گئے ہیں۔ نماز کے اوقات، عصر کے سایے، شفق، قبلہ اور ہلال سے متعلق فقہی تفصیلات کے لیے منتخب معتبر حنفی فقہی متون اور اہلِ علم کی نظرِ ثانی ضروری ہے۔ تاریخی شخصیات، اصل متون، رصدگاہوں، آلات اور عددی نتائج کے لیے source register میں درج علمی مراجع کی مطبوعہ edition/page verification اور تاریخِ سائنس، ریاضی اور فلکیات کے ماہرین کا جائزہ باقی ہے۔ یہ مسودہ expanded draft ہے، حتمی اشاعت کی منظوری نہیں۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Mathematics Astronomy Timeline](visuals/CHAPTER-06-MATHEMATICS-ASTRONOMY-TIMELINE.svg)
+
+*بصری معاونت: Mathematics Astronomy Timeline۔*
+
+![Diagram: Qibla Spherical Geometry](visuals/CHAPTER-06-QIBLA-SPHERICAL-GEOMETRY.svg)
+
+*بصری معاونت: Qibla Spherical Geometry۔*

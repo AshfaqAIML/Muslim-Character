@@ -686,3 +686,13 @@ D. اس کی ہر بات کو لازماً درست ماننا۔
 ## تدریسی و ماخذی نوٹ
 
 یہ expanded draft تعلیمی اور تاریخی مطالعے کے لیے ہے، طبی مشورہ یا علاج کی ہدایت نہیں۔ اس میں کوئی تاریخی دوا، خوراک یا نسخہ موجودہ استعمال کے لیے تجویز نہیں کیا گیا۔ قرآنی عربی متن، اردو ترجمہ یا حدیث کا لفظی اقتباس شامل نہیں کیا گیا؛ دینی مقامات اگر بعد میں شامل ہوں تو منتخب مصحف، ترجمہ، اصل حدیثی ماخذ، تخریج اور اہلِ سنت حنفی/اہلِ سنت عالم کے جائزے کی تصدیق ضروری ہوگی۔ الرازی، ابن سینا، الزہراوی، بیمارستانوں، طبی نگرانی اور تاریخی طریقۂ علاج سے متعلق تمام دعووں کے لیے source register میں درج مطبوعہ editions، صفحات اور specialist historiography کا جائزہ باقی ہے۔ یہ مسودہ expanded draft ہے، final publication approval نہیں۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Bimaristan Hospital Evolution](visuals/CHAPTER-07-BIMARISTAN-HOSPITAL-EVOLUTION.svg)
+
+*بصری معاونت: Bimaristan Hospital Evolution۔*
+
+![Diagram: Physicians And Their Work](visuals/CHAPTER-07-PHYSICIANS-AND-THEIR-WORK.svg)
+
+*بصری معاونت: Physicians And Their Work۔*

@@ -257,3 +257,13 @@
 8. کاغذ سازی کے پھیلاؤ میں تجارت اور کاریگروں کا کیا کردار تھا؟
 9. قنات کو انجینئرنگ کے ساتھ سماجی نظام کیوں کہا جا سکتا ہے؟
 10. کاریگروں کے غیر تحریری علم کو تاریخ میں محفوظ کرنے کے لیے کون سے مآخذ مفید ہیں؟
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Ibn Battuta Journey Map](visuals/CHAPTER-09-IBN-BATTUTA-JOURNEY-MAP.svg)
+
+*بصری معاونت: Ibn Battuta Journey Map۔*
+
+![Diagram: Technology And Society Timeline](visuals/CHAPTER-09-TECHNOLOGY-AND-SOCIETY-TIMELINE.svg)
+
+*بصری معاونت: Technology And Society Timeline۔*
