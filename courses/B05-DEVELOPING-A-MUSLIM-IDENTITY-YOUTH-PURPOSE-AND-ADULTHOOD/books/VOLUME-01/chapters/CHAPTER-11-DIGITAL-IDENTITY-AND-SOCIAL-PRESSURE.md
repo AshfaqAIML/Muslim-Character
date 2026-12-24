@@ -339,3 +339,13 @@ D05 میں feed curation، attention economy، platform features اور وقت �
 - **باب 12 — Preparing for Responsible Adulthood:** بالغ زندگی کی تیاری اور ذمہ دار کردار۔
 
 **اداریاتی حالت:** ابتدائی مسودہ۔ منتخب مطبوعہ ماخذ کی جانچ، اہلِ سنت حنفی/Ahl-e-Sunnat علمی جائزہ، تفسیر و حدیث، جدید ڈیجیٹل ماحول کے تعلیمی/ماہرانہ جائزے، اردو/عربی پروف ریڈنگ، تعلیمی، رسائی، حفاظتی اور اشاعتی منظوری باقی ہے۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Comparison Antidote Card](visuals/CHAPTER-11-COMPARISON-ANTIDOTE-CARD.svg)
+
+*بصری معاونت: Comparison Antidote Card۔*
+
+![Diagram: Digital Identity Audit Sheet](visuals/CHAPTER-11-DIGITAL-IDENTITY-AUDIT-SHEET.svg)
+
+*بصری معاونت: Digital Identity Audit Sheet۔*
