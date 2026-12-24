@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+<title id="title">وقف سے تعلیمی ادارے تک: عمومی انتظامی خاکہ</title>
+<desc id="desc">ایک generic flow diagram جس میں واقفہ، وقف نامہ، جائیداد و آمدن، متولی کا انتظام، استاد و طلبہ اور تعلیمی خدمات کا تعلق دکھایا گیا ہے۔ یہ کسی تاریخی وقف کی اصل نقل نہیں۔</desc>
+<rect width="1200" height="900" fill="#f8fafc"/>
+<text x="600" y="58" text-anchor="middle" font-size="34" fill="#172554" font-family="Noto Naskh Arabic, serif">وقف سے تعلیمی ادارے تک</text>
+<text x="600" y="96" text-anchor="middle" font-size="18" fill="#475569" font-family="Arial, sans-serif">A simplified institutional model — not a specific waqf deed</text>
+<g font-family="Noto Naskh Arabic, Arial, sans-serif" fill="#172554">
+<rect x="400" y="140" width="400" height="95" rx="18" fill="#dbeafe" stroke="#1d4ed8" stroke-width="3"/>
+<text x="600" y="180" text-anchor="middle" font-size="27" font-weight="700">واقفہ / واقف</text>
+<text x="600" y="212" text-anchor="middle" font-size="17">ملکیت اور مقصد کا تعین</text>
+<path d="M600 235 V286" stroke="#64748b" stroke-width="4" fill="none"/>
+<path d="M592 275 L600 287 L608 275" stroke="#64748b" stroke-width="4" fill="none"/>
+<rect x="400" y="296" width="400" height="95" rx="18" fill="#ede9fe" stroke="#7c3aed" stroke-width="3"/>
+<text x="600" y="336" text-anchor="middle" font-size="27" font-weight="700">وقف نامہ</text>
+<text x="600" y="368" text-anchor="middle" font-size="17">شرائط، مستحقین، انتظام اور خرچ</text>
+<path d="M600 391 V442" stroke="#64748b" stroke-width="4" fill="none"/>
+<path d="M592 431 L600 443 L608 431" stroke="#64748b" stroke-width="4" fill="none"/>
+<rect x="400" y="452" width="400" height="95" rx="18" fill="#dcfce7" stroke="#15803d" stroke-width="3"/>
+<text x="600" y="492" text-anchor="middle" font-size="27" font-weight="700">جائیداد اور آمدن</text>
+<text x="600" y="524" text-anchor="middle" font-size="17">دکان · گھر · زمین · نقد وقف</text>
+<path d="M600 547 V598" stroke="#64748b" stroke-width="4" fill="none"/>
+<path d="M592 587 L600 599 L608 587" stroke="#64748b" stroke-width="4" fill="none"/>
+<rect x="400" y="608" width="400" height="95" rx="18" fill="#fef3c7" stroke="#d97706" stroke-width="3"/>
+<text x="600" y="648" text-anchor="middle" font-size="27" font-weight="700">متولی / ناظر</text>
+<text x="600" y="680" text-anchor="middle" font-size="17">حساب، مرمت، تقرری اور نگرانی</text>
+<path d="M600 703 V748" stroke="#64748b" stroke-width="4" fill="none"/>
+<path d="M592 737 L600 749 L608 737" stroke="#64748b" stroke-width="4" fill="none"/>
+<rect x="310" y="758" width="580" height="92" rx="18" fill="#fee2e2" stroke="#dc2626" stroke-width="3"/>
+<text x="600" y="796" text-anchor="middle" font-size="27" font-weight="700">تعلیمی خدمت</text>
+<text x="600" y="828" text-anchor="middle" font-size="17">استاد · طلبہ · کتابیں · درس · رہائش</text>
+</g>
+<text x="90" y="310" font-size="16" fill="#334155" font-family="Arial, sans-serif">Source checks:</text>
+<text x="90" y="337" font-size="15" fill="#334155" font-family="Arial, sans-serif">Deed · court</text>
+<text x="90" y="360" font-size="15" fill="#334155" font-family="Arial, sans-serif">records · accounts</text>
+<path d="M270 343 H390" stroke="#94a3b8" stroke-width="2" stroke-dasharray="7 6" fill="none"/>
+<text x="930" y="490" font-size="16" fill="#334155" font-family="Arial, sans-serif">Institutional checks:</text>
+<text x="930" y="517" font-size="15" fill="#334155" font-family="Arial, sans-serif">Teachers · curriculum</text>
+<text x="930" y="540" font-size="15" fill="#334155" font-family="Arial, sans-serif">beneficiaries · costs</text>
+<path d="M810 500 H915" stroke="#94a3b8" stroke-width="2" stroke-dasharray="7 6" fill="none"/>
+</svg>

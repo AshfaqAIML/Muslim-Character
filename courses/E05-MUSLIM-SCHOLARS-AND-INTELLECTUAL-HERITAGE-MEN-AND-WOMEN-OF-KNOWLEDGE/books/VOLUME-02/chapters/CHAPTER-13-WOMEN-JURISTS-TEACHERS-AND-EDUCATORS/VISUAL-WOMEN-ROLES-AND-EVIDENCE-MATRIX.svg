@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+<title id="title">خواتین کے علمی، قانونی اور ادارہ جاتی کردار اور ان کے ثبوت</title>
+<desc id="desc">ایک تعلیمی matrix جو فقیہہ، مفتیہ، معلمہ، واقفہ اور متولیہ کے الگ کردار اور ہر کردار کے لیے موزوں تاریخی ماخذ دکھاتا ہے۔ یہ کسی مخصوص شخصیت کے بارے میں فیصلہ نہیں۔</desc>
+<rect width="1200" height="900" fill="#f8fafc"/>
+<text x="600" y="58" text-anchor="middle" font-size="34" fill="#172554" font-family="Noto Naskh Arabic, serif">علمی، قانونی اور ادارہ جاتی کردار</text>
+<text x="600" y="96" text-anchor="middle" font-size="18" fill="#475569" font-family="Arial, sans-serif">Different roles require different historical evidence</text>
+<g font-family="Noto Naskh Arabic, Arial, sans-serif">
+<rect x="70" y="140" width="1060" height="105" rx="18" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="1070" y="180" text-anchor="end" font-size="27" font-weight="700" fill="#1e3a8a">فقیہہ — Jurist</text>
+<text x="1070" y="217" text-anchor="end" font-size="19" fill="#1e293b">فقہی مہارت، علمی متن یا فقہی سوانحی شہادت</text>
+<text x="150" y="202" text-anchor="start" font-size="16" fill="#334155">Fiqh biography / authored legal text</text>
+
+<rect x="70" y="265" width="1060" height="105" rx="18" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="1070" y="305" text-anchor="end" font-size="27" font-weight="700" fill="#5b21b6">مفتیہ — Muftiya</text>
+<text x="1070" y="342" text-anchor="end" font-size="19" fill="#1e293b">فتویٰ، اجازتِ افتاء یا سوانحی اندراج</text>
+<text x="150" y="327" text-anchor="start" font-size="16" fill="#334155">Fatwa text / biographical entry</text>
+
+<rect x="70" y="390" width="1060" height="105" rx="18" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="1070" y="430" text-anchor="end" font-size="27" font-weight="700" fill="#166534">معلمہ — Educator</text>
+<text x="1070" y="467" text-anchor="end" font-size="19" fill="#1e293b">درس، شاگرد، سماع/قراءت یا نصابی ریکارڈ</text>
+<text x="150" y="452" text-anchor="start" font-size="16" fill="#334155">Teaching record / student names</text>
+
+<rect x="70" y="515" width="1060" height="105" rx="18" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="1070" y="555" text-anchor="end" font-size="27" font-weight="700" fill="#92400e">واقفہ — Endower</text>
+<text x="1070" y="592" text-anchor="end" font-size="19" fill="#1e293b">وقف نامہ، جائیداد، آمدن اور مقصد</text>
+<text x="150" y="577" text-anchor="start" font-size="16" fill="#334155">Waqf deed / property record</text>
+
+<rect x="70" y="640" width="1060" height="105" rx="18" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text x="1070" y="680" text-anchor="end" font-size="27" font-weight="700" fill="#991b1b">متولیہ / ناظرہ — Administrator</text>
+<text x="1070" y="717" text-anchor="end" font-size="19" fill="#1e293b">حساب، تقرری، قانونی نمائندگی اور نگرانی</text>
+<text x="150" y="702" text-anchor="start" font-size="16" fill="#334155">Accounts / court and waqf records</text>
+</g>
+<rect x="70" y="785" width="1060" height="62" rx="14" fill="#e2e8f0" stroke="#64748b" stroke-width="2"/>
+<text x="600" y="824" text-anchor="middle" font-size="18" fill="#334155" font-family="Noto Naskh Arabic, Arial, sans-serif">ایک خاتون ایک سے زیادہ کردار ادا کر سکتی ہے؛ ہر کردار کے لیے الگ شہادت درکار ہے۔</text>
+</svg>
