@@ -3,7 +3,7 @@
 
 **Course:** E03 — Islamic History in South Asia: Scholars, Societies and Institutions  
 **Volume:** II (proposed allocation; D-03 remains open)  
-**Status:** 7/10 initial chapter packages committed; 0 approved manuscripts.
+**Status:** 8/10 initial chapter packages committed; 0 approved manuscripts.
 
 ## Chapter 05 — Muslim Educational and Intellectual Institutions
 
@@ -95,9 +95,22 @@
 
 **Status:** Expanded five-part book, continuous Urdu-first reading edition and twelve individual expanded lessons committed. All source entries remain UNVERIFIED; specialist review, Urdu proofreading, educational review, DOCX/PDF production, LMS integration and publication approval remain open.
 
+## Chapter 12 — Reform, Education and Social Change
+
+- [Standalone book README](CHAPTER-12-REFORM-EDUCATION-AND-SOCIAL-CHANGE/README.md)
+- [Book plan and detailed TOC](CHAPTER-12-REFORM-EDUCATION-AND-SOCIAL-CHANGE/BOOK-PLAN-AND-TOC.md)
+- [Expanded Urdu-first reading edition — twelve detailed lessons](CHAPTER-12-REFORM-EDUCATION-AND-SOCIAL-CHANGE/EXPANDED-URDU-FIRST-READING-EDITION.md)
+- [Source and verification register](CHAPTER-12-REFORM-EDUCATION-AND-SOCIAL-CHANGE/SOURCE-REGISTER.md)
+- [Instructor guide and answer key](CHAPTER-12-REFORM-EDUCATION-AND-SOCIAL-CHANGE/INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md)
+- [Pending-work checklist](CHAPTER-12-REFORM-EDUCATION-AND-SOCIAL-CHANGE/PENDING-WORK.md)
+- [Educational spectrum visual](CHAPTER-12-REFORM-EDUCATION-AND-SOCIAL-CHANGE/VISUAL-EDUCATIONAL-SPECTRUM.svg)
+- [Publishing and education timeline](CHAPTER-12-REFORM-EDUCATION-AND-SOCIAL-CHANGE/VISUAL-PUBLISHING-AND-EDUCATION-TIMELINE.svg)
+
+**Status:** Expanded three-part, twelve-lesson Urdu-first working book committed. All source entries remain UNVERIFIED; historical, education, print and gender-history review, Urdu proofreading, accessibility/visual inspection, DOCX/PDF production, LMS integration and publication approval remain open.
+
 ## Remaining chapters
 
-Chapters 12–14 remain at their existing planning/outline stage. Their titles and sequence must be taken from the Volume II book specification and individual outlines; do not infer or renumber them.
+Chapters 13–14 remain at their existing planning/outline stage. Their titles and sequence must be taken from the Volume II book specification and individual outlines; do not infer or renumber them.
 
 ## Governance
 
