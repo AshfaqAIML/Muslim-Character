@@ -478,3 +478,13 @@
 ---
 
 **ماخذی حیثیت:** اس working draft میں کوئی قرآنی عربی متن، قرآنی ترجمہ، حدیث کا متن، حدیث نمبر یا کلاسیکی عالم کا لفظی اقتباس نقل نہیں کیا گیا۔ مسئلۂ شر، اختیار، روحانی/اخلاقی کردار سازی اور ہمدردانہ گفتگو کے لیے تحقیقی ماخذ preliminary source register میں درج ہیں۔ منتخب آیات، تفسیر، احادیث، اسلامی کلامی تعبیر اور تمام فلسفیانہ دعووں کی انسانی ماہرین سے جانچ اشاعت سے پہلے ضروری ہے۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Pastoral Presence Guide](visuals/CHAPTER-05-PASTORAL-PRESENCE-GUIDE.svg)
+
+*بصری معاونت: Pastoral Presence Guide۔*
+
+![Diagram: Response Layers Diagram](visuals/CHAPTER-05-RESPONSE-LAYERS-DIAGRAM.svg)
+
+*بصری معاونت: Response Layers Diagram۔*

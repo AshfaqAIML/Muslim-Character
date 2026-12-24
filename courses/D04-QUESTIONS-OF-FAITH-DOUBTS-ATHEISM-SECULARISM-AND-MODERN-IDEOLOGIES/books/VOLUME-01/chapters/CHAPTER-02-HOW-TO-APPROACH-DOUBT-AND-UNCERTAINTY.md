@@ -457,3 +457,13 @@
 ---
 
 **ماخذی حیثیت:** اس working draft میں کوئی قرآنی عربی متن، قرآن کا ترجمہ، حدیث کا متن، حدیث نمبر یا کلاسیکی عالم کا لفظی اقتباس نقل نہیں کیا گیا۔ باب کے ابتدائی خاکے میں موجود “Help me against my doubts” کو کسی منقول دعا کے طور پر پیش نہیں کیا گیا؛ اس کے لیے الگ ماخذی تصدیق درکار ہے۔ source register میں دیے گئے تمام دینی مقامات اور علمی کام research leads ہیں، verified citations نہیں۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Doubt Anatomy](visuals/CHAPTER-02-DOUBT-ANATOMY.svg)
+
+*بصری معاونت: Doubt Anatomy۔*
+
+![Diagram: Emergency Anchors Card](visuals/CHAPTER-02-EMERGENCY-ANCHORS-CARD.svg)
+
+*بصری معاونت: Emergency Anchors Card۔*

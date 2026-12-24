@@ -471,3 +471,13 @@ Special pleading اس وقت ہوتا ہے جب کوئی شخص کسی عام ا
 ---
 
 **ماخذی حیثیت:** اس working draft میں کوئی قرآنی عربی متن، قرآن کا ترجمہ، حدیث کا متن، حدیث نمبر یا کلاسیکی عالم کا لفظی اقتباس نقل نہیں کیا گیا۔ Qur'an 3:190–191، 41:53 اور 17:36 کو صرف تحقیق کے ممکنہ مقامات کے طور پر source register میں درج کیا جائے گا؛ ان کی تفسیر، منتخب ترجمہ اور تدریسی استعمال کی تصدیق باقی ہے۔ تمام فلسفیانہ اور سائنسی حوالوں کی مکمل edition/context review اور متعلقہ ماہرین کی جانچ publication سے پہلے ضروری ہے۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Arguments Map](visuals/CHAPTER-03-ARGUMENTS-MAP.svg)
+
+*بصری معاونت: Arguments Map۔*
+
+![Diagram: Objection Response Cards](visuals/CHAPTER-03-OBJECTION-RESPONSE-CARDS.svg)
+
+*بصری معاونت: Objection Response Cards۔*

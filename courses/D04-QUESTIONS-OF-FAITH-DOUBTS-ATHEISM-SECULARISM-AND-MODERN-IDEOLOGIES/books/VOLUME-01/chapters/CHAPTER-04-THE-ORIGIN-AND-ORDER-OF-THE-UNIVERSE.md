@@ -491,3 +491,13 @@ Chapter 03 نے اللہ تعالیٰ کے وجود کے حق میں معروف 
 ---
 
 **ماخذی حیثیت:** اس working draft میں کوئی قرآنی عربی متن، قرآنی ترجمہ، حدیث کا متن، حدیث نمبر یا کلاسیکی عالم کا لفظی اقتباس نقل نہیں کیا گیا۔ NASA، DESI، ACT، H0 Distance Network اور علمی فلسفیانہ حوالوں کو preliminary source register میں تحقیق کے لیے درج کیا گیا ہے۔ سائنسی ماڈلز، موجودہ اعداد، منتخب قرآنی آیات کی تفسیر اور تمام مذہبی و فلسفیانہ تعبیرات کی انسانی ماہرین سے جانچ اشاعت سے پہلے ضروری ہے۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Fine Tuning Explainer](visuals/CHAPTER-04-FINE-TUNING-EXPLAINER.svg)
+
+*بصری معاونت: Fine Tuning Explainer۔*
+
+![Diagram: Origins Evidence Timeline](visuals/CHAPTER-04-ORIGINS-EVIDENCE-TIMELINE.svg)
+
+*بصری معاونت: Origins Evidence Timeline۔*

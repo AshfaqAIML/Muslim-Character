@@ -445,3 +445,13 @@
 ---
 
 **ماخذی حیثیت:** اس working draft میں کوئی قرآنی عربی متن، حدیث کا متن، حدیث نمبر یا کسی عالم کا لفظی اقتباس نقل نہیں کیا گیا۔ سورۂ بقرہ 2:260 اور سورۂ نحل 16:125 جیسے حوالہ جاتی مقامات صرف تحقیق کے لیے درج ہوں گے؛ ان کی منتخب مطبوعہ تفسیر، ترجمہ، سیاق اور تدریسی استعمال کی جانچ الگ source register میں باقی ہے۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Question Journal](visuals/CHAPTER-01-QUESTION-JOURNAL.svg)
+
+*بصری معاونت: Question Journal۔*
+
+![Diagram: Questions Welcome Poster](visuals/CHAPTER-01-QUESTIONS-WELCOME-POSTER.svg)
+
+*بصری معاونت: Questions Welcome Poster۔*
