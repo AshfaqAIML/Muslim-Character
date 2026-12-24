@@ -433,3 +433,13 @@
 آن لائن بے روک ٹوک رویّے کے لیے John Suler (2004) کا تحقیقی مضمون اور ڈیجیٹل نقش کے لیے eSafety Commissioner کی تعلیمی رہنمائی ابتدائی مطالعے کے طور پر دیکھی گئی ہے۔ یہ ذرائع نفسیاتی یا حفاظتی پس منظر فراہم کرتے ہیں، دینی حکم یا شرعی دلیل نہیں۔ ان کے نتائج کو ہر شخص، ہر عمر یا ہر پلیٹ فارم پر یکساں لاگو نہیں کیا جائے گا۔
 
 **موجودہ حالت:** ابتدائی اردو مسودہ مکمل؛ مطبوعہ ماخذی تطبیق، قرآنی و حدیثی حوالہ جاتی انتخاب، اہلِ علم کی شرعی نظرثانی، تعلیمی و ترقیاتی نظرثانی، ڈیجیٹل حفاظت، اردو/عربی زبان، اداریہ، رسائی اور اشاعتی منظوری باقی۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Digital Identity Canvas](visuals/CHAPTER-02-DIGITAL-IDENTITY-CANVAS.svg)
+
+*بصری معاونت: Digital Identity Canvas۔*
+
+![Diagram: Profile Audit Checklist](visuals/CHAPTER-02-PROFILE-AUDIT-CHECKLIST.svg)
+
+*بصری معاونت: Profile Audit Checklist۔*

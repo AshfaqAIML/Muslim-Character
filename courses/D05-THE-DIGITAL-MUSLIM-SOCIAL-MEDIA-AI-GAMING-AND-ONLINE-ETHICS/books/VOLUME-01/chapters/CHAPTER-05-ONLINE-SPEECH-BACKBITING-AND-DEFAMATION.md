@@ -472,3 +472,13 @@ Outline میں “Private Message First Principle” ایک بنیادی رہن�
 آن لائن تحقیق میں Sahih Muslim کی غیبت کی معروف تعریف Riyad al-Salihin کے باب میں نقل شدہ ملی؛ تاہم اس مسودے میں اسے براہِ راست اقتباس کے طور پر استعمال نہیں کیا گیا۔ 2025ء کے PNAS Nexus کے تجربات اور UCL کے آن لائن عوامی شرمندگی پر تحقیقی مضمون کو عوامی ہجوم اور اصلاحی ردِعمل کے تعلیمی پس منظر کے طور پر درج کیا گیا ہے۔ UNICEF اور eSafety Commissioner کے ذرائع ثبوت، رپورٹنگ اور کم عمر افراد کی حفاظت کے لیے تعلیمی رہنمائی ہیں، شرعی یا بھارتی قانونی اتھارٹی نہیں۔
 
 **موجودہ حالت:** ابتدائی اردو مسودہ مکمل؛ قرآنی و حدیثی مطبوعہ ماخذ کی تطبیق، اہلِ علم کی شرعی نظرثانی، قانونی اصطلاحات کی مقامی جانچ، تعلیمی و عمرانی نظرثانی، safeguarding، اردو/عربی زبان، رسائی اور اشاعتی منظوری باقی۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Keyboard Tongue Laws](visuals/CHAPTER-05-KEYBOARD-TONGUE-LAWS.svg)
+
+*بصری معاونت: Keyboard Tongue Laws۔*
+
+![Diagram: Repair Checklist](visuals/CHAPTER-05-REPAIR-CHECKLIST.svg)
+
+*بصری معاونت: Repair Checklist۔*
