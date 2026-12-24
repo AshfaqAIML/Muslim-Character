@@ -222,9 +222,9 @@ Why it belongs here: the chapter carries its part's purpose — why the future m
 - Urdu-first chapter manuscript following the chapter template and this outline; Arabic only for verified revealed texts, with Urdu translation underneath; English sparingly and explained at first use.
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
-- Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
+- Two original non-depicting SVG visuals as specified above (two standalone SVG source files committed; browser/print/accessibility review pending).
 - Cross-references to preserve: E06 (Leadership and the future).
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+- Current production state: manuscript — Initial Urdu-first editorial draft package committed; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
 
 ---
 
@@ -305,9 +305,9 @@ Why it belongs here: the chapter carries its part's purpose — why the future m
 - Urdu-first chapter manuscript following the chapter template and this outline; Arabic only for verified revealed texts, with Urdu translation underneath; English sparingly and explained at first use.
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
-- Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
+- Two original non-depicting SVG visuals as specified above (two standalone SVG source files committed; browser/print/accessibility review pending).
 - Cross-references to preserve: E06 (Leadership and the future).
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+- Current production state: manuscript — Initial Urdu-first editorial draft package committed; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
 
 ---
 
