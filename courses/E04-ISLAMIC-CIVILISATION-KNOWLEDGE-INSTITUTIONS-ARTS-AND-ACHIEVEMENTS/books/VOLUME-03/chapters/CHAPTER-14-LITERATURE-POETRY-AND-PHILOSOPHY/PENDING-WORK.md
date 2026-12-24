@@ -43,8 +43,8 @@
 
 ## باقی visual اور technical کام
 
-- [ ] دونوں SVGs کو Inkscape اور حقیقی browser میں render کر کے inspect کرنا۔
-- [ ] اردو RTL shaping، line wrapping، contrast، zoom اور small-screen legibility چیک کرنا۔
+- [x] دونوں SVGs کو Inkscape سے 1600px چوڑائی پر PNG میں render کر کے visual review کیا؛ map contrast اور worksheet کے RTL text anchors کی خامیاں درست کر کے دوبارہ render/inspect کیا۔
+- [ ] حقیقی browser میں Urdu/Arabic RTL shaping، font fallback، line wrapping، contrast، zoom اور small-screen legibility چیک کرنا۔
 - [ ] print and screen-reader/accessibility QA۔
 - [ ] alt text اور README/expanded edition کے تمام visual links verify کرنا۔
 - [ ] DOCX/PDF editions generate کرنا؛ ابھی تیار نہیں۔
