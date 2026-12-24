@@ -245,6 +245,18 @@
 - صحت، نیند، تعلیم، کام، خاندان یا دوسرے حقوق کو نقصان پہنچا کر اسے پورا نہ کیا جائے۔
 - ایک یا کئی دن رہ جانے پر شرمندگی یا سزا کا ماحول نہ بنایا جائے۔
 
+
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Consistency System Card](visuals/CHAPTER-09-CONSISTENCY-SYSTEM-CARD.svg)
+
+*بصری معاونت: Consistency System Card۔*
+
+![Diagram: Gratitude Increase Journal](visuals/CHAPTER-09-GRATITUDE-INCREASE-JOURNAL.svg)
+
+*بصری معاونت: Gratitude Increase Journal۔*
+
 ## حوالہ جاتی رہنمائی
 
 اس مسودے میں درج قرآنی اور حدیثی حوالہ جات تحقیقی سراغ ہیں، حتمی مطبوعہ حوالہ نہیں۔ اہم سراغ یہ ہیں:

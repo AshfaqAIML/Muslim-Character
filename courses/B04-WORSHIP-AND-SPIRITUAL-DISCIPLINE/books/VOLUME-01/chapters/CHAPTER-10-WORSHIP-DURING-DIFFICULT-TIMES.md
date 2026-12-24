@@ -228,6 +228,18 @@
 - طالب علم اپنی مرضی سے اپنی ڈائری یا ذاتی کیفیت شیئر نہ کرے تو اس پر کوئی دباؤ نہیں۔
 - یہ مشق طبی، نفسیاتی، قانونی یا ہنگامی مدد کا متبادل نہیں۔
 
+
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Distress Prayers Card](visuals/CHAPTER-10-DISTRESS-PRAYERS-CARD.svg)
+
+*بصری معاونت: Distress Prayers Card۔*
+
+![Diagram: Trial Journal Template](visuals/CHAPTER-10-TRIAL-JOURNAL-TEMPLATE.svg)
+
+*بصری معاونت: Trial Journal Template۔*
+
 ## حوالہ جاتی رہنمائی
 
 اس مسودے میں درج قرآنی اور حدیثی حوالہ جات تحقیق کے سراغ ہیں، حتمی مطبوعہ حوالہ نہیں۔ اہم سراغ یہ ہیں:

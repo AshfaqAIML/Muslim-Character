@@ -208,6 +208,18 @@
 
 اس غور و فکر کو جمع کرانا ضروری نہیں۔ استاد کسی طالب علم کے ذاتی نوٹس، حفظ کی مقدار یا جذباتی کیفیت کی بنیاد پر اس کے اخلاص یا روحانی مقام کا اندازہ نہیں لگائے گا۔
 
+
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Quran Devotion Planner](visuals/CHAPTER-07-QURAN-DEVOTION-PLANNER.svg)
+
+*بصری معاونت: Quran Devotion Planner۔*
+
+![Diagram: Reflective Recitation Guide](visuals/CHAPTER-07-REFLECTIVE-RECITATION-GUIDE.svg)
+
+*بصری معاونت: Reflective Recitation Guide۔*
+
 ## ماخذ اور علمی احتیاط
 
 اس ابتدائی مسودے میں قرآنی مقامات اور احادیث کے نمبر تحقیقی رہنما (source locators) ہیں۔ آن لائن صفحات سے ابتدائی الفاظ، سیاق اور حوالہ جات کی شناخت کی گئی ہے، مگر منتخب مطبوعہ مصحف، منظور شدہ اردو ترجمہ، متعلقہ تفسیر، صحیح مسلم اور صحیح بخاری کے منتخب نسخوں کے ساتھ مکمل مطابقت کی تصدیق ابھی نہیں ہوئی۔

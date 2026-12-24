@@ -246,6 +246,18 @@
 
 اس غور و فکر کو جمع کرانا ضروری نہیں۔ استاد اس کی بنیاد پر کسی طالب علم کے اخلاص یا روحانی مقام کا اندازہ نہیں لگائے گا۔
 
+
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Day Stations Wheel](visuals/CHAPTER-06-DAY-STATIONS-WHEEL.svg)
+
+*بصری معاونت: Day Stations Wheel۔*
+
+![Diagram: Station Wordings Card](visuals/CHAPTER-06-STATION-WORDINGS-CARD.svg)
+
+*بصری معاونت: Station Wordings Card۔*
+
 ## ماخذ اور علمی احتیاط
 
 اس ابتدائی مسودے میں قرآنی مقامات اور احادیث کے نمبر صرف تحقیقی رہنما (source locators) ہیں۔ آن لائن صفحات سے الفاظ اور ابتدائی حوالہ جات کی شناخت کی گئی ہے، مگر منتخب مطبوعہ قرآن، ترجمہ، تفسیر، صحیح بخاری، صحیح مسلم، سنن اور دعا مجموعوں کے ساتھ مکمل مطابقت کی تصدیق ابھی نہیں ہوئی۔
