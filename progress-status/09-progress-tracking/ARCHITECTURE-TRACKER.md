@@ -49,7 +49,7 @@ Legend: ✅ complete · 🔶 partial · — not applicable
 | E01 | ✅ | ✅ (2) | ✅ (14) | 5/14 initial drafts | 10 SVG working visuals | OPEN | OPEN | OPEN | OPEN |
 | E02 | ✅ | ✅ (3) | ✅ (15) | — | None | OPEN | OPEN | OPEN | OPEN |
 | E03 | ✅ | ✅ (2) | ✅ (14) | 14/14 initial working drafts | 8 SVG source assets (render checks pending) | OPEN | OPEN | OPEN | OPEN |
-| E04 | ✅ | ✅ (3) | ✅ (18) | 2/18 initial working drafts | 4 SVG source assets (render checks pending) | OPEN | OPEN | OPEN | OPEN |
+| E04 | ✅ | ✅ (3) | ✅ (18) | 3/18 initial working drafts | 6 SVG source assets (render checks pending) | OPEN | OPEN | OPEN | OPEN |
 | E05 | ✅ | ✅ (3) | ✅ (19) | — | None | OPEN | OPEN | OPEN | OPEN |
 | E06 | ✅ | ✅ (1) | ✅ (16) | — | None | OPEN | OPEN | OPEN | OPEN |
 | E07 | ✅ | ✅ (1) | ✅ (16) | — | None | OPEN | OPEN | OPEN | OPEN |
