@@ -198,6 +198,18 @@ B06 — *Emotional Maturity, Resilience and Relationships* کے باب 08 میں
 5. حَکَمین یا ثالث کے انتخاب میں غیر جانب داری اور رازداری کیوں ضروری ہیں؟
 6. کن حالات میں مشترکہ ثالثی کے بجائے انفرادی حفاظت اور پیشہ ورانہ مدد مقدم ہوگی؟
 
+
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Conflict Rules Poster](visuals/CHAPTER-10-CONFLICT-RULES-POSTER.svg)
+
+*بصری معاونت: Conflict Rules Poster۔*
+
+![Diagram: Mediation Pathway Diagram](visuals/CHAPTER-10-MEDIATION-PATHWAY-DIAGRAM.svg)
+
+*بصری معاونت: Mediation Pathway Diagram۔*
+
 ## حوالہ جاتی احتیاط
 
 - **قرآن 3:134:** غصہ ضبط کرنے، معاف کرنے اور احسان کے موضوع پر تحقیقاتی حوالہ۔ منتخب مصحف، کنز الایمان، تفسیر، سیاق اور لفظی ترجمے کی تصدیق باقی ہے۔

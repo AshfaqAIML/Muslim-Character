@@ -104,6 +104,18 @@
 4. فحش مواد یا سوشل میڈیا سے تقابل ازدواجی توقعات کو کیسے متاثر کر سکتا ہے؟
 5. ایک باہمی بیڈروم عہد میں کون سے اصول شامل ہونے چاہئیں؟
 
+
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Bedroom Covenant Sheet](visuals/CHAPTER-08-BEDROOM-COVENANT-SHEET.svg)
+
+*بصری معاونت: Bedroom Covenant Sheet۔*
+
+![Diagram: Intimacy Dignity Card](visuals/CHAPTER-08-INTIMACY-DIGNITY-CARD.svg)
+
+*بصری معاونت: Intimacy Dignity Card۔*
+
 ## حوالہ جاتی احتیاط
 
 - قرآن 2:187 اس باب کا بنیادی موضوعاتی حوالہ ہے؛ عربی عبارت، منتخب ترجمہ (کنز الایمان) اور تفسیر کو منتخب مطبوعہ نسخے سے ملائے بغیر نقل نہ کیا جائے۔

@@ -164,6 +164,18 @@
 5. 48 گھنٹے کا وقفہ کب مفید ہو سکتا ہے، اور کب فوری مدد ضروری ہوگی؟
 6. استخارہ، مشورہ اور معلومات جمع کرنے کے درمیان کیا تعلق ہے؟
 
+
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Communication Cycle Poster](visuals/CHAPTER-09-COMMUNICATION-CYCLE-POSTER.svg)
+
+*بصری معاونت: Communication Cycle Poster۔*
+
+![Diagram: Monthly Review Agenda](visuals/CHAPTER-09-MONTHLY-REVIEW-AGENDA.svg)
+
+*بصری معاونت: Monthly Review Agenda۔*
+
 ## حوالہ جاتی احتیاط
 
 - قرآن 3:159 اور 42:38 شوریٰ/مشورے کے عمومی موضوعاتی تحقیقاتی مراجع ہیں؛ chapter outline کے course anchors میں 2:228، 2:231، 2:233، 4:19، 4:34، 4:35، 30:21 اور 9:71 بھی درج ہیں۔ ہر متعلقہ آیت کا سیاق، منتخب Mushaf، کنز الایمان اور معتبر تفسیر سے تصدیق لازم ہے۔ کسی آیت کو مخصوص گھریلو فیصلے کی غیر مشروط اجازت یا حکم کے طور پر نہ پیش کیا جائے۔
