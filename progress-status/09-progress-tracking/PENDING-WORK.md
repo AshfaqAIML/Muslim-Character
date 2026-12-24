@@ -1,3 +1,15 @@
+# E04 — Chapter 02 initial working book package — 24 December 2026
+
+**The Foundations of Islamic Civilisation (اسلامی تہذیب کی بنیادیں)** now has an initial three-part, twelve-lesson Urdu-first working package committed on `main`: continuous reading edition, twelve individual lesson readings, detailed book plan, instructor guide and answer key, preliminary source register, chapter README, pending-work checklist and two original SVG source visuals.
+
+The package covers the Qur'an and Sunnah as foundational religious sources; Medina's early community; pre-Islamic and late-antique knowledge and institutions; administrative continuity and change after the conquests; evaluation and adaptation of inherited knowledge; introductory juristic/ethical evaluation; the relationship of crafts and disciplines; early caliphates; layered institutional growth; and renewal. It preserves Chapter 03's ownership of the detailed Abbasid translation movement and Chapter 04's ownership of libraries and centres of learning.
+
+The preliminary source register contains 23 research leads. **All entries remain UNVERIFIED.** No Qur'anic or Hadith quotation is included in the learner edition. Religious-text verification, historical source collation, specialist Islamic-studies/Hanafi review, educational and Urdu review remain OPEN. Both SVGs are source files only; XML/render/accessibility inspection is pending. No DOCX/PDF production, LMS integration, scholarly approval or publication clearance is claimed.
+
+**E04 progress after Chapter 02:** 2/18 learner working manuscripts; 2/18 instructor guides/answer keys; 2/18 preliminary source registers; 4 SVG working assets; **0 approved manuscripts**. Chapters 03–18 remain outline-only. All review and publication gates remain open.
+
+---
+
 # E04 — Chapter 01 initial working book package — 24 December 2026
 
 **Understanding Civilisation (تہذیب کو سمجھنا)** now has an initial three-part, twelve-lesson Urdu-first working package committed on `main`: continuous reading edition, twelve individual lesson readings, detailed book plan, instructor guide and answer key, preliminary source register, chapter README, pending-work checklist and two original SVG source visuals.
