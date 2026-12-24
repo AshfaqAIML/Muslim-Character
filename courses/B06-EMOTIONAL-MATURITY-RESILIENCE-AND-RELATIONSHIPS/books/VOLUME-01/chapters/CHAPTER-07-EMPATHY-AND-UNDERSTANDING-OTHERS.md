@@ -186,6 +186,18 @@
 
 ---
 
+
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Empathy Three Lens Card](visuals/CHAPTER-07-EMPATHY-THREE-LENS-CARD.svg)
+
+*بصری معاونت: Empathy Three Lens Card۔*
+
+![Diagram: Perspective Worksheet](visuals/CHAPTER-07-PERSPECTIVE-WORKSHEET.svg)
+
+*بصری معاونت: Perspective Worksheet۔*
+
 ## ماخذی اور اداراتی حیثیت
 
 اس مسودے میں قرآن و حدیث کے حوالے تحقیقی سراغ کے طور پر درج کیے جائیں گے، حتمی مطبوعہ حوالہ یا منظور شدہ ترجمہ کے طور پر نہیں۔ کوئی عربی عبارت، حدیث کا لفظی ترجمہ، صفحہ نمبر یا فقہی حکم اس ابتدائی مسودے میں حتمی طور پر منظور نہیں۔ تمام ماخذی اندراجات UNVERIFIED ہیں۔ اہلِ سنت حنفی اہلِ علم، متعلقہ تعلیمی و نفسیاتی ماہرین، اردو/عربی پروف ریڈر، اداریاتی اور حفاظتی جائزہ مکمل ہونے تک یہ باب اشاعت کے لیے منظور شدہ نہیں۔

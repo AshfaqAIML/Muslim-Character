@@ -235,6 +235,18 @@ B06 Chapter 09 — *Forgiveness Without Accepting Abuse* میں اس فرق کی
 - فوری خطرے یا ممکنہ نقصان کی صورت میں ہنگامی/قانونی مدد کے مقامی قواعد لاگو ہوں گے۔
 - اس باب میں نفسیاتی تشخیص یا علاج شامل نہیں۔ مسلسل خوف، صدمہ، یا روزمرہ زندگی متاثر ہونے پر مناسب پیشہ ورانہ مدد کی طرف رہنمائی کی جائے۔
 
+
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Boundary Ladder Diagram](visuals/CHAPTER-06-BOUNDARY-LADDER-DIAGRAM.svg)
+
+*بصری معاونت: Boundary Ladder Diagram۔*
+
+![Diagram: Boundary Scripts Card](visuals/CHAPTER-06-BOUNDARY-SCRIPTS-CARD.svg)
+
+*بصری معاونت: Boundary Scripts Card۔*
+
 ## حوالہ جات اور تصدیق کی حالت
 
 اس ابتدائی مسودے کے source leads، bibliographic details اور exact text کی مکمل فہرست الگ **Chapter 06 Preliminary Source Register** میں درج ہوگی۔ اس وقت کسی Qur'anic Arabic متن، اردو ترجمے، حدیثی عبارت، مطبوعہ ایڈیشن، صفحہ نمبر یا فقہی حکم کو یہاں حتمی طور پر منظور شدہ نہیں کہا گیا۔
