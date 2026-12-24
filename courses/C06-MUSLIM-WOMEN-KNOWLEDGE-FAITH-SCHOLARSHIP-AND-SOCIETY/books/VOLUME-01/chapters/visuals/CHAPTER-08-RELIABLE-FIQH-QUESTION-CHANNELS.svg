@@ -10,33 +10,33 @@
 <text x="800" y="120" class="ink sub muted" text-anchor="middle">A safe pathway to a reliable Hanafi answer</text>
 <rect x="120" y="180" width="570" height="150" rx="22" class="box"/>
 <circle cx="190" cy="235" r="31" class="step"/><text x="190" y="246" class="ink head" text-anchor="middle">1</text>
-<text x="625" y="242" class="ink head" text-anchor="end" direction="rtl">سوال کی نوعیت واضح کریں</text>
-<text x="625" y="288" class="ink body" text-anchor="end" direction="rtl">حیض، نماز، روزہ، قرآن، مسجد یا حج؟</text>
+<text x="625" y="242" class="ink head" text-anchor="start" direction="rtl">سوال کی نوعیت واضح کریں</text>
+<text x="625" y="288" class="ink body" text-anchor="start" direction="rtl">حیض، نماز، روزہ، قرآن، مسجد یا حج؟</text>
 <path d="M700 255 H875" class="line" marker-end="url(#arrow)"/>
 <rect x="900" y="180" width="580" height="150" rx="22" class="box"/>
 <circle cx="970" cy="235" r="31" class="step"/><text x="970" y="246" class="ink head" text-anchor="middle">2</text>
-<text x="1415" y="242" class="ink head" text-anchor="end" direction="rtl">اہلِ علم منتخب کریں</text>
-<text x="1415" y="288" class="ink body" text-anchor="end" direction="rtl">مستند مفتیہ، عالمہ یا دارالافتاء</text>
+<text x="1415" y="242" class="ink head" text-anchor="start" direction="rtl">اہلِ علم منتخب کریں</text>
+<text x="1415" y="288" class="ink body" text-anchor="start" direction="rtl">مستند مفتیہ، عالمہ یا دارالافتاء</text>
 <path d="M1190 335 V390 H1080" class="line" marker-end="url(#arrow)"/>
 <rect x="900" y="415" width="580" height="150" rx="22" class="box"/>
 <circle cx="970" cy="470" r="31" class="step"/><text x="970" y="481" class="ink head" text-anchor="middle">3</text>
-<text x="1415" y="477" class="ink head" text-anchor="end" direction="rtl">ضروری تفصیل محفوظ طریقے سے دیں</text>
-<text x="1415" y="523" class="ink body" text-anchor="end" direction="rtl">صرف متعلقہ معلومات؛ نجی ڈیٹا محدود رکھیں</text>
+<text x="1415" y="477" class="ink head" text-anchor="start" direction="rtl">ضروری تفصیل محفوظ طریقے سے دیں</text>
+<text x="1415" y="523" class="ink body" text-anchor="start" direction="rtl">صرف متعلقہ معلومات؛ نجی ڈیٹا محدود رکھیں</text>
 <path d="M890 490 H710" class="line" marker-end="url(#arrow)"/>
 <rect x="120" y="415" width="570" height="150" rx="22" class="box"/>
 <circle cx="190" cy="470" r="31" class="step"/><text x="190" y="481" class="ink head" text-anchor="middle">4</text>
-<text x="625" y="477" class="ink head" text-anchor="end" direction="rtl">جواب کا دائرہ سمجھیں</text>
-<text x="625" y="523" class="ink body" text-anchor="end" direction="rtl">حنفی ماخذ، شرائط اور مزید سوالات معلوم کریں</text>
+<text x="625" y="477" class="ink head" text-anchor="start" direction="rtl">جواب کا دائرہ سمجھیں</text>
+<text x="625" y="523" class="ink body" text-anchor="start" direction="rtl">حنفی ماخذ، شرائط اور مزید سوالات معلوم کریں</text>
 <path d="M405 570 V635" class="line" marker-end="url(#arrow)"/>
 <rect x="120" y="660" width="570" height="150" rx="22" class="box"/>
 <circle cx="190" cy="715" r="31" class="step"/><text x="190" y="726" class="ink head" text-anchor="middle">5</text>
-<text x="625" y="722" class="ink head" text-anchor="end" direction="rtl">فقہی نوٹ بک میں درج کریں</text>
-<text x="625" y="768" class="ink body" text-anchor="end" direction="rtl">تاریخ، ماخذ، خلاصہ اور حدود لکھیں</text>
+<text x="625" y="722" class="ink head" text-anchor="start" direction="rtl">فقہی نوٹ بک میں درج کریں</text>
+<text x="625" y="768" class="ink body" text-anchor="start" direction="rtl">تاریخ، ماخذ، خلاصہ اور حدود لکھیں</text>
 <path d="M700 735 H875" class="line" marker-end="url(#arrow)"/>
 <rect x="900" y="660" width="580" height="150" rx="22" class="box"/>
 <circle cx="970" cy="715" r="31" class="step"/><text x="970" y="726" class="ink head" text-anchor="middle">6</text>
-<text x="1415" y="722" class="ink head" text-anchor="end" direction="rtl">ضرورت پر دوبارہ رجوع</text>
-<text x="1415" y="768" class="ink body" text-anchor="end" direction="rtl">حالات بدلیں تو نیا سوال؛ طبی مسئلے پر ڈاکٹر</text>
+<text x="1415" y="722" class="ink head" text-anchor="start" direction="rtl">ضرورت پر دوبارہ رجوع</text>
+<text x="1415" y="768" class="ink body" text-anchor="start" direction="rtl">حالات بدلیں تو نیا سوال؛ طبی مسئلے پر ڈاکٹر</text>
 <rect x="120" y="865" width="1360" height="145" rx="22" class="warm"/>
 <text x="800" y="912" class="ink head" text-anchor="middle" direction="rtl">قابلِ اعتماد ذرائع</text>
 <text x="800" y="953" class="ink body" text-anchor="middle" direction="rtl">مستند حنفی مفتیہ/عالمہ • اہلِ سنت حنفی دارالافتاء • منتخب فقہی کتابیں اور ان کے محقق نسخے</text>
