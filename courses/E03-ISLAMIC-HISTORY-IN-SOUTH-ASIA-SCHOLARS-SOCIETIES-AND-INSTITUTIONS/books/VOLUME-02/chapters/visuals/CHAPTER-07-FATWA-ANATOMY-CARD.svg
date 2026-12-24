@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1050" viewBox="0 0 1600 1050" role="img" aria-labelledby="title desc">
+  <title id="title">Fatwa Anatomy and the Difference Between Mufti and Qadi</title>
+  <desc id="desc">A bilingual educational flow shows a fatwa process from a question and relevant facts through juristic research and contextual application to a written response. A comparison panel distinguishes the mufti's advisory legal opinion from the qadi's adjudication of a dispute and binding judgment within a court system. A caution states that historical roles could overlap and that the diagram is not a legal ruling.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101d34"/>
+      <stop offset="1" stop-color="#1d3852"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f9f4e9"/>
+      <stop offset="1" stop-color="#ece5d7"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="1050" rx="32" fill="url(#bg)"/>
+  <circle cx="1380" cy="80" r="230" fill="#53799b" opacity=".14"/>
+  <text x="80" y="82" fill="#f8e7c3" font-family="Noto Naskh Arabic, Georgia, serif" font-size="40" font-weight="700">فتویٰ کی ساخت اور مفتی و قاضی کا فرق</text>
+  <text x="84" y="130" fill="#c4d3df" font-family="Arial, sans-serif" font-size="21" letter-spacing="2">A LEARNING MODEL — NOT A FATWA OR COURT DECISION</text>
+  <text x="88" y="205" fill="#f4d99f" font-family="Arial, sans-serif" font-size="25" font-weight="700">A TYPICAL FATWA WORKFLOW</text>
+  <g>
+    <rect x="80" y="245" width="260" height="190" rx="22" fill="url(#panel)"/>
+    <rect x="390" y="245" width="260" height="190" rx="22" fill="url(#panel)"/>
+    <rect x="700" y="245" width="260" height="190" rx="22" fill="url(#panel)"/>
+    <rect x="1010" y="245" width="260" height="190" rx="22" fill="url(#panel)"/>
+    <rect x="1320" y="245" width="200" height="190" rx="22" fill="url(#panel)"/>
+  </g>
+  <g fill="none" stroke="#e5bd73" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M345 340 H377 M365 326 L379 340 L365 354"/>
+    <path d="M655 340 H687 M675 326 L689 340 L675 354"/>
+    <path d="M965 340 H997 M985 326 L999 340 L985 354"/>
+    <path d="M1275 340 H1307 M1295 326 L1309 340 L1295 354"/>
+  </g>
+  <g font-family="Arial, Noto Naskh Arabic, sans-serif" text-anchor="middle">
+    <text x="210" y="295" fill="#996a27" font-size="21" font-weight="700">01 · QUESTION</text>
+    <text x="210" y="342" fill="#19344c" font-family="Noto Naskh Arabic, Georgia, serif" font-size="26">استفتاء</text>
+    <text x="210" y="385" fill="#40576a" font-size="18">What is being asked?</text>
+    <text x="520" y="295" fill="#996a27" font-size="21" font-weight="700">02 · FACTS</text>
+    <text x="520" y="342" fill="#19344c" font-family="Noto Naskh Arabic, Georgia, serif" font-size="26">حقائق کی وضاحت</text>
+    <text x="520" y="385" fill="#40576a" font-size="18">People, terms and context</text>
+    <text x="830" y="295" fill="#996a27" font-size="21" font-weight="700">03 · RESEARCH</text>
+    <text x="830" y="342" fill="#19344c" font-family="Noto Naskh Arabic, Georgia, serif" font-size="26">فقہی تحقیق</text>
+    <text x="830" y="385" fill="#40576a" font-size="18">Texts, principles, opinions</text>
+    <text x="1140" y="295" fill="#996a27" font-size="21" font-weight="700">04 · APPLICATION</text>
+    <text x="1140" y="342" fill="#19344c" font-family="Noto Naskh Arabic, Georgia, serif" font-size="26">تطبیق</text>
+    <text x="1140" y="385" fill="#40576a" font-size="18">Match ruling to facts</text>
+    <text x="1420" y="295" fill="#996a27" font-size="21" font-weight="700">05 · RESPONSE</text>
+    <text x="1420" y="342" fill="#19344c" font-family="Noto Naskh Arabic, Georgia, serif" font-size="26">جواب</text>
+    <text x="1420" y="385" fill="#40576a" font-size="18">Clear and qualified</text>
+  </g>
+  <text x="85" y="515" fill="#f4d99f" font-family="Arial, sans-serif" font-size="25" font-weight="700">TWO RELATED BUT DISTINCT FUNCTIONS</text>
+  <rect x="80" y="555" width="690" height="300" rx="24" fill="#f5efe3"/>
+  <rect x="830" y="555" width="690" height="300" rx="24" fill="#f5efe3"/>
+  <rect x="80" y="555" width="690" height="16" rx="8" fill="#c68d39"/>
+  <rect x="830" y="555" width="690" height="16" rx="8" fill="#62899a"/>
+  <g font-family="Arial, Noto Naskh Arabic, sans-serif">
+    <text x="125" y="635" fill="#98681f" font-size="30" font-weight="700">MUFTI · مفتی</text>
+    <text x="125" y="682" fill="#1d374d" font-size="22" font-weight="700">Advisory juristic response</text>
+    <text x="125" y="727" fill="#40576a" font-size="19">• Answers a question using fiqh and its methods.</text>
+    <text x="125" y="761" fill="#40576a" font-size="19">• Usually does not itself enforce a judgment.</text>
+    <text x="125" y="795" fill="#40576a" font-size="19">• Depends on accurate facts and scholarly competence.</text>
+    <text x="875" y="635" fill="#3c7187" font-size="30" font-weight="700">QADI · قاضی</text>
+    <text x="875" y="682" fill="#1d374d" font-size="22" font-weight="700">Judicial adjudication</text>
+    <text x="875" y="727" fill="#40576a" font-size="19">• Hears a dispute between parties.</text>
+    <text x="875" y="761" fill="#40576a" font-size="19">• Examines evidence and relevant procedure.</text>
+    <text x="875" y="795" fill="#40576a" font-size="19">• Issues a judgment within the court's authority.</text>
+  </g>
+  <rect x="80" y="890" width="1440" height="105" rx="20" fill="#203d59" stroke="#728ba0" stroke-width="2"/>
+  <text x="120" y="933" fill="#f3d89e" font-family="Arial, sans-serif" font-size="20" font-weight="700">HISTORICAL CAUTION</text>
+  <text x="120" y="972" fill="#edf3f7" font-family="Noto Naskh Arabic, Georgia, serif" font-size="22">تاریخ میں بعض افراد دونوں نوعیت کے کام کر سکتے تھے، مگر فتویٰ اور عدالتی فیصلہ ایک چیز نہیں۔</text>
+  <text x="1495" y="1025" text-anchor="end" fill="#a9bac8" font-family="Arial, sans-serif" font-size="16">E03 · Chapter 07 · Original educational visual · roles simplified for learning</text>
+</svg>
