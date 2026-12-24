@@ -453,3 +453,13 @@
 - **منظوری:** کسی یہودی عالم، اسلامی عالم، مورخ یا تعلیمی reviewer کی منظوری اس مسودے کے ساتھ منسوب نہیں کی گئی۔
 
 **حیثیت:** ابتدائی تعلیمی مسودہ؛ اشاعت یا حتمی تدریس کے لیے منظوری نہیں۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Judaism History Timeline](../visuals/CHAPTER-04-JUDAISM-HISTORY-TIMELINE.svg)
+
+*بصری معاونت: Judaism History Timeline۔*
+
+![Diagram: Judaism Reference Sheet](../visuals/CHAPTER-04-JUDAISM-REFERENCE-SHEET.svg)
+
+*بصری معاونت: Judaism Reference Sheet۔*

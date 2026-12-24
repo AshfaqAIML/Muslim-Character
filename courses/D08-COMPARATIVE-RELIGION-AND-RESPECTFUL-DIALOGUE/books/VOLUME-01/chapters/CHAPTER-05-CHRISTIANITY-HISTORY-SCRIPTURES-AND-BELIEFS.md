@@ -427,3 +427,13 @@
 - منظوری: کسی مسیحی عالم، اسلامی عالم، مورخ یا تعلیمی reviewer کی منظوری اس مسودے کے ساتھ منسوب نہیں۔
 
 **حیثیت:** ابتدائی تعلیمی مسودہ؛ اشاعت یا حتمی تدریس کے لیے منظوری نہیں۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Agreements And Differences](../visuals/CHAPTER-05-AGREEMENTS-AND-DIFFERENCES.svg)
+
+*بصری معاونت: Agreements And Differences۔*
+
+![Diagram: Christianity Reference Sheet](../visuals/CHAPTER-05-CHRISTIANITY-REFERENCE-SHEET.svg)
+
+*بصری معاونت: Christianity Reference Sheet۔*

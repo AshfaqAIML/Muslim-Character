@@ -448,3 +448,13 @@ Straw Man، غیر واضح عقیدتی خلط اور مطالعے کے بغی�
 - تمام طباعتی دینی حوالوں، تراجم، تفاسیر اور علمی کتابوں کی اصل ایڈیشن کے مطابق جانچ باقی ہے۔
 
 **ماخذی حیثیت:** PRELIMINARY — آن لائن تحقیقی مقامات دیکھے گئے؛ مطبوعہ ایڈیشن، صفحات اور qualified human review باقی ہیں۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Ethics Of Approach](../visuals/CHAPTER-02-ETHICS-OF-APPROACH.svg)
+
+*بصری معاونت: Ethics Of Approach۔*
+
+![Diagram: Three Mistakes To Avoid](../visuals/CHAPTER-02-THREE-MISTAKES-TO-AVOID.svg)
+
+*بصری معاونت: Three Mistakes To Avoid۔*

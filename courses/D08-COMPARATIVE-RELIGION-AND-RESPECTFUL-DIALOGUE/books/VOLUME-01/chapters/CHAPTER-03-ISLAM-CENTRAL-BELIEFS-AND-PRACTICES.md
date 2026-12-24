@@ -395,3 +395,13 @@
 - **منظوری:** کسی عالم، محقق یا تعلیمی ماہر کی منظوری اس مسودے کے ساتھ منسوب نہیں کی گئی۔
 
 **حیثیت:** ابتدائی تعلیمی مسودہ؛ اشاعت یا تدریس کے لیے حتمی منظوری نہیں۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Comparison Axes](../visuals/CHAPTER-03-COMPARISON-AXES.svg)
+
+*بصری معاونت: Comparison Axes۔*
+
+![Diagram: Islam Reference Sheet](../visuals/CHAPTER-03-ISLAM-REFERENCE-SHEET.svg)
+
+*بصری معاونت: Islam Reference Sheet۔*

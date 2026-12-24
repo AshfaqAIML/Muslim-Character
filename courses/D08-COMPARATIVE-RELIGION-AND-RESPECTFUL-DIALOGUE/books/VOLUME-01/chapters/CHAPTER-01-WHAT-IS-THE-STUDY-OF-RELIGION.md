@@ -439,3 +439,13 @@ Steelman کا مطلب کسی دعوے کو اس سے زیادہ اچھا بنا
 - تقابلی مذہبیات کے جدید علمی طریقے اور اسلامی علمِ عقائد کی اپنی اصطلاحات کو باہم خلط نہ کیا جائے۔
 
 **ماخذی حیثیت:** ابتدائی تحقیقی فہرست؛ منتخب مطبوعہ دینی نسخوں اور متعلقہ اہلِ علم کی جانچ باقی ہے۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Approaches To Religion](../visuals/CHAPTER-01-APPROACHES-TO-RELIGION.svg)
+
+*بصری معاونت: Approaches To Religion۔*
+
+![Diagram: Fair Study Charter](../visuals/CHAPTER-01-FAIR-STUDY-CHARTER.svg)
+
+*بصری معاونت: Fair Study Charter۔*
