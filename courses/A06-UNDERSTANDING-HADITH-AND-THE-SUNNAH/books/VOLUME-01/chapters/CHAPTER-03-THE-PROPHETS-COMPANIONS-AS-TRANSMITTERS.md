@@ -289,6 +289,18 @@ https://sunnah.com/muslim:2533b
 
 ---
 
+
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Companion Transmitters Gallery](../assets/A06-V01-CH03-COMPANION-TRANSMITTERS-GALLERY.svg)
+
+*بصری معاونت: Companion Transmitters Gallery۔*
+
+![Diagram: Transmission Generations Chart](../assets/A06-V01-CH03-TRANSMISSION-GENERATIONS-CHART.svg)
+
+*بصری معاونت: Transmission Generations Chart۔*
+
 ## ماخذ اور علمی احتیاط
 
 اس مسودے کے لیے سورۃ التوبہ 9:100 اور درج ذیل حدیثی مقامات کے آن لائن locators ابتدائی طور پر دیکھے گئے ہیں: صحیح مسلم 2533a/2533b؛ صحیح البخاری 8، 113، 118، 875 اور 3567–3568۔ یہ حوالہ جات منتخب مطبوعہ نسخے، جلد/صفحہ یا کسی مخصوص اردو ترجمے کی توثیق نہیں ہیں۔

@@ -238,6 +238,18 @@ Sunnah.com کے صفحے پر اس روایت کی grading شیخ البانی �
 
 ---
 
+
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Preservation Timeline](../assets/A06-V01-CH04-PRESERVATION-TIMELINE.svg)
+
+*بصری معاونت: Preservation Timeline۔*
+
+![Diagram: Sahifah To Collection Flow](../assets/A06-V01-CH04-SAHIFAH-TO-COLLECTION-FLOW.svg)
+
+*بصری معاونت: Sahifah To Collection Flow۔*
+
 ## ماخذ اور علمی احتیاط
 
 اس مسودے کے لیے آن لائن مقامات ابتدائی طور پر دیکھے گئے ہیں: صحیح البخاری 112 اور 113؛ سنن ابی داؤد 3646؛ صحیح مسلم 3004؛ اور عمر بن عبدالعزیز کے دور کی تاریخی/علمی بحث کے لیے امام مالک کے *موطأ* کی ایک روایت اور Nabia Abbott کی تحقیقی تصنیف۔ ابتدائی صحیفوں، عمر بن خطاب سے منسوب روایت، اور تدوین کے مرحلوں پر الگ علمی احتیاط درج ہے۔

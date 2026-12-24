@@ -229,6 +229,18 @@
 
 ---
 
+
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Apparent Conflict Flow](../assets/A06-V01-CH02-APPARENT-CONFLICT-FLOW.svg)
+
+*بصری معاونت: Apparent Conflict Flow۔*
+
+![Diagram: Quran Sunnah Relationship](../assets/A06-V01-CH02-QURAN-SUNNAH-RELATIONSHIP.svg)
+
+*بصری معاونت: Quran Sunnah Relationship۔*
+
 ## ماخذ اور علمی احتیاط
 
 اس مسودے کے لیے قرآنِ مجید کی متعلقہ آیات اور درج ذیل احادیث کے آن لائن مقامات ابتدائی طور پر دیکھے گئے ہیں: صحیح البخاری 8 اور 631؛ صحیح مسلم 1297، 2065c اور 1513؛ جامع الترمذی 2120۔ ان آن لائن مقامات سے منتخب مطبوعہ نسخے، جلد/صفحہ یا کنزالایمان کے الفاظ کی توثیق مراد نہیں۔
