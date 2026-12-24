@@ -378,3 +378,13 @@
 ## ماخذی احتیاط
 
 اس مسودے کے حوالہ جاتی کوڈ ابتدائی ماخذی رجسٹر سے متعلق ہیں۔ آن لائن خلاصے، سوانحی مضامین اور ناشر کے تعارف اصل متن یا مطبوعہ نسخے کے متبادل نہیں۔ حتمی اشاعت سے پہلے منتخب عربی و فارسی متون کی جانچ، ترجموں کا تقابل، درست جلد و صفحہ نمبر، تاریخی دعووں کی ماہرین سے تصدیق، اردو پروف ریڈنگ اور تعلیمی جائزہ ضروری ہے۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Renewal Pattern Card](visuals/CHAPTER-08-RENEWAL-PATTERN-CARD.svg)
+
+*بصری معاونت: Renewal Pattern Card۔*
+
+![Diagram: Waliullah Project Map](visuals/CHAPTER-08-WALIULLAH-PROJECT-MAP.svg)
+
+*بصری معاونت: Waliullah Project Map۔*

@@ -292,3 +292,13 @@
 ## حوالہ جاتی نوٹ
 
 اس ابتدائی مسودے میں علمی ویب صفحات، کتابی تعارف اور تحقیقی خلاصوں کو موضوعی رہنمائی کے لیے استعمال کیا گیا ہے۔ اصل ملفوظات، تذکروں، مخطوطات، وقف دستاویزات اور منتخب مطبوعہ ایڈیشنز کی براہِ راست جانچ ابھی مکمل نہیں ہوئی۔ تمام اندراجات UNVERIFIED ہیں؛ کوئی اقتباس، کرامت، سند یا مخصوص صفحہ نمبر تصدیق شدہ قرار نہیں دیا گیا۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Sufi Master Research Profile](visuals/CHAPTER-06-SUFI-MASTER-RESEARCH-PROFILE.svg)
+
+*بصری معاونت: Sufi Master Research Profile۔*
+
+![Diagram: Sufi Regional Network Map](visuals/CHAPTER-06-SUFI-REGIONAL-NETWORK-MAP.svg)
+
+*بصری معاونت: Sufi Regional Network Map۔*

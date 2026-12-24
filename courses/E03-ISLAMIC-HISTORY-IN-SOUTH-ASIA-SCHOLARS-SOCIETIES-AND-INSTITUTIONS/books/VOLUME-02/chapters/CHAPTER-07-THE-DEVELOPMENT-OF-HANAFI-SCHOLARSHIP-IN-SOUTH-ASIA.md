@@ -358,3 +358,13 @@
 ## ماخذی احتیاط
 
 اس مسودے میں درج تاریخی بیانات کے لیے ابتدائی تحقیقی رہنمائی ماخذی رجسٹر میں درج ہے۔ آن لائن خلاصے یا ناشر کے صفحات کتاب کے مکمل متبادل نہیں۔ حتمی اشاعت سے قبل منتخب مطبوعہ نسخوں کا تقابل، اصل عربی و فارسی متون کی جانچ، متعلقہ صفحات کا اندراج، اردو زبان کی پروف ریڈنگ اور اہلِ تخصص کی نظرِ ثانی لازمی ہے۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Fatwa Anatomy Card](visuals/CHAPTER-07-FATWA-ANATOMY-CARD.svg)
+
+*بصری معاونت: Fatwa Anatomy Card۔*
+
+![Diagram: Fiqh Growth Timeline](visuals/CHAPTER-07-FIQH-GROWTH-TIMELINE.svg)
+
+*بصری معاونت: Fiqh Growth Timeline۔*

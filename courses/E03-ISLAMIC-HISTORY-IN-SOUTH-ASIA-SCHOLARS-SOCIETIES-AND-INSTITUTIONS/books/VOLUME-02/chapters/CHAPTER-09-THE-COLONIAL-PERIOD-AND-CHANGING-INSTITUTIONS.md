@@ -427,3 +427,13 @@
 ## ماخذی استعمال کے بارے میں نوٹ
 
 اس مسودے میں مربع بریکٹ کے اندر دیے گئے S01 وغیرہ صرف ابتدائی تحقیقی رجسٹر کی طرف اشارہ ہیں۔ انہیں حتمی حوالہ نہ سمجھا جائے۔ ہر دعوے کو اصل مطبوعہ ماخذ، درست ایڈیشن، جلد، صفحہ اور ماہرین کی جانچ کے بعد ہی تدریسی استعمال کے لیے منظور کیا جا سکتا ہے۔ اس مرحلے پر کوئی بھی اندراج VERIFIED نہیں ہے۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Colonial Transformation Map](visuals/CHAPTER-09-COLONIAL-TRANSFORMATION-MAP.svg)
+
+*بصری معاونت: Colonial Transformation Map۔*
+
+![Diagram: Institutional Change Matrix](visuals/CHAPTER-09-INSTITUTIONAL-CHANGE-MATRIX.svg)
+
+*بصری معاونت: Institutional Change Matrix۔*

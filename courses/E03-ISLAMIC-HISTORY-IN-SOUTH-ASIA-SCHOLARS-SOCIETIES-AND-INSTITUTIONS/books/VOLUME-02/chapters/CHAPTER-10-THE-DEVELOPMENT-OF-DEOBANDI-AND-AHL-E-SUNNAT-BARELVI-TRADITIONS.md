@@ -451,3 +451,13 @@ D08 — *Dialogue, Debate and Respectful Disagreement* کا باب 12 مکالم
 - دونوں روایتوں کا منصفانہ مطالعہ کرنے کے لیے ان کے اپنے اصل مصادر، تاریخی سیاق، معتبر علمی تحقیقات اور ادبِ اختلاف ضروری ہیں۔
 
 **اگلے باب سے ربط:** باب 11 — *امام احمد رضا خان اور ان کا علمی ورثہ* — احمد رضا خان کی زندگی، تصانیف، فقہی طریقۂ کار، اداروں، سماجی خدمات اور بعد کے علمی تسلسل کا تفصیلی مطالعہ کرے گا۔ موجودہ باب نے صرف اس تحریک کی تاریخی تشکیل اور دونوں روایتوں کے باہمی تناظر کو بیان کیا ہے۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Fair Presentation Guide](visuals/CHAPTER-10-FAIR-PRESENTATION-GUIDE.svg)
+
+*بصری معاونت: Fair Presentation Guide۔*
+
+![Diagram: Traditions Map](visuals/CHAPTER-10-TRADITIONS-MAP.svg)
+
+*بصری معاونت: Traditions Map۔*
