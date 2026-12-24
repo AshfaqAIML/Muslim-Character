@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+<title id="title">Educational spectrum in modern South Asia</title>
+<desc id="desc">A non-hierarchical diagram comparing traditional maktabs and madrasas, bridge and hybrid institutions, modern colleges and schools, and girls' education initiatives by purpose, curriculum, language, access and learner pathways.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4f7fb"/><stop offset="1" stop-color="#e7edf4"/></linearGradient>
+ <linearGradient id="head" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#142e4c"/><stop offset="1" stop-color="#245d74"/></linearGradient>
+ <style>
+ .h{font:700 38px Arial,sans-serif;fill:#fff}.sub{font:20px Arial,sans-serif;fill:#d9e7f2}
+ .label{font:700 23px Arial,sans-serif;fill:#16324f}.body{font:18px Arial,sans-serif;fill:#304558}
+ .small{font:16px Arial,sans-serif;fill:#496071}.chip{font:700 16px Arial,sans-serif;fill:#fff}
+ .foot{font:16px Arial,sans-serif;fill:#d9e7f2}
+ </style>
+</defs>
+<rect width="1600" height="1000" fill="url(#bg)"/>
+<rect x="0" y="0" width="1600" height="155" fill="url(#head)"/>
+<text x="70" y="70" class="h">EDUCATIONAL SPECTRUM IN MODERN SOUTH ASIA</text>
+<text x="72" y="112" class="sub">Models differed by purpose, curriculum, language, access and learner pathway — not by a single scale of worth.</text>
+<g transform="translate(65 195)">
+ <rect width="340" height="570" rx="22" fill="#fff" stroke="#aab8c7" stroke-width="2"/>
+ <rect width="340" height="90" rx="22" fill="#34556f"/>
+ <rect y="65" width="340" height="25" fill="#34556f"/>
+ <text x="28" y="48" class="chip">TRADITIONAL CORE</text>
+ <text x="28" y="135" class="label">Maktab and madrasa</text>
+ <text x="28" y="180" class="body">Possible emphases</text>
+ <text x="28" y="220" class="body">• Qur’an and basic literacy</text>
+ <text x="28" y="255" class="body">• Arabic, fiqh and Hadith</text>
+ <text x="28" y="290" class="body">• Theology and classical texts</text>
+ <text x="28" y="340" class="body">Languages</text>
+ <text x="28" y="375" class="small">Arabic, Persian, Urdu or local</text>
+ <text x="28" y="400" class="small">languages, depending on institution</text>
+ <text x="28" y="445" class="body">Possible pathways</text>
+ <text x="28" y="480" class="small">Religious study, teaching, further</text>
+ <text x="28" y="505" class="small">study and community service</text>
+ <text x="28" y="545" class="small">Examples vary by time and region</text>
+</g>
+<g transform="translate(435 195)">
+ <rect width="340" height="570" rx="22" fill="#fff" stroke="#90b6bd" stroke-width="2"/>
+ <rect width="340" height="90" rx="22" fill="#287b80"/>
+ <rect y="65" width="340" height="25" fill="#287b80"/>
+ <text x="28" y="48" class="chip">BRIDGE CURRICULUM</text>
+ <text x="28" y="135" class="label">Nadwa and hybrid models</text>
+ <text x="28" y="180" class="body">Possible emphases</text>
+ <text x="28" y="220" class="body">• Strong Islamic sciences</text>
+ <text x="28" y="255" class="body">• Arabic language and literature</text>
+ <text x="28" y="290" class="body">• Awareness of modern questions</text>
+ <text x="28" y="340" class="body">Languages</text>
+ <text x="28" y="375" class="small">Arabic and Urdu; additional</text>
+ <text x="28" y="400" class="small">languages according to programme</text>
+ <text x="28" y="445" class="body">Possible pathways</text>
+ <text x="28" y="480" class="small">Scholarship, teaching, writing,</text>
+ <text x="28" y="505" class="small">research and public guidance</text>
+ <text x="28" y="545" class="small">Nadwa's curriculum changed over time</text>
+</g>
+<g transform="translate(805 195)">
+ <rect width="340" height="570" rx="22" fill="#fff" stroke="#c4b28c" stroke-width="2"/>
+ <rect width="340" height="90" rx="22" fill="#9a6a32"/>
+ <rect y="65" width="340" height="25" fill="#9a6a32"/>
+ <text x="28" y="48" class="chip">MODERN COLLEGE MODEL</text>
+ <text x="28" y="135" class="label">Aligarh and modern schools</text>
+ <text x="28" y="180" class="body">Possible emphases</text>
+ <text x="28" y="220" class="body">• English and modern sciences</text>
+ <text x="28" y="255" class="body">• History and mathematics</text>
+ <text x="28" y="290" class="body">• Professional and civic learning</text>
+ <text x="28" y="340" class="body">Languages</text>
+ <text x="28" y="375" class="small">English, Urdu and other</text>
+ <text x="28" y="400" class="small">instructional languages</text>
+ <text x="28" y="445" class="body">Possible pathways</text>
+ <text x="28" y="480" class="small">Higher education, professions,</text>
+ <text x="28" y="505" class="small">government and teaching</text>
+ <text x="28" y="545" class="small">Access depended on resources</text>
+</g>
+<g transform="translate(1175 195)">
+ <rect width="340" height="570" rx="22" fill="#fff" stroke="#b39fbd" stroke-width="2"/>
+ <rect width="340" height="90" rx="22" fill="#735b81"/>
+ <rect y="65" width="340" height="25" fill="#735b81"/>
+ <text x="28" y="48" class="chip">WOMEN'S EDUCATION</text>
+ <text x="28" y="135" class="label">Schools, homes and journals</text>
+ <text x="28" y="180" class="body">Possible emphases</text>
+ <text x="28" y="220" class="body">• Home and school learning</text>
+ <text x="28" y="255" class="body">• Female teachers and hostels</text>
+ <text x="28" y="290" class="body">• Literacy, health and wider study</text>
+ <text x="28" y="340" class="body">Languages</text>
+ <text x="28" y="375" class="small">Urdu, Bengali, English and</text>
+ <text x="28" y="400" class="small">regional languages</text>
+ <text x="28" y="445" class="body">Possible pathways</text>
+ <text x="28" y="480" class="small">Teaching, writing, further study,</text>
+ <text x="28" y="505" class="small">public and professional life</text>
+ <text x="28" y="545" class="small">Access varied sharply by class/region</text>
+</g>
+<rect x="65" y="800" width="1470" height="115" rx="18" fill="#142e4c"/>
+<text x="95" y="845" class="chip">COMPARE EVERY MODEL BY THESE QUESTIONS</text>
+<text x="95" y="885" class="foot">Aims  •  Curriculum  •  Languages  •  Governance  •  Fees and patronage  •  Who could attend?  •  Credentials  •  Learner pathways</text>
+<text x="70" y="960" class="small">Historical caution: These are analytical categories, not a ranking. Individual institutions varied and changed over time.</text>
+</svg>
