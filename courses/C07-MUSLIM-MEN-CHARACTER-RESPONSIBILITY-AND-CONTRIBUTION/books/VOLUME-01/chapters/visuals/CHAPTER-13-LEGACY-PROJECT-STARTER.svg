@@ -10,32 +10,32 @@
     <rect x="88" y="190" width="724" height="128" rx="18" fill="#edf3f8" stroke="#9db0c2" stroke-width="2"/>
     <circle cx="150" cy="254" r="34" fill="#26374a"/>
     <text x="150" y="265" font-family="Arial, sans-serif" font-size="28" text-anchor="middle" fill="#ffffff">1</text>
-    <text x="760" y="240" font-size="27" text-anchor="end" fill="#14263d" direction="rtl">حقیقی ضرورت پہچانیں</text>
-    <text x="760" y="282" font-size="18" text-anchor="end" fill="#394b5d" direction="rtl">کس کو فائدہ ہوگا؟ ضرورت کی تصدیق کیسے ہوئی؟</text>
+    <text x="760" y="240" font-size="27" text-anchor="start" fill="#14263d" direction="rtl">حقیقی ضرورت پہچانیں</text>
+    <text x="760" y="282" font-size="18" text-anchor="start" fill="#394b5d" direction="rtl">کس کو فائدہ ہوگا؟ ضرورت کی تصدیق کیسے ہوئی؟</text>
 
     <rect x="88" y="345" width="724" height="128" rx="18" fill="#f1f5ed" stroke="#a9b59b" stroke-width="2"/>
     <circle cx="150" cy="409" r="34" fill="#435640"/>
     <text x="150" y="420" font-family="Arial, sans-serif" font-size="28" text-anchor="middle" fill="#ffffff">2</text>
-    <text x="760" y="395" font-size="27" text-anchor="end" fill="#263b2b" direction="rtl">متعلقہ لوگوں سے مشورہ</text>
-    <text x="760" y="437" font-size="18" text-anchor="end" fill="#435640" direction="rtl">کیا کمیونٹی اور ادارے نے اس ضرورت کو تسلیم کیا؟</text>
+    <text x="760" y="395" font-size="27" text-anchor="start" fill="#263b2b" direction="rtl">متعلقہ لوگوں سے مشورہ</text>
+    <text x="760" y="437" font-size="18" text-anchor="start" fill="#435640" direction="rtl">کیا کمیونٹی اور ادارے نے اس ضرورت کو تسلیم کیا؟</text>
 
     <rect x="88" y="500" width="724" height="128" rx="18" fill="#f8f1e9" stroke="#c5a989" stroke-width="2"/>
     <circle cx="150" cy="564" r="34" fill="#7a5634"/>
     <text x="150" y="575" font-family="Arial, sans-serif" font-size="28" text-anchor="middle" fill="#ffffff">3</text>
-    <text x="760" y="550" font-size="27" text-anchor="end" fill="#4e3926" direction="rtl">اجازت اور شفاف وسائل</text>
-    <text x="760" y="592" font-size="18" text-anchor="end" fill="#6b4c31" direction="rtl">ذمہ دار کون؟ رقم، سامان اور حساب کیسے سنبھلے گا؟</text>
+    <text x="760" y="550" font-size="27" text-anchor="start" fill="#4e3926" direction="rtl">اجازت اور شفاف وسائل</text>
+    <text x="760" y="592" font-size="18" text-anchor="start" fill="#6b4c31" direction="rtl">ذمہ دار کون؟ رقم، سامان اور حساب کیسے سنبھلے گا؟</text>
 
     <rect x="88" y="655" width="724" height="128" rx="18" fill="#edf3f8" stroke="#9db0c2" stroke-width="2"/>
     <circle cx="150" cy="719" r="34" fill="#26374a"/>
     <text x="150" y="730" font-family="Arial, sans-serif" font-size="28" text-anchor="middle" fill="#ffffff">4</text>
-    <text x="760" y="705" font-size="27" text-anchor="end" fill="#14263d" direction="rtl">دیکھ بھال اور حفاظت</text>
-    <text x="760" y="747" font-size="18" text-anchor="end" fill="#394b5d" direction="rtl">مرمت، رازداری، رضامندی اور نگرانی کا کیا انتظام ہے؟</text>
+    <text x="760" y="705" font-size="27" text-anchor="start" fill="#14263d" direction="rtl">دیکھ بھال اور حفاظت</text>
+    <text x="760" y="747" font-size="18" text-anchor="start" fill="#394b5d" direction="rtl">مرمت، رازداری، رضامندی اور نگرانی کا کیا انتظام ہے؟</text>
 
     <rect x="88" y="810" width="724" height="128" rx="18" fill="#f1f5ed" stroke="#a9b59b" stroke-width="2"/>
     <circle cx="150" cy="874" r="34" fill="#435640"/>
     <text x="150" y="885" font-family="Arial, sans-serif" font-size="28" text-anchor="middle" fill="#ffffff">5</text>
-    <text x="760" y="860" font-size="27" text-anchor="end" fill="#263b2b" direction="rtl">فائدے کا جائزہ</text>
-    <text x="760" y="902" font-size="18" text-anchor="end" fill="#435640" direction="rtl">کیا کام جاری ہے، اور کیا اس سے حقیقی فائدہ ہو رہا ہے؟</text>
+    <text x="760" y="860" font-size="27" text-anchor="start" fill="#263b2b" direction="rtl">فائدے کا جائزہ</text>
+    <text x="760" y="902" font-size="18" text-anchor="start" fill="#435640" direction="rtl">کیا کام جاری ہے، اور کیا اس سے حقیقی فائدہ ہو رہا ہے؟</text>
   </g>
 
   <rect x="88" y="972" width="724" height="130" rx="18" fill="#fff8e8" stroke="#c6a45a" stroke-width="2"/>
