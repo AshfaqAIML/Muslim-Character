@@ -3,7 +3,7 @@
 
 **Volume:** II — Engineering, Technology and Institutions  
 **Course:** E04 — Islamic Civilisation: Knowledge, Institutions, Arts and Achievements  
-**Status:** Chapters 08–09 have initial Urdu-first working packages. Chapters 10–12 remain outline-only. The proposed volume allocation (D-03) is not yet approved.
+**Status:** Chapters 08–10 have initial Urdu-first working packages. Chapters 11–12 remain outline-only. The proposed volume allocation (D-03) is not yet approved.
 
 ## Chapter 08 — Optics and Physics
 
@@ -31,8 +31,21 @@
 
 **Status:** Three-part, twelve-lesson working package committed; all 32 source leads UNVERIFIED; source collation, scholarly, educational, editorial, Urdu/Arabic, accessibility and publication gates OPEN. No DOCX/PDF or LMS integration is claimed.
 
+## Chapter 10 — Geography, Cartography and Exploration
+
+- [Standalone chapter README](CHAPTER-10-GEOGRAPHY-CARTOGRAPHY-AND-EXPLORATION/README.md)
+- [Book plan and detailed contents](CHAPTER-10-GEOGRAPHY-CARTOGRAPHY-AND-EXPLORATION/BOOK-PLAN-AND-TOC.md)
+- [Expanded Urdu-first reading edition](CHAPTER-10-GEOGRAPHY-CARTOGRAPHY-AND-EXPLORATION/EXPANDED-URDU-FIRST-READING-EDITION.md)
+- [Instructor guide and answer key](CHAPTER-10-GEOGRAPHY-CARTOGRAPHY-AND-EXPLORATION/INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md)
+- [Preliminary source register](CHAPTER-10-GEOGRAPHY-CARTOGRAPHY-AND-EXPLORATION/SOURCE-REGISTER.md) — all 32 entries UNVERIFIED
+- [Pending-work checklist](CHAPTER-10-GEOGRAPHY-CARTOGRAPHY-AND-EXPLORATION/PENDING-WORK.md)
+- [Maps gallery schematic](CHAPTER-10-GEOGRAPHY-CARTOGRAPHY-AND-EXPLORATION/VISUAL-MAPS-GALLERY.svg)
+- [Navigation toolkit schematic](CHAPTER-10-GEOGRAPHY-CARTOGRAPHY-AND-EXPLORATION/VISUAL-NAVIGATION-TOOLKIT.svg)
+
+**Status:** Three-part, twelve-lesson working package committed; all 32 source leads UNVERIFIED; source collation, specialist history-of-geography/maritime review, educational, editorial, Urdu/Arabic, accessibility and publication gates OPEN. No DOCX/PDF or LMS integration is claimed.
+
 ## Remaining planned chapters
 
-- Chapter 10 — Geography, Cartography and Exploration: outline-only.
+- Chapter 10 — Geography, Cartography and Exploration: initial Urdu-first working package committed.
 - Chapter 11 — Agriculture and Engineering: outline-only.
 - Chapter 12 — Architecture and Urban Development: outline-only.
