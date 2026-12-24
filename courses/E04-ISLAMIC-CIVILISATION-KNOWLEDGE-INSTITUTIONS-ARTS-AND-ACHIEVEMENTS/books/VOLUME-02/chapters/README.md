@@ -46,6 +46,5 @@
 
 ## Remaining planned chapters
 
-- Chapter 10 — Geography, Cartography and Exploration: initial Urdu-first working package committed.
 - Chapter 11 — Agriculture and Engineering: outline-only.
 - Chapter 12 — Architecture and Urban Development: outline-only.
