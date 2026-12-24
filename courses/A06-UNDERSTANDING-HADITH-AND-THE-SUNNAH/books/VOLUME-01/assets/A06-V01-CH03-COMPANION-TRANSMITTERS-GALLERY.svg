@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="940" viewBox="0 0 1400 940" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1120" viewBox="0 0 1400 1120" role="img" aria-labelledby="title desc">
   <title id="title">Five Companion transmitters — study gallery</title>
   <desc id="desc">A non-figurative Urdu and English text gallery presenting five Companion transmitters and representative themes: Abu Huraira and attendance/memorisation; Abdullah ibn Amr and writing; Aisha and precision in reporting; Umm Salama and women's transmission; Abdullah ibn Umar and transmission of foundational teachings. No human figures are depicted.</desc>
   <defs>
@@ -62,11 +62,13 @@
   </g>
 
   <g transform="translate(400,820)">
-    <rect width="600" height="85" rx="18" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
-    <circle cx="52" cy="42" r="26" fill="#1d4ed8"/><text x="52" y="49" text-anchor="middle" class="num">05</text>
-    <text x="96" y="36" class="name">Abdullah ibn Umar</text>
-    <text x="570" y="67" text-anchor="start" class="ur" direction="rtl">حضرت عبداللہ بن عمر رضی اللہ عنہما</text>
-    <text x="570" y="28" text-anchor="end" class="ref">Bukhari 8 — five foundations of Islam</text>
+    <rect width="600" height="220" rx="18" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+    <circle cx="52" cy="52" r="26" fill="#1d4ed8"/><text x="52" y="59" text-anchor="middle" class="num">05</text>
+    <text x="96" y="55" class="name">Abdullah ibn Umar</text>
+    <text x="570" y="102" text-anchor="start" class="ur" direction="rtl">حضرت عبداللہ بن عمر رضی اللہ عنہما</text>
+    <text x="38" y="150" class="desc">Theme: transmission of foundational teachings and careful practice.</text>
+    <text x="38" y="180" class="desc">A report associated with him presents the five foundations of Islam.</text>
+    <text x="38" y="205" class="ref">Reference: Sahih al-Bukhari 8</text>
   </g>
-  <text x="700" y="927" text-anchor="middle" class="sub">اصل مجموعے اور مطبوعہ نسخے سے حوالہ جات کا مقابلہ اشاعت سے پہلے ضروری ہے۔</text>
+  <text x="700" y="1090" text-anchor="middle" class="sub">اصل مجموعے اور مطبوعہ نسخے سے حوالہ جات کا مقابلہ اشاعت سے پہلے ضروری ہے۔</text>
 </svg>
