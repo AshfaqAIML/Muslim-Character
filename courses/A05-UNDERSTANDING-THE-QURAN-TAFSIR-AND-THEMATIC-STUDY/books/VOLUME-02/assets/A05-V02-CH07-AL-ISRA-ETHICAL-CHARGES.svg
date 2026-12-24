@@ -10,54 +10,54 @@
   <text x="600" y="238" text-anchor="middle" direction="rtl" font-size="20" font-family="sans-serif" fill="#e4edf2">عبادت سے کردار اور معاشرت تک</text>
   <g font-family="sans-serif">
     <rect x="115" y="292" width="970" height="94" rx="16" fill="#e3edf1" stroke="#9bb0bc" stroke-width="2"/>
-    <text x="1035" y="330" text-anchor="end" direction="rtl" font-size="25" fill="#183247">۱ — توحید</text>
+    <text x="1035" y="330" text-anchor="start" direction="rtl" font-size="25" fill="#183247">۱ — توحید</text>
     <text x="165" y="330" text-anchor="start" font-size="20" fill="#3d5361">17:22</text>
-    <text x="1035" y="365" text-anchor="end" direction="rtl" font-size="20" fill="#314a59">اللہ تعالیٰ کے ساتھ کسی کو شریک نہ کرنا</text>
+    <text x="1035" y="365" text-anchor="start" direction="rtl" font-size="20" fill="#314a59">اللہ تعالیٰ کے ساتھ کسی کو شریک نہ کرنا</text>
 
     <rect x="115" y="398" width="970" height="94" rx="16" fill="#e9eee4" stroke="#aab69e" stroke-width="2"/>
-    <text x="1035" y="436" text-anchor="end" direction="rtl" font-size="25" fill="#263b2b">۲ — والدین کے حقوق</text>
+    <text x="1035" y="436" text-anchor="start" direction="rtl" font-size="25" fill="#263b2b">۲ — والدین کے حقوق</text>
     <text x="165" y="436" text-anchor="start" font-size="20" fill="#52614e">17:23–25</text>
-    <text x="1035" y="471" text-anchor="end" direction="rtl" font-size="20" fill="#405341">احسان، احترام، نرم گفتگو اور دعا</text>
+    <text x="1035" y="471" text-anchor="start" direction="rtl" font-size="20" fill="#405341">احسان، احترام، نرم گفتگو اور دعا</text>
 
     <rect x="115" y="504" width="970" height="94" rx="16" fill="#f1eadf" stroke="#c9b99e" stroke-width="2"/>
-    <text x="1035" y="542" text-anchor="end" direction="rtl" font-size="25" fill="#513e28">۳ — رشتہ دار اور محتاج</text>
+    <text x="1035" y="542" text-anchor="start" direction="rtl" font-size="25" fill="#513e28">۳ — رشتہ دار اور محتاج</text>
     <text x="165" y="542" text-anchor="start" font-size="20" fill="#6b573c">17:26–28</text>
-    <text x="1035" y="577" text-anchor="end" direction="rtl" font-size="20" fill="#634e34">حق ادا کرنا، مدد اور نرم بات</text>
+    <text x="1035" y="577" text-anchor="start" direction="rtl" font-size="20" fill="#634e34">حق ادا کرنا، مدد اور نرم بات</text>
 
     <rect x="115" y="610" width="970" height="94" rx="16" fill="#e8e8f2" stroke="#b0aec8" stroke-width="2"/>
-    <text x="1035" y="648" text-anchor="end" direction="rtl" font-size="25" fill="#35334e">۴ — مالی اعتدال</text>
+    <text x="1035" y="648" text-anchor="start" direction="rtl" font-size="25" fill="#35334e">۴ — مالی اعتدال</text>
     <text x="165" y="648" text-anchor="start" font-size="20" fill="#55536c">17:27–30</text>
-    <text x="1035" y="683" text-anchor="end" direction="rtl" font-size="20" fill="#4c4a65">بخل اور اسراف دونوں سے بچنا</text>
+    <text x="1035" y="683" text-anchor="start" direction="rtl" font-size="20" fill="#4c4a65">بخل اور اسراف دونوں سے بچنا</text>
 
     <rect x="115" y="716" width="970" height="94" rx="16" fill="#f4e7e6" stroke="#cdb0ad" stroke-width="2"/>
-    <text x="1035" y="754" text-anchor="end" direction="rtl" font-size="25" fill="#572f2b">۵ — اولاد کا حقِ حیات</text>
+    <text x="1035" y="754" text-anchor="start" direction="rtl" font-size="25" fill="#572f2b">۵ — اولاد کا حقِ حیات</text>
     <text x="165" y="754" text-anchor="start" font-size="20" fill="#754b47">17:31</text>
-    <text x="1035" y="789" text-anchor="end" direction="rtl" font-size="20" fill="#69413c">غربت کے خوف سے اولاد کو قتل نہ کرنا</text>
+    <text x="1035" y="789" text-anchor="start" direction="rtl" font-size="20" fill="#69413c">غربت کے خوف سے اولاد کو قتل نہ کرنا</text>
 
     <rect x="115" y="822" width="970" height="94" rx="16" fill="#f2ecdd" stroke="#c8b991" stroke-width="2"/>
-    <text x="1035" y="860" text-anchor="end" direction="rtl" font-size="25" fill="#4e4325">۶ — عفت و پاک دامنی</text>
+    <text x="1035" y="860" text-anchor="start" direction="rtl" font-size="25" fill="#4e4325">۶ — عفت و پاک دامنی</text>
     <text x="165" y="860" text-anchor="start" font-size="20" fill="#6c603d">17:32</text>
-    <text x="1035" y="895" text-anchor="end" direction="rtl" font-size="20" fill="#5d512e">بے حیائی اور اس کے راستوں سے بچنا</text>
+    <text x="1035" y="895" text-anchor="start" direction="rtl" font-size="20" fill="#5d512e">بے حیائی اور اس کے راستوں سے بچنا</text>
 
     <rect x="115" y="928" width="970" height="94" rx="16" fill="#e2edef" stroke="#9fb9bc" stroke-width="2"/>
-    <text x="1035" y="966" text-anchor="end" direction="rtl" font-size="25" fill="#254247">۷ — جان کی حرمت اور عدل</text>
+    <text x="1035" y="966" text-anchor="start" direction="rtl" font-size="25" fill="#254247">۷ — جان کی حرمت اور عدل</text>
     <text x="165" y="966" text-anchor="start" font-size="20" fill="#46656a">17:33</text>
-    <text x="1035" y="1001" text-anchor="end" direction="rtl" font-size="20" fill="#36565a">ناحق قتل سے اجتناب، زیادتی سے ممانعت</text>
+    <text x="1035" y="1001" text-anchor="start" direction="rtl" font-size="20" fill="#36565a">ناحق قتل سے اجتناب، زیادتی سے ممانعت</text>
 
     <rect x="115" y="1034" width="970" height="94" rx="16" fill="#e9eee7" stroke="#a7b49d" stroke-width="2"/>
-    <text x="1035" y="1072" text-anchor="end" direction="rtl" font-size="25" fill="#30452e">۸ — امانت اور عہد</text>
+    <text x="1035" y="1072" text-anchor="start" direction="rtl" font-size="25" fill="#30452e">۸ — امانت اور عہد</text>
     <text x="165" y="1072" text-anchor="start" font-size="20" fill="#53664e">17:34</text>
-    <text x="1035" y="1107" text-anchor="end" direction="rtl" font-size="20" fill="#42563c">یتیم کے مال کی حفاظت اور وعدہ پورا کرنا</text>
+    <text x="1035" y="1107" text-anchor="start" direction="rtl" font-size="20" fill="#42563c">یتیم کے مال کی حفاظت اور وعدہ پورا کرنا</text>
 
     <rect x="115" y="1140" width="970" height="94" rx="16" fill="#f0e8dc" stroke="#c5b49d" stroke-width="2"/>
-    <text x="1035" y="1178" text-anchor="end" direction="rtl" font-size="25" fill="#4b3d2b">۹ — معاشی دیانت</text>
+    <text x="1035" y="1178" text-anchor="start" direction="rtl" font-size="25" fill="#4b3d2b">۹ — معاشی دیانت</text>
     <text x="165" y="1178" text-anchor="start" font-size="20" fill="#68553d">17:35</text>
-    <text x="1035" y="1213" text-anchor="end" direction="rtl" font-size="20" fill="#5c4b35">پورا ناپنا اور درست تولنا</text>
+    <text x="1035" y="1213" text-anchor="start" direction="rtl" font-size="20" fill="#5c4b35">پورا ناپنا اور درست تولنا</text>
 
     <rect x="115" y="1246" width="970" height="94" rx="16" fill="#e6e8ef" stroke="#aeb5c4" stroke-width="2"/>
-    <text x="1035" y="1284" text-anchor="end" direction="rtl" font-size="25" fill="#343b4d">۱۰ — علمی دیانت اور عاجزی</text>
+    <text x="1035" y="1284" text-anchor="start" direction="rtl" font-size="25" fill="#343b4d">۱۰ — علمی دیانت اور عاجزی</text>
     <text x="165" y="1284" text-anchor="start" font-size="20" fill="#596173">17:36–39</text>
-    <text x="1035" y="1319" text-anchor="end" direction="rtl" font-size="20" fill="#4b5365">بے علم بات سے بچنا، تکبر نہ کرنا</text>
+    <text x="1035" y="1319" text-anchor="start" direction="rtl" font-size="20" fill="#4b5365">بے علم بات سے بچنا، تکبر نہ کرنا</text>
   </g>
   <rect x="115" y="1370" width="970" height="92" rx="18" fill="#203b53"/>
   <text x="600" y="1410" text-anchor="middle" direction="rtl" font-size="24" font-family="sans-serif" fill="#ffffff">اختتام: یہ تمام ذمہ داریاں حکمت اور توحید سے مربوط ہیں</text>
