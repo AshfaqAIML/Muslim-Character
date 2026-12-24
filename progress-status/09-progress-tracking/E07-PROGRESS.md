@@ -59,13 +59,14 @@
 ### Chapter 04 — Education and Human Development
 
 - **Status:** Initial Urdu-first editorial working package; follows the controlling outline's three topics.
-- **Commit:** To be recorded after this package commit.
+- **Commit:** [08950690bb7f6fe5e03596922a4893af1b3e5570](https://github.com/AshfaqAIML/Muslim-Character/commit/08950690bb7f6fe5e03596922a4893af1b3e5570)
 - **Learner manuscript:** [Chapter 04](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/CHAPTER-04-EDUCATION-AND-HUMAN-DEVELOPMENT.md)
 - **Package README:** [Chapter 04 package](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/CHAPTER-04-README.md)
 - **Instructor answer key:** [Separate answer key](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/answer-keys/CHAPTER-04-ANSWER-KEY.md)
 - **Source register:** [Preliminary source register](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/source-registers/CHAPTER-04-SOURCE-REGISTER.md)
 - **Visuals:** [Renewal engine diagram](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/visuals/CHAPTER-04-RENEWAL-ENGINE-DIAGRAM.svg) · [Teaching commitment card](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/visuals/CHAPTER-04-TEACHING-COMMITMENT-CARD.svg)
 - **Pending work:** [Review and publication checklist](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/pending-work/CHAPTER-04-PENDING-WORK.md)
+- **Read-back:** Learner manuscript and both SVG assets were fetched from main. Both SVG tag structures passed a basic balance check and both Markdown image references were confirmed. This is structural checking, not visual rendering or browser approval.
 - **Review:** Religious source verification, qualified scholarly review, education research review, educational/safeguarding/Urdu proofing and visual/accessibility QA remain open. No DOCX/PDF or platform integration is claimed.
 
 ### Chapters 05–16
