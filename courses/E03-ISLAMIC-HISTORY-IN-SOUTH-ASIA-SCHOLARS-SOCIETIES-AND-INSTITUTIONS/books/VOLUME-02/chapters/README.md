@@ -3,7 +3,7 @@
 
 **Course:** E03 — Islamic History in South Asia: Scholars, Societies and Institutions  
 **Volume:** II (proposed allocation; D-03 remains open)  
-**Status:** 6/10 initial chapter packages committed; 0 approved manuscripts.
+**Status:** 7/10 initial chapter packages committed; 0 approved manuscripts.
 
 ## Chapter 05 — Muslim Educational and Intellectual Institutions
 
@@ -80,9 +80,23 @@
 
 **Status:** Initial detailed Urdu-first editorial package committed. All 35 source-register entries remain UNVERIFIED. Historical, Hanafi and theological specialist review, primary-source collation, Urdu proofreading, educational/accessibility review and publication approval remain open. No DOCX/PDF production or LMS integration is claimed.
 
+
+## Chapter 11 — Imam Ahmad Raza Khan and His Intellectual Heritage
+
+- [Standalone book README](CHAPTER-11-IMAM-AHMAD-RAZA-KHAN-AND-HIS-INTELLECTUAL-HERITAGE/README.md)
+- [Five-part book plan and detailed TOC](CHAPTER-11-IMAM-AHMAD-RAZA-KHAN-AND-HIS-INTELLECTUAL-HERITAGE/BOOK-PLAN-AND-TOC.md)
+- [Complete learner manuscript — five parts, twelve lessons](CHAPTER-11-IMAM-AHMAD-RAZA-KHAN-AND-HIS-INTELLECTUAL-HERITAGE/BOOK-MANUSCRIPT.md)
+- [Source register](CHAPTER-11-IMAM-AHMAD-RAZA-KHAN-AND-HIS-INTELLECTUAL-HERITAGE/SOURCE-REGISTER.md)
+- [Instructor guide and answer key](CHAPTER-11-IMAM-AHMAD-RAZA-KHAN-AND-HIS-INTELLECTUAL-HERITAGE/INSTRUCTOR-GUIDE-AND-ANSWER-KEY.md)
+- [Pending-work checklist](CHAPTER-11-IMAM-AHMAD-RAZA-KHAN-AND-HIS-INTELLECTUAL-HERITAGE/PENDING-WORK.md)
+- [Corpus map](CHAPTER-11-IMAM-AHMAD-RAZA-KHAN-AND-HIS-INTELLECTUAL-HERITAGE/VISUAL-CORPUS-MAP.svg)
+- [Legacy ecosystem visual](CHAPTER-11-IMAM-AHMAD-RAZA-KHAN-AND-HIS-INTELLECTUAL-HERITAGE/VISUAL-LEGACY-ECOSYSTEM.svg)
+
+**Status:** Expanded five-part, twelve-lesson Urdu-first book manuscript committed. All source entries remain UNVERIFIED; specialist review, Urdu proofreading, educational review, DOCX/PDF production, LMS integration and publication approval remain open.
+
 ## Remaining chapters
 
-Chapters 11–14 remain at their existing planning/outline stage. Their titles and sequence must be taken from the Volume II book specification and individual outlines; do not infer or renumber them.
+Chapters 12–14 remain at their existing planning/outline stage. Their titles and sequence must be taken from the Volume II book specification and individual outlines; do not infer or renumber them.
 
 ## Governance
 
