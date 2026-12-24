@@ -261,3 +261,13 @@ UNEP کی 2024 کی Global Resources Outlook کے مطابق دنیا میں ق�
 اس مسودے میں کوئی قرآنی عربی عبارت، آیت کا ترجمہ، حدیث کا مکمل متن یا غیر مصدقہ کلاسیکی اقتباس نقل نہیں کیا گیا۔ قرآنی، حدیثی اور کلاسیکی مآخذ کے اندراجات ابتدائی تحقیقی نشان دہی ہیں، حتمی توثیق نہیں۔ جدید سائنسی اور ماحولیاتی معلومات کے لیے ابتدائی ماخذ رجسٹر میں UNEP اور IPCC کی دستاویزات درج ہیں۔ ہر مذہبی حوالے کو منتخب مطبوعہ نسخے، مترجم، تفسیر یا شرح، مکمل سیاق اور مناسب اہلِ علم کے جائزے کے بعد ہی اشاعت کے لیے منظور کیا جا سکتا ہے۔
 
 **باب کی حیثیت:** ابتدائی تعلیمی مسودہ؛ شرعی فتویٰ، قانونی رائے، ماحولیاتی اثرات کی مقامی تشخیص یا اشاعت کی منظوری نہیں۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Environmental Ethics Poster](visuals/CHAPTER-04-ENVIRONMENTAL-ETHICS-POSTER.svg)
+
+*بصری معاونت: Environmental Ethics Poster۔*
+
+![Diagram: Household Consumption Audit](visuals/CHAPTER-04-HOUSEHOLD-CONSUMPTION-AUDIT.svg)
+
+*بصری معاونت: Household Consumption Audit۔*

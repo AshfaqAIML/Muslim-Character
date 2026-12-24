@@ -416,3 +416,13 @@
 - اشاعتی منظوری: نہیں دی گئی۔
 
 **یہ ابتدائی تعلیمی مسودہ ہے، منظور شدہ دینی نصاب، طبی مشورہ، فتویٰ یا اشاعت کے لیے تیار کتاب نہیں۔**
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Case Vignettes](visuals/CHAPTER-02-CASE-VIGNETTES.svg)
+
+*بصری معاونت: Case Vignettes۔*
+
+![Diagram: Sanctity Ladder](visuals/CHAPTER-02-SANCTITY-LADDER.svg)
+
+*بصری معاونت: Sanctity Ladder۔*

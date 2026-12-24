@@ -431,3 +431,13 @@
 - اشاعتی منظوری: نہیں دی گئی۔
 
 **یہ ابتدائی مسودہ ہے، منظور شدہ دینی نصاب، فتویٰ، قانونی مشورہ یا اشاعت کے لیے تیار کتاب نہیں۔**
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Ethics Method Flowchart](visuals/CHAPTER-01-ETHICS-METHOD-FLOWCHART.svg)
+
+*بصری معاونت: Ethics Method Flowchart۔*
+
+![Diagram: Maqasid Pentagon](visuals/CHAPTER-01-MAQASID-PENTAGON.svg)
+
+*بصری معاونت: Maqasid Pentagon۔*

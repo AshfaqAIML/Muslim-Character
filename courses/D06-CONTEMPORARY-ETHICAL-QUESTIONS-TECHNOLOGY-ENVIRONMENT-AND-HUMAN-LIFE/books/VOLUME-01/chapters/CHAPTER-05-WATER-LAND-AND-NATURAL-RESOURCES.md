@@ -281,3 +281,13 @@
 اس مسودے میں کوئی قرآنی عربی عبارت، آیت کا ترجمہ، حدیث کا مکمل متن یا غیر مصدقہ کلاسیکی اقتباس نقل نہیں کیا گیا۔ حدیثی حوالوں کی درجہ بندی، فقہی تطبیق اور قانونی موجودہ حیثیت کو منتخب مطبوعہ نسخوں، سرکاری گزٹ اور اہلِ علم و متعلقہ ماہرین کے ذریعے دوبارہ جانچنا ضروری ہے۔ بھارت کے قوانین تعلیمی مثال کے طور پر دیے گئے ہیں؛ یہ قانونی مشورہ نہیں۔
 
 **باب کی حیثیت:** ابتدائی تعلیمی مسودہ؛ شرعی فتویٰ، قانونی رائے، ملکیتی تنازع کا فیصلہ یا اشاعت کی منظوری نہیں۔
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Home Mosque Conservation Checklist](visuals/CHAPTER-05-HOME-MOSQUE-CONSERVATION-CHECKLIST.svg)
+
+*بصری معاونت: Home Mosque Conservation Checklist۔*
+
+![Diagram: Resource Rights Card](visuals/CHAPTER-05-RESOURCE-RIGHTS-CARD.svg)
+
+*بصری معاونت: Resource Rights Card۔*

@@ -557,3 +557,13 @@
 - اشاعتی منظوری: نہیں دی گئی۔
 
 **یہ ابتدائی تعلیمی مسودہ ہے، منظور شدہ دینی نصاب، طبی سفارش، فتویٰ یا اشاعت کے لیے تیار کتاب نہیں۔**
+
+## بصری معاونت — Visual learning aids
+
+![Diagram: Analysis Worksheet](visuals/CHAPTER-03-ANALYSIS-WORKSHEET.svg)
+
+*بصری معاونت: Analysis Worksheet۔*
+
+![Diagram: Maqasid Depth Chart](visuals/CHAPTER-03-MAQASID-DEPTH-CHART.svg)
+
+*بصری معاونت: Maqasid Depth Chart۔*
