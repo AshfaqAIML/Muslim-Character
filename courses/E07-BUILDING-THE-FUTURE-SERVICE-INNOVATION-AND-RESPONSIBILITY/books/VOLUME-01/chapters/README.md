@@ -83,6 +83,18 @@
 - [One-page venture plan SVG](visuals/CHAPTER-06-ONE-PAGE-VENTURE-PLAN.svg)
 - [Pending-work checklist](pending-work/CHAPTER-06-PENDING-WORK.md)
 - [Controlling chapter outline](../chapter-outlines/CHAPTER-06-OUTLINE.md)
+- [First-pass review and QA record](reviews/CHAPTER-06-REVIEW-AND-QA.md)
+
+**Chapter status:** First-pass structural/editorial review recorded 25 December 2026; manuscript remains unapproved. Source entries remain UNVERIFIED. SVG XML/render/visual QA, specialist review, Urdu, educational, safeguarding, responsive/print/accessibility, DOCX/PDF, platform and publication gates remain open.
+
+- [Chapter package README](CHAPTER-06-README.md)
+- [Learner manuscript](CHAPTER-06-SOCIAL-ENTREPRENEURSHIP.md)
+- [Instructor answer key](answer-keys/CHAPTER-06-ANSWER-KEY.md)
+- [Preliminary source register](source-registers/CHAPTER-06-SOURCE-REGISTER.md)
+- [Social enterprise model SVG](visuals/CHAPTER-06-SOCIAL-ENTERPRISE-MODEL.svg)
+- [One-page venture plan SVG](visuals/CHAPTER-06-ONE-PAGE-VENTURE-PLAN.svg)
+- [Pending-work checklist](pending-work/CHAPTER-06-PENDING-WORK.md)
+- [Controlling chapter outline](../chapter-outlines/CHAPTER-06-OUTLINE.md)
 
 **Chapter status:** Initial Urdu-first editorial draft; source, scholarly, legal/financial, educational, safeguarding, language, visual, accessibility and publication reviews remain open.
 
