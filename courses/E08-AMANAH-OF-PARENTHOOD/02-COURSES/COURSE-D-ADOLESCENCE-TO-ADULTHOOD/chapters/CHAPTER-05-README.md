@@ -18,6 +18,6 @@ D05 is a parent case laboratory for disagreement, belonging, scholarly referral 
 
 UNICEF adolescent-parenting and participation guidance, mentoring practice resources, Qur'an 3:159 and 16:125, Sahih Muslim 2594a and the official POCSO enactment locator are preliminary sources for narrow claims. U.S. mentoring programme sources are not Indian law. Current Jammu and Kashmir legal applicability and local youth-programme safeguarding standards require local specialist review. No source is VERIFIED-FOR-SCOPE.
 
-Both SVGs are committed as separate vector sources; local rendering and visual inspection remain pending. Qualified Hanafi/Ahl-e-Sunnat scholarship, adolescent/family-development, mentoring, safeguarding, Urdu/Arabic and accessibility reviews remain unassigned. DOCX/PDF, platform integration and publication approval remain pending.
+Both SVGs were rendered locally at 1600 × 1120 with Inkscape and visually inspected for Urdu shaping, text spacing, card alignment, contrast and clipping. Both passed internal production render QA; external Urdu/accessibility approval remains pending. Qualified Hanafi/Ahl-e-Sunnat scholarship, adolescent/family-development, mentoring, safeguarding, Urdu/Arabic and accessibility reviews remain unassigned. DOCX/PDF, platform integration and publication approval remain pending.
 
 D05 is a v0.1 working draft only. D-OUTLINE v1.1 remains formally unapproved.
