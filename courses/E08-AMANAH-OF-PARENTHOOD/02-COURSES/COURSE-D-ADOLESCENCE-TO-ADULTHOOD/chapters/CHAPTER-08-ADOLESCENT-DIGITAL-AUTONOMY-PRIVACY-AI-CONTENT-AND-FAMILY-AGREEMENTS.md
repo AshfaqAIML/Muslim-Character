@@ -41,6 +41,9 @@
 5. خفیہ نگرانی اور شفاف، متناسب parental oversight میں فرق کر سکے گا؛
 6. نوجوان کے ساتھ ایک قابلِ عمل digital autonomy agreement تیار اور مقررہ وقت پر review کر سکے گا؛
 7. impersonation، manipulated media، دھمکی یا استحصال کی صورت میں غیر ملامتی ردِعمل اور محفوظ referral boundary اختیار کر سکے گا۔
+8. کسی platform یا AI feature کے دعوے کو اصل policy/help documentation، تاریخ، ملک، عمر اور version کے ساتھ جانچ سکے گا؛
+9. Content Credentials/C2PA کو provenance کے ایک اشارے کے طور پر سمجھ سکے گا، نہ کہ کسی واقعے کی سچائی کا قطعی ثبوت؛
+10. AI companion کے استعمال اور حقیقی انسانی مدد کے درمیان واضح حد بیان کر سکے گا۔
 
 ## سابقہ کورسز سے تعلق اور عدم تکرار
 
@@ -64,6 +67,12 @@
 | Consent | باخبر اور آزادانہ اجازت؛ کسی ایک تصویر یا موقع کی اجازت ہر استعمال کی اجازت نہیں ہوتی۔ |
 | Proportionate oversight | مقصد، خطرے اور ضرورت کے مطابق محدود، واضح اور قابلِ نظرثانی نگرانی۔ |
 | Digital autonomy | ڈیجیٹل فیصلوں میں سمجھ بوجھ، ذمہ داری اور مناسب مدد کے ساتھ بڑھتی ہوئی خودمختاری۔ |
+| AI companion | ایسا AI tool جو مسلسل گفتگو یا دوستانہ تعلق جیسا interaction پیش کرتا ہے؛ یہ انسان یا حقیقی دوست نہیں۔ |
+| Content Credentials | فائل کے ماخذ یا درج شدہ تبدیلیوں سے متعلق metadata/provenance معلومات؛ یہ خود content کی سچائی ثابت نہیں کرتا۔ |
+| C2PA | ایسا تکنیکی معیار جو media provenance اور بعض تبدیلیوں کے بارے میں signed معلومات درج کر سکتا ہے۔ |
+| Data minimisation | کام کے لیے صرف ضروری ذاتی معلومات استعمال یا فراہم کرنا؛ غیر ضروری تفصیل نہ دینا۔ |
+| Data retention | معلومات کو محفوظ رکھنے کی مدت یا طریقہ؛ اسے فوری deletion سمجھنا درست نہیں۔ |
+| Independent corroboration | اصل دعویٰ کرنے والے سے الگ، معتبر ماخذ یا ثبوت سے تائید۔ |
 
 ---
 
@@ -268,6 +277,10 @@ National Cyber Crime Reporting Portal خواتین اور بچوں سے متعل
 6. کسی دوسرے شخص کی تصویر AI tool میں upload کرنے سے پہلے کیا سوچنا چاہیے؟
 7. اگر کسی نوجوان کی manipulated تصویر پھیلائی جائے تو والدین کا پہلا غیر ملامتی جواب کیا ہونا چاہیے؟
 8. DPDP Act کی کسی provision کو نافذ قانون کہنے سے پہلے commencement notification کیوں دیکھنا ضروری ہے؟
+9. کسی platform کی privacy policy جانچتے وقت ملک، عمر، account type، version اور تاریخ لکھنا کیوں ضروری ہے؟
+10. Content Credentials یا C2PA record کسی تصویر کے بارے میں کیا دکھا سکتا ہے، اور کیا ثابت نہیں کر سکتا؟
+11. credentials نہ ملنے سے AI-generated ہونے کا نتیجہ کیوں نہیں نکالا جا سکتا؟
+12. Family agreement میں غلطی کے بعد غیر ملامتی repair clause نوجوان کے help-seeking کو کیسے سہارا دیتا ہے؟
 
 
 ---
