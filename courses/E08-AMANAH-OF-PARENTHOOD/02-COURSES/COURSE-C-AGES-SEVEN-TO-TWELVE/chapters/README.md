@@ -2,7 +2,7 @@
 
 **Course:** C — Ages Seven to Twelve  
 **Outline revision:** C-OUTLINE v1.1  
-**Status:** Outline approval pending; C01–C05 have individual owner-directed working-draft authorization only  
+**Status:** Outline approval pending; C01–C06 have individual owner-directed working-draft authorization only  
 **Last updated:** 25 December 2026
 
 ## Chapter status
@@ -14,7 +14,7 @@
 | C03 | Parent–School Partnership: Learning Support, Communication and Follow-Through | v0.1 package committed | DRAFT-AUTHORIZED only; review pending |
 | C04 | Family Routine Improvement: Boundaries, Repair and Consistent Follow-Through | v0.1 package committed | DRAFT-AUTHORIZED only; review pending |
 | C05 | Responding to Peer Harm: Parent–School Coordination and Child Inclusion | v0.1 package committed | DRAFT-AUTHORIZED only; review pending |
-| C06 | Family Health Routines: Food Literacy, Movement, Rest and Body Respect | Not started | PENDING |
+| C06 | Family Health Routines: Food Literacy, Movement, Rest and Body Respect | v0.1 package committed | DRAFT-AUTHORIZED only; review pending |
 | C07 | Family Media Agreements: Privacy, Platform Literacy and Growing Autonomy | Not started | PENDING |
 | C08 | Fair Household Contribution: Skill-Building Without Parentification | Not started | PENDING |
 
@@ -32,7 +32,7 @@
 
 **Still open:** DOCX/PDF review exports; source-by-source specialist verification; special/inclusive-education review; educational psychologist review; child safeguarding review; legal/education-policy review; Urdu language review; external accessibility sign-off; formal outline approval; publication approval.
 
-No named reviewer or approval is implied by the presence of these files. Owner directions are limited to C01, C02, C03, C04 and C05 separately; they do not approve Course C v1.1 as a whole.
+No named reviewer or approval is implied by the presence of these files. Owner directions are limited to C01, C02, C03, C04, C05 and C06 separately; they do not approve Course C v1.1 as a whole.
 
 
 ## C02 package
@@ -77,3 +77,14 @@ No named reviewer or approval is implied by the presence of these files. Owner d
 - [Visual 2 — Child support and inclusion plan](visuals/CHAPTER-05-CHILD-SUPPORT-AND-INCLUSION-PLAN.svg)
 
 **Production check:** Both SVGs rendered at 1600 × 1100 with Inkscape and visually inspected for Nastaliq Urdu shaping, text contrast, spacing, footer visibility and clipping. DOCX/PDF review exports have not been generated. School safeguarding, child-protection, educational-psychology, disability-inclusion and Urdu review remain pending. C05 is DRAFT-AUTHORIZED only; formal Course C outline approval and publication are not granted.
+
+
+## C06 package
+
+- [Learner manuscript](CHAPTER-06-FAMILY-HEALTH-ROUTINES-FOOD-LITERACY-MOVEMENT-REST-AND-BODY-RESPECT.md)
+- [Instructor answer key](answer-keys/CHAPTER-06-INSTRUCTOR-ANSWER-KEY.md)
+- [Preliminary source register](source-registers/CHAPTER-06-SOURCE-REGISTER.md)
+- [Visual 1 — Health-claim appraisal and family health literacy](visuals/CHAPTER-06-HEALTH-CLAIM-APPRAISAL-AND-FAMILY-HEALTH-LITERACY.svg)
+- [Visual 2 — Flexible family health routine design](visuals/CHAPTER-06-FLEXIBLE-FAMILY-HEALTH-ROUTINE-DESIGN.svg)
+
+**Production check:** Both SVGs rendered locally at 1600 × 1100 with Inkscape and were visually inspected for Urdu shaping, legibility, contrast, spacing, connector placement and clipping; no visible overlap or clipping was found. The RBSK 2.0 PDF page-image screenshot attempts failed and the limitation is recorded in the source register. DOCX/PDF review exports have not been generated. Paediatric/public-health, registered dietitian/nutrition, physical/adapted-activity, disability-inclusion/body-respect, evidence-methods and Urdu/accessibility reviews remain pending. C06 is DRAFT-AUTHORIZED only; no source is VERIFIED-FOR-SCOPE and no publication approval is implied.
