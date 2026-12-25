@@ -17,7 +17,7 @@
 | C06 | Family Health Routines: Food Literacy, Movement, Rest and Body Respect | v0.1 package committed | DRAFT-AUTHORIZED only; review pending |
 | C07 | Family Media Agreements: Privacy, Platform Literacy and Growing Autonomy | v0.1 package committed | DRAFT-AUTHORIZED only; review pending |
 | C08 | Fair Household Contribution: Skill-Building Without Parentification | v0.1 package committed | DRAFT-AUTHORIZED only; review pending |
-| C08 | Fair Household Contribution: Skill-Building Without Parentification | Not started | PENDING |
+| C08 | Fair Household Contribution: Skill-Building Without Parentification | v0.1 package committed | DRAFT-AUTHORIZED only; review pending |
 
 ## C01 package
 
