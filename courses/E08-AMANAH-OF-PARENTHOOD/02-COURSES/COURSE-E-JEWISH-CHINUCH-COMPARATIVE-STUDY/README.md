@@ -4,7 +4,7 @@
 **Proposed size:** 8 chapters · approximately 18 guided hours (planning estimate).  
 **Outline revision:** E-OUTLINE v1.1.  
 **Status:** revised outline draft; curriculum-owner, Jewish-studies, Islamic-scholarly and comparative-method approval pending.  
-**Manuscript status:** E01–E05 v0.2; E06–E08 v0.1 limited teaching-unit packages. All remain DRAFT-AUTHORIZED working drafts only, with specialist review and publication hold active.
+**Manuscript status:** E01–E06 v0.2; E07–E08 v0.1 limited teaching-unit packages. All remain DRAFT-AUTHORIZED working drafts only, with specialist review and publication hold active.
 
 ## Purpose
 
@@ -148,3 +148,10 @@ Following E07, the curriculum owner directed continuation to E08 with “nxt”.
 E08 teaches a traceable claim-audit method. Its required case examines the claim that Jewish pregnant women solve mathematics problems to increase fetal intelligence. The bounded search did not locate a reliable origin or a source verifying this as a general Jewish practice; reviewed prenatal-learning studies concern auditory/speech-related outcomes and do not establish mathematics exercises as a way to raise general fetal IQ. The chapter distinguishes Chabad-hosted community guidance from universal Jewish practice and scientific efficacy, and avoids blame toward pregnant women for ordinary emotions or distress. It includes a second source-critical audit, an audit sheet and the required 5–7 minute public-facing assessment.
 
 The preliminary register contains ten external source locators plus internal prerequisites. All external sources remain LOCATED-ONLINE; none is VERIFIED-FOR-SCOPE. Full Chabad page/footnote collation, primary/secondary source appraisal, specialist Jewish-studies, maternal-health/developmental, research-methods and media-literacy review, Urdu/English editing, external accessibility review, platform integration and publication approval remain open. Both SVGs have passed internal render/visual inspection at 1600 × 1100 with no visible clipping or overlap; independent Urdu/RTL/accessibility review remains pending. This completes the eight limited Course E working packages, not formal course approval or publication permission.
+
+
+## E06 v0.2 working-package expansion
+
+E06 has been expanded in place to v0.2 as a limited teaching-unit draft. The learner manuscript distinguishes textual obligation, halakhic interpretation, institutional education, lived practice and measured outcomes; includes worked cases on *Kiddushin*, Rambam, Bais Yaakov and contemporary educational research; adds a reusable Parent-Role Claim Audit and transfer dossier. The instructor guide now provides a 120-minute teaching sequence, three case calibrations, outcome/evidence checks, 40-point rubric calibration and critical-error remediation.
+
+The source register corrects the *Kiddushin* 29b:9 locator, Ilan Fuchs's publisher metadata and the Naomi Seidman Bais Yaakov chapter reference; refreshes the Horwitz et al., Israeli household-duties and Fishman records; and adds the YIVO historical entry on Sarah Schenirer. All external sources remain LOCATED-ONLINE; none is VERIFIED-FOR-SCOPE. The two original E06 SVGs remain embedded and unchanged; the previous internal render/inspection record is retained. No fresh render, specialist sign-off or publication approval is claimed.
