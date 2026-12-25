@@ -74,11 +74,13 @@ No online locator alone warrants VERIFIED-FOR-SCOPE. The E08 status labels are U
 
 No reviewer names, appointments or approvals are recorded.
 
+**Visual production check:** Both C02 SVGs were rendered at 1600 × 1100 with Inkscape and visually inspected on 25 December 2026. This is internal production QA only, not external accessibility approval.
+
 ## Approval state
 
 - Learner manuscript: DRAFT.
 - Instructor answer key: DRAFT.
 - Source register: preliminary; specialist verification pending.
-- SVGs: draft production assets; visual/accessibility review pending.
+- SVGs: rendered at 1600 × 1100 with Inkscape and visually inspected for Nastaliq shaping, contrast, spacing and clipping; specialist and external accessibility review pending.
 - Course C outline: revised draft; formal approval pending.
 - Publication: NOT APPROVED.
