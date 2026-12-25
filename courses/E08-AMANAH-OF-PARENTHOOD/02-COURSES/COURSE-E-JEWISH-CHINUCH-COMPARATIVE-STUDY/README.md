@@ -51,7 +51,7 @@ Required reviewers include Jewish-studies and rabbinic/community specialists, a 
 
 E-OUTLINE v1.1 remains a proposed revision only. E01–E08 now exist as limited **DRAFT-AUTHORIZED** working packages; this direction does not formally approve the outline, accept the source plan, appoint reviewers, certify sources or permit publication. Formal outline approvals remain 0/8, sources VERIFIED-FOR-SCOPE remain 0, and publication approvals remain 0. Independent scholarly, community-context, research-methods, language, accessibility and specialist review gates remain open.
 
-The [Course E consolidated package audit](../../09-PROGRESS-TRACKING/COURSE-E-CONSOLIDATED-AUDIT-2026-12-25.md) records the remaining pedagogical, visual-embedding, render-QA and tracking harmonisation work. Post-audit update (25 December 2026): E04's two SVGs are now embedded in the learner manuscript with relative paths, alt text and Urdu captions; E05 and E08 still require their learner-file embeds.
+The [Course E consolidated package audit](../../09-PROGRESS-TRACKING/COURSE-E-CONSOLIDATED-AUDIT-2026-12-25.md) records the remaining pedagogical, visual-embedding, render-QA and tracking harmonisation work. Post-audit update (25 December 2026): E04 and E05 now have both SVGs embedded in their learner manuscripts with relative paths, alt text and Urdu captions; E05's two diagrams have also passed internal render/inspection. E08 still requires its learner-file embeds.
 
 
 ## Chapter 01 pre-production work
@@ -86,7 +86,7 @@ The [E03 learner manuscript](chapters/CHAPTER-03-PREGNANCY-AND-BIRTH-IN-SELECTED
 
 Course E follows the learner/instructor design established in Course C — Ages Seven to Twelve. The pedagogical structure is adopted without importing Course C subject matter into Jewish studies. Each E chapter must function as a teachable learning unit: introduction and central principle; observable outcomes; prerequisites and scope boundaries; structured teaching parts; worked examples; applied case laboratory; learner activities; reusable worksheet or dossier; self-assessment; glossary; summary and sources; two chapter-specific SVGs; and a separate instructor key with lesson timing, outcome mapping, model responses, analytic rubric and teaching safeguards.
 
-See [Course E — Chapter Development and Teaching Standard](CHAPTER-DEVELOPMENT-STANDARD.md). E01–E03 are v0.2 expanded teaching units; E04–E05 are v0.1 first-draft teaching units; E06–E08 must use the standard from the outset. The E08 Academic Standards, E-OUTLINE v1.1 and independent review gates remain controlling.
+See [Course E — Chapter Development and Teaching Standard](CHAPTER-DEVELOPMENT-STANDARD.md). E01–E03 and E05 are v0.2 expanded teaching units; E04 and E06–E08 are v0.1 first-draft teaching units. The E08 Academic Standards, E-OUTLINE v1.1 and independent review gates remain controlling. The E08 Academic Standards, E-OUTLINE v1.1 and independent review gates remain controlling.
 
 
 ## E01 v0.2 teaching-unit retrofit — 25 December 2026
@@ -110,7 +110,7 @@ The two SVG source assets are [Home-Learning Ecosystem](chapters/visuals/CHAPTER
 
 ## E05 limited working package — 25 December 2026
 
-The curriculum owner directed continuation to E05 with "Next" after E04. E05 is DRAFT-AUTHORIZED for a limited v0.1 working package only. The [learner manuscript](chapters/CHAPTER-05-CHINUCH-AND-GRADUAL-RELIGIOUS-LEARNING.md), [instructor key](chapters/answer-keys/CHAPTER-05-INSTRUCTOR-ANSWER-KEY.md), [preliminary source register](chapters/source-registers/CHAPTER-05-SOURCE-REGISTER.md) and [pending-work record](chapters/CHAPTER-05-PENDING-WORK.md) are present, together with two SVG working assets. The chapter keeps Mishnah Avot 5:21, Sukkah 42a, Kiddushin 29a–30a and Rambam's later codification distinct. It does not turn them into one age schedule, universal Jewish practice or a modern developmental scale.
+The curriculum owner directed continuation to E05 with "Next" after E04. E05 remains DRAFT-AUTHORIZED for a limited working package only and has been pedagogically expanded to v0.2. The [learner manuscript](chapters/CHAPTER-05-CHINUCH-AND-GRADUAL-RELIGIOUS-LEARNING.md) is approximately 5,078 words and now distinguishes Mishnah Avot 5:21, Sukkah 42a, Kiddushin 29a and 30a, Bava Batra 21a, and Rambam's separate Talmud Torah 1:2 and 1:6 discussions. The [instructor key](chapters/answer-keys/CHAPTER-05-INSTRUCTOR-ANSWER-KEY.md) retains its 110-minute lesson and 40-point rubric. The [preliminary source register](chapters/source-registers/CHAPTER-05-SOURCE-REGISTER.md) contains ten external locators, all LOCATED-ONLINE only; none is VERIFIED-FOR-SCOPE. Both SVGs are embedded in the learner manuscript and passed internal 1600 × 1100 Inkscape render/visual inspection. Independent Hebrew/Aramaic collation, rabbinic/Jewish-studies and Jewish-education appraisal, Urdu/English review and external accessibility review remain pending.
 
 Nine source locators are recorded, all LOCATED-ONLINE only; no source is VERIFIED-FOR-SCOPE. Exact Hebrew/Aramaic collation, qualified Jewish-studies/rabbinic and Jewish education review, Urdu/English review, internal SVG rendering, accessibility review, platform integration and publication approval remain open. E06–E08 remain PENDING.
 
