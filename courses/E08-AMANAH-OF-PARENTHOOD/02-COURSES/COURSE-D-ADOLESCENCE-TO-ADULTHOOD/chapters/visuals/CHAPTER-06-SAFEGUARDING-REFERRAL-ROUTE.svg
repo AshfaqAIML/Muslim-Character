@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1120" viewBox="0 0 1600 1120" role="img" aria-labelledby="title desc">
+<title id="title">Safeguarding referral decision route</title>
+<desc id="desc">A bilingual flowchart starting when a young person raises a concern. It distinguishes immediate danger, a child-protection concern, and non-urgent support. Immediate emergencies use 112; Child Helpline 1098 is an entry point for child-protection assistance. Local procedures require verification.</desc>
+<defs>
+<style>
+.bg{fill:#f5f7fb}.navy{fill:#142b4a}.white{fill:#fff}.ink{fill:#18324d}.muted{fill:#536a80}
+.start{fill:#e6f0f6;stroke:#7ea3bd;stroke-width:2}.decision{fill:#fff;stroke:#6c8ba8;stroke-width:3}
+.emergency{fill:#fff0ec;stroke:#d48b72;stroke-width:2}.protect{fill:#edf4e9;stroke:#87ad83;stroke-width:2}.support{fill:#f0eef8;stroke:#a29ac7;stroke-width:2}
+.title{font:700 40px 'Inter',Arial,sans-serif;fill:#fff}.sub{font:500 25px 'Noto Naskh Arabic','Noto Sans Arabic',serif;fill:#eaf1f8}
+.eng{font:700 25px 'Inter',Arial,sans-serif;fill:#18324d}.urdu{font:500 27px 'Noto Naskh Arabic','Noto Sans Arabic',serif;fill:#18324d}
+.body{font:500 19px 'Inter',Arial,sans-serif;fill:#52677e}.label{font:700 19px 'Inter',Arial,sans-serif;fill:#35536d}
+.foot{font:500 19px 'Inter',Arial,sans-serif;fill:#314c66}
+</style>
+<marker id="arrow" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#6c8ba8"/></marker>
+</defs>
+<rect class="bg" width="1600" height="1120"/>
+<rect class="navy" width="1600" height="160"/>
+<text class="title" x="72" y="76">Choose the Right Support Route</text>
+<text class="sub" x="1520" y="127" text-anchor="end" direction="rtl" unicode-bidi="plaintext">صورتِ حال کے مطابق محفوظ مدد تک پہنچیں</text>
+
+<rect class="start" x="500" y="205" width="600" height="108" rx="20"/>
+<text class="eng" x="800" y="250" text-anchor="middle">A young person raises a concern</text>
+<text class="urdu" x="800" y="289" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">نوجوان کسی تشویش یا نقصان کی بات بتاتا ہے</text>
+<path d="M800 313 V360" stroke="#6c8ba8" stroke-width="5" marker-end="url(#arrow)"/>
+
+<path class="decision" d="M800 360 L1065 465 L800 570 L535 465 Z"/>
+<text class="eng" x="800" y="452" text-anchor="middle">Is anyone in immediate danger?</text>
+<text class="urdu" x="800" y="495" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">کیا اس وقت فوری خطرہ موجود ہے؟</text>
+
+<!-- yes branch -->
+<path d="M535 465 H260 V628" stroke="#6c8ba8" stroke-width="5" fill="none" marker-end="url(#arrow)"/>
+<text class="label" x="365" y="442" text-anchor="middle">YES</text>
+<rect class="emergency" x="60" y="645" width="400" height="190" rx="20"/>
+<text class="eng" x="260" y="692" text-anchor="middle">Immediate emergency</text>
+<text class="urdu" x="260" y="736" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">فوری ہنگامی صورتِ حال</text>
+<text class="eng" x="260" y="780" text-anchor="middle">112 — emergency response</text>
+<text class="body" x="260" y="812" text-anchor="middle">Move to safety; do not confront.</text>
+
+<!-- no branch -->
+<path d="M1065 465 H1340 V628" stroke="#6c8ba8" stroke-width="5" fill="none" marker-end="url(#arrow)"/>
+<text class="label" x="1235" y="442" text-anchor="middle">NO / NOT CLEAR</text>
+<rect class="decision" x="1120" y="645" width="420" height="190" rx="20"/>
+<text class="eng" x="1330" y="692" text-anchor="middle">Possible coercion, exploitation</text>
+<text class="eng" x="1330" y="722" text-anchor="middle">or child-protection concern?</text>
+<text class="urdu" x="1330" y="770" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">کیا جبر، استحصال یا تحفظ کا خدشہ ہے؟</text>
+
+<!-- no / yes from right decision -->
+<path d="M1220 835 V890 H800 V930" stroke="#6c8ba8" stroke-width="5" fill="none" marker-end="url(#arrow)"/>
+<text class="label" x="1020" y="880" text-anchor="middle">NO — support / consult</text>
+<rect class="support" x="600" y="940" width="400" height="136" rx="18"/>
+<text class="eng" x="800" y="986" text-anchor="middle">Health / psychosocial support</text>
+<text class="urdu" x="800" y="1025" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">صحت یا نفسیاتی مدد</text>
+<text class="body" x="800" y="1054" text-anchor="middle">Qualified professional; safe follow-up.</text>
+
+<path d="M1440 835 V880 H1290 V930" stroke="#6c8ba8" stroke-width="5" fill="none" marker-end="url(#arrow)"/>
+<text class="label" x="1390" y="874" text-anchor="middle">YES</text>
+<rect class="protect" x="1070" y="940" width="470" height="136" rx="18"/>
+<text class="eng" x="1305" y="981" text-anchor="middle">Child-protection referral</text>
+<text class="urdu" x="1305" y="1021" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">بچوں کے تحفظ کے ادارے سے رجوع</text>
+<text class="body" x="1305" y="1052" text-anchor="middle">1098 / DCPU / CWC / safeguarding lead</text>
+
+<!-- bottom note panel overlay? -->
+<rect x="55" y="870" width="460" height="206" rx="18" fill="#e8edf2" stroke="#c3d0dd" stroke-width="2"/>
+<text class="eng" x="285" y="918" text-anchor="middle">Keep the roles clear</text>
+<text class="urdu" x="285" y="961" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">ذمہ داریوں کا فرق واضح رکھیں</text>
+<text class="body" x="285" y="1002" text-anchor="middle">Parents support and refer.</text>
+<text class="body" x="285" y="1033" text-anchor="middle">Professionals assess and act.</text>
+<text class="body" x="285" y="1061" text-anchor="middle">No investigation or legal verdict.</text>
+</svg>
