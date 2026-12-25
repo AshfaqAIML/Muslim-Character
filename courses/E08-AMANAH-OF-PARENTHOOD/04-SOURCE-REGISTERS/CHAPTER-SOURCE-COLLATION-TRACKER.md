@@ -65,7 +65,7 @@ PENDING → LOCATED → COLLATED → APPRAISED → REVIEWED → ACCEPTED-FOR-CHA
 | E05 | Chinuch and gradual religious learning | Exact Mishnah/Talmud texts/translations; named rabbinic commentaries; community-specific education material; Jewish education research. | LOCATED — preliminary 9-entry dossier created; Hebrew/Aramaic collation and specialist appraisal pending; no source VERIFIED-FOR-SCOPE |
 | E06 | Parental education, gender and family roles | Exact primary text/translation; named rabbinic interpretation; girls' education history; Jewish community sources; gender/family sociology and lived-practice research | LOCATED — 11 preliminary source locators mapped to limited claims; primary collation and specialist appraisal pending; no source VERIFIED-FOR-SCOPE |
 | E07 | Bounded Jewish–Islamic comparison | Jewish primary texts and rabbinic interpretation; Qur'an/Hadith/tafsir/Hanafi scholarship; research on chinuch/tarbiyah terminology; D08 comparative method | LOCATED — ten external preliminary locators plus internal prerequisites; source plan not accepted; no source VERIFIED-FOR-SCOPE; specialist collation and review pending |
-| E08 | Fact-checking Jewish parenting claims | Jewish primary/community sources; academic Jewish studies/pregnancy research; medical/developmental evidence; misinformation research; D08 methods. | PENDING |
+| E08 | Fact-checking Jewish parenting claims | Jewish primary/community sources; academic Jewish studies/pregnancy research; medical/developmental evidence; misinformation research; D08 methods. | LOCATED — ten external locators plus internal prerequisites are recorded; source plan not accepted, claim-level appraisal and specialist review pending; no source VERIFIED-FOR-SCOPE |
 
 ### A01 status note — 25 December 2026
 
@@ -203,3 +203,8 @@ E07 has a preliminary source register with ten external online locators and one 
 ### E08 status note — 25 December 2026
 
 E08 has a preliminary source register with ten external source locators plus internal prerequisites. The dossier includes Chabad-hosted pregnancy guidance and a named Chabad-community Q&A; prenatal sound and language-learning systematic reviews (2023 and 2026); a 2024 music-intervention systematic review; a 2024 online reproductive-health misinformation review; NICHD/NHS pregnancy mental-health information; and UNESCO fact-checking methodology. The mathematics claim was decomposed into practice, identity, prevalence and causal-effect sub-claims. A bounded search did not locate a reliable earliest origin or evidence verifying it as a general Jewish practice; the reviewed science sources do not establish mathematics exercises as a way to increase general fetal intelligence. The external sources remain LOCATED-ONLINE; no source is VERIFIED-FOR-SCOPE. Both SVGs were rendered at 1600 × 1100 with Inkscape and visually inspected; no visible clipping or overlap was found. External Urdu/RTL/accessibility and specialist review remain pending.
+
+
+### E08 completion and Course E audit status — 25 December 2026
+
+E08's limited v0.1 learner manuscript, instructor key, preliminary source register, pending-work record, README and two SVG assets are present. Its ten external locators remain LOCATED-ONLINE only; none is VERIFIED-FOR-SCOPE. E08 is DRAFT-AUTHORIZED, not outline-approved or publication-approved. The [Course E consolidated package audit](../09-PROGRESS-TRACKING/COURSE-E-CONSOLIDATED-AUDIT-2026-12-25.md) records the eight-package inventory and remaining cross-course work.
