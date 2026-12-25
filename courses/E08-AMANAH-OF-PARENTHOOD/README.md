@@ -5,7 +5,7 @@
 **Workspace:** E08-AMANAH-OF-PARENTHOOD  
 **Status:** Proposed advanced programme architecture and chapter-outline workspace  
 **Permanent catalogue status:** Pending owner approval  
-**Manuscript status:** No E08 learner chapters have been drafted in this workspace  
+**Manuscript status:** Limited DRAFT-AUTHORIZED learner and instructor working packages are present across Courses A–E; none is approved for publication  
 **Review status:** All specialist and publication gates remain open
 
 ---
