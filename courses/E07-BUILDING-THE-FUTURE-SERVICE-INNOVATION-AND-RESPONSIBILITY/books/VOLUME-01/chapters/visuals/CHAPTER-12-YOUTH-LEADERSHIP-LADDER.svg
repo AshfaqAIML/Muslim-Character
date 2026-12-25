@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1000" viewBox="0 0 1200 1000" role="img" aria-labelledby="title desc">
+<title id="title">نوجوانوں کی قیادت: ذمہ داری کی سیڑھی</title>
+<desc id="desc">چھ مراحل پر مشتمل عمودی خاکہ: مشاہدہ، معاونت، زیرِ نگرانی قیادت، منصوبہ بندی، طے شدہ اختیار میں خودمختاری، اور نئے ساتھی کی رہنمائی۔ ہر مرحلہ صلاحیت اور حفاظت کے مطابق آگے بڑھتا ہے۔</desc>
+<rect x="12" y="12" width="1176" height="976" rx="28" fill="#F7F8F4" stroke="#526B5B" stroke-width="3"/>
+<text x="600" y="72" text-anchor="middle" font-family="Noto Nastaliq Urdu, Noto Naskh Arabic, sans-serif" font-size="34" fill="#1E3529" direction="rtl">نوجوانوں کی قیادت</text>
+<text x="600" y="112" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="18" fill="#51665B">PROGRESSIVE RESPONSIBILITY · صلاحیت کے ساتھ ذمہ داری</text>
+<g stroke="#78917B" stroke-width="3" fill="none">
+  <path d="M600 236 V258 M600 356 V378 M600 476 V498 M600 596 V618 M600 716 V738"/>
+</g>
+<g fill="#78917B">
+  <path d="M590 250 L600 263 L610 250 Z"/>
+  <path d="M590 370 L600 383 L610 370 Z"/>
+  <path d="M590 490 L600 503 L610 490 Z"/>
+  <path d="M590 610 L600 623 L610 610 Z"/>
+  <path d="M590 730 L600 743 L610 730 Z"/>
+</g>
+<g font-family="Noto Nastaliq Urdu, Noto Naskh Arabic, sans-serif" text-anchor="middle" direction="rtl">
+  <rect x="105" y="140" width="990" height="96" rx="18" fill="#E3EEE5" stroke="#70917A" stroke-width="2"/>
+  <circle cx="155" cy="188" r="28" fill="#294737"/>
+  <text x="155" y="197" font-family="Noto Sans, sans-serif" font-size="22" fill="#FFFFFF">1</text>
+  <text x="620" y="178" font-size="25" fill="#203C2B">مشاہدہ</text>
+  <text x="620" y="212" font-size="18" fill="#385342">کام دیکھیں، سوال کریں، طریقہ سمجھیں</text>
+
+  <rect x="105" y="260" width="990" height="96" rx="18" fill="#E5F0F4" stroke="#6A91A2" stroke-width="2"/>
+  <circle cx="155" cy="308" r="28" fill="#345B6A"/>
+  <text x="155" y="317" font-family="Noto Sans, sans-serif" font-size="22" fill="#FFFFFF">2</text>
+  <text x="620" y="298" font-size="25" fill="#1F3D4C">معاونت</text>
+  <text x="620" y="332" font-size="18" fill="#314D5A">واضح اور محدود کام انجام دیں</text>
+
+  <rect x="105" y="380" width="990" height="96" rx="18" fill="#F4EEDC" stroke="#A68B4B" stroke-width="2"/>
+  <circle cx="155" cy="428" r="28" fill="#725D2D"/>
+  <text x="155" y="437" font-family="Noto Sans, sans-serif" font-size="22" fill="#FFFFFF">3</text>
+  <text x="620" y="418" font-size="25" fill="#594824">زیرِ نگرانی قیادت</text>
+  <text x="620" y="452" font-size="18" fill="#6A5631">چھوٹے کام کی قیادت، mentor کی مدد</text>
+
+  <rect x="105" y="500" width="990" height="96" rx="18" fill="#ECE9F5" stroke="#8A7AA9" stroke-width="2"/>
+  <circle cx="155" cy="548" r="28" fill="#55466F"/>
+  <text x="155" y="557" font-family="Noto Sans, sans-serif" font-size="22" fill="#FFFFFF">4</text>
+  <text x="620" y="538" font-size="25" fill="#40365D">منصوبہ بندی اور رابطہ</text>
+  <text x="620" y="572" font-size="18" fill="#51466F">ٹیم، وقت اور وسائل کو منظم کریں</text>
+
+  <rect x="105" y="620" width="990" height="96" rx="18" fill="#E5EFEA" stroke="#6C9283" stroke-width="2"/>
+  <circle cx="155" cy="668" r="28" fill="#315D4A"/>
+  <text x="155" y="677" font-family="Noto Sans, sans-serif" font-size="22" fill="#FFFFFF">5</text>
+  <text x="620" y="658" font-size="25" fill="#203C2B">مناسب خودمختاری</text>
+  <text x="620" y="692" font-size="18" fill="#395543">طے شدہ اختیار میں فیصلہ اور جواب دہی</text>
+
+  <rect x="105" y="740" width="990" height="96" rx="18" fill="#F4E8E1" stroke="#A67A65" stroke-width="2"/>
+  <circle cx="155" cy="788" r="28" fill="#684737"/>
+  <text x="155" y="797" font-family="Noto Sans, sans-serif" font-size="22" fill="#FFFFFF">6</text>
+  <text x="620" y="778" font-size="25" fill="#533528">نئے ساتھی کی رہنمائی</text>
+  <text x="620" y="812" font-size="18" fill="#684737">سیکھا ہوا علم آگے منتقل کریں</text>
+</g>
+<rect x="105" y="865" width="990" height="82" rx="16" fill="#294737"/>
+<text x="600" y="899" text-anchor="middle" font-family="Noto Nastaliq Urdu, Noto Naskh Arabic, sans-serif" font-size="19" fill="#FFFFFF" direction="rtl">اگلا مرحلہ عمر سے نہیں؛ مہارت، تیاری اور خطرے سے طے ہو۔</text>
+<text x="600" y="929" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="14" fill="#E2EEE4">LEARN · PRACTISE · REVIEW · GROW</text>
+</svg>
