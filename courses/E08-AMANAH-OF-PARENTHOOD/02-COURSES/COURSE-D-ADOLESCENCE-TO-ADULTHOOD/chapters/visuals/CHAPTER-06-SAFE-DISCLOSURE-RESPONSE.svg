@@ -17,7 +17,7 @@
 <rect class="bg" width="1600" height="1120"/>
 <rect class="navy" x="0" y="0" width="1600" height="172"/>
 <text class="title" x="76" y="82">A Safe First Response</text>
-<text class="sub" x="1520" y="135" text-anchor="end" direction="rtl" unicode-bidi="plaintext">کسی نوجوان کی بات سننے کا محفوظ پہلا طریقہ</text>
+<text class="sub" x="1450" y="135" text-anchor="end" direction="rtl" unicode-bidi="plaintext">کسی نوجوان کی بات سننے کا محفوظ پہلا طریقہ</text>
 <text class="small" x="78" y="222">A caregiver supports safety and referral; the caregiver does not investigate or decide the allegation.</text>
 
 <!-- four steps -->
@@ -25,51 +25,51 @@
   <rect class="card" x="72" y="275" width="870" height="150" rx="22"/>
   <circle cx="135" cy="350" r="34" fill="#1d6884"/><text class="num" x="135" y="359" text-anchor="middle">1</text>
   <text class="step" x="195" y="337">Pause and listen</text>
-  <text class="urdu" x="900" y="382" text-anchor="end" direction="rtl" unicode-bidi="plaintext">پرسکون رہیں اور پوری توجہ سے سنیں</text>
+  <text class="urdu" x="800" y="382" text-anchor="end" direction="rtl" unicode-bidi="plaintext">پرسکون رہیں اور پوری توجہ سے سنیں</text>
   <text class="small" x="195" y="402">Let the young person speak at their own pace.</text>
 
   <path d="M507 427 V458" stroke="#6c8ba8" stroke-width="5" marker-end="url(#arrow)"/>
   <rect class="card" x="72" y="470" width="870" height="150" rx="22"/>
   <circle cx="135" cy="545" r="34" fill="#1d6884"/><text class="num" x="135" y="554" text-anchor="middle">2</text>
   <text class="step" x="195" y="532">Reassure — do not promise secrecy</text>
-  <text class="urdu" x="900" y="576" text-anchor="end" direction="rtl" unicode-bidi="plaintext">تسلی دیں، مگر مکمل رازداری کا وعدہ نہ کریں</text>
+  <text class="urdu" x="800" y="576" text-anchor="end" direction="rtl" unicode-bidi="plaintext">تسلی دیں، مگر مکمل رازداری کا وعدہ نہ کریں</text>
   <text class="small" x="195" y="598">“You are not in trouble. I may need help to keep you safe.”</text>
 
   <path d="M507 622 V653" stroke="#6c8ba8" stroke-width="5" marker-end="url(#arrow)"/>
   <rect class="card" x="72" y="665" width="870" height="150" rx="22"/>
   <circle cx="135" cy="740" r="34" fill="#1d6884"/><text class="num" x="135" y="749" text-anchor="middle">3</text>
   <text class="step" x="195" y="727">Check immediate safety</text>
-  <text class="urdu" x="900" y="771" text-anchor="end" direction="rtl" unicode-bidi="plaintext">فوری حفاظت اور موجودہ خطرے کو دیکھیں</text>
+  <text class="urdu" x="800" y="771" text-anchor="end" direction="rtl" unicode-bidi="plaintext">فوری حفاظت اور موجودہ خطرے کو دیکھیں</text>
   <text class="small" x="195" y="793">Ask only brief, open, safety-focused questions.</text>
 
   <path d="M507 817 V848" stroke="#6c8ba8" stroke-width="5" marker-end="url(#arrow)"/>
   <rect class="card" x="72" y="860" width="870" height="150" rx="22"/>
   <circle cx="135" cy="935" r="34" fill="#1d6884"/><text class="num" x="135" y="944" text-anchor="middle">4</text>
   <text class="step" x="195" y="922">Refer to qualified support</text>
-  <text class="urdu" x="900" y="966" text-anchor="end" direction="rtl" unicode-bidi="plaintext">متعلقہ ماہر یا تحفظی ادارے سے رجوع کریں</text>
+  <text class="urdu" x="800" y="966" text-anchor="end" direction="rtl" unicode-bidi="plaintext">متعلقہ ماہر یا تحفظی ادارے سے رجوع کریں</text>
   <text class="small" x="195" y="988">Follow current local safeguarding and emergency procedures.</text>
 </g>
 
 <!-- avoid panel -->
 <rect class="warn" x="990" y="275" width="538" height="735" rx="24"/>
 <text class="paneltitle" x="1035" y="332">Do not</text>
-<text class="urduavoid" x="1480" y="390" text-anchor="end" direction="rtl" unicode-bidi="plaintext">ان کاموں سے گریز کریں</text>
+<text class="urduavoid" x="1370" y="390" text-anchor="end" direction="rtl" unicode-bidi="plaintext">ان کاموں سے گریز کریں</text>
 <g>
   <circle cx="1058" cy="478" r="8" fill="#ad5a36"/>
   <text class="avoid" x="1085" y="486">Interrogate or lead the answers</text>
-  <text class="urduavoid" x="1480" y="530" text-anchor="end" direction="rtl" unicode-bidi="plaintext">تفتیش یا جواب دینے پر مجبور نہ کریں</text>
+  <text class="urduavoid" x="1370" y="530" text-anchor="end" direction="rtl" unicode-bidi="plaintext">تفتیش یا جواب دینے پر مجبور نہ کریں</text>
 
   <circle cx="1058" cy="610" r="8" fill="#ad5a36"/>
   <text class="avoid" x="1085" y="618">Confront the person of concern</text>
-  <text class="urduavoid" x="1480" y="662" text-anchor="end" direction="rtl" unicode-bidi="plaintext">خود جا کر متعلقہ شخص سے مقابلہ نہ کریں</text>
+  <text class="urduavoid" x="1370" y="662" text-anchor="end" direction="rtl" unicode-bidi="plaintext">خود جا کر متعلقہ شخص سے مقابلہ نہ کریں</text>
 
   <circle cx="1058" cy="742" r="8" fill="#ad5a36"/>
   <text class="avoid" x="1085" y="750">Force repeated retelling</text>
-  <text class="urduavoid" x="1480" y="794" text-anchor="end" direction="rtl" unicode-bidi="plaintext">بار بار واقعہ سنانے پر مجبور نہ کریں</text>
+  <text class="urduavoid" x="1370" y="794" text-anchor="end" direction="rtl" unicode-bidi="plaintext">بار بار واقعہ سنانے پر مجبور نہ کریں</text>
 
   <circle cx="1058" cy="874" r="8" fill="#ad5a36"/>
   <text class="avoid" x="1085" y="882">Share details publicly</text>
-  <text class="urduavoid" x="1480" y="926" text-anchor="end" direction="rtl" unicode-bidi="plaintext">بات کو عام یا غیر متعلقہ افراد سے شیئر نہ کریں</text>
+  <text class="urduavoid" x="1370" y="926" text-anchor="end" direction="rtl" unicode-bidi="plaintext">بات کو عام یا غیر متعلقہ افراد سے شیئر نہ کریں</text>
 </g>
 <rect x="72" y="1040" width="1456" height="54" rx="16" fill="#dce9f1"/>
 <text class="small" x="800" y="1075" text-anchor="middle">Support first. Safety next. Qualified referral — never a parent-led investigation.</text>
