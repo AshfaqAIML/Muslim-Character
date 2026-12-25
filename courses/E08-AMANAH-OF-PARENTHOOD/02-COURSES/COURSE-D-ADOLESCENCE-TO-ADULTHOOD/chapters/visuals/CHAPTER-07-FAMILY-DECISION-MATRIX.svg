@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1120" viewBox="0 0 1600 1120" role="img" aria-labelledby="title desc">
+<title id="title">Family decision matrix for three education and work options</title>
+<desc id="desc">A bilingual framework for comparing three fictional pathways across recognition and entry requirements, total cost, accessibility, evidence of outcomes, youth preference and uncertainty. A bottom sequence reminds families to listen, verify, compare, decide and review.</desc>
+<defs>
+<style>
+.bg{fill:#f4f7fb}.navy{fill:#142b4a}.panel{fill:#fff;stroke:#d3deea;stroke-width:2}.head{fill:#e7f0f7}.cell{fill:#fff}.left{fill:#edf2f6}
+.title{font:700 41px 'Inter',Arial,sans-serif;fill:#fff}.sub{font:500 24px 'Noto Naskh Arabic','Noto Sans Arabic',serif;fill:#eaf1f8}
+.eng{font:700 21px 'Inter',Arial,sans-serif;fill:#18324d}.urdu{font:500 21px 'Noto Naskh Arabic','Noto Sans Arabic',serif;fill:#18324d}
+.small{font:500 17px 'Inter',Arial,sans-serif;fill:#52677e}.colhead{font:700 22px 'Inter',Arial,sans-serif;fill:#18324d}
+.step{font:700 20px 'Inter',Arial,sans-serif;fill:#fff}.stepurdu{font:500 20px 'Noto Naskh Arabic','Noto Sans Arabic',serif;fill:#eaf1f8}
+</style>
+</defs>
+<rect class="bg" width="1600" height="1120"/>
+<rect class="navy" width="1600" height="158"/>
+<text class="title" x="72" y="72">Compare Options — Don't Rank the Person</text>
+<text class="sub" x="1300" y="122" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">تین راستوں کا موازنہ کریں، نوجوان کی قدر کا نہیں</text>
+<text class="small" x="800" y="205" text-anchor="middle">Fill each cell with a source, date, known fact or “unknown — verify”. No invented scores.</text>
+
+<!-- matrix -->
+<rect class="panel" x="55" y="250" width="1490" height="650" rx="22"/>
+<rect class="head" x="75" y="270" width="1450" height="90" rx="10"/>
+<text class="colhead" x="105" y="322">Compare</text>
+<text class="colhead" x="500" y="322" text-anchor="middle">Option A</text>
+<text class="colhead" x="950" y="322" text-anchor="middle">Option B</text>
+<text class="colhead" x="1400" y="322" text-anchor="middle">Option C</text>
+
+<g stroke="#d5e0ea" stroke-width="2">
+<path d="M420 270 V890 M725 270 V890 M1175 270 V890"/>
+<path d="M75 360 H1525 M75 448 H1525 M75 536 H1525 M75 624 H1525 M75 712 H1525 M75 800 H1525 M75 890 H1525"/>
+</g>
+<g>
+<rect class="left" x="75" y="360" width="345" height="88"/>
+<text class="eng" x="105" y="397">Recognition + entry</text>
+<text class="urdu" x="390" y="430" text-anchor="end" direction="rtl" unicode-bidi="plaintext">منظوری اور داخلے کی شرط</text>
+
+<rect class="left" x="75" y="448" width="345" height="88"/>
+<text class="eng" x="105" y="485">Total cost + funding</text>
+<text class="urdu" x="390" y="518" text-anchor="end" direction="rtl" unicode-bidi="plaintext">مکمل خرچ اور مالی مدد</text>
+
+<rect class="left" x="75" y="536" width="345" height="88"/>
+<text class="eng" x="105" y="573">Access + location</text>
+<text class="urdu" x="390" y="606" text-anchor="end" direction="rtl" unicode-bidi="plaintext">رسائی، سفر اور مقام</text>
+
+<rect class="left" x="75" y="624" width="345" height="88"/>
+<text class="eng" x="105" y="661">Learning + experience</text>
+<text class="urdu" x="390" y="694" text-anchor="end" direction="rtl" unicode-bidi="plaintext">سیکھنے اور عملی تجربے کا موقع</text>
+
+<rect class="left" x="75" y="712" width="345" height="88"/>
+<text class="eng" x="105" y="749">Outcomes + uncertainty</text>
+<text class="urdu" x="390" y="782" text-anchor="end" direction="rtl" unicode-bidi="plaintext">نتائج اور غیر یقینی باتیں</text>
+
+<rect class="left" x="75" y="800" width="345" height="90"/>
+<text class="eng" x="105" y="837">Youth preference + Plan B</text>
+<text class="urdu" x="390" y="872" text-anchor="end" direction="rtl" unicode-bidi="plaintext">نوجوان کی ترجیح اور متبادل منصوبہ</text>
+</g>
+
+<g class="small">
+<text x="570" y="400" text-anchor="middle">Official proof / date</text><text x="570" y="424" text-anchor="middle">Unknowns to verify</text>
+<text x="875" y="400" text-anchor="middle">Official proof / date</text><text x="875" y="424" text-anchor="middle">Unknowns to verify</text>
+<text x="1350" y="400" text-anchor="middle">Official proof / date</text><text x="1350" y="424" text-anchor="middle">Unknowns to verify</text>
+
+<text x="570" y="488" text-anchor="middle">Fees, travel, tools, time</text><text x="570" y="512" text-anchor="middle">Funding conditions</text>
+<text x="875" y="488" text-anchor="middle">Fees, travel, tools, time</text><text x="875" y="512" text-anchor="middle">Funding conditions</text>
+<text x="1350" y="488" text-anchor="middle">Fees, travel, tools, time</text><text x="1350" y="512" text-anchor="middle">Funding conditions</text>
+
+<text x="570" y="576" text-anchor="middle">Transport, campus, digital</text><text x="570" y="600" text-anchor="middle">Accommodation / support</text>
+<text x="875" y="576" text-anchor="middle">Transport, campus, digital</text><text x="875" y="600" text-anchor="middle">Accommodation / support</text>
+<text x="1350" y="576" text-anchor="middle">Transport, campus, digital</text><text x="1350" y="600" text-anchor="middle">Accommodation / support</text>
+
+<text x="570" y="664" text-anchor="middle">Curriculum, practice, mentor</text><text x="570" y="688" text-anchor="middle">Credential / progression</text>
+<text x="875" y="664" text-anchor="middle">Curriculum, practice, mentor</text><text x="875" y="688" text-anchor="middle">Credential / progression</text>
+<text x="1350" y="664" text-anchor="middle">Curriculum, practice, mentor</text><text x="1350" y="688" text-anchor="middle">Credential / progression</text>
+
+<text x="570" y="752" text-anchor="middle">Data, claim, period, method</text><text x="570" y="776" text-anchor="middle">Unknowns / alternative evidence</text>
+<text x="875" y="752" text-anchor="middle">Data, claim, period, method</text><text x="875" y="776" text-anchor="middle">Unknowns / alternative evidence</text>
+<text x="1350" y="752" text-anchor="middle">Data, claim, period, method</text><text x="1350" y="776" text-anchor="middle">Unknowns / alternative evidence</text>
+
+<text x="570" y="840" text-anchor="middle">Young person's own words</text><text x="570" y="866" text-anchor="middle">Next step / review date</text>
+<text x="875" y="840" text-anchor="middle">Young person's own words</text><text x="875" y="866" text-anchor="middle">Next step / review date</text>
+<text x="1350" y="840" text-anchor="middle">Young person's own words</text><text x="1350" y="866" text-anchor="middle">Next step / review date</text>
+</g>
+
+<g>
+<rect x="75" y="950" width="270" height="105" rx="16" fill="#235f80"/>
+<text class="step" x="210" y="990" text-anchor="middle">LISTEN</text>
+<text class="stepurdu" x="210" y="1027" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">نوجوان کو سنیں</text>
+
+<rect x="375" y="950" width="270" height="105" rx="16" fill="#2f7185"/>
+<text class="step" x="510" y="990" text-anchor="middle">VERIFY</text>
+<text class="stepurdu" x="510" y="1027" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">معلومات کی تصدیق کریں</text>
+
+<rect x="675" y="950" width="270" height="105" rx="16" fill="#477d8b"/>
+<text class="step" x="810" y="990" text-anchor="middle">COMPARE</text>
+<text class="stepurdu" x="810" y="1027" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">راستوں کا موازنہ کریں</text>
+
+<rect x="975" y="950" width="270" height="105" rx="16" fill="#527d83"/>
+<text class="step" x="1110" y="990" text-anchor="middle">DECIDE</text>
+<text class="stepurdu" x="1110" y="1027" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">مشترکہ اگلا قدم طے کریں</text>
+
+<rect x="1275" y="950" width="270" height="105" rx="16" fill="#5b777c"/>
+<text class="step" x="1410" y="990" text-anchor="middle">REVIEW</text>
+<text class="stepurdu" x="1410" y="1027" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">مقررہ وقت پر جائزہ لیں</text>
+</g>
+</svg>
