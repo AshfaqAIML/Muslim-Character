@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Initial editorial drafts for Chapters 01–13.** The remaining 3 chapters are outline-only. Nothing on this page or in the draft packages has been reviewed or approved by qualified scholars; religious references remain research leads pending verification.
+**Status: Initial editorial drafts for Chapters 01–14.** The remaining 2 chapters are outline-only. Nothing on this page or in the draft packages has been reviewed or approved by qualified scholars; religious references remain research leads pending verification.
 
 ## Book Identity
 
@@ -120,3 +120,8 @@ Chapter 11 has an initial Urdu-first working package: learner manuscript, separa
 ## Production note — Chapters 12–13 (25 December 2026)
 
 Initial Urdu-first working packages exist for Chapter 12 — Youth Leadership and Mentorship — and Chapter 13 — Collaboration Across Communities. Each includes a learner manuscript, separate instructor answer key, preliminary source register, package README, pending-work checklist and two original SVGs embedded in the learner Markdown. Chapter 12 records native-size static Inkscape visual inspection; Chapter 13's SVGs have received RTL text-layout corrections and native-size inspection. Browser/print/assistive review, scholarly and specialist review, safeguarding, educational review, DOCX/PDF production and LMS/CMS integration remain open. All source leads remain UNVERIFIED; approved manuscripts remain 0. D-03/D-04 remain owner decisions.
+
+
+## Production note — Chapter 14 (25 December 2026)
+
+Chapter 14 — Building Sustainable Projects — has an initial Urdu-first working package: learner manuscript, separate instructor answer key, preliminary source register, package README, pending-work checklist and two original SVGs embedded in the learner Markdown. It covers financial, human and mission sustainability; founder exit, operations documentation and leadership succession; stress testing, single-point failures and review-board oversight. Religious source locators and contemporary organisational research leads remain UNVERIFIED. No financial, legal, accounting, Shariah, safeguarding or regulatory approval is claimed. Specialist, educational, language, visual/accessibility, DOCX/PDF, LMS/CMS and publication gates remain open. D-03/D-04 remain owner decisions.
