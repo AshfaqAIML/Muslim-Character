@@ -9,7 +9,7 @@
 - **Volume:** I
 - **Chapter Number:** 6
 - **Target Learner:** 16–30
-- **Chapter Status:** Initial Urdu-first editorial working package — review pending
+- **Chapter Status:** Initial Urdu-first editorial working package — first-pass review recorded 25 December 2026; specialist and publication gates open
 
 **Status: Initial Urdu-first editorial package committed 25 December 2026.** This remains an unapproved working draft. No religious, historical, institutional or modern research source has been verified; all human review and publication gates remain open.
 
@@ -89,11 +89,11 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
+- Full manuscript: Initial Urdu-first working draft committed; first-pass review recorded; approval pending
 - Source collation: Not started
 - Scholarly review: Not started
 - Educational review: Not started
-- Editorial review: Not started
+- Editorial review: First-pass structural/editorial review recorded; independent review pending
 - Publication: Not started
 
 ## Editorial Notes
