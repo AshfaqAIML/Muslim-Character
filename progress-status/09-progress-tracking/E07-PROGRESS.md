@@ -18,7 +18,7 @@
 | Approved manuscripts | 0/16 | No approval claimed |
 | DOCX/PDF learner editions | 0 | Not produced |
 | DOCX/PDF instructor editions | 0 | Not produced |
-| Browser/print/assistive visual QA | 0/15 chapters | Native-size static SVG checks recorded for Chapters 12–14; Chapter 15 render check pending; responsive browser/print/assistive QA pending |
+| Browser/print/assistive visual QA | 0/15 chapters | Native-size static SVG checks recorded for Chapters 12–15; responsive browser/print/assistive QA pending |
 | Learning-platform integration | 0/15 chapters | Not claimed |
 
 ## Chapter frontier
