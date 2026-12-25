@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1200" viewBox="0 0 1500 1200" role="img" aria-labelledby="title desc">
+<title id="title">ایک صفحے کی دیانت دار جائزہ رپورٹ</title>
+<desc id="desc">عوامی جائزہ رپورٹ کا نو حصوں والا خاکہ: مقصد، مستفید افراد، سرگرمیاں، نتائج، شواہد، آواز، کمی، اگلے اقدامات اور وسائل۔</desc>
+<defs><style>.bg{fill:#f7f5ef}.card{fill:#fff;stroke:#58776c;stroke-width:3}.head{fill:#dce9e2;stroke:#527567;stroke-width:3}.warn{fill:#f5eadc;stroke:#a67d4e;stroke-width:3}.u{font-family:"Noto Naskh Arabic","Noto Sans Arabic",serif;fill:#1d2b32}.e{font-family:Arial,sans-serif;fill:#52636a}</style></defs>
+<rect class="bg" width="1500" height="1200"/>
+<text x="750" y="70" text-anchor="middle" class="u" font-size="46" font-weight="700">ایک صفحے کی دیانت دار جائزہ رپورٹ</text>
+<text x="750" y="115" text-anchor="middle" class="e" font-size="21">A concise public report: evidence, limitations and next steps</text>
+<rect x="150" y="155" width="1200" height="110" rx="18" class="head"/>
+<text x="750" y="205" text-anchor="middle" class="u" font-size="34" font-weight="700">منصوبہ، مدت اور مقصد</text>
+<text x="750" y="240" text-anchor="middle" class="e" font-size="18">Project identity • reporting period • intended purpose</text>
+<g>
+<rect x="100" y="310" width="400" height="155" rx="18" class="card"/><text x="300" y="365" text-anchor="middle" class="u" font-size="30" font-weight="700">کس کے لیے؟</text><text x="300" y="415" text-anchor="middle" class="u" font-size="22">مستفید افراد اور رسائی کی حد</text>
+<rect x="550" y="310" width="400" height="155" rx="18" class="card"/><text x="750" y="365" text-anchor="middle" class="u" font-size="30" font-weight="700">کیا کیا؟</text><text x="750" y="415" text-anchor="middle" class="u" font-size="22">سرگرمیاں اور outputs</text>
+<rect x="1000" y="310" width="400" height="155" rx="18" class="card"/><text x="1200" y="365" text-anchor="middle" class="u" font-size="30" font-weight="700">کیا بدلا؟</text><text x="1200" y="415" text-anchor="middle" class="u" font-size="22">outcomes، baseline اور ہدف</text>
+<rect x="100" y="505" width="400" height="155" rx="18" class="card"/><text x="300" y="560" text-anchor="middle" class="u" font-size="30" font-weight="700">شواہد کی حد</text><text x="300" y="610" text-anchor="middle" class="u" font-size="22">missing data اور غیر یقینی</text>
+<rect x="550" y="505" width="400" height="155" rx="18" class="card"/><text x="750" y="560" text-anchor="middle" class="u" font-size="30" font-weight="700">لوگوں کی آواز</text><text x="750" y="610" text-anchor="middle" class="u" font-size="22">رائے، شکایت اور جواب</text>
+<rect x="1000" y="505" width="400" height="155" rx="18" class="warn"/><text x="1200" y="560" text-anchor="middle" class="u" font-size="30" font-weight="700">کمی اور ناکامی</text><text x="1200" y="610" text-anchor="middle" class="u" font-size="22">کیا نہ ہوا؟ کیا سیکھا؟</text>
+<rect x="250" y="700" width="450" height="155" rx="18" class="head"/><text x="475" y="755" text-anchor="middle" class="u" font-size="30" font-weight="700">اگلے اقدامات</text><text x="475" y="805" text-anchor="middle" class="u" font-size="22">ذمہ دار، مدت اور دوبارہ جائزہ</text>
+<rect x="800" y="700" width="450" height="155" rx="18" class="card"/><text x="1025" y="755" text-anchor="middle" class="u" font-size="30" font-weight="700">وسائل کا خلاصہ</text><text x="1025" y="805" text-anchor="middle" class="u" font-size="22">مجاز اور قابلِ فہم وضاحت</text>
+</g>
+<rect x="150" y="910" width="1200" height="150" rx="22" class="warn"/>
+<text x="750" y="970" text-anchor="middle" class="u" font-size="34" font-weight="700">اعداد کے ساتھ تعریف، مدت اور denominator بھی لکھیں</text>
+<text x="750" y="1020" text-anchor="middle" class="e" font-size="20">Do not expose identities; never claim more than the evidence supports.</text>
+</svg>
