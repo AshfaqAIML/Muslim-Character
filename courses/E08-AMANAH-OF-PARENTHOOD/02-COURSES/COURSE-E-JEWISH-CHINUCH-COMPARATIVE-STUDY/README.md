@@ -67,20 +67,20 @@ Following the curriculum owner's directions to start and continue E01, the owner
 
 The [E01 production index](chapters/README.md) records the chapter files, visual assets and pending review gates. The exact parental-obligation passage is located at **Babylonian Talmud, Kiddushin 29a:10**. An earlier E01 pre-production edit that listed 29b:1 was inaccurate and has been corrected in the chapter source records.
 
-E02 was subsequently directed as the next limited working package and is now DRAFT-AUTHORIZED only. E04–E08 remain PENDING; the E03 direction authorises only the limited v0.1 package described below.
+E02 was subsequently directed as the next limited working package and is now DRAFT-AUTHORIZED only. At this historical point in the sequence, E04–E08 remained PENDING; later owner directions are recorded below. The E03 direction authorises only the limited v0.1 package described below.
 
 
 ## E02 limited working package — 25 December 2026
 
 Following completion of E01, the curriculum owner directed the next syllabus chapter with “nxt”. The owner register records **DRAFT-AUTHORIZED for E02 only**. This permits the limited v0.1 Urdu-first learner manuscript, instructor answer key, preliminary source register and two SVG assets. It does not formally approve E-OUTLINE v1.1, accept the source plan, appoint reviewers, certify any source or permit publication.
 
-The [E02 production package](chapters/README.md) includes the learner chapter, instructor key, source dossier, pending-work record and two rendered/inspected SVGs. E04–E08 remain PENDING.
+The [E02 production package](chapters/README.md) includes the learner chapter, instructor key, source dossier, pending-work record and two rendered/inspected SVGs. At the time of this historical E02 entry, E04–E08 remained PENDING; subsequent directions are recorded below.
 
 ## E03 limited working package — 25 December 2026
 
 Following the E02 package, the curriculum owner directed the next syllabus chapter with “nxt”. The owner register records **DRAFT-AUTHORIZED for E03 only**. This permits a limited v0.1 Urdu-first learner manuscript, separate instructor answer key, preliminary source register, pending-work record and two SVG working assets. It does not formally approve E-OUTLINE v1.1, accept the source plan, appoint reviewers, certify sources or permit publication.
 
-The [E03 learner manuscript](chapters/CHAPTER-03-PREGNANCY-AND-BIRTH-IN-SELECTED-JEWISH-SOURCES-AND-COMMUNITIES.md) distinguishes biblical and rabbinic references, Chabad-hosted guidance, named birth/naming customs, qualitative accounts and scientific evidence used only to correct misinformation. Its claims remain bounded by their community, date and sample; no clinical guidance or universal Jewish pregnancy rule is offered. The [source register](chapters/source-registers/CHAPTER-03-SOURCE-REGISTER.md), [instructor answer key](chapters/answer-keys/CHAPTER-03-INSTRUCTOR-ANSWER-KEY.md) and [pending-work record](chapters/CHAPTER-03-PENDING-WORK.md) identify unresolved work. Both SVG diagrams were rendered and visually inspected locally; independent language, accessibility and scholarly review remain pending. E04–E08 remain PENDING.
+The [E03 learner manuscript](chapters/CHAPTER-03-PREGNANCY-AND-BIRTH-IN-SELECTED-JEWISH-SOURCES-AND-COMMUNITIES.md) distinguishes biblical and rabbinic references, Chabad-hosted guidance, named birth/naming customs, qualitative accounts and scientific evidence used only to correct misinformation. Its claims remain bounded by their community, date and sample; no clinical guidance or universal Jewish pregnancy rule is offered. The [source register](chapters/source-registers/CHAPTER-03-SOURCE-REGISTER.md), [instructor answer key](chapters/answer-keys/CHAPTER-03-INSTRUCTOR-ANSWER-KEY.md) and [pending-work record](chapters/CHAPTER-03-PENDING-WORK.md) identify unresolved work. Both SVG diagrams were rendered and visually inspected locally; independent language, accessibility and scholarly review remain pending. At the time of this historical E03 entry, E04–E08 remained PENDING; subsequent directions are recorded below.
 
 ## Course E chapter development standard
 
@@ -105,7 +105,7 @@ Following the completion of E03, the curriculum owner directed continuation to t
 
 The [E04 learner manuscript](chapters/CHAPTER-04-HOME-RITUAL-AND-EARLY-CHILDHOOD-LEARNING.md) studies selected household, family, language, ritual and institutional learning contexts. It keeps E05's close study of chinuch and gradual religious learning separate. The [instructor key](chapters/answer-keys/CHAPTER-04-INSTRUCTOR-ANSWER-KEY.md) includes a 110-minute teaching sequence, outcome-to-evidence map, model responses and 40-point analytic rubric. The [preliminary source register](chapters/source-registers/CHAPTER-04-SOURCE-REGISTER.md) records eight source locators and claim boundaries; all remain LOCATED-ONLINE only and none is VERIFIED-FOR-SCOPE. The [pending-work record](chapters/CHAPTER-04-PENDING-WORK.md) identifies the remaining collation, full-text, specialist, Urdu, accessibility and release work.
 
-The two SVG source assets are [Home-Learning Ecosystem](chapters/visuals/CHAPTER-04-HOME-LEARNING-ECOSYSTEM.svg) and [Contextual Practice Evidence Ladder](chapters/visuals/CHAPTER-04-CONTEXTUAL-PRACTICE-EVIDENCE-LADDER.svg). Both were rendered at 1600 × 1100 with Inkscape and visually inspected; no visible text clipping, overlap or connector collision was found. External accessibility and Urdu typography review, formal outline approval, source-plan acceptance, specialist review, platform integration and publication approval remain open. E05–E08 remain PENDING.
+The two SVG source assets are [Home-Learning Ecosystem](chapters/visuals/CHAPTER-04-HOME-LEARNING-ECOSYSTEM.svg) and [Contextual Practice Evidence Ladder](chapters/visuals/CHAPTER-04-CONTEXTUAL-PRACTICE-EVIDENCE-LADDER.svg). Both were rendered at 1600 × 1100 with Inkscape and visually inspected; no visible text clipping, overlap or connector collision was found. External accessibility and Urdu typography review, formal outline approval, source-plan acceptance, specialist review, platform integration and publication approval remain open. Historical note: when this original E04 package entry was written, E05–E08 had not yet received their later owner directions; see the dated package updates below for current states and E04 v0.2.
 
 ### E04 v0.2 teaching-unit retrofit — 25 December 2026
 
