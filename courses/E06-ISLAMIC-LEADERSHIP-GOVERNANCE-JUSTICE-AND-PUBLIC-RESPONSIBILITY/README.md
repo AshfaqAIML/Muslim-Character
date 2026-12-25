@@ -2,7 +2,7 @@
 
 **School E — Islamic Civilisation, Leadership and the Future** · Permanent course ID E06
 
-This is the E06 course architecture and manuscript workspace. The course has 16 controlling chapter outlines. **Chapters 02–13 now have initial Urdu-first working packages**; the other chapters remain at their documented planning stages. No manuscript has been approved or published.
+This is the E06 course architecture and manuscript workspace. The course has 16 controlling chapter outlines. **Chapters 02–14 now have initial Urdu-first working packages**; the other chapters remain at their documented planning stages. No manuscript has been approved or published.
 
 ## Documents
 
@@ -18,7 +18,7 @@ This is the E06 course architecture and manuscript workspace. The course has 16 
 - Planned volumes: 1 · Planned chapters: 16
 - Target age: 17+ · Prerequisites: A03, B01, D01 and E01
 - Language: Urdu-first; Arabic source text only after verification; limited English support
-- Current first-draft repository count: 12/16 learner manuscripts; 12/16 instructor keys; 12/16 preliminary source registers; 24 SVG working assets; 0 approved manuscripts
+- Current first-draft repository count: 13/16 learner manuscripts; 13/16 instructor keys; 13/16 preliminary source registers; 26 SVG working assets; 0 approved manuscripts
 - Chapter 02 package: learner manuscript, separate answer key, preliminary source register, two SVG working assets, README and pending-work checklist
 - Chapter 03 package: learner manuscript, separate answer key, preliminary source register, two SVG working assets, README and pending-work checklist
 - Chapter 04 package: learner manuscript, separate answer key, preliminary source register, two SVG working assets embedded in the learner manuscript, README and pending-work checklist
@@ -31,7 +31,7 @@ This is the E06 course architecture and manuscript workspace. The course has 16 
 - [Chapter 11 package](books/VOLUME-01/chapters/CHAPTER-11-README.md): learner manuscript, separate answer key, preliminary source register, two embedded SVG working assets, README and pending-work checklist
 - [Chapter 12 package](books/VOLUME-01/chapters/CHAPTER-12-README.md): learner manuscript, separate answer key, preliminary source register, two embedded SVG working assets, README and pending-work checklist
 - Chapter 01: previously reported as prepared in the conversation handoff, but no committed package was found in the master-branch read-back; it is not included in repository counts until integrated and verified.
-- Status: **In progress — initial Chapter 02–12 working packages; all source and review gates remain open**
+- Status: **In progress — initial Chapter 02–14 working packages; all source and review gates remain open**
 
 ## E06 progress dashboard
 
@@ -175,4 +175,16 @@ See [E06-PROGRESS.md](../../progress-status/09-progress-tracking/E06-PROGRESS.md
 - No Qur'anic or Hadith wording is quoted. All Qur'anic, Hadith, classical and modern research leads remain UNVERIFIED pending printed-source collation and specialist review.
 - Qualified Sunni Hanafi/Ahl-e-Sunnat, Islamic governance, modern institutional/legal, educational, Urdu/Arabic, safeguarding, privacy and publication reviews remain open.
 - Two SVGs are embedded in the learner manuscript; native render, RTL, mobile, print and assistive-technology QA remain open.
+- DOCX/PDF and website/CMS integration have not been performed. D-03 and D-04 remain curriculum-owner decisions.
+
+
+## Chapter 14 review state
+
+- The chapter follows the role spectrum, volunteer discipline and leadership-pipeline outline.
+- It distinguishes imams, teachers, organisers, advocates and behind-the-scenes contributors, and compares neighbourhood, town and city contexts.
+- Volunteer commitments, workload, burnout prevention, rotation and team care are treated without romanticising overwork or diagnosing individuals.
+- Youth progression is gradual and subject to competence, consent, supervision and safeguarding; shadowing, mentorship and handover are distinguished.
+- All Qur'anic, Hadith, classical and modern research leads remain UNVERIFIED. No religious text is quoted verbatim.
+- Qualified Sunni Hanafi/Ahl-e-Sunnat, Islamic governance, safeguarding, youth participation, privacy, educational, Urdu and publication review remain open.
+- Two SVGs are embedded in the learner manuscript; actual rendering, RTL, mobile, print and assistive-technology QA remain open.
 - DOCX/PDF and website/CMS integration have not been performed. D-03 and D-04 remain curriculum-owner decisions.

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">کمیونٹی قیادت کے تکمیلی کردار</title>
+<desc id="desc">مرکز میں مشترک خدمت، اس کے گرد دینی رہنما، استاد، منتظم، نمائندہ، خاموش خدمت گزار اور نوجوان رہنما کے کردار۔</desc>
+<rect width="1200" height="760" rx="24" fill="#f7f5ef"/>
+<text x="600" y="65" text-anchor="middle" font-size="36" font-family="Noto Naskh Arabic, serif" fill="#172b3a">کمیونٹی قیادت کے تکمیلی کردار</text>
+<text x="600" y="105" text-anchor="middle" font-size="19" font-family="sans-serif" fill="#52616b">Different roles contribute to one shared service mission</text>
+<circle cx="600" cy="395" r="132" fill="#172b3a"/>
+<text x="600" y="382" text-anchor="middle" font-size="34" font-family="Noto Naskh Arabic, serif" fill="#fff">مشترک</text>
+<text x="600" y="427" text-anchor="middle" font-size="34" font-family="Noto Naskh Arabic, serif" fill="#fff">خدمت</text>
+<g font-family="Noto Naskh Arabic, serif" text-anchor="middle" fill="#172b3a">
+<rect x="65" y="175" width="290" height="130" rx="18" fill="#e4eee9" stroke="#497c68" stroke-width="3"/><text x="210" y="228" font-size="28">دینی رہنما</text><text x="210" y="267" font-size="18">رہنمائی اور اخلاقی تعلیم</text>
+<rect x="455" y="145" width="290" height="130" rx="18" fill="#e8edf5" stroke="#536d91" stroke-width="3"/><text x="600" y="198" font-size="28">استاد</text><text x="600" y="237" font-size="18">علم اور صلاحیت سازی</text>
+<rect x="845" y="175" width="290" height="130" rx="18" fill="#f4eadb" stroke="#a4773c" stroke-width="3"/><text x="990" y="228" font-size="28">منتظم</text><text x="990" y="267" font-size="18">تنظیم اور رابطہ</text>
+<rect x="65" y="505" width="290" height="130" rx="18" fill="#f4eadb" stroke="#a4773c" stroke-width="3"/><text x="210" y="558" font-size="28">نمائندہ</text><text x="210" y="597" font-size="18">آواز اور حق کی وکالت</text>
+<rect x="455" y="535" width="290" height="130" rx="18" fill="#e4eee9" stroke="#497c68" stroke-width="3"/><text x="600" y="588" font-size="28">نوجوان رہنما</text><text x="600" y="627" font-size="18">تدریجی ذمہ داری</text>
+<rect x="845" y="505" width="290" height="130" rx="18" fill="#e8edf5" stroke="#536d91" stroke-width="3"/><text x="990" y="558" font-size="28">خاموش خدمت گزار</text><text x="990" y="597" font-size="18">پس منظر کی بنیادی خدمت</text>
+</g>
+<g stroke="#71877f" stroke-width="4" fill="none"><path d="M355 240 L480 320 M600 275 V255 M845 240 L720 320 M355 570 L480 470 M600 535 V535 M845 570 L720 470"/></g>
+<text x="600" y="720" text-anchor="middle" font-size="17" font-family="sans-serif" fill="#52616b">Roles are complementary; no single person should be expected to do everything.</text>
+</svg>

@@ -22,7 +22,7 @@
 | 11 | Rights, Protection and Human Dignity | Initial seven-file Urdu-first working package committed | [Learner manuscript](CHAPTER-11-RIGHTS-PROTECTION-AND-HUMAN-DIGNITY.md) | [Answer key](answer-keys/CHAPTER-11-ANSWER-KEY.md) |
 | 12 | Women and Leadership in Islamic History | Initial seven-file Urdu-first working package committed | [Learner manuscript](CHAPTER-12-WOMEN-AND-LEADERSHIP-IN-ISLAMIC-HISTORY.md) | [Answer key](answer-keys/CHAPTER-12-ANSWER-KEY.md) |
 | 13 | Leadership in Modern Institutions | Initial seven-file Urdu-first working package committed | [Learner manuscript](CHAPTER-13-LEADERSHIP-IN-MODERN-INSTITUTIONS.md) | [Answer key](answer-keys/CHAPTER-13-ANSWER-KEY.md) |
-| 14 | Community Leadership and Service | Outline only | — | — |
+| 14 | Community Leadership and Service | Initial seven-file Urdu-first working package committed | [Learner manuscript](CHAPTER-14-COMMUNITY-LEADERSHIP-AND-SERVICE.md) | [Answer key](answer-keys/CHAPTER-14-ANSWER-KEY.md) |
 | 15 | The Ethics of Authority | Outline only | — | — |
 | 16 | Building Responsible Future Leaders | Outline only | — | — |
 
@@ -332,3 +332,17 @@ All Qur'anic, Hadith, classical, historical and modern academic leads remain UNV
 ## Chapter 13 scope controls
 
 Chapter 13 follows the controlling outline: modern institutional settings; the integration of Islamic ethics into modern structures; compliance plus excellence; and the institution-builder's path. It distinguishes mosque committees, school boards, NGOs, businesses, public institutions and professions. It does not equate modern organisations with classical institutions or issue jurisdiction-specific legal advice or fatwas. All source leads remain UNVERIFIED. Both SVGs are embedded in the learner manuscript; actual rendering and accessibility QA remain open.
+
+
+## Chapter 14 deliverables
+
+- Learner manuscript: CHAPTER-14-COMMUNITY-LEADERSHIP-AND-SERVICE.md
+- Instructor answer key: answer-keys/CHAPTER-14-ANSWER-KEY.md
+- Preliminary source register: source-registers/CHAPTER-14-SOURCE-REGISTER.md
+- Visuals: visuals/CHAPTER-14-COMMUNITY-ROLE-SPECTRUM.svg and visuals/CHAPTER-14-SERVICE-LEADERSHIP-PIPELINE.svg
+- Package README: CHAPTER-14-README.md
+- Pending-work checklist: pending-work/CHAPTER-14-PENDING-WORK.md
+
+## Chapter 14 scope controls
+
+Chapter 14 follows the controlling outline's three areas: community role spectrum, volunteer discipline and leadership pipeline. It addresses visible and behind-the-scenes roles, volunteer commitments, burnout prevention, rotation, team care, youth progression, shadowing, mentorship and handover. Youth responsibilities remain subject to consent, competence and safeguarding. All source leads remain UNVERIFIED. Both SVGs are embedded in the learner manuscript; visual rendering and accessibility QA remain open.

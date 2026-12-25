@@ -1434,3 +1434,15 @@ This is a planning release. No textbook manuscripts are marked complete or schol
 - Updated the Chapter 13 outline status, Volume I chapter index, E06 course README, progress dashboard and changelog.
 - E06 repository first-draft count after Chapter 13: **12/16 learner manuscripts, 12/16 instructor keys, 12/16 preliminary source registers and 24 SVG working assets; 0 approved manuscripts.** Chapter 01 remains excluded until its earlier package is integrated and read back.
 - Qualified Sunni Hanafi/Ahl-e-Sunnat, Islamic governance, modern institutional/legal, educational, Urdu/Arabic, safeguarding, privacy, SVG rendering/accessibility and publication review remain open. D-03 and D-04 remain curriculum-owner decisions. DOCX/PDF and CMS integration are not claimed.
+
+
+## 25 December 2026 — E06 Chapter 14 initial Urdu-first working package
+
+- Added **Community Leadership and Service — قیادتِ معاشرہ اور خدمتِ خلق** in syllabus order, following the controlling Chapter 14 outline.
+- Added learner manuscript, separate instructor answer key, preliminary source register, two original SVG working visuals, package README and chapter-specific pending-work checklist.
+- Covered the community role spectrum (imam, teacher, organiser, advocate and behind-the-scenes contributor), neighbourhood/town/city contexts, volunteer commitment standards, burnout prevention, workload rotation, team care, youth progression, shadowing, mentorship and handover.
+- Kept volunteer wellbeing non-diagnostic and rejected the romanticising of unlimited unpaid labour. Youth participation is subject to competence, consent, supervision and safeguarding.
+- No Qur'anic or Hadith wording is quoted. All source leads remain UNVERIFIED; specialist and local legal/safeguarding review remain open.
+- Updated the Chapter 14 outline status, Volume I chapter index, E06 course README, progress dashboard and changelog.
+- E06 repository first-draft count after Chapter 14: **13/16 learner manuscripts, 13/16 instructor keys, 13/16 preliminary source registers and 26 SVG working assets; 0 approved manuscripts.** Chapter 01 remains excluded until its earlier package is integrated and read back.
+- Qualified Sunni Hanafi/Ahl-e-Sunnat, Islamic governance, youth safeguarding, privacy, educational, Urdu, SVG rendering/accessibility and publication review remain open. D-03 and D-04 remain curriculum-owner decisions. DOCX/PDF and CMS integration are not claimed.

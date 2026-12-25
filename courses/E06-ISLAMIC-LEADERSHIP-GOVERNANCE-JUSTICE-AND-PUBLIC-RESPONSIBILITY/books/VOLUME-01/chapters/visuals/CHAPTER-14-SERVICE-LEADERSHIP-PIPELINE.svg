@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+<title id="title">خدمت اور قیادت کی تدریجی تربیت</title>
+<desc id="desc">چھ مراحل: مشاہدہ، معاونت، محدود ذمہ داری، ٹیم معاون قیادت، mentorship اور ذمہ داری کی منتقلی۔ ہر مرحلے میں اہلیت، حفاظت اور مناسب نگرانی کے ساتھ پیش رفت ہوتی ہے۔</desc>
+<rect width="1200" height="820" rx="24" fill="#f7f5ef"/>
+<text x="600" y="65" text-anchor="middle" font-size="36" font-family="Noto Naskh Arabic, serif" fill="#172b3a">خدمت اور قیادت کی تدریجی تربیت</text>
+<text x="600" y="105" text-anchor="middle" font-size="19" font-family="sans-serif" fill="#52616b">Progressive responsibility with competence, consent and safeguards</text>
+<g font-family="Noto Naskh Arabic, serif" text-anchor="middle" fill="#172b3a">
+<rect x="70" y="170" width="300" height="135" rx="18" fill="#e4eee9" stroke="#497c68" stroke-width="3"/><text x="220" y="225" font-size="30">مشاہدہ</text><text x="220" y="265" font-size="18">کام دیکھنا اور سمجھنا</text>
+<rect x="450" y="170" width="300" height="135" rx="18" fill="#e8edf5" stroke="#536d91" stroke-width="3"/><text x="600" y="225" font-size="30">معاونت</text><text x="600" y="265" font-size="18">تجربہ کار کے ساتھ کام</text>
+<rect x="830" y="170" width="300" height="135" rx="18" fill="#f4eadb" stroke="#a4773c" stroke-width="3"/><text x="980" y="225" font-size="30">محدود ذمہ داری</text><text x="980" y="265" font-size="18">واضح کام، مناسب نگرانی</text>
+<rect x="830" y="420" width="300" height="135" rx="18" fill="#e4eee9" stroke="#497c68" stroke-width="3"/><text x="980" y="475" font-size="30">ٹیم معاون قیادت</text><text x="980" y="515" font-size="18">چھوٹی سرگرمی کی رہنمائی</text>
+<rect x="450" y="420" width="300" height="135" rx="18" fill="#e8edf5" stroke="#536d91" stroke-width="3"/><text x="600" y="475" font-size="30">Mentorship</text><text x="600" y="515" font-size="18">رہنمائی اور رائے</text>
+<rect x="70" y="420" width="300" height="135" rx="18" fill="#f4eadb" stroke="#a4773c" stroke-width="3"/><text x="220" y="475" font-size="30">منتقلی</text><text x="220" y="515" font-size="18">جانشین کو ذمہ داری دینا</text>
+</g>
+<g stroke="#34495e" stroke-width="5" fill="none" stroke-linecap="round"><path d="M370 238 H440 M750 238 H820 M980 305 V410 M830 488 H760 M450 488 H380"/></g>
+<g stroke="#34495e" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M428 228 L445 238 L428 248 M808 228 L825 238 L808 248 M970 400 L980 417 L990 400 M770 478 L753 488 L770 498 M390 478 L373 488 L390 498"/></g>
+<rect x="170" y="625" width="860" height="110" rx="18" fill="#172b3a"/>
+<text x="600" y="670" text-anchor="middle" font-size="27" font-family="Noto Naskh Arabic, serif" fill="#fff">ہر مرحلے پر اہلیت، رضامندی اور تحفظ</text>
+<text x="600" y="707" text-anchor="middle" font-size="17" font-family="sans-serif" fill="#dce7ec">Increase responsibility only when readiness and safeguards are in place.</text>
+</svg>
