@@ -188,7 +188,8 @@ Do not invent a replacement product or unsafe makeshift arrangement. Help the fa
 
 - [ ] Live outline and owner decision checked.
 - [ ] Exact source versions and claim-to-source alignment rechecked.
-- [ ] Full NHM PDF page images reviewed when accessible.\n- [ ] IAP safe-sleep discrepancy (B05-S11/S12) reconciled by a qualified Indian paediatric/safe-sleep reviewer.
+- [ ] Full NHM PDF page images reviewed when accessible.
+- [ ] IAP safe-sleep discrepancy (B05-S11/S12) reconciled by a qualified Indian paediatric/safe-sleep reviewer.
 - [ ] Detailed AAP policy text checked directly or claims limited to the AAP summary page.
 - [ ] Required reviewers appointed by the owner; no names assumed.
 - [ ] Paediatric and safe-sleep review completed.
