@@ -298,7 +298,7 @@ The Course D [Chapter Development and Teaching Standard](../02-COURSES/COURSE-D-
 
 D08 scope remains limited to adolescent digital autonomy, privacy, AI-generated and manipulated content, source verification, consent, proportionate parental oversight and family agreements. It must not repeat C05's foundational digital-risk lesson or D05's broad digital-ethics content. No spyware, covert surveillance, forensic investigation, legal advice or guarantee of harm prevention is authorised. Current legal/platform claims require dated primary sources and qualified review.
 
-This direction does not approve the Course D outline, accept a source plan, appoint named reviewers, certify sources, waive specialist/Urdu/accessibility review or authorise platform integration or publication. D09 was subsequently authorised by a separate owner direction; D10 remains PENDING.
+This direction does not approve the Course D outline, accept a source plan, appoint named reviewers, certify sources, waive specialist/Urdu/accessibility review or authorise platform integration or publication. D09 and D10 were subsequently authorised by separate owner directions; no formal outline approval or source-plan acceptance is implied.
 
 
 ## C08 limited working-draft direction — 25 December 2026
@@ -337,7 +337,7 @@ The Course D [Chapter Development and Teaching Standard](../02-COURSES/COURSE-D-
 
 This direction does not approve legal capacity, guardianship, banking, credit, investment or family-law advice. Disability-related support and limited guardianship must be described only within exact statutory/source boundaries and referred for qualified legal review. The chapter is not investment advice or a recommendation to open accounts, borrow, invest or transact.
 
-No named reviewer is appointed; source-plan acceptance, source certification, specialist review, Urdu/accessibility review, platform integration and publication approval remain pending. D10 remains PENDING.
+No named reviewer is appointed; source-plan acceptance, source certification, specialist review, Urdu/accessibility review, platform integration and publication approval remain pending. D10 has a separate limited DRAFT-AUTHORIZED direction only.
 
 
 ## D01 limited working-draft direction — 25 December 2026
