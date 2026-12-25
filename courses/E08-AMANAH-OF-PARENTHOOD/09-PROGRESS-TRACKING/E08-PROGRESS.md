@@ -2,7 +2,7 @@
 
 **Last updated:** 25 December 2026  
 **Branch:** main  
-**State:** architecture created; C03/C04/C05 overlap desk audit complete; Courses A–E outline v1.1 revisions drafted (42/42); limited working-draft authorization is recorded for A01, A02, A03, A04, A05, A06, A07, A08, B01, B02, B03, B04, B05, B06, B07, B08, C01, C02, C03, C04, C05, C06, C07, C08, D01, D02, D03, D04, D05, D06, D07, D08, D09, D10, E01, E02, E03, E04, E05, E06, E07, E08 only; D02–D08 have completed v0.2 DRAFT-AUTHORIZED teaching-unit expansions; D01–D08 are v0.2 Course D packages and D09–D10 remain v0.1; no formal outline approvals or named reviewer appointments recorded.  
+**State:** architecture created; C03/C04/C05 overlap desk audit complete; Courses A–E outline v1.1 revisions drafted (42/42); limited working-draft authorization is recorded for A01, A02, A03, A04, A05, A06, A07, A08, B01, B02, B03, B04, B05, B06, B07, B08, C01, C02, C03, C04, C05, C06, C07, C08, D01, D02, D03, D04, D05, D06, D07, D08, D09, D10, E01, E02, E03, E04, E05, E06, E07, E08 only; D02–D09 have completed v0.2 DRAFT-AUTHORIZED teaching-unit expansions; D01–D09 are v0.2 Course D packages and D10 remains v0.1; no formal outline approvals or named reviewer appointments recorded.  
 **Permanent catalogue status:** pending owner approval.
 
 ## Architecture inventory
@@ -28,7 +28,7 @@
 | A — Preconception and Pregnancy | 8 | 8 | 0 | 8 (A01–A08 v0.1) | 0 |
 | B — Birth to Six | 8 | 8 | 0 | 8 (B01–B08 v0.1) | 0 |
 | C — Ages Seven to Twelve | 8 | 8 | 0 | 8 (C01–C06 v0.2; C07–C08 v0.1) | 0 |
-| D — Adolescence to Adulthood | 10 | 10 | 0 | 10 (D01–D08 v0.2; D09–D10 v0.1) | 0 |
+| D — Adolescence to Adulthood | 10 | 10 | 0 | 10 (D01–D09 v0.2; D10 v0.1) | 0 |
 | E — Jewish Chinuch Comparative Study | 8 | 8 | 0 | 8 (E01–E03 and E05 v0.2; E04 and E06–E08 v0.1) | 0 |
 | **Total** | **42** | **42** | **0** | **42 DRAFT-AUTHORIZED chapter directions** | **0** |
 
@@ -52,7 +52,7 @@ A revised outline draft is not formal approval. The live owner register records 
 | Educational assessment review | OPEN |
 | Urdu/Arabic language review | OPEN |
 | Visual/accessibility review | OPEN |
-| 42 learner/instructor chapter packages/artifact sets (A01–A08, B01–B08, C01–C08, D01–D10, E01–E08) | Present; D01–D08 are v0.2 Course D teaching-unit working packages and D09–D10 remain v0.1; specialist/source/language review pending |
+| 42 learner/instructor chapter packages/artifact sets (A01–A08, B01–B08, C01–C08, D01–D10, E01–E08) | Present; D01–D09 are v0.2 Course D teaching-unit working packages and D10 remains v0.1; specialist/source/language review pending |
 | Platform/CMS integration | NOT STARTED |
 | Publication | NOT STARTED |
 
@@ -349,3 +349,12 @@ D08 has been expanded in place from v0.1 to v0.2 under the Course D Chapter Deve
 The source register now contains ten preliminary references. The DPDP Act/Rules wording is tied to the official dated commencement notifications; Section 9 is scheduled in the 18-month commencement group from 13 November 2025 (13 May 2027), not yet reached on 25 December 2026. NCPCR's December 2026 social-media/gaming publication is a public-consultation draft, with comments invited through 20 January 2027; it is not reported as final binding law. The cybercrime guidance distinguishes 1930 financial cyber fraud from emergency response and other online harms.
 
 D08's two SVG sources remain present and embedded; both were XML-parsed, rendered with Inkscape at 1600 × 1120 and visually inspected on 25 December 2026, with no obvious clipping or overlap. External Urdu/RTL/accessibility approval remains pending. No source is VERIFIED-FOR-SCOPE; named AI/media-literacy, privacy/legal, child-safeguarding, adolescent-development, education, Urdu/RTL and accessibility reviews remain unassigned. D-OUTLINE v1.1 remains formally unapproved; DOCX/PDF, platform integration and publication remain pending.
+
+
+## Course D Chapter 09 teaching-unit upgrade — 25 December 2026
+
+D09 has been expanded in place from v0.1 to v0.2 under the Course D Chapter Development and Teaching Standard. The learner chapter clarifies supported decision-making and the boundaries of legal authority; explains the relevant RPwD Act Section 13/14 distinction as an educational summary only; adds RBI FAME KFS/APR and digital-lending due diligence; and warns against treating NSFI's microfinance-linked repayment rule of thumb as a universal affordability threshold. Three fictional cases, two practical activities and reusable supporter/financial-offer checks have been added.
+
+The instructor guide includes case D–F answer keys, accessible-information redesign and supporter-conflict activity guidance, legal/financial teaching notes and performance descriptors for the 40-point rubric. The source register now contains eight official/international source groups, including J&K/NALSA legal-services locators. No source is VERIFIED-FOR-SCOPE.
+
+Both D09 SVGs retain their prior internal Inkscape render QA at 1600 × 1120; no fresh render is claimed for this textual retrofit. External Urdu/RTL, accessibility, legal, disability-rights, financial-capability, safeguarding and source review remain pending. D-OUTLINE v1.1 remains formally unapproved. DOCX/PDF exports, platform integration and publication remain open.
