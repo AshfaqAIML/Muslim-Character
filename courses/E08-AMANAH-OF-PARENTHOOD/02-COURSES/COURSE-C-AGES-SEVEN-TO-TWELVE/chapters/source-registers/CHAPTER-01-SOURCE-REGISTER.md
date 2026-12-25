@@ -83,6 +83,34 @@ No reviewer names, appointments or approvals are recorded.
 
 **Visual production check:** 25 December 2026 — both SVG assets were rendered and visually inspected. This is an internal production render check only; it is not specialist or external accessibility approval.
 
+## Additional source locator and expanded claim map — v0.2
+
+### C01-S08 — NCERT National Curriculum Framework for School Education 2023
+
+**Source:** National Council of Educational Research and Training (NCERT), *National Curriculum Framework for School Education 2023*, Part B, Chapter 4, Sections 4.1–4.2. Official NCERT-domain copy: https://ncert.gov.in/pdf/focus-group/NCF-SE_2023EN.pdf
+
+**Located content:** The available NCERT-domain search extract identifies the commitment to inclusive education, belonging, access to learn, respect for learners, and the role of school culture, relationships, resource accessibility and classroom pedagogy. The extract also identifies physical access, language and inclusive pedagogy as practical dimensions.
+
+**Status:** LOCATED-ONLINE; selected search excerpts inspected. Full document/page-image collation is incomplete; screenshot/page rendering could not be verified in this research pass. Do not mark TEXT-COLLATED or VERIFIED-FOR-SCOPE. Education-policy and inclusive-education reviewer checks remain required.
+
+**Permitted use in v0.2:** Introduce questions parents may ask about whether the learning environment, materials, communication and participation are accessible. Do not use this framework as a diagnostic tool, an individual education plan or proof that a particular school has implemented every principle.
+
+### Expanded claim-to-source mapping
+
+| Teaching claim | Source | Use boundary |
+|---|---|---|
+| School inclusion involves learning access and participation, not only admission. | C01-S01, Sections 16–17; C01-S02, paras 6.10–6.14; C01-S08, Sections 4.1–4.2 excerpts | Describe the framework accurately; do not claim every school currently meets every requirement. |
+| A learning barrier may arise in the task, environment, communication mode or access conditions and should be explored before labelling the child. | C01-S05, C01-S07, C01-S08 | Inclusive-education/design principle, not a method for diagnosing an individual learner. |
+| Multiple routes for engagement, representation, action and expression can inform discussion of teaching options. | C01-S07, CAST UDL Guidelines 3.0 | Teaching-design options only; suitability is for educators to determine with the learner and family. |
+| A child's views should be heard with age- and maturity-appropriate weight. | C01-S06, CRC Article 12 | Do not make the child responsible for adult decisions or safeguarding duties. |
+| Statutory reasonable accommodation and inclusive-education provisions must be explained carefully. | C01-S01, RPwD Act Sections 16–17 | Do not determine eligibility, legal compliance or a particular child's entitlement in this course. Jurisdiction-specific questions require qualified review. |
+
+### v0.2 editorial additions
+
+The learner manuscript now includes a worked school-age case, a task/context evidence matrix, a support-trial record, a school-consultation brief, role boundaries, distinctions among law/policy/curriculum/design sources and a source-type comprehension check. The instructor key adds a 120-minute lesson plan, worked-case rationale, 40-point rubric, instructor checklist and transfer assignment.
+
+These additions remain within the existing C01 limited DRAFT-AUTHORIZED scope. They do not approve C-OUTLINE v1.1, accept the source plan, appoint a reviewer or authorise publication. No source is VERIFIED-FOR-SCOPE.
+
 ## Approval status
 
 - C01 learner manuscript: DRAFT.
