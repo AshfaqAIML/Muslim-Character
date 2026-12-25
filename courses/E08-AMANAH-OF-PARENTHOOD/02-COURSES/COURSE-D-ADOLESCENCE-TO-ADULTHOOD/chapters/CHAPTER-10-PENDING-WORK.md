@@ -12,7 +12,7 @@
 - Reusable Adult-Family Transition Agreement.
 - Separate instructor guide with 110-minute lesson plan, outcome-to-evidence map and 40-point rubric.
 - Preliminary source dossier with eight research and official-rights records and claim-to-source map.
-- Two original chapter-specific SVG visual sources created and embedded in learner manuscript.
+- Two original chapter-specific SVG visual sources created, embedded, rendered and internally inspected at 1600 × 1120.
 
 ## Source and evidence verification still required
 
@@ -38,10 +38,9 @@
 
 ## Visual and editorial gates
 
-- Parse both SVG files as XML.
-- Render both at 1600 × 1120 with Inkscape.
-- Inspect Urdu shaping, alignment, text fit, contrast, overlap, clipping and connector logic.
-- Correct defects and rerender before marking internal visual QA complete.
+- [x] Both SVGs parsed as XML and rendered at 1600 × 1120 with Inkscape.
+- [x] Both rendered images inspected for Urdu shaping, alignment, text fit, contrast, overlap, clipping and connector logic.
+- [x] Mixed English labels replaced with Urdu equivalents and final renders reinspected; no visible clipping or overlap remained.
 - External Urdu/accessibility review remains pending.
 - DOCX/PDF review exports, platform/CMS integration and final release testing are not completed.
 
