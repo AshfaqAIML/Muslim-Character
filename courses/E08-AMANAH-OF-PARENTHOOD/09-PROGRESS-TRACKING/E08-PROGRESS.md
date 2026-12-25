@@ -16,8 +16,8 @@
 | Specialist pathway READMEs | 3 | 3 | Draft |
 | Source-register categories | 7 | 7 | Research leads only; verification pending |
 | Assessment/worksheet templates | 5 | 5 | Draft |
-| Visual standards | 1 | 1 | Draft; A01–A08, B01–B08, C01–C08, D01–D10 and E01–E05 each have two separate SVG sources; A08, B03, B07, B08, C01, C04, C06, C07, C08, D01, D02, D03, D04, D05, D06, D07, D09, D10 and E04 rendered at 1600 × 1120 or chapter-specific dimensions and visually inspected; external review pending |
-| Instructor resource framework | 1 | 1 | Draft; A01–A08, B01–B08, C01–C08, D01–D10 and E01–E05 instructor answer keys created, review pending |
+| Visual standards | 1 | 1 | Draft; A01–A08, B01–B08, C01–C08, D01–D10 and E01–E06 each have two separate SVG sources; A08, B03, B07, B08, C01, C04, C06, C07, C08, D01, D02, D03, D04, D05, D06, D07, D09, D10 and E04 rendered at 1600 × 1120 or chapter-specific dimensions and visually inspected; external review pending |
+| Instructor resource framework | 1 | 1 | Draft; A01–A08, B01–B08, C01–C08, D01–D10 and E01–E06 instructor answer keys created, review pending |
 | Scholarly review framework | 2 | 2 | Framework and reviewer matrix present; appointments pending |
 | Progress / decision records | 4 | 6 | Includes approval and reviewer-assignment registers |
 
@@ -29,10 +29,10 @@
 | B — Birth to Six | 8 | 8 | 0 | 8 (B01–B08 v0.1) | 0 |
 | C — Ages Seven to Twelve | 8 | 8 | 0 | 8 (C01–C03 v0.2; C04–C08 v0.1) | 0 |
 | D — Adolescence to Adulthood | 10 | 10 | 0 | 10 (D01–D02 and D07 v0.2; D03–D06 and D08–D10 v0.1) | 0 |
-| E — Jewish Chinuch Comparative Study | 8 | 8 | 0 | 5 (E01–E03 v0.2; E04–E05 v0.1) | 0 |
+| E — Jewish Chinuch Comparative Study | 8 | 8 | 0 | 6 (E01–E03 v0.2; E04–E06 v0.1) | 0 |
 | **Total** | **42** | **42** | **0** | **38 DRAFT-AUTHORIZED chapter directions** | **0** |
 
-A revised outline draft is not formal approval. The live owner register records 39 chapters as DRAFT-AUTHORIZED (A01, A02, A03, A04, A05, A06, A07, A08, B01, B02, B03, B04, B05, B06, B07, B08, C01, C02, C03, C04, C05, C06, C07, C08, D01, D02, D03, D04, D05, D06, D07, D08, D09, E01, E02, E03, E04, E05). These decisions allow limited working packages only; the recorded pedagogical expansions do not constitute formal outline approval. There are 3 pending chapter-level owner decisions (E06–E08); none of the 42 outlines is formally APPROVED. Existing D02 is DRAFT-AUTHORIZED for a limited v0.2 working package only; no formal outline approval, source-plan acceptance or publication permission is implied.
+A revised outline draft is not formal approval. The live owner register records 40 chapters as DRAFT-AUTHORIZED (A01, A02, A03, A04, A05, A06, A07, A08, B01, B02, B03, B04, B05, B06, B07, B08, C01, C02, C03, C04, C05, C06, C07, C08, D01, D02, D03, D04, D05, D06, D07, D08, D09, E01, E02, E03, E04, E05). These decisions allow limited working packages only; the recorded pedagogical expansions do not constitute formal outline approval. There are 2 pending chapter-level owner decisions (E07–E08); none of the 42 outlines is formally APPROVED. Existing D02 is DRAFT-AUTHORIZED for a limited v0.2 working package only; no formal outline approval, source-plan acceptance or publication permission is implied.
 
 ## Review and approval state
 
@@ -42,7 +42,7 @@ A revised outline draft is not formal approval. The live owner register records 
 | C03/C04/C05 overlap desk audit | COMPLETE; owner acceptance pending |
 | Course A–E v1.1 outline revisions | DRAFTED; owner approval pending |
 | Programme-level decisions | PENDING |
-| Chapter-level owner decisions | 3 PENDING; 39 DRAFT-AUTHORIZED; 0 APPROVED |
+| Chapter-level owner decisions | 2 PENDING; 40 DRAFT-AUTHORIZED; 0 APPROVED |
 | Named reviewer appointments | UNASSIGNED |
 | Qur'an / tafsir / Hadith / historical source collation | OPEN |
 | Hanafi/Ahl-e-Sunnat scholarly review | OPEN |
@@ -52,7 +52,7 @@ A revised outline draft is not formal approval. The live owner register records 
 | Educational assessment review | OPEN |
 | Urdu/Arabic language review | OPEN |
 | Visual/accessibility review | OPEN |
-| 39 learner/instructor chapter packages/artifact sets (A01–A08, B01–B08, C01–C08, D01–D10, E01–E05) | Present; D02 limited v0.2 working package is DRAFT-AUTHORIZED; specialist/legal review pending |
+| 40 learner/instructor chapter packages/artifact sets (A01–A08, B01–B08, C01–C08, D01–D10, E01–E06) | Present; D02 limited v0.2 working package is DRAFT-AUTHORIZED; specialist/legal review pending |
 | Platform/CMS integration | NOT STARTED |
 | Publication | NOT STARTED |
 
@@ -299,3 +299,8 @@ Both D10 SVGs were parsed, rendered at 1600 × 1120 using Inkscape and visually 
 
 
 - 25 December 2026 — owner directed continuation to Course C Chapter 03 with “nxt”. The existing C03 v0.1 package was expanded in place to v0.2 on main. The learner manuscript adds structured meeting preparation, agenda/script, question bank, worked fictional brief, disagreement pathway, age-appropriate child participation options, accessibility prompts, follow-up message and action-review checklist. The instructor key adds a 120-minute teaching plan, role-play safeguards, expanded rubric descriptors and critical-error checks. The source register adds bounded UNICEF caregiver/school-guide extracts and the official NCF-SE digital chapter locator. Existing C03 SVGs were retained unchanged; their prior internal render inspection and footer correction remain the recorded QA, with no fresh render claimed. C03 remains DRAFT-AUTHORIZED only; no source is VERIFIED-FOR-SCOPE, no reviewer is appointed, and formal outline approval, school/inclusion/educational-psychology/safeguarding/Urdu review, local policy verification, DOCX/PDF exports, platform integration and publication approval remain pending.
+
+
+## Course E Chapter 06 limited working package — 25 December 2026
+
+The curriculum owner directed continuation to E06 with “nxt” after E05. E06 is DRAFT-AUTHORIZED for a limited v0.1 teaching-unit package only. The learner manuscript, separate instructor answer key, preliminary source register, pending-work record and two original SVG assets are present. The chapter separates the *Kiddushin* 29a–29b textual/legal discussion, later codification, girls' religious-education history and contemporary social research; it does not infer universal Jewish family practice. Eleven source locators are recorded as LOCATED-ONLINE only. No source is VERIFIED-FOR-SCOPE. Primary-text and selected-edition collation, rabbinic/halakhic, Jewish-studies, gender/family-sociology, Jewish-education, Urdu/English, SVG rendering/accessibility and publication gates remain open. E07–E08 remain PENDING.

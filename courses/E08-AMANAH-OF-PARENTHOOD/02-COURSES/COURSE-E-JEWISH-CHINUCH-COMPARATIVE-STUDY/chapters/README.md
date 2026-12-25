@@ -2,7 +2,7 @@
 
 **Course:** E — Jewish Chinuch: A Comparative Study  
 **Outline:** E-OUTLINE v1.1  
-**Working packages:** E01–E03 v0.2; E04–E05 v0.1 limited teaching-unit packages  
+**Working packages:** E01–E03 v0.2; E04–E06 v0.1 limited teaching-unit packages  
 **Formal outline approvals:** 0/8  
 **Publication approvals:** 0
 
@@ -15,7 +15,7 @@
 | E03 | Pregnancy and Birth in Selected Jewish Sources and Communities | DRAFT-AUTHORIZED v0.2; Course C teaching-unit structure applied; independent review pending |
 | E04 | Home, Ritual and Early Childhood Learning in Selected Jewish Contexts | DRAFT-AUTHORIZED v0.1; first full teaching-unit package; independent review pending |
 | E05 | Chinuch and Gradual Religious Learning: Textual Meaning and Interpretive Diversity | DRAFT-AUTHORIZED v0.1; primary-source collation and specialist review pending |
-| E06 | Parental Education, Gender and Family Roles: Texts, Interpretations and Lived Context | PENDING |
+| E06 | Parental Education, Gender and Family Roles: Texts, Interpretations and Lived Context | DRAFT-AUTHORIZED v0.1; primary-text and specialist review pending |
 | E07 | A Bounded Comparison: Selected Jewish Chinuch and Islamic Tarbiyah | PENDING |
 | E08 | Fact-Checking Jewish Parenting Claims and Communicating Findings Responsibly | PENDING |
 
@@ -88,3 +88,10 @@ The chapter studies selected household, family, language, ritual and institution
 Following completion of E04, the curriculum owner directed continuation to E05 with "Next". The owner register records DRAFT-AUTHORIZED for E05 only. The v0.1 package includes the [learner manuscript](CHAPTER-05-CHINUCH-AND-GRADUAL-RELIGIOUS-LEARNING.md), [instructor answer key](answer-keys/CHAPTER-05-INSTRUCTOR-ANSWER-KEY.md), [preliminary source register](source-registers/CHAPTER-05-SOURCE-REGISTER.md), [pending-work record](CHAPTER-05-PENDING-WORK.md), and two SVG working assets: [Interpretation Pathway](visuals/CHAPTER-05-INTERPRETATION-PATHWAY.svg) and [Readiness and Learning Stages](visuals/CHAPTER-05-READINESS-AND-LEARNING-STAGES.svg).
 
 The chapter distinguishes Mishnah Avot 5:21, Sukkah 42a, Kiddushin 29a–30a and Rambam's later codification. It does not treat the passages as one age schedule, a modern developmental scale or universal contemporary Jewish practice. The source register contains nine preliminary entries, all LOCATED-ONLINE only; no source is VERIFIED-FOR-SCOPE. Hebrew/Aramaic collation, qualified rabbinic and Jewish-studies review, Jewish education review, Urdu/English review, visual rendering and accessibility review remain pending. E06–E08 remain PENDING.
+
+
+## E06 limited working package — 25 December 2026
+
+Following the E05 working package, the curriculum owner directed continuation with “nxt”. E06 is recorded as **DRAFT-AUTHORIZED** for a limited v0.1 package only: the [Urdu-first learner manuscript](CHAPTER-06-PARENTAL-EDUCATION-GENDER-AND-FAMILY-ROLES.md), [separate instructor answer key](answer-keys/CHAPTER-06-INSTRUCTOR-ANSWER-KEY.md), [preliminary source register](source-registers/CHAPTER-06-SOURCE-REGISTER.md), [pending-work record](CHAPTER-06-PENDING-WORK.md), and two original SVG working assets: [Text-to-Practice Evidence Layers](visuals/CHAPTER-06-TEXT-TO-PRACTICE-EVIDENCE-LAYERS.svg) and [Parental Roles and Learning Ecosystem](visuals/CHAPTER-06-PARENTAL-ROLES-AND-LEARNING-ECOSYSTEM.svg).
+
+The learner unit distinguishes *Kiddushin* 29a–29b, Mishnah *Kiddushin* 1:7, later codification, Bais Yaakov history and sample-specific contemporary research. It does not treat the Talmudic discussion as a survey of everyday practice, infer the absence of women's teaching from a narrow legal exemption, or generalise one community or study sample to all Jews. Eleven preliminary sources are located online; none is VERIFIED-FOR-SCOPE. Hebrew/Aramaic and Rambam collation, rabbinic/halakhic, Jewish-studies, gender/family-sociology, Jewish-education, Urdu/English and accessibility review remain pending. Both SVGs are source assets only; internal render/visual QA is not yet recorded. E07–E08 remain PENDING.

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" aria-labelledby="title desc">
+<title id="title">تعلیم اور خاندان: کردار، رشتے اور تحقیق</title>
+<desc id="desc">مرکز میں بچے کا سیکھنے کا عمل ہے، اس کے گرد والد، والدہ، استاد، اسکول اور کمیونٹی کے الگ کردار ہیں۔ نیچے تجزیہ کے پانچ سوال درج ہیں۔</desc>
+<defs><marker id="arrow" markerWidth="12" markerHeight="12" refX="8" refY="6" orient="auto"><path d="M0,0 L10,6 L0,12" fill="#64748b"/></marker></defs>
+<rect width="1600" height="1100" fill="#f7f8fa"/>
+<text x="800" y="78" text-anchor="middle" font-size="39" font-family="Noto Naskh Arabic,sans-serif" fill="#1b2b3e" font-weight="700">تعلیم اور خاندان: کردار، رشتے اور تحقیق</text>
+<text x="800" y="125" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" fill="#526174">Separate normative duty, everyday teaching and institutional provision</text>
+<rect x="620" y="390" width="360" height="190" rx="28" fill="#213d5b"/>
+<text x="800" y="455" text-anchor="middle" font-size="38" font-family="Noto Naskh Arabic,sans-serif" fill="#fff" font-weight="700">بچہ / طالب علم</text>
+<text x="800" y="505" text-anchor="middle" font-size="22" font-family="Noto Naskh Arabic,sans-serif" fill="#e6edf5">سیکھنا • سوال • مشق • agency</text>
+<g font-family="Noto Naskh Arabic,sans-serif" text-anchor="middle">
+<rect x="120" y="240" width="330" height="140" rx="22" fill="#e7effa" stroke="#557ca8" stroke-width="3"/>
+<text x="285" y="298" font-size="31" fill="#1d4269" font-weight="700">والد / باپ</text><text x="285" y="340" font-size="20" fill="#36536f">متن، رہنمائی، معاونت</text>
+<rect x="1150" y="240" width="330" height="140" rx="22" fill="#f7e9e7" stroke="#b8756b" stroke-width="3"/>
+<text x="1315" y="298" font-size="31" fill="#7b382f" font-weight="700">والدہ / ماں</text><text x="1315" y="340" font-size="20" fill="#754a44">گھر، زبان، مشق، رابطہ</text>
+<rect x="120" y="640" width="330" height="140" rx="22" fill="#e7f2ec" stroke="#599274" stroke-width="3"/>
+<text x="285" y="698" font-size="31" fill="#28583f" font-weight="700">استاد / استانی</text><text x="285" y="740" font-size="20" fill="#426b55">نصاب، تدریس، feedback</text>
+<rect x="1150" y="640" width="330" height="140" rx="22" fill="#f4efdf" stroke="#ac914b" stroke-width="3"/>
+<text x="1315" y="698" font-size="31" fill="#6b561e" font-weight="700">اسکول / ادارہ</text><text x="1315" y="740" font-size="20" fill="#70603a">رسائی، نظام، جماعت</text>
+<rect x="635" y="180" width="330" height="125" rx="22" fill="#eee8f5" stroke="#8466a0" stroke-width="3"/>
+<text x="800" y="232" font-size="30" fill="#533d6c" font-weight="700">کمیونٹی</text><text x="800" y="270" font-size="19" fill="#645273">اجتماعی وسائل، روایت</text>
+</g>
+<g stroke="#64748b" stroke-width="5" fill="none" marker-end="url(#arrow)">
+<path d="M450 330 L610 420"/><path d="M1150 330 L990 420"/><path d="M450 690 L610 550"/><path d="M1150 690 L990 550"/><path d="M800 305 L800 375"/>
+</g>
+<rect x="120" y="850" width="1360" height="175" rx="20" fill="#fff" stroke="#c9d1db" stroke-width="2"/>
+<text x="800" y="895" text-anchor="middle" font-size="27" font-family="Noto Naskh Arabic,sans-serif" fill="#1d334a" font-weight="700">محقق کے پانچ سوال</text>
+<g font-family="Noto Naskh Arabic,sans-serif" font-size="21" fill="#36475a" text-anchor="middle">
+<text x="285" y="950">کس پر فرض؟</text><text x="535" y="950">کون عمل کرتا ہے؟</text><text x="800" y="950">کون سا ادارہ؟</text><text x="1065" y="950">کس کمیونٹی میں؟</text><text x="1320" y="950">کس ثبوت سے؟</text>
+</g>
+<text x="800" y="992" font-family="Arial,sans-serif" font-size="18" text-anchor="middle" fill="#697586">Roles may overlap; evidence categories must remain distinct.</text>
+</svg>

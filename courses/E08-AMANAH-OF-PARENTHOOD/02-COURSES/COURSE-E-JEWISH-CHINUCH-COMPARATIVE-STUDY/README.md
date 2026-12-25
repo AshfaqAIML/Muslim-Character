@@ -111,3 +111,12 @@ The two SVG source assets are [Home-Learning Ecosystem](chapters/visuals/CHAPTER
 The curriculum owner directed continuation to E05 with "Next" after E04. E05 is DRAFT-AUTHORIZED for a limited v0.1 working package only. The [learner manuscript](chapters/CHAPTER-05-CHINUCH-AND-GRADUAL-RELIGIOUS-LEARNING.md), [instructor key](chapters/answer-keys/CHAPTER-05-INSTRUCTOR-ANSWER-KEY.md), [preliminary source register](chapters/source-registers/CHAPTER-05-SOURCE-REGISTER.md) and [pending-work record](chapters/CHAPTER-05-PENDING-WORK.md) are present, together with two SVG working assets. The chapter keeps Mishnah Avot 5:21, Sukkah 42a, Kiddushin 29a–30a and Rambam's later codification distinct. It does not turn them into one age schedule, universal Jewish practice or a modern developmental scale.
 
 Nine source locators are recorded, all LOCATED-ONLINE only; no source is VERIFIED-FOR-SCOPE. Exact Hebrew/Aramaic collation, qualified Jewish-studies/rabbinic and Jewish education review, Urdu/English review, internal SVG rendering, accessibility review, platform integration and publication approval remain open. E06–E08 remain PENDING.
+
+
+## E06 limited working package — 25 December 2026
+
+Following the completion of E05, the curriculum owner directed continuation with “nxt”. The owner register records **DRAFT-AUTHORIZED for E06 only**, authorising a limited v0.1 Urdu-first teaching unit: learner manuscript, separate instructor answer key, preliminary source register, pending-work record and two original SVG assets.
+
+E06 studies selected Jewish sources and interpretations on parental education, gender and family roles. It distinguishes the father–son teaching discussion in *Kiddushin* 29a–29b from later legal interpretation, the history of girls’ religious education (including the specific Bais Yaakov case), contemporary community guidance and sample-specific social research. It does not infer that women never taught, that one historic movement represents all Orthodox or Jewish families, or that household-labour research measures Torah teaching. Eleven source locators are recorded, all LOCATED-ONLINE; none is VERIFIED-FOR-SCOPE. Both SVGs are source assets only and internal rendering/visual inspection is pending.
+
+This direction does not formally approve E-OUTLINE v1.1, accept the source plan, appoint reviewers, certify sources, authorise a halakhic conclusion or permit publication. Jewish-studies, rabbinic/halakhic, gender/family-sociology, Jewish-education, Urdu/English and accessibility reviews remain open. E07–E08 remain PENDING.

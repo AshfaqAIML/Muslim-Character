@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" aria-labelledby="title desc">
+<title id="title">متن سے خاندانی عمل تک: شواہد کی چار پرتیں</title>
+<desc id="desc">چار عمودی سطحیں: بنیادی متون، بعد کی قانونی و تعلیمی تعبیر، ادارہ جاتی تعلیم، اور دستاویزی خاندانی عمل۔ نقطے دار تیر بتاتے ہیں کہ ان سطحوں کے درمیان تعلق تحقیق سے ثابت کرنا ہوتا ہے۔</desc>
+<defs><marker id="arr" markerWidth="12" markerHeight="12" refX="8" refY="6" orient="auto"><path d="M0,0 L10,6 L0,12" fill="#40566f"/></marker></defs>
+<rect width="1600" height="1100" fill="#f6f7f9"/>
+<text x="800" y="78" text-anchor="middle" font-size="38" font-family="Noto Naskh Arabic, sans-serif" fill="#18283d" font-weight="700">متن سے خاندانی عمل تک: شواہد کی چار پرتیں</text>
+<text x="800" y="126" text-anchor="middle" font-size="22" font-family="Arial,sans-serif" fill="#536477">A claim must travel through evidence, not assumption</text>
+<g font-family="Noto Naskh Arabic, sans-serif" text-anchor="middle">
+<rect x="110" y="205" width="1380" height="145" rx="22" fill="#e8eff8" stroke="#58799f" stroke-width="3"/>
+<text x="800" y="255" font-size="31" fill="#193c60" font-weight="700">بنیادی متون</text>
+<text x="800" y="302" font-size="22" fill="#263b51">تورات • مشنا • تلمود — اصل عبارت، مخاطب، سیاق اور صنف</text>
+<rect x="110" y="410" width="1380" height="145" rx="22" fill="#f5eee0" stroke="#a67d3d" stroke-width="3"/>
+<text x="800" y="460" font-size="31" fill="#6a4b1d" font-weight="700">بعد کی تعبیر اور ہلاخائی تدوین</text>
+<text x="800" y="507" font-size="22" fill="#5b492e">نامزد عالم • قانونی استدلال • اختلاف • زمانہ اور کمیونٹی</text>
+<rect x="110" y="615" width="1380" height="145" rx="22" fill="#e6f2ed" stroke="#4e8b70" stroke-width="3"/>
+<text x="800" y="665" font-size="31" fill="#205540" font-weight="700">ادارہ جاتی تعلیم</text>
+<text x="800" y="712" font-size="22" fill="#315b49">اسکول • یشیوا • اساتذہ • نصاب • رسائی • تاریخی تحریکیں</text>
+<rect x="110" y="820" width="1380" height="145" rx="22" fill="#f2eaf3" stroke="#8a6591" stroke-width="3"/>
+<text x="800" y="870" font-size="31" fill="#5a3d63" font-weight="700">دستاویزی خاندانی عمل</text>
+<text x="800" y="917" font-size="22" fill="#604f65">انٹرویو • سروے • مشاہدہ • مخصوص گھر/نمونہ/مقام</text>
+</g>
+<g stroke="#40566f" stroke-width="5" fill="none" marker-end="url(#arr)" stroke-dasharray="12 12">
+<path d="M800 352 L800 397"/><path d="M800 557 L800 602"/><path d="M800 762 L800 807"/>
+</g>
+<text x="1520" y="386" text-anchor="end" font-family="Arial,sans-serif" font-size="18" fill="#8b3f37">context + interpretation</text>
+<text x="1520" y="591" text-anchor="end" font-family="Arial,sans-serif" font-size="18" fill="#8b3f37">institutional evidence</text>
+<text x="1520" y="796" text-anchor="end" font-family="Arial,sans-serif" font-size="18" fill="#8b3f37">sample-specific observation</text>
+<rect x="290" y="1000" width="1020" height="58" rx="14" fill="#24364b"/>
+<text x="800" y="1038" text-anchor="middle" font-size="22" font-family="Noto Naskh Arabic,sans-serif" fill="#ffffff">ایک پرت دوسری پرت کا خودکار ثبوت نہیں</text>
+</svg>

@@ -1,0 +1,37 @@
+# E06 — Pending Work and Review Record
+
+**Status:** limited v0.1 working package; DRAFT-AUTHORIZED only  
+**Outline:** E-OUTLINE v1.1, Chapter 06; formally unapproved  
+**Publication:** HOLD
+
+## Completed within this draft package
+- Learner teaching-unit manuscript with Urdu-first explanation, scope boundaries, outcomes, structured teaching sections, three worked examples, applied case lab, two activities, reusable worksheet, self-assessment and glossary.
+- Separate instructor answer key with 110-minute lesson, outcome/evidence map, model response, common errors, safeguards and 40-point rubric.
+- Preliminary source register with 11 source locators and claim-to-source map.
+- Two original SVG source diagrams embedded in the learner manuscript and indexed.
+- Course E chapter index, course README, owner register, source-collation tracker and E08 dashboard updated to record E06.
+
+## Outstanding work
+
+| Work item | Required action | Current status |
+|---|---|---|
+| Primary text collation | Collate Kiddushin 29a–29b and Mishnah Kiddushin 1:7 from selected Hebrew/Aramaic edition; record exact wording and variants | PENDING |
+| Translation verification | Compare selected English/Urdu translation against the source text | PENDING |
+| Rambam | Identify exact Hilchot Talmud Torah subsection, edition, pages and relevant commentary | PENDING |
+| Rabbinic review | Qualified reviewer to assess the scope of legal statements and omissions | UNASSIGNED |
+| Jewish-studies history | Verify Bais Yaakov scholarship, authorship, full bibliographic details and historiography | PENDING |
+| Gender/family sociology | Appraise full-text studies, samples, measurements and limits | PENDING |
+| Community coverage | Add more than one contemporary setting only where reliable, attributable evidence exists | PENDING |
+| Urdu/English editing | Check technical terminology, Hebrew/Aramaic transliteration and RTL text | PENDING |
+| SVG quality | Parse, render at authored size and visually inspect both images; inspect font fallback, clipping and overlap | PENDING |
+| Accessibility | Independent contrast, alt-description and visual accessibility review | PENDING |
+| Owner/source gate | Formal E-OUTLINE decision and acceptance of chapter-specific source plan | PENDING |
+| Platform and exports | Platform integration and DOCX/PDF exports after content review and authorisation | NOT STARTED |
+| Publication | Independent review and release decision | NOT AUTHORISED |
+
+## Non-claims
+
+This draft does not establish a universal Jewish model of motherhood, fatherhood or household division. It does not issue a halakhic ruling. It does not establish that women were absent from historical education, nor that contemporary women and men have identical or uniform roles. No study cited here establishes the entire global Jewish population's practice. No source is VERIFIED-FOR-SCOPE.
+
+## Release gate
+Do not mark E06 as approved, final, source-verified or published until the outstanding textual, specialist, historical, sociological, language, accessibility and owner decisions are recorded.
