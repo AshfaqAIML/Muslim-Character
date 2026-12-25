@@ -435,3 +435,12 @@ This is a pedagogical expansion within the existing E04 DRAFT-AUTHORIZED excepti
 The earlier E07 owner direction authorised a limited v0.1 working package only. Following the curriculum sequence, the existing draft has now been pedagogically expanded to v0.2 under that same limited direction. This is not a new outline approval and does not accept the source plan, appoint any reviewer, verify sources, approve religious interpretation, authorise platform integration or permit publication.
 
 The expansion adds source-reading cards, fictional comparison cases, an evidence-asymmetry activity, a revised comparison worksheet, eight aligned learning outcomes and a twelve-question self-assessment. The instructor guide is aligned to a 120-minute lesson, model readings, case calibrations and the 40-point rubric. All ten external source entries remain LOCATED-ONLINE; specialist and claim-level verification remain pending. The existing SVG render/inspection record is retained without claiming a fresh render.
+
+
+## E08 v0.2 teaching-unit expansion record — 25 December 2026
+
+The original E08 owner direction authorised a limited v0.1 working package only. The existing package has now been pedagogically expanded in place to v0.2 under that same limited DRAFT-AUTHORIZED direction. This does not create a new owner decision or change the status of the outline.
+
+The v0.2 expansion adds eight observable outcomes, three source-reading cards, three fictional case-calibration scenarios, a third verdict-revision activity, an expanded audit sheet, twelve self-assessment items and an aligned 120-minute instructor lesson with answer guidance. The source register records a public metadata refresh for Chabad.org, Anash.org, Ganga et al. (2026), NICHD, NHS and UNESCO. All ten external locators remain LOCATED-ONLINE; none is VERIFIED-FOR-SCOPE.
+
+The existing two SVG assets remain embedded and unchanged; earlier internal render/inspection evidence is retained with no fresh v0.2 render claimed. Qualified Jewish-studies/rabbinic, maternal-health/developmental, research-methods, media-literacy, Urdu/English and accessibility review remain unassigned or pending. E-OUTLINE v1.1 remains formally unapproved; the source plan is not accepted; platform integration and publication are not authorised.
