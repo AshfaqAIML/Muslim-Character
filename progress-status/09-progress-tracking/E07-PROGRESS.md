@@ -3,23 +3,23 @@
 
 **Last updated:** 25 December 2026  
 **Canonical repository:** AshfaqAIML/Muslim-Character · branch main  
-**Current frontier:** Chapter 12 — Youth Leadership and Mentorship  
-**Next chapter in syllabus order:** Chapter 13 — Collaboration Across Communities
+**Current frontier:** Chapter 13 — Collaboration Across Communities  
+**Next chapter in syllabus order:** Chapter 14 — Building Sustainable Projects
 
 ## Production status
 
 | Deliverable | Current count | Status |
 |---|---:|---|
 | Official chapter outlines | 16/16 | Preserved; syllabus order unchanged |
-| Initial learner manuscript packages | 12/16 | Chapters 01–12 committed |
-| Separate instructor answer keys | 12/16 | Chapters 01–12 committed |
-| Preliminary source registers | 12/16 | All entries UNVERIFIED |
-| Standalone SVG source assets | 24 | Two per drafted chapter |
+| Initial learner manuscript packages | 13/16 | Chapters 01–13 committed |
+| Separate instructor answer keys | 13/16 | Chapters 01–13 committed |
+| Preliminary source registers | 13/16 | All entries UNVERIFIED |
+| Standalone SVG source assets | 26 | Two per drafted chapter |
 | Approved manuscripts | 0/16 | No approval claimed |
 | DOCX/PDF learner editions | 0 | Not produced |
 | DOCX/PDF instructor editions | 0 | Not produced |
-| Browser/print/assistive visual QA | 0/12 chapters | Native-size static SVG checks recorded for Chapter 12 only; browser/print/assistive QA pending |
-| Learning-platform integration | 0/12 chapters | Not claimed |
+| Browser/print/assistive visual QA | 0/13 chapters | Native-size static SVG checks recorded for Chapters 12–13 only; browser/print/assistive QA pending |
+| Learning-platform integration | 0/13 chapters | Not claimed |
 
 ## Chapter frontier
 
@@ -172,7 +172,20 @@
 - **Read-back:** All eight Chapter 12 files were fetched from main. Both SVGs passed XML parsing, were rendered at native size with Inkscape and visually inspected for clipping, overflow and major alignment defects. This is a static native-size check, not responsive browser, print or assistive-technology approval.
 - **Review:** Religious locators remain UNVERIFIED. Safeguarding, youth-development, educational, Urdu, responsive browser/print, accessibility, DOCX/PDF and LMS/CMS gates remain open. Approved manuscripts remain 0/16.
 
-### Chapters 13–16
+### Chapter 13 — Collaboration Across Communities
+
+- **Status:** Initial Urdu-first editorial working package; no scholarly, legal/financial, partnership-governance, safeguarding, educational or publication approval.
+- **Package commit:** [bfdfa1de5a7ca5b99c85f09223254b3425d875ce](https://github.com/AshfaqAIML/Muslim-Character/commit/bfdfa1de5a7ca5b99c85f09223254b3425d875ce)
+- **Learner manuscript:** [Chapter 13](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/CHAPTER-13-COLLABORATION-ACROSS-COMMUNITIES.md)
+- **Package README:** [Chapter 13 package](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/CHAPTER-13-README.md)
+- **Instructor answer key:** [Separate answer key](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/answer-keys/CHAPTER-13-ANSWER-KEY.md)
+- **Source register:** [Preliminary source register](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/source-registers/CHAPTER-13-SOURCE-REGISTER.md)
+- **Visuals:** [Partnership disciplines](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/visuals/CHAPTER-13-PARTNERSHIP-DISCIPLINES.svg) · [One-page partnership agreement](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/visuals/CHAPTER-13-ONE-PAGE-PARTNERSHIP-AGREEMENT.svg)
+- **Pending work:** [Review and publication checklist](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/pending-work/CHAPTER-13-PENDING-WORK.md)
+- **Read-back:** All eight Chapter 13 package/index/outline files were fetched from main. Both SVGs passed XML parsing, include title/description metadata, were rendered at native canvas size with Inkscape and visually inspected. Mixed-direction labels found in the first render were revised and rerendered. This is a native-size static render check, not responsive browser, print or assistive-technology approval.
+- **Review:** Religious locators and modern source leads remain UNVERIFIED. D08 retains comparative-religion/interfaith-methodology ownership. Legal/financial, governance, safeguarding, educational, Urdu, responsive browser/print, accessibility, DOCX/PDF and LMS/CMS gates remain open. Approved manuscripts remain 0/16.
+
+### Chapters 14–16
 
 Outline-only. Generate one complete chapter package at a time, in syllabus order, after reading its controlling outline and current course architecture.
 
@@ -195,4 +208,4 @@ Source collation; qualified religious/Hadith review; historical and technical ev
 
 ## Updated course-level position — 25 December 2026
 
-E07 now has 12/16 initial Urdu-first learner packages, 12/16 separate instructor answer keys, 12/16 preliminary source registers and 24 standalone SVG source assets. All source-register entries remain UNVERIFIED; approved manuscripts remain 0/16. Learner/instructor DOCX/PDF editions have not been produced. Chapter 12 has native-size static SVG render checks only; responsive browser/print/assistive QA and learning-platform integration remain open for all 12 draft packages. Chapter 13 is next. D-03 and D-04 remain OPEN.
+E07 now has 13/16 initial Urdu-first learner packages, 13/16 separate instructor answer keys, 13/16 preliminary source registers and 26 standalone SVG source assets. All source-register entries remain UNVERIFIED; approved manuscripts remain 0/16. Learner/instructor DOCX/PDF editions have not been produced. Chapters 12–13 have native-size static SVG render checks only; responsive browser/print/assistive QA and learning-platform integration remain open for all 13 draft packages. Chapter 14 is next. D-03 and D-04 remain OPEN.
