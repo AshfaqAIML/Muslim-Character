@@ -39,9 +39,9 @@
 
 ## Internal production
 
-- [ ] Render both SVGs at 1600 × 1120 using Inkscape.
-- [ ] Inspect Urdu Nastaliq shaping, spacing, contrast, arrows, clipping and margins.
-- [ ] Confirm both visuals are embedded in the learner manuscript with meaningful alt descriptions.
+- [x] Render both SVGs at 1600 × 1120 using Inkscape.
+- [x] Inspect Urdu Nastaliq shaping, spacing, contrast, arrows, clipping and margins; both visuals passed internal inspection with no visible overlap or clipping.
+- [x] Confirm both visuals are embedded in the learner manuscript with meaningful alt descriptions.
 - [ ] Validate internal links and Markdown structure.
 - [ ] Generate DOCX/PDF review exports after content stabilises; inspect RTL, pagination and font embedding.
 - [ ] Record final corrections and rerender affected visuals.
