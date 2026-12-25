@@ -298,7 +298,7 @@ The Course D [Chapter Development and Teaching Standard](../02-COURSES/COURSE-D-
 
 D08 scope remains limited to adolescent digital autonomy, privacy, AI-generated and manipulated content, source verification, consent, proportionate parental oversight and family agreements. It must not repeat C05's foundational digital-risk lesson or D05's broad digital-ethics content. No spyware, covert surveillance, forensic investigation, legal advice or guarantee of harm prevention is authorised. Current legal/platform claims require dated primary sources and qualified review.
 
-This direction does not approve the Course D outline, accept a source plan, appoint named reviewers, certify sources, waive specialist/Urdu/accessibility review or authorise platform integration or publication. D09–D10 remain PENDING.
+This direction does not approve the Course D outline, accept a source plan, appoint named reviewers, certify sources, waive specialist/Urdu/accessibility review or authorise platform integration or publication. D09 was subsequently authorised by a separate owner direction; D10 remains PENDING.
 
 
 ## C08 limited working-draft direction — 25 December 2026
