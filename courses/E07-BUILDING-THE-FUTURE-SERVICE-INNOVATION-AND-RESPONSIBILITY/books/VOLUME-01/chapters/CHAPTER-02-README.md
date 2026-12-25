@@ -34,7 +34,7 @@ The controlling questions are answered: the Ummah's universal mandate and how a 
 - Projects involving children or vulnerable people require authorised supervision and safeguarding.
 - D-03 (chapter-to-volume allocation) and D-04 (Parts grouping) remain owner decisions.
 
-## Review gates
+## Coordinated review\n\n- [Chapter 02 review and QA record](reviews/CHAPTER-02-REVIEW-AND-QA.md) — first-pass outline and package review; visual rendering and all specialist gates remain open.\n\n## Review gates
 
 Source collation; qualified religious and Hadith review; historical research review; educational review; safeguarding/privacy review; Urdu proofreading; SVG/XML and browser rendering; accessibility inspection; DOCX/PDF production and QA; learning-platform integration; editorial and publication approval.
 
