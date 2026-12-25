@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 950" role="img" aria-labelledby="title desc">
+<title id="title">احمد رضا خان کی تصانیف اور علوم کا نقشہ</title>
+<desc id="desc">احمد رضا خان سے منسوب چھ علمی و ادبی شعبوں کا مطالعہ نقشہ: فقہ و افتاء، قرآن ترجمہ، حدیثی استدلال، کلام، تصوف و تربیت، اور نعتیہ شاعری۔ ہر شعبے کے ساتھ ایک منتخب متن اور اس کے تحقیقی سوالات درج ہیں۔</desc>
+<rect width="1400" height="950" rx="28" fill="#f7f5ef"/>
+<text x="700" y="72" text-anchor="middle" font-size="38" font-family="Noto Sans Arabic, Arial, sans-serif" fill="#182b3a" direction="rtl" unicode-bidi="plaintext">احمد رضا خان: تصانیف اور علوم کا نقشہ</text>
+<text x="700" y="118" text-anchor="middle" font-size="22" font-family="Arial, sans-serif" fill="#526575">A corpus map for study — not a ranking or a complete bibliography</text>
+<rect x="500" y="155" width="400" height="110" rx="22" fill="#e5e9ec" stroke="#526574" stroke-width="3"/>
+<text x="700" y="202" text-anchor="middle" font-size="30" font-family="Noto Sans Arabic, Arial, sans-serif" fill="#263b49" direction="rtl" unicode-bidi="plaintext">امام احمد رضا خان</text>
+<text x="700" y="239" text-anchor="middle" font-size="19" fill="#536777">1856–1921 · Author, jurist, translator and poet</text>
+<g fill="none" stroke="#91a0ab" stroke-width="5" stroke-linecap="round">
+<path d="M700 265 V320 H240 V365"/><path d="M700 320 H700 V365"/><path d="M700 320 H1160 V365"/>
+<path d="M700 320 V610 H240 V650"/><path d="M700 610 H700 V650"/><path d="M700 610 H1160 V650"/>
+</g>
+<g>
+<rect x="55" y="365" width="370" height="205" rx="22" fill="#dce9e8" stroke="#426d70" stroke-width="3"/>
+<text x="240" y="414" text-anchor="middle" font-size="27" font-family="Noto Sans Arabic, Arial, sans-serif" fill="#173b3c" direction="rtl" unicode-bidi="plaintext">فقہ اور افتاء</text>
+<text x="240" y="458" text-anchor="middle" font-size="21" fill="#294c50">Fatawa Razawiyya</text>
+<text x="240" y="501" text-anchor="middle" font-size="18" font-family="Noto Sans Arabic, Arial, sans-serif" fill="#315b5c" direction="rtl" unicode-bidi="plaintext">سوال، فقہی حوالہ، جواب</text>
+<text x="240" y="534" text-anchor="middle" font-size="16" fill="#456a6c">Check edition, compiler and volume</text>
+</g>
+<g>
+<rect x="515" y="365" width="370" height="205" rx="22" fill="#e9e1f0" stroke="#70568a" stroke-width="3"/>
+<text x="700" y="414" text-anchor="middle" font-size="27" font-family="Noto Sans Arabic, Arial, sans-serif" fill="#35294b" direction="rtl" unicode-bidi="plaintext">ترجمۂ قرآن</text>
+<text x="700" y="458" text-anchor="middle" font-size="21" fill="#514267">Kanz al-Iman</text>
+<text x="700" y="501" text-anchor="middle" font-size="18" font-family="Noto Sans Arabic, Arial, sans-serif" fill="#514267" direction="rtl" unicode-bidi="plaintext">لفظ، محاورہ، تفسیری ترجیح</text>
+<text x="700" y="534" text-anchor="middle" font-size="16" fill="#68587a">Compare with Arabic and tafsir</text>
+</g>
+<g>
+<rect x="975" y="365" width="370" height="205" rx="22" fill="#f2e6d5" stroke="#a47a42" stroke-width="3"/>
+<text x="1160" y="414" text-anchor="middle" font-size="27" font-family="Noto Sans Arabic, Arial, sans-serif" fill="#62431f" direction="rtl" unicode-bidi="plaintext">حدیثی استدلال</text>
+<text x="1160" y="458" text-anchor="middle" font-size="21" fill="#75542d">Hadith references in the corpus</text>
+<text x="1160" y="501" text-anchor="middle" font-size="18" font-family="Noto Sans Arabic, Arial, sans-serif" fill="#75542d" direction="rtl" unicode-bidi="plaintext">تخریج، متن، دلالت، فقہ</text>
+<text x="1160" y="534" text-anchor="middle" font-size="16" fill="#896b43">Verify source and grading</text>
+</g>
+<g>
+<rect x="55" y="650" width="370" height="205" rx="22" fill="#e1e8f3" stroke="#52759a" stroke-width="3"/>
+<text x="240" y="699" text-anchor="middle" font-size="27" font-family="Noto Sans Arabic, Arial, sans-serif" fill="#294966" direction="rtl" unicode-bidi="plaintext">علمِ کلام</text>
+<text x="240" y="743" text-anchor="middle" font-size="21" fill="#456788">Husam al-Haramayn</text>
+<text x="240" y="786" text-anchor="middle" font-size="18" font-family="Noto Sans Arabic, Arial, sans-serif" fill="#456788" direction="rtl" unicode-bidi="plaintext">عقیدہ، نبوی مقام، مناظرہ</text>
+<text x="240" y="819" text-anchor="middle" font-size="16" fill="#5c7d9d">Study audience and context</text>
+</g>
+<g>
+<rect x="515" y="650" width="370" height="205" rx="22" fill="#e0eadc" stroke="#67814e" stroke-width="3"/>
+<text x="700" y="699" text-anchor="middle" font-size="27" font-family="Noto Sans Arabic, Arial, sans-serif" fill="#344c2a" direction="rtl" unicode-bidi="plaintext">تصوف و تربیت</text>
+<text x="700" y="743" text-anchor="middle" font-size="21" fill="#526d42">Al-Malfuz · Ijazat and letters</text>
+<text x="700" y="786" text-anchor="middle" font-size="18" font-family="Noto Sans Arabic, Arial, sans-serif" fill="#526d42" direction="rtl" unicode-bidi="plaintext">قادری نسبت، اخلاق، رہنمائی</text>
+<text x="700" y="819" text-anchor="middle" font-size="16" fill="#6b835a">Separate text from later compilation</text>
+</g>
+<g>
+<rect x="975" y="650" width="370" height="205" rx="22" fill="#f3e0df" stroke="#a56d67" stroke-width="3"/>
+<text x="1160" y="699" text-anchor="middle" font-size="27" font-family="Noto Sans Arabic, Arial, sans-serif" fill="#6a3e3b" direction="rtl" unicode-bidi="plaintext">نعتیہ شاعری</text>
+<text x="1160" y="743" text-anchor="middle" font-size="21" fill="#89524e">Hadaiq-e-Bakhshish</text>
+<text x="1160" y="786" text-anchor="middle" font-size="18" font-family="Noto Sans Arabic, Arial, sans-serif" fill="#89524e" direction="rtl" unicode-bidi="plaintext">صنف، زبان، عقیدت، شعری روایت</text>
+<text x="1160" y="819" text-anchor="middle" font-size="16" fill="#9c6a64">Check edition and poetic context</text>
+</g>
+<rect x="110" y="880" width="1180" height="46" rx="13" fill="#f3e4d5" stroke="#af8a5e" stroke-width="2"/>
+<text x="700" y="910" text-anchor="middle" font-size="21" font-family="Noto Sans Arabic, Arial, sans-serif" fill="#674b2e" direction="rtl" unicode-bidi="plaintext">یہ منتخب corpus map ہے؛ مکمل کتابیات، نسبت اور ہر ایڈیشن کی تصدیق الگ درکار ہے۔</text>
+</svg>

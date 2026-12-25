@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 950" role="img" aria-labelledby="title desc">
+<title id="title">اہلِ سنت روایت کے عالمی روابط کا نقشہ</title>
+<desc id="desc">ایک غیر خطی رابطہ نقشہ جس میں جنوبی ایشیا کو مرکزی تاریخی خطہ دکھایا گیا ہے اور برطانیہ، جنوبی افریقہ، افریقہ کے بعض حصوں، کیریبین اور امریکہ میں اداروں اور تعلیمی روابط کی مثالیں درج ہیں۔ تیر کسی واحد مرکزی تنظیم یا ہر مقام پر یکساں وابستگی کا دعویٰ نہیں کرتے۔</desc>
+<rect width="1400" height="950" rx="30" fill="#f7f5ef"/>
+<text x="700" y="75" text-anchor="middle" font-size="38" font-family="Noto Sans Arabic, Arial, sans-serif" fill="#1e3040" direction="rtl" unicode-bidi="plaintext">اہلِ سنت روایت: عالمی روابط اور منتقلی</text>
+<text x="700" y="122" text-anchor="middle" font-size="21" font-family="Arial, sans-serif" fill="#586977">Diaspora, education, translation, publishing and local institutions</text>
+<rect x="475" y="175" width="450" height="145" rx="24" fill="#dce9e8" stroke="#426d70" stroke-width="3"/>
+<text x="700" y="225" text-anchor="middle" font-size="29" font-family="Noto Sans Arabic, Arial, sans-serif" fill="#173b3c" direction="rtl" unicode-bidi="plaintext">جنوب ایشیا</text>
+<text x="700" y="265" text-anchor="middle" font-size="20" fill="#315b5c">India · Pakistan · Bangladesh</text>
+<text x="700" y="295" text-anchor="middle" font-size="17" fill="#456a6c">Historical centres, madrasas and publication networks</text>
+<g fill="none" stroke="#8092a0" stroke-width="5" stroke-linecap="round">
+<path d="M570 320 C490 390 285 390 220 480"/>
+<path d="M700 320 V480"/>
+<path d="M830 320 C910 390 1125 390 1180 480"/>
+<path d="M590 320 C520 520 360 620 350 720"/>
+<path d="M810 320 C880 520 1030 620 1050 720"/>
+</g>
+<g>
+<rect x="55" y="480" width="330" height="170" rx="22" fill="#e4e8f1" stroke="#56769a" stroke-width="3"/>
+<text x="220" y="530" text-anchor="middle" font-size="27" font-family="Noto Sans Arabic, Arial, sans-serif" fill="#294563" direction="rtl" unicode-bidi="plaintext">برطانیہ</text>
+<text x="220" y="575" text-anchor="middle" font-size="19" fill="#456485">Mosques · madrasas · local groups</text>
+<text x="220" y="610" text-anchor="middle" font-size="16" fill="#5d7793">South Asian migration and networks</text>
+</g>
+<g>
+<rect x="535" y="480" width="330" height="170" rx="22" fill="#f0e5d7" stroke="#a47a42" stroke-width="3"/>
+<text x="700" y="530" text-anchor="middle" font-size="27" font-family="Noto Sans Arabic, Arial, sans-serif" fill="#62431f" direction="rtl" unicode-bidi="plaintext">جنوب افریقہ</text>
+<text x="700" y="575" text-anchor="middle" font-size="19" fill="#75542d">Durban · translations · academy</text>
+<text x="700" y="610" text-anchor="middle" font-size="16" fill="#896b43">Education and publishing links</text>
+</g>
+<g>
+<rect x="1015" y="480" width="330" height="170" rx="22" fill="#e2eadc" stroke="#67814e" stroke-width="3"/>
+<text x="1180" y="530" text-anchor="middle" font-size="27" font-family="Noto Sans Arabic, Arial, sans-serif" fill="#344c2a" direction="rtl" unicode-bidi="plaintext">افریقہ کے دیگر حصے</text>
+<text x="1180" y="575" text-anchor="middle" font-size="19" fill="#526d42">Local institutions and scholars</text>
+<text x="1180" y="610" text-anchor="middle" font-size="16" fill="#6b835a">Different routes and histories</text>
+</g>
+<g>
+<rect x="190" y="720" width="330" height="155" rx="22" fill="#eee1ed" stroke="#88648a" stroke-width="3"/>
+<text x="355" y="770" text-anchor="middle" font-size="27" font-family="Noto Sans Arabic, Arial, sans-serif" fill="#4d3652" direction="rtl" unicode-bidi="plaintext">کیریبین</text>
+<text x="355" y="814" text-anchor="middle" font-size="19" fill="#6d4c72">Community and religious networks</text>
+<text x="355" y="845" text-anchor="middle" font-size="16" fill="#806584">Local adaptation</text>
+</g>
+<g>
+<rect x="880" y="720" width="330" height="155" rx="22" fill="#f1e1df" stroke="#a56d67" stroke-width="3"/>
+<text x="1045" y="770" text-anchor="middle" font-size="27" font-family="Noto Sans Arabic, Arial, sans-serif" fill="#6a3e3b" direction="rtl" unicode-bidi="plaintext">امریکہ</text>
+<text x="1045" y="814" text-anchor="middle" font-size="19" fill="#89524e">Mosques · scholars · publications</text>
+<text x="1045" y="845" text-anchor="middle" font-size="16" fill="#9c6a64">Diverse local institutions</text>
+</g>
+<rect x="90" y="895" width="1220" height="38" rx="12" fill="#f3e4d5" stroke="#af8a5e" stroke-width="2"/>
+<text x="700" y="921" text-anchor="middle" font-size="18" font-family="Noto Sans Arabic, Arial, sans-serif" fill="#674b2e" direction="rtl" unicode-bidi="plaintext">تیر صرف عمومی روابط ظاہر کرتے ہیں؛ یہ ایک واحد مرکزی تنظیم یا مکمل نمائندگی کا دعویٰ نہیں۔</text>
+</svg>
