@@ -50,7 +50,7 @@
 - [ ] Validate Markdown, internal links, references and source identifiers.
 - [ ] Generate DOCX/PDF review exports only after specialist content stabilises; inspect RTL shaping, pagination and fonts.
 
-## Internal visual QA result\n\nBoth SVG files parse as XML and were rendered with Inkscape at 1600 × 1120. The safe-disclosure diagram initially had Urdu labels extending beyond card bounds; label anchors were shifted and the header subtitle moved inward. The referral diagram required only a header alignment correction. The corrected renders were inspected for readable Urdu shaping, card boundaries, contrast, connectors, clipping and overlap. This is internal visual QA only; external Urdu and accessibility review is still pending.\n\n## Governance and release
+## Internal visual QA result\n\nBoth SVG files parse as XML and were rendered with Inkscape at 1600 × 1120. The safe-disclosure diagram initially had Urdu labels extending beyond card bounds and the English/Urdu caption rows touched; both positions were corrected. The referral diagram required a header alignment correction. The corrected renders were inspected for readable Urdu shaping, card boundaries, contrast, connectors, clipping and overlap. This is internal visual QA only; external Urdu and accessibility review is still pending.\n\n## Governance and release
 
 - [x] D06 recorded as DRAFT-AUTHORIZED for a limited v0.1 working package only, based on the owner's continuation instruction after D05.
 - [ ] D-OUTLINE v1.1 formal approval remains pending.
