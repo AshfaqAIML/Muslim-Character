@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" aria-labelledby="title desc">
+<title id="title">Contextual practice evidence ladder</title>
+<desc id="desc">A five-stage evidence ladder separates primary text, interpretation, custom, documented lived practice, and empirical research. A lower panel asks the researcher to record who, where, when, sample, method and permissible claim. A warning shows that no single stage automatically proves universal practice.</desc>
+<defs>
+  <style>
+    .bg{fill:#f7f5ef}.h1{font:700 42px Arial,sans-serif;fill:#192c3a}.sub{font:22px Arial,sans-serif;fill:#536471}
+    .step{stroke:#385867;stroke-width:3;rx:18}.t{font:700 25px Arial,sans-serif;fill:#203641}.b{font:20px Arial,sans-serif;fill:#324d5a}
+    .panel{fill:#fff;stroke:#6a7e86;stroke-width:2;rx:18}.alert{fill:#f5e9df;stroke:#a56842;stroke-width:2;rx:18}
+    .small{font:18px Arial,sans-serif;fill:#4b5c62}.arrow{stroke:#627b82;stroke-width:4;fill:none}
+  </style>
+  <marker id="arr" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1 1 L11 6 L1 11" fill="none" stroke="#627b82" stroke-width="2"/></marker>
+</defs>
+<rect class="bg" width="1600" height="1100"/>
+<text class="h1" x="800" y="76" text-anchor="middle">Contextual Practice: Evidence Ladder</text>
+<text class="sub" x="800" y="116" text-anchor="middle">Classify each source before deciding what it can support</text>
+
+<rect class="step" x="170" y="180" width="1260" height="105" fill="#e6eef3"/>
+<text class="t" x="225" y="222">1. Primary text</text>
+<text class="b" x="520" y="222">What does the text actually say? Record edition, wording and locator.</text>
+<text class="small" x="520" y="255">Example: Deuteronomy 6:6–9 — textual expression, not a census of current households.</text>
+
+<path class="arrow" marker-end="url(#arr)" d="M800 286 L800 318"/>
+<rect class="step" x="170" y="325" width="1260" height="105" fill="#eaf1e8"/>
+<text class="t" x="225" y="367">2. Interpretation</text>
+<text class="b" x="520" y="367">Who interprets it, in which period, community and authority?</text>
+<text class="small" x="520" y="400">A named interpretation does not erase disagreement or internal diversity.</text>
+
+<path class="arrow" marker-end="url(#arr)" d="M800 431 L800 463"/>
+<rect class="step" x="170" y="470" width="1260" height="105" fill="#f4efdf"/>
+<text class="t" x="225" y="512">3. Custom / minhag</text>
+<text class="b" x="520" y="512">Which group or family follows this practice, and where?</text>
+<text class="small" x="520" y="545">A custom needs a community, locality, date and reliable description.</text>
+
+<path class="arrow" marker-end="url(#arr)" d="M800 576 L800 608"/>
+<rect class="step" x="170" y="615" width="1260" height="105" fill="#f0e8ee"/>
+<text class="t" x="225" y="657">4. Lived practice</text>
+<text class="b" x="520" y="657">What did the named family, person or institution report or do?</text>
+<text class="small" x="520" y="690">A case study is a case; do not convert it into a universal rule.</text>
+
+<path class="arrow" marker-end="url(#arr)" d="M800 721 L800 753"/>
+<rect class="step" x="170" y="760" width="1260" height="105" fill="#e9eef0"/>
+<text class="t" x="225" y="802">5. Empirical research</text>
+<text class="b" x="520" y="802">Check sample, method, date, measures and limitations.</text>
+<text class="small" x="520" y="835">Association, interview theme and causal effect are not interchangeable.</text>
+
+<rect class="panel" x="170" y="900" width="780" height="145"/>
+<text class="t" x="205" y="943">Record the context</text>
+<text class="b" x="205" y="980">Who? Where? When? Which sample? Which method?</text>
+<text class="b" x="205" y="1012">What claim is permitted — and what remains unknown?</text>
+
+<rect class="alert" x="990" y="900" width="440" height="145"/>
+<text class="t" x="1020" y="943">Evidence boundary</text>
+<text class="b" x="1020" y="980">No single layer automatically</text>
+<text class="b" x="1020" y="1012">proves universal Jewish practice.</text>
+</svg>

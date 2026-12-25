@@ -4,7 +4,7 @@
 **Proposed size:** 8 chapters · approximately 18 guided hours (planning estimate).  
 **Outline revision:** E-OUTLINE v1.1.  
 **Status:** revised outline draft; curriculum-owner, Jewish-studies, Islamic-scholarly and comparative-method approval pending.  
-**Manuscript status:** E01, E02 and E03 v0.2 pedagogically expanded working drafts to the Course C teaching-unit standard. All remain DRAFT-AUTHORIZED only, with independent review and publication hold active.
+**Manuscript status:** E01–E03 v0.2 expanded teaching units; E04 v0.1 first-draft teaching-unit package. All remain DRAFT-AUTHORIZED limited working drafts only, with independent review and publication hold active.
 
 ## Purpose
 
@@ -49,7 +49,7 @@ Required reviewers include Jewish-studies and rabbinic/community specialists, a 
 
 ## Production gate
 
-E-OUTLINE v1.1 is a proposed revision only. The curriculum owner and named specialists must approve scope, community representation, sources, outcomes and assessments before manuscript production. No learner manuscript, instructor key or chapter visual is formally approved. Limited working packages E01–E03 are present; all remain drafts pending independent review and governance gates.
+E-OUTLINE v1.1 is a proposed revision only. The curriculum owner and named specialists must approve scope, community representation, sources, outcomes and assessments before manuscript production. No learner manuscript, instructor key or chapter visual is formally approved. Limited working packages E01–E04 are present; all remain drafts pending independent review and governance gates.
 
 
 ## Chapter 01 pre-production work
@@ -84,7 +84,7 @@ The [E03 learner manuscript](chapters/CHAPTER-03-PREGNANCY-AND-BIRTH-IN-SELECTED
 
 Course E follows the learner/instructor design established in Course C — Ages Seven to Twelve. The pedagogical structure is adopted without importing Course C subject matter into Jewish studies. Each E chapter must function as a teachable learning unit: introduction and central principle; observable outcomes; prerequisites and scope boundaries; structured teaching parts; worked examples; applied case laboratory; learner activities; reusable worksheet or dossier; self-assessment; glossary; summary and sources; two chapter-specific SVGs; and a separate instructor key with lesson timing, outcome mapping, model responses, analytic rubric and teaching safeguards.
 
-See [Course E — Chapter Development and Teaching Standard](CHAPTER-DEVELOPMENT-STANDARD.md). E01, E02 and E03 are v0.2 expanded teaching units; E04–E08 must use the standard from the outset. The E08 Academic Standards, E-OUTLINE v1.1 and independent review gates remain controlling.
+See [Course E — Chapter Development and Teaching Standard](CHAPTER-DEVELOPMENT-STANDARD.md). E01, E02 and E03 are v0.2 expanded teaching units; E04 is the first new chapter authored to the standard from its first full draft; E05–E08 must use the standard from the outset. The E08 Academic Standards, E-OUTLINE v1.1 and independent review gates remain controlling.
 
 
 ## E01 v0.2 teaching-unit retrofit — 25 December 2026
@@ -95,3 +95,12 @@ The existing E01 working package has been expanded against the Course C teaching
 ## E02 v0.2 teaching-unit retrofit — 25 December 2026
 
 The existing E02 package has been upgraded to the Course C teaching-unit architecture. The learner manuscript now includes a central principle, outcome-to-evidence map, a method for distinguishing source genealogy from source networks, a worked audit, three applied cases, two learner activities, a reusable source-genealogy dossier, glossary and transfer assignment. Its separate instructor guide provides a 120-minute core lesson, optional 60-minute workshop, model answer, corrective prompts, safeguarding boundaries and a 40-point analytic rubric. The source register contains ten external sources with exact locators, source types, units/samples, permitted claims, limitations, a claim-to-source map and a relationship map. E02 remains DRAFT-AUTHORIZED only; no source is VERIFIED-FOR-SCOPE, specialist reviewers remain unassigned and publication remains on HOLD.
+
+
+## E04 limited working package — 25 December 2026
+
+Following the completion of E03, the curriculum owner directed continuation to the next syllabus chapter with "nxt". The owner register records **DRAFT-AUTHORIZED for E04 only**. This is permission for a limited v0.1 teaching-unit package: Urdu-first learner manuscript, separate instructor key, preliminary source register, pending-work record and two SVG working assets. It is not formal approval of E-OUTLINE v1.1, source-plan acceptance, reviewer appointment, scholarly approval or permission to publish.
+
+The [E04 learner manuscript](chapters/CHAPTER-04-HOME-RITUAL-AND-EARLY-CHILDHOOD-LEARNING.md) studies selected household, family, language, ritual and institutional learning contexts. It keeps E05's close study of chinuch and gradual religious learning separate. The [instructor key](chapters/answer-keys/CHAPTER-04-INSTRUCTOR-ANSWER-KEY.md) includes a 110-minute teaching sequence, outcome-to-evidence map, model responses and 40-point analytic rubric. The [preliminary source register](chapters/source-registers/CHAPTER-04-SOURCE-REGISTER.md) records eight source locators and claim boundaries; all remain LOCATED-ONLINE only and none is VERIFIED-FOR-SCOPE. The [pending-work record](chapters/CHAPTER-04-PENDING-WORK.md) identifies the remaining collation, full-text, specialist, Urdu, accessibility and release work.
+
+The two SVG source assets are [Home-Learning Ecosystem](chapters/visuals/CHAPTER-04-HOME-LEARNING-ECOSYSTEM.svg) and [Contextual Practice Evidence Ladder](chapters/visuals/CHAPTER-04-CONTEXTUAL-PRACTICE-EVIDENCE-LADDER.svg). Both were rendered at 1600 × 1100 with Inkscape and visually inspected; no visible text clipping, overlap or connector collision was found. External accessibility and Urdu typography review, formal outline approval, source-plan acceptance, specialist review, platform integration and publication approval remain open. E05–E08 remain PENDING.

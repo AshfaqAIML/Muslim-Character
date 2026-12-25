@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" aria-labelledby="title desc">
+<title id="title">Selected Jewish home learning ecosystem</title>
+<desc id="desc">A contextual map showing the child and home at the centre, connected to family generations, preschool or school, synagogue or community institution, and wider community. Bidirectional links are possible, not universal. A note says each relationship must be supported by a source.</desc>
+<defs>
+  <style>
+    .bg{fill:#f7f5ef}.h1{font:700 42px Arial,sans-serif;fill:#192c3a}.sub{font:22px Arial,sans-serif;fill:#536471}
+    .node{fill:#fff;stroke:#455a64;stroke-width:3;rx:22}.core{fill:#e6f0f2;stroke:#1d6574;stroke-width:4;rx:26}
+    .nodeTitle{font:700 26px Arial,sans-serif;fill:#1c3440}.nodeText{font:20px Arial,sans-serif;fill:#425563}
+    .link{fill:none;stroke:#557887;stroke-width:5;stroke-linecap:round}.dash{stroke-dasharray:12 12}
+    .note{fill:#f1eadb;stroke:#927a50;stroke-width:2;rx:18}.noteText{font:20px Arial,sans-serif;fill:#4e4638}
+  </style>
+  <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1 1 L11 6 L1 11" fill="none" stroke="#557887" stroke-width="2"/></marker>
+</defs>
+<rect class="bg" width="1600" height="1100"/>
+<text class="h1" x="800" y="76" text-anchor="middle">Selected Jewish Home-Learning Ecosystem</text>
+<text class="sub" x="800" y="116" text-anchor="middle">Context map — not a universal family structure or a required sequence</text>
+
+<path class="link" marker-end="url(#arrow)" d="M800 470 C800 365 800 330 800 270"/>
+<path class="link" marker-end="url(#arrow)" d="M650 525 C520 440 430 390 340 350"/>
+<path class="link" marker-end="url(#arrow)" d="M950 525 C1080 440 1170 390 1260 350"/>
+<path class="link" marker-end="url(#arrow)" d="M650 630 C515 720 420 760 340 810"/>
+<path class="link dash" marker-end="url(#arrow)" d="M950 630 C1080 720 1180 760 1260 810"/>
+
+<rect class="core" x="570" y="455" width="460" height="250"/>
+<text class="nodeTitle" x="800" y="510" text-anchor="middle">Child + Household</text>
+<text class="nodeText" x="800" y="556" text-anchor="middle">Everyday language • story • ritual</text>
+<text class="nodeText" x="800" y="590" text-anchor="middle">questions • objects • shared time</text>
+<text class="nodeText" x="800" y="642" text-anchor="middle">Child participation varies</text>
+
+<rect class="node" x="590" y="170" width="420" height="150"/>
+<text class="nodeTitle" x="800" y="220" text-anchor="middle">Family Generations</text>
+<text class="nodeText" x="800" y="262" text-anchor="middle">Parents • grandparents • siblings</text>
+<text class="nodeText" x="800" y="292" text-anchor="middle">kin • guests • family stories</text>
+
+<rect class="node" x="100" y="280" width="390" height="165"/>
+<text class="nodeTitle" x="295" y="334" text-anchor="middle">Preschool / School</text>
+<text class="nodeText" x="295" y="376" text-anchor="middle">classroom language • materials</text>
+<text class="nodeText" x="295" y="406" text-anchor="middle">educator–family communication</text>
+
+<rect class="node" x="1110" y="280" width="390" height="165"/>
+<text class="nodeTitle" x="1305" y="334" text-anchor="middle">Synagogue / Institution</text>
+<text class="nodeText" x="1305" y="376" text-anchor="middle">prayer • community learning</text>
+<text class="nodeText" x="1305" y="406" text-anchor="middle">programmes • local guidance</text>
+
+<rect class="node" x="100" y="735" width="390" height="165"/>
+<text class="nodeTitle" x="295" y="790" text-anchor="middle">Wider Community</text>
+<text class="nodeText" x="295" y="832" text-anchor="middle">friends • cultural networks</text>
+<text class="nodeText" x="295" y="862" text-anchor="middle">books • media • local groups</text>
+
+<rect class="node" x="1110" y="735" width="390" height="165"/>
+<text class="nodeTitle" x="1305" y="790" text-anchor="middle">Language + Access</text>
+<text class="nodeText" x="1305" y="832" text-anchor="middle">home language • translation</text>
+<text class="nodeText" x="1305" y="862" text-anchor="middle">disability support • time • cost</text>
+
+<rect class="note" x="360" y="960" width="880" height="86"/>
+<text class="noteText" x="800" y="996" text-anchor="middle">Map only relationships documented in the selected source or case.</text>
+<text class="noteText" x="800" y="1028" text-anchor="middle">A dashed link means “possible / to investigate”, not a verified relationship.</text>
+</svg>
