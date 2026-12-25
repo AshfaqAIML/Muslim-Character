@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" aria-labelledby="title desc">
+  <title id="title">والدین اور اسکول کی ملاقات کا چکر</title>
+  <desc id="desc">چھ مرحلوں پر مشتمل عملی خاکہ: مقصد واضح کرنا، مثالیں جمع کرنا، بچے کی آواز سننا، ملاقات میں سوال کرنا، ذمہ داری اور عمل طے کرنا، اور نتیجے کا جائزہ لے کر دوبارہ رابطہ کرنا۔</desc>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="8" refY="6" orient="auto">
+      <path d="M1,1 L10,6 L1,11 Z" fill="#477a8a"/>
+    </marker>
+    <style>
+      .u { font-family: "Noto Nastaliq Urdu","Noto Naskh Arabic",serif; fill:#172b4d; direction:rtl; unicode-bidi:plaintext; text-anchor:middle; }
+      .title { font-size:44px; font-weight:700; }
+      .sub { font-size:25px; fill:#516579; }
+      .step { font-size:34px; font-weight:700; }
+      .detail { font-size:24px; fill:#42566b; }
+      .num { font-family:Arial,sans-serif; font-size:24px; font-weight:700; fill:#ffffff; text-anchor:middle; }
+    </style>
+  </defs>
+  <rect width="1600" height="1100" fill="#f5f8fb"/>
+  <rect x="0" y="0" width="1600" height="160" fill="#e7eff5"/>
+  <text class="u title" x="800" y="82">والدین اور اسکول کی ملاقات کا چکر</text>
+  <text class="u sub" x="800" y="132">مقصد واضح کریں، شواہد سنیں، عمل طے کریں اور دوبارہ جائزہ لیں</text>
+
+  <!-- Top row: read from right to left -->
+  <g>
+    <rect x="1090" y="220" width="420" height="260" rx="26" fill="#ffffff" stroke="#6a93a3" stroke-width="4"/>
+    <circle cx="1458" cy="254" r="28" fill="#315f73"/><text class="num" x="1458" y="263">۱</text>
+    <text class="u step" x="1300" y="330">مقصد واضح کریں</text>
+    <text class="u detail" x="1300" y="390">آج کس ایک مسئلے پر بات ہوگی؟</text>
+    <text class="u detail" x="1300" y="432">کیا نتیجہ درکار ہے؟</text>
+  </g>
+  <g>
+    <rect x="590" y="220" width="420" height="260" rx="26" fill="#ffffff" stroke="#6a93a3" stroke-width="4"/>
+    <circle cx="958" cy="254" r="28" fill="#315f73"/><text class="num" x="958" y="263">۲</text>
+    <text class="u step" x="800" y="330">مثالیں جمع کریں</text>
+    <text class="u detail" x="800" y="390">مشاہدہ، اطلاع اور اندازہ الگ</text>
+    <text class="u detail" x="800" y="432">بچے کی خوبی بھی درج کریں</text>
+  </g>
+  <g>
+    <rect x="90" y="220" width="420" height="260" rx="26" fill="#ffffff" stroke="#6a93a3" stroke-width="4"/>
+    <circle cx="458" cy="254" r="28" fill="#315f73"/><text class="num" x="458" y="263">۳</text>
+    <text class="u step" x="300" y="330">بچے کی آواز سنیں</text>
+    <text class="u detail" x="300" y="390">اسے کیا مشکل یا مفید لگتا ہے؟</text>
+    <text class="u detail" x="300" y="432">اسے بالغوں کا بوجھ نہ دیں</text>
+  </g>
+
+  <path d="M1080 350 H1026" stroke="#477a8a" stroke-width="8" fill="none" marker-end="url(#arrow)"/>
+  <path d="M580 350 H526" stroke="#477a8a" stroke-width="8" fill="none" marker-end="url(#arrow)"/>
+  <path d="M300 492 V600" stroke="#477a8a" stroke-width="8" fill="none" marker-end="url(#arrow)"/>
+
+  <!-- Bottom row: sequence continues left to right -->
+  <g>
+    <rect x="90" y="640" width="420" height="260" rx="26" fill="#ffffff" stroke="#c19a52" stroke-width="4"/>
+    <circle cx="458" cy="674" r="28" fill="#9b7130"/><text class="num" x="458" y="683">۴</text>
+    <text class="u step" x="300" y="750">ملاقات میں سوال کریں</text>
+    <text class="u detail" x="300" y="810">مثال اور رکاوٹ سمجھیں</text>
+    <text class="u detail" x="300" y="852">الزام کے بجائے وضاحت مانگیں</text>
+  </g>
+  <g>
+    <rect x="590" y="640" width="420" height="260" rx="26" fill="#ffffff" stroke="#c19a52" stroke-width="4"/>
+    <circle cx="958" cy="674" r="28" fill="#9b7130"/><text class="num" x="958" y="683">۵</text>
+    <text class="u step" x="800" y="750">عمل اور ذمہ داری طے کریں</text>
+    <text class="u detail" x="800" y="810">کیا، کون، کب تک؟</text>
+    <text class="u detail" x="800" y="852">ثبوت اور جائزے کی تاریخ لکھیں</text>
+  </g>
+  <g>
+    <rect x="1090" y="640" width="420" height="260" rx="26" fill="#ffffff" stroke="#c19a52" stroke-width="4"/>
+    <circle cx="1458" cy="674" r="28" fill="#9b7130"/><text class="num" x="1458" y="683">۶</text>
+    <text class="u step" x="1300" y="750">جائزہ اور دوبارہ رابطہ</text>
+    <text class="u detail" x="1300" y="810">کیا مدد واقعی ہوئی؟</text>
+    <text class="u detail" x="1300" y="852">جاری رکھیں، بدلیں یا رجوع کریں</text>
+  </g>
+  <path d="M520 770 H578" stroke="#477a8a" stroke-width="8" fill="none" marker-end="url(#arrow)"/>
+  <path d="M1020 770 H1078" stroke="#477a8a" stroke-width="8" fill="none" marker-end="url(#arrow)"/>
+
+  <rect x="90" y="950" width="1420" height="95" rx="22" fill="#e4f0ed" stroke="#80a89d" stroke-width="3"/>
+  <text class="u step" x="800" y="1012" font-size="30">ہر مرحلے میں: بچے کی عزت • ضروری رازداری • واضح ذمہ داری • مناسب ماہر سے رجوع</text>
+</svg>
