@@ -45,7 +45,7 @@ Course A میں postpartum support plan اور perinatal mental-health literacy 
 - **اختیار اور رازداری:** کیا خاتون اس شخص، ادارے یا خاندان کے فرد کو شامل کرنا چاہتی ہیں؟ کیا ان کی معلومات محفوظ رہیں گی؟
 - **اگلا قدم:** ایک چھوٹا، واضح اور قابلِ عمل قدم کیا ہے؟ اس کا ذمہ دار کون ہے اور کب دوبارہ پوچھنا مناسب ہوگا؟
 
-یہ سوالات کسی خاتون کو اپنے فیصلے کا دفاع کرنے پر مجبور کرنے کے لیے نہیں۔ مقصد یہ ہے کہ مدد ان کی موجودہ ضرورت کے مطابق ہو، نہ کہ خاندان کے پہلے سے طے شدہ تصور کے مطابق۔
+یہ سوالات کسی خاتون کو اپنے فیصلے کا دفاع کرنے پر مجبور کرنے کے لیے نہیں۔ مقصد یہ ہے کہ مدد ان کی موجودہ ضرورت کے مطابق ہو، نہ کہ خاندان کے پہلے سے طے شدہ تصور کے مطابق۔ WHO کی 2025 میں شائع شدہ سفارشات کی تالیف بھی اس بات پر زور دیتی ہے کہ بعد از ولادت رابطے ماں اور بچے کی جسمانی و جذباتی کیفیت، گھر کے حالات، خاندان کے اعتماد اور متعلقہ ضروریات کے مطابق ہوں؛ تسلسلِ نگہداشت بھی اہم ہے۔ [B02-S07]
 
 ## 2. مدد کی مختلف اقسام
 
@@ -68,7 +68,7 @@ Course A میں postpartum support plan اور perinatal mental-health literacy 
 
 **معاونتی گفتگو (supportive check-in):** احترام سے پوچھنا کہ خاتون کے لیے اس وقت کیا اہم ہے، کیا چیز مشکل ہو رہی ہے، اور وہ کس قسم کی مدد چاہتی ہیں۔ اس گفتگو میں سننا، اجازت لینا اور ان کی بات کو درست طور پر سمجھنا شامل ہے۔
 
-**طبی یا نفسیاتی screening:** کسی منظور شدہ آلے یا طریقۂ کار کے تحت اہل اور تربیت یافتہ صحتی کارکن کا مخصوص سوالات یا جائزہ لینا۔ اس باب کا سیکھنے والا PHQ-2، CBAC یا کسی دوسرے آلے کو خود استعمال، score یا interpret نہیں کرے گا۔
+**طبی یا نفسیاتی screening:** کسی منظور شدہ آلے یا طریقۂ کار کے تحت اہل اور تربیت یافتہ صحتی کارکن کا مخصوص سوالات یا جائزہ لینا۔ WHO کی 2025 میں شائع شدہ رہنما سفارشات کے مطابق validated screening کے ساتھ تشخیص، مداخلت، referral اور follow-up کا نظام بھی ضروری ہے؛ صرف سوالنامہ بھر لینا مکمل care نہیں۔ اس باب کا سیکھنے والا PHQ-2، CBAC یا کسی دوسرے آلے کو خود استعمال، score یا interpret نہیں کرے گا۔ [B02-S07]
 
 **تشخیص یا علاج:** یہ اہل اور مجاز طبی پیشہ ور کا کام ہے۔ خاندان، استاد، facilitator یا یہ کورس کسی فرد کی تشخیص، دوا یا علاج طے نہیں کرتا۔
 
@@ -199,6 +199,6 @@ Postpartum follow-through کا مقصد ایک کاغذی منصوبہ برقر�
 - **B02-S03:** Ministry of Health and Family Welfare / National Health Mission, *Samagra Shishu Bal Swasthya Karyakram (SSBSK): Operational Guidelines 2026*, including Annexure 1 on ASHA actions for postnatal mothers.
 - **B02-S04:** National Health Mission, *Maternal Health* programme page — SUMAN and postnatal-care programme context (accessed 25 December 2026).
 - **B02-S05:** National Health Mission, *Maternal Health* programme page — JSSK service entitlements and referral transport (accessed 25 December 2026).
-- **B02-S06:** Directorate General of Health Services, Ministry of Health and Family Welfare, *National Mental Health Programme / Tele MANAS* (accessed 25 December 2026).
+- **B02-S06:** Directorate General of Health Services, Ministry of Health and Family Welfare, *National Mental Health Programme / Tele MANAS* (accessed 25 December 2026).\n- **B02-S07:** WHO recommendations reproduced in *WHO recommendations on maternal health guidelines approved by the WHO Guidelines Review Committee*, 2nd edition, Part A, section 1.3 Postnatal Care (2025 compilation).
 
 **Editorial note:** These are preliminary source leads. None is marked VERIFIED-FOR-SCOPE. See the source register for exact links, verified claim boundaries, limitations and review tasks.
