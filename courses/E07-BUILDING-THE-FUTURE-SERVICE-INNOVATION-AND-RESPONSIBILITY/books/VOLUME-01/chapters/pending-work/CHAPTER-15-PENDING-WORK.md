@@ -31,8 +31,8 @@
 - [ ] Check overlap with E07 Chapter 11; Chapter 11 introduces monitoring and evidence-based decisions, while Chapter 15 focuses on impact evaluation, beneficiary voice and public accountability.
 
 ## SVG and production
-- [ ] Parse both SVG files and validate all XML references.
-- [ ] Render both at native size; inspect Urdu text, clipping, alignment and directionality.
+- [x] Parse both SVG files with a full XML parser; title and description metadata are present.
+- [x] Render both at native size with Inkscape and inspect the actual PNGs. Urdu text is legible at native size with no clipping or overlap; mixed Urdu/English labels remain a minor bidi/typographic limitation for later refinement.
 - [ ] Inspect responsive browser/mobile and print rendering.
 - [ ] Review contrast, text alternatives, keyboard/screen-reader accessibility.
 - [ ] Produce separate learner and instructor DOCX/PDF editions using approved pipeline.
