@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1200" viewBox="0 0 1600 1200" role="img" aria-labelledby="title desc">
+<title id="title">خواتین کی سیاسی سربراہی کے فقہی مطالعے کا فریم ورک</title>
+<desc id="desc">پانچ الگ سوال: نص اور روایت، منصب کی تعریف، کلاسیکی فقہی استدلال، جدید ریاستی ادارے، اور اختلاف کے آداب۔ یہ خاکہ کسی ایک موقف کی توثیق نہیں کرتا۔</desc>
+<defs><style>.bg{fill:#f5f2ea}.card{fill:#fff;stroke:#8fa49b;stroke-width:3}.head{fill:#dce9e2;stroke:#527567;stroke-width:3}.warm{fill:#f4e8d8;stroke:#aa8050;stroke-width:3}.urdu{font-family:"Noto Naskh Arabic","Noto Sans Arabic",serif;fill:#1d2b32}.en{font-family:Arial,sans-serif;fill:#53656b}.line{stroke:#82958e;stroke-width:4;fill:none;stroke-linecap:round}.num{fill:#527567}</style></defs>
+<rect class="bg" width="1600" height="1200"/>
+<text x="800" y="78" text-anchor="middle" class="urdu" font-size="46" font-weight="700">خواتین کی سیاسی سربراہی: فقہی مطالعے کا فریم ورک</text>
+<text x="800" y="122" text-anchor="middle" class="en" font-size="22">A framework for fair comparison — not an endorsement of one conclusion</text>
+<rect x="420" y="165" width="760" height="105" rx="20" class="head"/><text x="800" y="230" text-anchor="middle" class="urdu" font-size="38" font-weight="700">سوال کو درست طور پر متعین کریں</text>
+<path class="line" d="M800 270 V325 M250 325 H1350 M250 325 V375 M525 325 V375 M800 325 V375 M1075 325 V375 M1350 325 V375"/>
+<rect x="75" y="375" width="350" height="210" rx="18" class="card"/><circle cx="125" cy="425" r="28" class="num"/><text x="125" y="435" text-anchor="middle" fill="#fff" font-size="27" font-weight="700">1</text><text x="250" y="435" text-anchor="middle" class="urdu" font-size="32" font-weight="700">نص اور روایت</text><text x="250" y="490" text-anchor="middle" class="urdu" font-size="23">اصل متن • سیاق</text><text x="250" y="535" text-anchor="middle" class="en" font-size="18">Source and interpretation</text>
+<rect x="450" y="375" width="350" height="210" rx="18" class="card"/><circle cx="500" cy="425" r="28" class="num"/><text x="500" y="435" text-anchor="middle" fill="#fff" font-size="27" font-weight="700">2</text><text x="625" y="435" text-anchor="middle" class="urdu" font-size="32" font-weight="700">منصب کی تعریف</text><text x="625" y="490" text-anchor="middle" class="urdu" font-size="23">اختیار • دائرہ</text><text x="625" y="535" text-anchor="middle" class="en" font-size="18">Office and jurisdiction</text>
+<rect x="825" y="375" width="350" height="210" rx="18" class="card"/><circle cx="875" cy="425" r="28" class="num"/><text x="875" y="435" text-anchor="middle" fill="#fff" font-size="27" font-weight="700">3</text><text x="1000" y="435" text-anchor="middle" class="urdu" font-size="32" font-weight="700">کلاسیکی فقہ</text><text x="1000" y="490" text-anchor="middle" class="urdu" font-size="23">دلائل • شرائط</text><text x="1000" y="535" text-anchor="middle" class="en" font-size="18">Classical reasoning</text>
+<rect x="1200" y="375" width="350" height="210" rx="18" class="card"/><circle cx="1250" cy="425" r="28" class="num"/><text x="1250" y="435" text-anchor="middle" fill="#fff" font-size="27" font-weight="700">4</text><text x="1375" y="435" text-anchor="middle" class="urdu" font-size="32" font-weight="700">جدید ادارے</text><text x="1375" y="490" text-anchor="middle" class="urdu" font-size="23">آئین • نظام</text><text x="1375" y="535" text-anchor="middle" class="en" font-size="18">Contemporary structures</text>
+<path class="line" d="M250 585 V660 M625 585 V660 M1000 585 V660 M1375 585 V660 M250 660 H1375 M800 660 V705"/>
+<rect x="280" y="705" width="1040" height="150" rx="20" class="head"/>
+<text x="800" y="760" text-anchor="middle" class="urdu" font-size="34" font-weight="700">معتبر آراء کو ان کے اصل دلائل کے ساتھ پیش کریں</text>
+<text x="800" y="810" text-anchor="middle" class="urdu" font-size="25">نہ اجماع گھڑیں • نہ اختلاف کو تحقیر بنائیں • نہ ہر منصب کو ایک سمجھیں</text>
+<rect x="150" y="925" width="1300" height="175" rx="20" class="warm"/>
+<text x="800" y="980" text-anchor="middle" class="urdu" font-size="34" font-weight="700">تین الگ نتائج</text>
+<text x="800" y="1030" text-anchor="middle" class="urdu" font-size="25">تاریخی وقوع ≠ فقہی جواز ≠ جدید قانونی حیثیت</text>
+<text x="800" y="1070" text-anchor="middle" class="en" font-size="19">Each conclusion needs its own evidence, specialist review and jurisdictional scope.</text>
+</svg>

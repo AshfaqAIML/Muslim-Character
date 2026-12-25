@@ -2,8 +2,8 @@
 
 **Last updated:** 25 December 2026  
 **Canonical repository:** AshfaqAIML/Muslim-Character · branch main  
-**Current draft frontier:** Chapter 11 — Rights, Protection and Human Dignity  
-**Next in syllabus order:** Chapter 12 — Women and Leadership in Islamic History  
+**Current draft frontier:** Chapter 12 — Women and Leadership in Islamic History  
+**Next in syllabus order:** Chapter 13 — Leadership in Modern Institutions  
 **Permanent course ID:** E06 · School E
 
 ## Production status
@@ -11,17 +11,17 @@
 | Deliverable | Current count | State |
 |---|---:|---|
 | Controlling chapter outlines | 16/16 | Preserved; syllabus order unchanged |
-| Learner manuscripts in repository | 10/16 | Chapters 02–11 committed |
+| Learner manuscripts in repository | 11/16 | Chapters 02–12 committed |
 | Separate instructor answer keys | 10/16 | Chapters 02–11 committed |
 | Preliminary source registers | 10/16 | Chapters 02–11 committed; entries remain UNVERIFIED |
-| SVG working assets | 20 | Two per current package, Chapters 02–11 |
+| SVG working assets | 22 | Two per current package, Chapters 02–12 |
 | Approved manuscripts | 0/16 | No approval claimed |
 | Learner DOCX/PDF editions | 0 | Not produced |
 | Instructor DOCX/PDF editions | 0 | Not produced |
 | Browser/print/assistive visual QA | 0/10 | Rendered visual QA not recorded as complete |
 | Website/CMS integration | 0/10 | Not performed |
 
-**Counting rule:** Chapter 01 is not included because its earlier handoff was not found as a committed package in the current main read-back. The current 10-package count covers Chapters 02–11 only.
+**Counting rule:** Chapter 01 is not included because its earlier handoff was not found as a committed package in the current main read-back. The current 10-package count covers Chapters 02–12 only.
 
 ## Chapter frontier
 
@@ -38,7 +38,7 @@
 | 09 | Justice and Legal Responsibilities | Initial package committed; review gates open |
 | 10 | Financial Accountability and Public Resources | Initial package committed; review gates open |
 | 11 | Rights, Protection and Human Dignity | Initial package committed; review gates open |
-| 12 | Women and Leadership in Islamic History | Outline only |
+| 12 | Women and Leadership in Islamic History | Initial package committed; review gates open |
 | 13 | Leadership in Modern Institutions | Outline only |
 | 14 | Community Leadership and Service | Outline only |
 | 15 | The Ethics of Authority | Outline only |
@@ -74,3 +74,14 @@ D-03 (volume allocation) and D-04 (parts grouping) remain curriculum-owner decis
 ## Next authorised work
 
 Continue with Chapter 12 — Women and Leadership in Islamic History — after reading its controlling outline and course-level overlap boundaries. Produce one complete chapter package in syllabus order; preserve historical and religious distinctions; leave all sources and reviews explicitly unverified; update this dashboard only after commit and read-back.
+
+
+## Chapter 12 package
+
+**Package files:** Urdu-first learner manuscript; separate instructor answer key; preliminary source register; two original SVG working assets embedded in the learner manuscript; package README; pending-work checklist.
+
+**Scope controls:** Chapter 12 distinguishes scholarship, teaching, endowment patronage, business, consultation, administration and sovereign authority. It connects to C06 for women's lives and contributions while retaining E06's governance focus. It does not claim that one historical example settles the juristic debate on women's political leadership.
+
+**Source and review state:** all Qur'anic, Hadith, classical fiqh, historical and modern academic entries remain UNVERIFIED. Bukhari 4425, the Hudaybiyyah/Umm Salamah report, A'ishah's selected reports, women's waqf documentation and named historical biographies require printed-source collation. Qualified Sunni Hanafi/Ahl-e-Sunnat, hadith, historiographical, contemporary scholarly-spectrum and legal-scope reviews remain open.
+
+**Visual status:** two SVGs stored separately and embedded with relative paths, alt text and captions. XML/rendering, Urdu shaping, RTL, mobile, print, contrast and assistive-technology QA remain open. DOCX/PDF and website/CMS integration have not been performed.

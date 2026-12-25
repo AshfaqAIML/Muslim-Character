@@ -1410,3 +1410,16 @@ This is a planning release. No textbook manuscripts are marked complete or schol
 - Updated the E06 chapter index, course README, Chapter 11 outline status, central course directory, E06 progress dashboard and changelog.
 - E06 repository first-draft progress: **10/16 learner manuscripts, 10/16 instructor keys, 10/16 preliminary source registers and 20 SVG working assets; 0 approved manuscripts.** Chapter 01 remains outside the count because its earlier handoff was not found committed in the current main branch.
 - Printed-source collation, qualified Hanafi/Ahl-e-Sunnat, maqasid, historical/minority-studies, Hadith/tafsir, educational, safeguarding, Urdu/Arabic, SVG rendering/accessibility and publication gates remain open. D-03 and D-04 remain curriculum-owner decisions. DOCX/PDF and website/CMS integration are not claimed.
+
+
+## 25 December 2026 — E06 Chapter 12 initial Urdu-first working package
+
+- Added **Women and Leadership in Islamic History — اسلامی تاریخ میں خواتین اور قیادت** in syllabus order.
+- Added learner manuscript, separate instructor answer key, preliminary source register, two original SVG working visuals, package README and pending-work checklist.
+- Covered women's scholarship and teaching, waqf and business, consultation and political participation, the scholarly debate on women's highest political authority, and contemporary training, institutional inclusion and mentorship.
+- Distinguished scholarship, teaching, patronage, administration, consultation and sovereign authority; separated historical occurrence, juristic permissibility and modern constitutional law.
+- Preserved course boundaries with C06 and E06 Chapters 03–05 and 11.
+- All Qur'anic, Hadith, classical fiqh, historical and modern academic source leads remain UNVERIFIED. No religious text is quoted verbatim.
+- Updated Chapter 12 outline status, chapter index, E06 course README, central progress dashboard and changelog.
+- E06 first-draft repository count after Chapter 12: **11/16 learner manuscripts, 11/16 instructor keys, 11/16 preliminary source registers and 22 SVG working assets; 0 approved manuscripts.** Chapter 01 remains excluded until its prior package is integrated and read back.
+- Qualified Sunni Hanafi/Ahl-e-Sunnat, hadith, tafsir, women’s history, waqf, political historiography, contemporary scholarly-spectrum, legal-scope, educational, Urdu/Arabic, safeguarding and accessibility review remain open. DOCX/PDF and CMS integration are not claimed.

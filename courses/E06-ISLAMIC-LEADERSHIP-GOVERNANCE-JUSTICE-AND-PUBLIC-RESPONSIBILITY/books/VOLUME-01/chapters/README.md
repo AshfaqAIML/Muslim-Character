@@ -20,7 +20,7 @@
 | 09 | Justice and Legal Responsibilities | Initial seven-file Urdu-first working package committed | [Learner manuscript](CHAPTER-09-JUSTICE-AND-LEGAL-RESPONSIBILITIES.md) | [Answer key](answer-keys/CHAPTER-09-ANSWER-KEY.md) |
 | 10 | Financial Accountability and Public Resources | Initial seven-file Urdu-first working package committed | [Learner manuscript](CHAPTER-10-FINANCIAL-ACCOUNTABILITY-AND-PUBLIC-RESOURCES.md) | [Answer key](answer-keys/CHAPTER-10-ANSWER-KEY.md) |
 | 11 | Rights, Protection and Human Dignity | Initial seven-file Urdu-first working package committed | [Learner manuscript](CHAPTER-11-RIGHTS-PROTECTION-AND-HUMAN-DIGNITY.md) | [Answer key](answer-keys/CHAPTER-11-ANSWER-KEY.md) |
-| 12 | Women and Leadership in Islamic History | Outline only | — | — |
+| 12 | Women and Leadership in Islamic History | Initial seven-file Urdu-first working package committed | [Learner manuscript](CHAPTER-12-WOMEN-AND-LEADERSHIP-IN-ISLAMIC-HISTORY.md) | [Answer key](answer-keys/CHAPTER-12-ANSWER-KEY.md) |
 | 13 | Leadership in Modern Institutions | Outline only | — | — |
 | 14 | Community Leadership and Service | Outline only | — | — |
 | 15 | The Ethics of Authority | Outline only | — | — |
@@ -300,3 +300,21 @@ E01 Chapter 05 owns the detailed history and source criticism of the Sahifah/Kit
 - Specialist religious, historical, human-rights/legal-scope, educational, safeguarding, Urdu/Arabic, editorial, SVG rendering/accessibility and publication review remain open.
 - DOCX/PDF and website/CMS integration: not performed.
 - Approved manuscripts: 0.
+
+
+## Chapter 12 deliverables
+
+- Learner manuscript: [Women and Leadership in Islamic History](CHAPTER-12-WOMEN-AND-LEADERSHIP-IN-ISLAMIC-HISTORY.md)
+- Separate instructor answer key: [Chapter 12 answer key](answer-keys/CHAPTER-12-ANSWER-KEY.md)
+- Preliminary source register: [Chapter 12 source register](source-registers/CHAPTER-12-SOURCE-REGISTER.md)
+- Visuals: [Women's Leadership Record Map](visuals/CHAPTER-12-WOMEN-LEADERSHIP-RECORD-MAP.svg) and [Scholarly Spectrum Framework](visuals/CHAPTER-12-SCHOLARLY-SPECTRUM-FRAME.svg)
+- Package README: [Chapter 12 README](CHAPTER-12-README.md)
+- Pending-work checklist: [Chapter 12 pending work](pending-work/CHAPTER-12-PENDING-WORK.md)
+
+## Chapter 12 scope controls
+
+Chapter 12 covers women's documented scholarship, teaching, waqf and business leadership, consultation and political participation; the qualified scholarly spectrum on women's highest political authority; and contemporary preparation through education, institutional inclusion and mentorship. It distinguishes scholarship, teaching, patronage, administration, consultation and sovereign authority.
+
+The chapter cross-refers to Chapters 03–05 and 11 for justice, shura, accountability and rights; it connects with C06 for women's lives and contributions while retaining E06's governance focus. Historical occurrence, juristic permissibility and modern constitutional law are kept as distinct questions.
+
+All Qur'anic, Hadith, classical, historical and modern academic leads remain UNVERIFIED. Bukhari 4425, the Hudaybiyyah/Umm Salamah report, A'ishah's selected scholarly reports, women waqf records and biographies of Fatima al-Fihri, Zubaydah, Shajar al-Durr and Razia Sultan require exact source collation and specialist review. Both SVGs are embedded in the learner manuscript. Visual rendering/accessibility, Urdu/Arabic, educational, scholarly and legal-scope reviews remain open. DOCX/PDF and CMS integration are not performed.

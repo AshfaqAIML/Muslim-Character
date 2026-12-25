@@ -9,9 +9,9 @@
 - **Volume:** I
 - **Chapter Number:** 12
 - **Target Learner:** 17+
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Initial Urdu-first working package generated — review gates open
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial Urdu-first working package generated.** The learner manuscript, separate instructor answer key, preliminary source register, two SVG working visuals, package README and pending-work checklist are committed. All source entries remain UNVERIFIED; scholarly, historical, legal-scope, educational, editorial, language, accessibility and publication gates remain open.
 
 ## Chapter Purpose
 

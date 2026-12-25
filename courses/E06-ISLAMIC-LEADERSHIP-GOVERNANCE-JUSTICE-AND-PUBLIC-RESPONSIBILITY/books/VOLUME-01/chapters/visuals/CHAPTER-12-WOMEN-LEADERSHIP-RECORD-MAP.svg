@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1200" viewBox="0 0 1600 1200" role="img" aria-labelledby="title desc">
+<title id="title">اسلامی تاریخ میں خواتین کی قیادت کے میدان</title>
+<desc id="desc">علمی، تعلیمی، معاشی، سماجی، مشاورتی اور سیاسی کرداروں کا نقشہ۔ ہر تاریخی شخصیت کا کردار الگ شواہد سے جانچا جائے۔</desc>
+<defs><style>.bg{fill:#f5f2ea}.card{fill:#fff;stroke:#8fa49b;stroke-width:3}.center{fill:#dce9e2;stroke:#527567;stroke-width:4}.warm{fill:#f4e8d8;stroke:#aa8050;stroke-width:3}.urdu{font-family:"Noto Naskh Arabic","Noto Sans Arabic",serif;fill:#1d2b32}.en{font-family:Arial,sans-serif;fill:#53656b}.line{stroke:#82958e;stroke-width:4;fill:none;stroke-linecap:round}</style></defs>
+<rect class="bg" width="1600" height="1200"/>
+<text x="800" y="76" text-anchor="middle" class="urdu" font-size="48" font-weight="700">اسلامی تاریخ میں خواتین کی قیادت کے میدان</text>
+<text x="800" y="120" text-anchor="middle" class="en" font-size="22">A source-critical map of documented roles — not a claim that every figure held every role</text>
+<rect x="510" y="160" width="580" height="130" rx="24" class="center"/>
+<text x="800" y="215" text-anchor="middle" class="urdu" font-size="42" font-weight="700">خواتین اور قیادت</text>
+<text x="800" y="255" text-anchor="middle" class="en" font-size="21">Knowledge • service • institutions • public responsibility</text>
+<path class="line" d="M800 290 V350 M200 350 H1400 M200 350 V400 M500 350 V400 M800 350 V400 M1100 350 V400 M1400 350 V400"/>
+<rect x="55" y="400" width="290" height="220" rx="18" class="card"/>
+<text x="200" y="455" text-anchor="middle" class="urdu" font-size="34" font-weight="700">علمی قیادت</text><text x="200" y="510" text-anchor="middle" class="urdu" font-size="24">روایت • تدریس</text><text x="200" y="550" text-anchor="middle" class="urdu" font-size="22">فقہی گفتگو</text><text x="200" y="590" text-anchor="middle" class="en" font-size="18">Scholarship and teaching</text>
+<rect x="355" y="400" width="290" height="220" rx="18" class="card"/>
+<text x="500" y="455" text-anchor="middle" class="urdu" font-size="34" font-weight="700">تعلیمی سرپرستی</text><text x="500" y="510" text-anchor="middle" class="urdu" font-size="24">وقف • درس گاہ</text><text x="500" y="550" text-anchor="middle" class="urdu" font-size="22">کتب و خدمات</text><text x="500" y="590" text-anchor="middle" class="en" font-size="18">Education and endowment</text>
+<rect x="655" y="400" width="290" height="220" rx="18" class="card"/>
+<text x="800" y="455" text-anchor="middle" class="urdu" font-size="34" font-weight="700">معاشی کردار</text><text x="800" y="510" text-anchor="middle" class="urdu" font-size="24">تجارت • ملکیت</text><text x="800" y="550" text-anchor="middle" class="urdu" font-size="22">انتظام و سرپرستی</text><text x="800" y="590" text-anchor="middle" class="en" font-size="18">Enterprise and patronage</text>
+<rect x="955" y="400" width="290" height="220" rx="18" class="card"/>
+<text x="1100" y="455" text-anchor="middle" class="urdu" font-size="34" font-weight="700">سماجی خدمت</text><text x="1100" y="510" text-anchor="middle" class="urdu" font-size="24">فلاح • پانی</text><text x="1100" y="550" text-anchor="middle" class="urdu" font-size="22">عوامی سہولت</text><text x="1100" y="590" text-anchor="middle" class="en" font-size="18">Social and public service</text>
+<rect x="1255" y="400" width="290" height="220" rx="18" class="card"/>
+<text x="1400" y="455" text-anchor="middle" class="urdu" font-size="34" font-weight="700">سیاسی کردار</text><text x="1400" y="510" text-anchor="middle" class="urdu" font-size="24">مشاورت • سفارت</text><text x="1400" y="550" text-anchor="middle" class="urdu" font-size="22">انتظام • حکمرانی</text><text x="1400" y="590" text-anchor="middle" class="en" font-size="18">Political roles vary by context</text>
+<path class="line" d="M200 620 V700 M500 620 V700 M800 620 V700 M1100 620 V700 M1400 620 V700 M200 700 H1400"/>
+<rect x="150" y="735" width="1300" height="170" rx="20" class="warm"/>
+<text x="800" y="790" text-anchor="middle" class="urdu" font-size="34" font-weight="700">ہر تاریخی دعوے کے لیے الگ ثبوت درکار ہے</text>
+<text x="800" y="840" text-anchor="middle" class="urdu" font-size="25">زمانہ • مقام • اصل ماخذ • کردار کی نوعیت • بعد کی روایت</text>
+<text x="800" y="875" text-anchor="middle" class="en" font-size="19">Do not collapse patronage, teaching, consultation and sovereign authority into one category.</text>
+<rect x="200" y="965" width="1200" height="130" rx="18" class="center"/>
+<text x="800" y="1015" text-anchor="middle" class="urdu" font-size="32" font-weight="700">تاریخی مطالعہ = شواہد + سیاق + علمی دیانت</text>
+<text x="800" y="1060" text-anchor="middle" class="en" font-size="20">Normative doctrine, historical practice and modern law are distinct kinds of evidence.</text>
+</svg>
