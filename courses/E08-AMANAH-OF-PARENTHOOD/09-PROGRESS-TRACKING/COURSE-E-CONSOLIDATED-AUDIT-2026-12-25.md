@@ -16,7 +16,7 @@ It is not a Jewish-studies, rabbinic, Hanafi, clinical, developmental-science or
 
 **All eight chapter packages exist.** E01–E08 each have a learner manuscript, separate instructor answer key, chapter-specific source register and pending-work record. Two chapter-specific SVG source files are indexed for every chapter (16 SVG assets total).
 
-**The Course E package set is not yet uniformly compliant with its own teaching standard.** The clearest issues are E05's short learner manuscript, missing visual embeds in E04/E05/E08, and outstanding internal SVG rendering for E05/E06. Several course-level status documents also retained earlier sequence-state text after E08 was completed.
+**At the initial audit baseline, the Course E package set was not uniformly compliant with its teaching standard.** The baseline gaps were E05's short learner manuscript, missing visual embeds in E04/E05/E08, and outstanding internal SVG rendering for E05/E06. The dated post-audit remediation log records which issues have since been closed; E08's two learner-file visual embeds remain outstanding.
 
 Governance remains restricted: E01–E08 are DRAFT-AUTHORIZED for limited working packages only; formal outline approvals are 0/8; publication approvals are 0; and no source is VERIFIED-FOR-SCOPE. The owner register and the chapter index both preserve these distinctions.
 
@@ -45,7 +45,7 @@ All eight separate instructor answer keys are present. The checked guides includ
 
 ## Source registers
 
-All eight chapter-specific source registers are present and include claim-to-source mapping and explicit limits. The preliminary external locator counts are:
+All eight chapter-specific source registers are present and include claim-to-source mapping and explicit limits. The following are the external-locator counts at the initial audit baseline (before E05's post-audit addition of Bava Batra 21a):
 
 | Chapter | External source locators |
 |---|---:|
@@ -102,16 +102,16 @@ Historical, date-labelled progress notes are retained as historical sequence rec
 
 ## Current status after post-audit remediation
 
-| Chapter | Current learner manuscript | Current SVG embeds | Internal render/inspection |
-|---|---:|---:|---|
-| E01 | ~5,741 words | 2/2 | Complete |
-| E02 | ~7,255 words | 2/2 | Complete |
-| E03 | ~7,323 words | 2/2 | Complete |
-| E04 | ~6,502 words | 2/2 | Complete |
-| E05 | ~5,078 words (v0.2) | 2/2 | Complete |
-| E06 | ~5,454 words | 2/2 | Complete |
-| E07 | ~5,443 words | 2/2 | Complete |
-| E08 | ~6,026 words | 0/2 | Complete; embeds outstanding |
+| Chapter | Current learner manuscript | External locators | Current SVG embeds | Internal render/inspection |
+|---|---:|---:|---:|---|
+| E01 | ~5,741 words | 8 | 2/2 | Complete |
+| E02 | ~7,255 words | 10 | 2/2 | Complete |
+| E03 | ~7,323 words | 15 | 2/2 | Complete |
+| E04 | ~6,502 words | 8 | 2/2 | Complete |
+| E05 | ~5,078 words (v0.2) | 10 | 2/2 | Complete |
+| E06 | ~5,454 words | 11 | 2/2 | Complete |
+| E07 | ~5,443 words | 10 | 2/2 | Complete |
+| E08 | ~6,026 words | 10 | 0/2 | Complete; embeds outstanding |
 
 E05's ten external locators remain LOCATED-ONLINE only. E06's eleven external locators remain LOCATED-ONLINE only. Internal diagram rendering does not confer source, scholarly, language or accessibility approval. All chapters still require independent Urdu/RTL and accessibility review.
 
