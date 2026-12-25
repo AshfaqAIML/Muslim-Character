@@ -1,15 +1,17 @@
 # Course E — Chapter Production Index
 
+**Course:** E — Jewish Chinuch: A Comparative Study  
 **Outline:** E-OUTLINE v1.1  
-**Status:** E01 v0.1 limited working package present; independent review pending  
-**Formal outline approvals:** 0/8 · **Publication approvals:** 0
+**Working packages:** E01 and E02 v0.1  
+**Formal outline approvals:** 0/8  
+**Publication approvals:** 0
 
 ## Chapter sequence
 
-| Chapter | Title | State |
+| Chapter | Working title | State |
 |---|---|---|
-| E01 | Researching Jewish Family Education: Text, Interpretation, Practice and Evidence | DRAFT-AUTHORIZED v0.1; review pending |
-| E02 | Jewish Texts and Community Diversity in Family Education | PENDING |
+| E01 | Researching Jewish Family Education: Text, Interpretation, Practice and Evidence | DRAFT-AUTHORIZED v0.1; independent review pending |
+| E02 | Jewish Texts and Community Diversity in Family Education | DRAFT-AUTHORIZED v0.1; independent review pending |
 | E03 | Pregnancy and Birth in Selected Jewish Sources and Communities | PENDING |
 | E04 | Home, Ritual and Early Childhood Learning in Selected Jewish Contexts | PENDING |
 | E05 | Chinuch and Gradual Religious Learning: Textual Meaning and Interpretive Diversity | PENDING |
@@ -21,21 +23,30 @@
 
 - Learner manuscript: [Chapter 01](CHAPTER-01-RESEARCHING-JEWISH-FAMILY-EDUCATION.md)
 - Instructor answer key: [Answer key](answer-keys/CHAPTER-01-INSTRUCTOR-ANSWER-KEY.md)
-- Chapter source register: [Source register](source-registers/CHAPTER-01-SOURCE-REGISTER.md)
-- Review record: [Pending work](CHAPTER-01-PENDING-WORK.md)
-- Diagram 1: [Source classification](visuals/CHAPTER-01-SOURCE-CLASSIFICATION.svg)
-- Diagram 2: [Evidence tracing](visuals/CHAPTER-01-EVIDENCE-TRACE.svg)
+- Source register: [Source register](source-registers/CHAPTER-01-SOURCE-REGISTER.md)
+- Pending work: [Review record](CHAPTER-01-PENDING-WORK.md)
+- Visuals: [Source classification](visuals/CHAPTER-01-SOURCE-CLASSIFICATION.svg) · [Evidence tracing](visuals/CHAPTER-01-EVIDENCE-TRACE.svg)
 
-Both SVG files rendered at 1600 × 1100 and were visually inspected; no visible clipping or text overlap was found. External accessibility, language and specialist review remain open.
+## E02 working package
+
+- Learner manuscript: [Chapter 02](CHAPTER-02-JEWISH-TEXTS-AND-COMMUNITY-DIVERSITY.md)
+- Instructor answer key: [Answer key](answer-keys/CHAPTER-02-INSTRUCTOR-ANSWER-KEY.md)
+- Source register: [Source register](source-registers/CHAPTER-02-SOURCE-REGISTER.md)
+- Pending work: [Review record](CHAPTER-02-PENDING-WORK.md)
+- Visuals: [Layered source map](visuals/CHAPTER-02-LAYERED-SOURCE-MAP.svg) · [Community context map](visuals/CHAPTER-02-COMMUNITY-CONTEXT-MAP.svg)
+
+Both E02 SVGs were rendered at 1600 × 1100 with Inkscape and visually inspected. No visible clipping or overlap was found in the current PNG previews. External Jewish-studies, Urdu and accessibility review remains pending.
 
 ## Production rules
 
-1. Follow E-OUTLINE v1.1 and E08 Academic Standards.
-2. E01 applies D08 method to Jewish family-education claims; it must not repeat D08's general comparative-religion material.
-3. Do not generalise from one text, authority, denomination, community, family or study sample to all Jews.
-4. Keep primary text, interpretation, halakhah, minhag, lived practice and modern research distinct.
-5. No source is VERIFIED-FOR-SCOPE until claim-level collation and human review are recorded.
+1. Follow E-OUTLINE v1.1 and the E08 Academic Standards.
+2. E01 owns the research-method foundation; E02 maps textual layers and community settings; later chapters must not duplicate D08's general comparative-religion course.
+3. Keep Torah/Tanakh, rabbinic literature, commentary, halakhic codification, responsa, minhag, community guidance and contemporary research distinct.
+4. Do not generalise from one authority, denomination, community, school, family or study sample to all Jews.
+5. No source is VERIFIED-FOR-SCOPE until claim-level collation and qualified human review are recorded.
 6. DRAFT-AUTHORIZED permits only the named v0.1 working package; it is not formal outline approval or publication approval.
-7. Do not begin E02 while its owner decision is PENDING.
+7. Do not begin E03 while its owner decision remains PENDING.
 
-Jewish-studies/textual, comparative-method, research-methods and Urdu/English reviewers remain unassigned. Source-plan acceptance, scholarly review, platform integration and publication approval remain open.
+## Current review state
+
+E01 and E02 have limited DRAFT-AUTHORIZED status only. Formal E-OUTLINE v1.1 approval, accepted source plans, Jewish textual/community-context review, comparative-method review, Urdu/English review, accessibility review, platform integration and publication approval remain open. E03–E08 remain PENDING.

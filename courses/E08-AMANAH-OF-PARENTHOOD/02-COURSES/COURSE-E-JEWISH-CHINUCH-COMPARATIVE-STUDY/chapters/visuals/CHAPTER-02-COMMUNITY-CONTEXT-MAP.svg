@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" aria-labelledby="title desc">
+<title id="title">Community context map for Jewish family education research</title>
+<desc id="desc">A map separating religious stream, cultural heritage, geography, educational institution and lived family practice, with questions for contextualising every claim.</desc>
+<defs><style>
+.h1{font-family:'Noto Sans Arabic','DejaVu Sans',sans-serif;font-size:40px;font-weight:700;fill:#18324b}
+.sub{font-family:'Noto Sans Arabic','DejaVu Sans',sans-serif;font-size:22px;fill:#496178}
+.title{font-family:'Noto Sans Arabic','DejaVu Sans',sans-serif;font-size:24px;font-weight:700;fill:#19364f}
+.body{font-family:'Noto Sans Arabic','DejaVu Sans',sans-serif;font-size:19px;fill:#263f55}
+.small{font-family:'Noto Sans Arabic','DejaVu Sans',sans-serif;font-size:17px;fill:#334c61}
+.box{fill:#f7fafc;stroke:#8da4b8;stroke-width:2.4;rx:20}.note{fill:#fff8e8;stroke:#b18a42;stroke-width:2.5;rx:20}.path{stroke:#6b8399;stroke-width:3.2;fill:none}
+</style><marker id="arrow" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto"><path d="M0 0 L11 5.5 L0 11 z" fill="#6b8399"/></marker></defs>
+<rect width="1600" height="1100" fill="#fff"/><text x="800" y="65" text-anchor="middle" class="h1">یہودی خاندانی تعلیم: community context کیسے درج کریں؟</text><text x="800" y="105" text-anchor="middle" class="sub">Different dimensions overlap; they are not interchangeable categories</text>
+<rect x="540" y="150" width="520" height="95" class="box"/><text x="800" y="189" text-anchor="middle" class="title">مخصوص خاندان / ادارہ / دعویٰ</text><text x="800" y="220" text-anchor="middle" class="body">کس کے بارے میں، کہاں، کب، اور کس ماخذ کی بنیاد پر؟</text>
+<path d="M800 245 V285 H260 V320 M800 285 V320 M800 285 H1340 V320" class="path" marker-end="url(#arrow)"/>
+<rect x="70" y="335" width="380" height="180" class="box"/><text x="260" y="378" text-anchor="middle" class="title">مذہبی stream / affiliation</text><text x="260" y="419" text-anchor="middle" class="body">Orthodox • Conservative/Masorti</text><text x="260" y="453" text-anchor="middle" class="body">Reform • Reconstructionist</text><text x="260" y="486" text-anchor="middle" class="small">غیر وابستہ / secular-cultural بھی ممکن</text>
+<rect x="610" y="335" width="380" height="180" class="box"/><text x="800" y="378" text-anchor="middle" class="title">تاریخی / ثقافتی heritage</text><text x="800" y="419" text-anchor="middle" class="body">Ashkenazi • Sephardi • Mizrahi</text><text x="800" y="453" text-anchor="middle" class="body">Ethiopian and other histories</text><text x="800" y="486" text-anchor="middle" class="small">یہ denomination کے برابر نہیں</text>
+<rect x="1150" y="335" width="380" height="180" class="box"/><text x="1340" y="378" text-anchor="middle" class="title">جغرافیہ اور diaspora</text><text x="1340" y="419" text-anchor="middle" class="body">ملک • شہر • مقامی قانون</text><text x="1340" y="453" text-anchor="middle" class="body">اسرائیل / دیگر مقامات / Diaspora</text><text x="1340" y="486" text-anchor="middle" class="small">تاریخ اور مقام درج کریں</text>
+<path d="M260 515 V550 H800 M800 515 V550 M1340 515 V550 H800 V565 H460 V600 M800 565 H1140 V600" class="path" marker-end="url(#arrow)"/>
+<rect x="160" y="620" width="600" height="165" class="box"/><text x="460" y="664" text-anchor="middle" class="title">تعلیمی مقام / institution</text><text x="460" y="705" text-anchor="middle" class="body">Home • Synagogue school • Day school</text><text x="460" y="741" text-anchor="middle" class="body">Yeshiva • Camp • Youth / community programme</text>
+<rect x="840" y="620" width="600" height="165" class="box"/><text x="1140" y="664" text-anchor="middle" class="title">خاندان اور lived practice</text><text x="1140" y="705" text-anchor="middle" class="body">زبان • وسائل • عمر • خاندانی ترجیحات</text><text x="1140" y="741" text-anchor="middle" class="body">عمل، روایت اور ذاتی وابستگی میں فرق</text>
+<path d="M460 785 V835 H800 M1140 785 V835 H800 V865" class="path" marker-end="url(#arrow)"/>
+<rect x="220" y="885" width="1160" height="135" class="note"/><text x="800" y="929" text-anchor="middle" class="title">ہر دعوے کے ساتھ پانچ سوالات</text><text x="800" y="969" text-anchor="middle" class="body">کون سا group؟ کون سا مقام؟ کون سا ادارہ؟ کس زمانے کا source؟ کس sample یا authority کی بات ہے؟</text><text x="800" y="1002" text-anchor="middle" class="small">ایک فرد، ایک school یا ایک stream پورے یہودی معاشرے کی نمائندگی نہیں کرتا۔</text></svg>

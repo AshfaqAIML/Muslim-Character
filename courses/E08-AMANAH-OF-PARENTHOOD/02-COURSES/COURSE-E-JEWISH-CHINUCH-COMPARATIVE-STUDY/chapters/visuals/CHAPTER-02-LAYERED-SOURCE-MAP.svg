@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" aria-labelledby="title desc">
+<title id="title">Layered source map for Jewish family education</title>
+<desc id="desc">A branching map showing Torah and Tanakh, rabbinic texts and commentary, later legal works, community guidance and contemporary research as connected but non-identical sources.</desc>
+<defs><style>
+.h1{font-family:'Noto Sans Arabic','DejaVu Sans',sans-serif;font-size:40px;font-weight:700;fill:#18324b}
+.sub{font-family:'Noto Sans Arabic','DejaVu Sans',sans-serif;font-size:22px;fill:#496178}
+.title{font-family:'Noto Sans Arabic','DejaVu Sans',sans-serif;font-size:24px;font-weight:700;fill:#19364f}
+.body{font-family:'Noto Sans Arabic','DejaVu Sans',sans-serif;font-size:19px;fill:#263f55}
+.small{font-family:'Noto Sans Arabic','DejaVu Sans',sans-serif;font-size:17px;fill:#334c61}
+.box{fill:#f7fafc;stroke:#8da4b8;stroke-width:2.4;rx:20}.path{stroke:#6b8399;stroke-width:3.4;fill:none}
+</style><marker id="arrow" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto"><path d="M0 0 L11 5.5 L0 11 z" fill="#6b8399"/></marker></defs>
+<rect width="1600" height="1100" fill="#fff"/>
+<text x="800" y="65" text-anchor="middle" class="h1">خاندانی تعلیم کے یہودی ماخذ: ایک layered map</text><text x="800" y="105" text-anchor="middle" class="sub">Connected sources — not one universal or strictly linear chain</text>
+<rect x="420" y="145" width="760" height="90" class="box"/><text x="800" y="183" text-anchor="middle" class="title">تحقیقی سوال / Family-education claim</text><text x="800" y="213" text-anchor="middle" class="body">دعویٰ محدود کریں، پھر اس کی ہر ماخذی سطح الگ شناخت کریں</text>
+<path d="M800 235 V275 H260 V315 M800 275 V315 M800 275 H1340 V315" class="path" marker-end="url(#arrow)"/>
+<rect x="70" y="330" width="380" height="175" class="box"/><text x="260" y="373" text-anchor="middle" class="title">بنیادی صحائف</text><text x="260" y="410" text-anchor="middle" class="body">Tanakh / Torah</text><text x="260" y="448" text-anchor="middle" class="small">مثال: Deuteronomy 6:7</text><text x="260" y="480" text-anchor="middle" class="small">متن اور ادبی سیاق</text>
+<rect x="610" y="330" width="380" height="175" class="box"/><text x="800" y="373" text-anchor="middle" class="title">ربانی متون</text><text x="800" y="410" text-anchor="middle" class="body">Mishnah • Gemara • Talmud</text><text x="800" y="448" text-anchor="middle" class="small">مثال: Pirkei Avot 5:21</text><text x="800" y="480" text-anchor="middle" class="small">بحث، اقوال اور سیاق</text>
+<rect x="1150" y="330" width="380" height="175" class="box"/><text x="1340" y="373" text-anchor="middle" class="title">تعبیر و توضیح</text><text x="1340" y="410" text-anchor="middle" class="body">Midrash • Commentary</text><text x="1340" y="448" text-anchor="middle" class="small">مثال: Rashi on Deut. 6:7</text><text x="1340" y="480" text-anchor="middle" class="small">نامزد مفسر کی تعبیر</text>
+<path d="M260 505 V555 H430 V590 M800 505 V590 M1340 505 V555 H1170 V590" class="path" marker-end="url(#arrow)"/>
+<rect x="160" y="610" width="560" height="160" class="box"/><text x="440" y="654" text-anchor="middle" class="title">قانونی تدوین اور responsa</text><text x="440" y="694" text-anchor="middle" class="body">Mishneh Torah • Shulchan Arukh</text><text x="440" y="732" text-anchor="middle" class="small">Normative legal writing؛ authority اور community scope درج کریں</text>
+<rect x="880" y="610" width="560" height="160" class="box"/><text x="1160" y="654" text-anchor="middle" class="title">Community guidance اور عمل</text><text x="1160" y="694" text-anchor="middle" class="body">Minhag • School • Synagogue • Family</text><text x="1160" y="732" text-anchor="middle" class="small">مخصوص مقام، ادارہ، وقت اور سامعین</text>
+<path d="M440 770 V815 H800 M1160 770 V815 H800 V845" class="path" marker-end="url(#arrow)"/>
+<rect x="270" y="865" width="1060" height="115" class="box"/><text x="800" y="910" text-anchor="middle" class="title">جدید تحقیق (Modern research)</text><text x="800" y="947" text-anchor="middle" class="body">Sample • Method • Place • Date • Institution • Limitations</text>
+<text x="800" y="1025" text-anchor="middle" class="small">ہر کڑی کو الگ verify کریں؛ missing link کو فرض نہ کریں۔ ایک source تمام یہودی خاندانوں کی نمائندگی نہیں کرتا۔</text></svg>
