@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1120" viewBox="0 0 1600 1120" role="img" aria-labelledby="title desc">
+<title id="title">Six checks before enrolment or financial commitment</title>
+<desc id="desc">A bilingual Urdu-English due-diligence diagram with six checks: legal identity, programme authority, regulatory approval, delivery mode and location, full cost and funding, and evidence of outcomes. The final note says to pause payment when verification is incomplete.</desc>
+<defs>
+<style>
+.bg{fill:#f3f6fa}.navy{fill:#142b4a}.card{fill:#fff;stroke:#cfdae6;stroke-width:2}.accent{fill:#e8f1f8}.alert{fill:#fff3e8;stroke:#e3b384;stroke-width:2}
+.title{font:700 42px 'Inter',Arial,sans-serif;fill:#fff}.sub{font:500 25px 'Noto Naskh Arabic','Noto Sans Arabic',serif;fill:#eaf1f8}
+.eng{font:700 25px 'Inter',Arial,sans-serif;fill:#18324d}.urdu{font:500 24px 'Noto Naskh Arabic','Noto Sans Arabic',serif;fill:#18324d}
+.body{font:500 19px 'Inter',Arial,sans-serif;fill:#52677e}.num{font:700 24px 'Inter',Arial,sans-serif;fill:#fff}
+.note{font:700 25px 'Inter',Arial,sans-serif;fill:#744322}.noturdu{font:500 25px 'Noto Naskh Arabic','Noto Sans Arabic',serif;fill:#744322}
+</style>
+</defs>
+<rect class="bg" width="1600" height="1120"/>
+<rect class="navy" width="1600" height="160"/>
+<text class="title" x="72" y="76">Verify Before You Enrol</text>
+<text class="sub" x="1300" y="124" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">داخلہ یا رقم جمع کرانے سے پہلے چھ ضروری جانچیں</text>
+<text class="body" x="800" y="205" text-anchor="middle">Use primary sources. A brochure, ranking or social post is not enough.</text>
+
+<g>
+ <rect class="card" x="70" y="260" width="460" height="230" rx="22"/>
+ <circle cx="122" cy="315" r="28" fill="#235f80"/><text class="num" x="122" y="324" text-anchor="middle">1</text>
+ <text class="eng" x="165" y="323">Legal identity</text>
+ <text class="urdu" x="300" y="375" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">ادارے کی قانونی حیثیت اور درست نام</text>
+ <text class="body" x="300" y="425" text-anchor="middle">Check official regulator / institution list.</text>
+ <text class="body" x="300" y="455" text-anchor="middle">Record the source and date.</text>
+
+ <rect class="card" x="570" y="260" width="460" height="230" rx="22"/>
+ <circle cx="622" cy="315" r="28" fill="#235f80"/><text class="num" x="622" y="324" text-anchor="middle">2</text>
+ <text class="eng" x="665" y="323">Programme authority</text>
+ <text class="urdu" x="800" y="375" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">کیا یہ پروگرام اور سند دینے کا اختیار ہے؟</text>
+ <text class="body" x="800" y="425" text-anchor="middle">Verify the exact qualification and awarding body.</text>
+ <text class="body" x="800" y="455" text-anchor="middle">Institution name alone is not proof.</text>
+
+ <rect class="card" x="1070" y="260" width="460" height="230" rx="22"/>
+ <circle cx="1122" cy="315" r="28" fill="#235f80"/><text class="num" x="1122" y="324" text-anchor="middle">3</text>
+ <text class="eng" x="1165" y="323">Regulatory approvals</text>
+ <text class="urdu" x="1300" y="375" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">متعلقہ منظوری اور اجازت کی تصدیق</text>
+ <text class="body" x="1300" y="425" text-anchor="middle">Check approvals required for this programme.</text>
+ <text class="body" x="1300" y="455" text-anchor="middle">Do not infer blanket approval.</text>
+
+ <rect class="card" x="70" y="535" width="460" height="230" rx="22"/>
+ <circle cx="122" cy="590" r="28" fill="#235f80"/><text class="num" x="122" y="599" text-anchor="middle">4</text>
+ <text class="eng" x="165" y="598">Mode and location</text>
+ <text class="urdu" x="300" y="650" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">کیمپس، آن لائن یا فاصلاتی طریقہ اور مقام</text>
+ <text class="body" x="300" y="700" text-anchor="middle">Check exact campus / centre / mode permission.</text>
+ <text class="body" x="300" y="730" text-anchor="middle">Ask for written confirmation.</text>
+
+ <rect class="card" x="570" y="535" width="460" height="230" rx="22"/>
+ <circle cx="622" cy="590" r="28" fill="#235f80"/><text class="num" x="622" y="599" text-anchor="middle">5</text>
+ <text class="eng" x="665" y="598">Full cost and funding</text>
+ <text class="urdu" x="800" y="650" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">مکمل خرچ، وظیفہ اور مالی شرائط</text>
+ <text class="body" x="800" y="700" text-anchor="middle">Include travel, hostel, tools, exams and access.</text>
+ <text class="body" x="800" y="730" text-anchor="middle">Unknown cost is not zero.</text>
+
+ <rect class="card" x="1070" y="535" width="460" height="230" rx="22"/>
+ <circle cx="1122" cy="590" r="28" fill="#235f80"/><text class="num" x="1122" y="599" text-anchor="middle">6</text>
+ <text class="eng" x="1165" y="598">Outcomes and claims</text>
+ <text class="urdu" x="1300" y="650" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">روزگار اور placement کے دعووں کا ثبوت</text>
+ <text class="body" x="1300" y="700" text-anchor="middle">Ask for dates, cohort size and definitions.</text>
+ <text class="body" x="1300" y="730" text-anchor="middle">No course guarantees a job.</text>
+</g>
+<rect class="alert" x="120" y="830" width="1360" height="180" rx="24"/>
+<text class="note" x="800" y="885" text-anchor="middle">If a material check is unresolved, pause before payment or enrolment.</text>
+<text class="noturdu" x="800" y="940" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">اگر بنیادی تصدیق باقی ہے تو فیس یا داخلہ روک کر پہلے تحریری جواب حاصل کریں۔</text>
+<text class="body" x="800" y="980" text-anchor="middle">Keep a dated copy of every official confirmation and fee schedule.</text>
+</svg>
