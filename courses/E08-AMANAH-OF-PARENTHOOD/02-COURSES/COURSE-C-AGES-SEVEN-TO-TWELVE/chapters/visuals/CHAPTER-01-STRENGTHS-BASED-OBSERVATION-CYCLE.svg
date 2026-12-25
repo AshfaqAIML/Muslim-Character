@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" aria-labelledby="title desc">
+<title id="title">C01 — Strengths-Based Observation Cycle</title>
+<desc id="desc">مشاہدے سے معاونت تک چھ مرحلے: واقعہ بیان کریں، قوتیں نوٹ کریں، سیاق سمجھیں، بچے کی بات سنیں، سوال بنائیں، اگلا قدم طے کریں۔</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8fafc"/><stop offset="1" stop-color="#eaf0f5"/></linearGradient>
+ <linearGradient id="head" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#193a55"/><stop offset="1" stop-color="#315f79"/></linearGradient>
+ <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="5" stdDeviation="8" flood-color="#203040" flood-opacity=".12"/></filter>
+ <style>
+ .en{font-family:'DejaVu Sans',sans-serif;fill:#22384a;text-anchor:middle}
+ .small{font-family:'DejaVu Sans',sans-serif;font-size:18px;fill:#536778;text-anchor:middle}
+ .ur{font-family:'Noto Nastaliq Urdu',serif;font-size:34px;fill:#243d52;text-anchor:middle;direction:rtl;unicode-bidi:plaintext}
+ .num{font-family:'DejaVu Sans',sans-serif;font-size:28px;font-weight:700;fill:#fff;text-anchor:middle}
+ .white{font-family:'Noto Nastaliq Urdu',serif;font-size:29px;fill:#fff;text-anchor:middle;direction:rtl;unicode-bidi:plaintext}
+ </style>
+</defs>
+<rect width="1600" height="1100" rx="28" fill="url(#bg)"/>
+<rect x="0" y="0" width="1600" height="165" rx="28" fill="url(#head)"/>
+<text x="800" y="68" class="en" font-size="34" font-weight="700" fill="#fff">C01 | STRENGTHS-BASED OBSERVATION</text>
+<text x="800" y="130" class="white">مشاہدے سے معاونت تک</text>
+
+<g filter="url(#shadow)">
+ <rect x="72" y="255" width="430" height="275" rx="26" fill="#fff" stroke="#cbd8e2" stroke-width="2"/>
+ <rect x="585" y="255" width="430" height="275" rx="26" fill="#fff" stroke="#cbd8e2" stroke-width="2"/>
+ <rect x="1098" y="255" width="430" height="275" rx="26" fill="#fff" stroke="#cbd8e2" stroke-width="2"/>
+ <rect x="72" y="635" width="430" height="275" rx="26" fill="#fff" stroke="#cbd8e2" stroke-width="2"/>
+ <rect x="585" y="635" width="430" height="275" rx="26" fill="#fff" stroke="#cbd8e2" stroke-width="2"/>
+ <rect x="1098" y="635" width="430" height="275" rx="26" fill="#fff" stroke="#cbd8e2" stroke-width="2"/>
+</g>
+<g>
+ <rect x="72" y="255" width="430" height="12" rx="6" fill="#376a8c"/><circle cx="450" cy="300" r="28" fill="#376a8c"/><text x="450" y="310" class="num">1</text>
+ <text x="287" y="360" class="en" font-size="27" font-weight="700">DESCRIBE THE EVENT</text><text x="287" y="445" class="ur">واقعہ واضح لکھیں</text><text x="287" y="490" class="small">Date · task · visible action</text>
+
+ <rect x="585" y="255" width="430" height="12" rx="6" fill="#4d806c"/><circle cx="963" cy="300" r="28" fill="#4d806c"/><text x="963" y="310" class="num">2</text>
+ <text x="800" y="360" class="en" font-size="27" font-weight="700">NOTICE STRENGTHS</text><text x="800" y="445" class="ur">قوتیں اور دلچسپیاں</text><text x="800" y="490" class="small">What worked? What engaged the child?</text>
+
+ <rect x="1098" y="255" width="430" height="12" rx="6" fill="#9a7446"/><circle cx="1476" cy="300" r="28" fill="#9a7446"/><text x="1476" y="310" class="num">3</text>
+ <text x="1313" y="360" class="en" font-size="27" font-weight="700">CHECK CONTEXT</text><text x="1313" y="445" class="ur">حالات اور ماحول دیکھیں</text><text x="1313" y="490" class="small">Language · time · materials · access</text>
+
+ <rect x="72" y="635" width="430" height="12" rx="6" fill="#78649b"/><circle cx="450" cy="680" r="28" fill="#78649b"/><text x="450" y="690" class="num">4</text>
+ <text x="287" y="740" class="en" font-size="27" font-weight="700">LISTEN TO THE CHILD</text><text x="287" y="825" class="ur">بچے کی بات سنیں</text><text x="287" y="870" class="small">Ask, do not interrogate</text>
+
+ <rect x="585" y="635" width="430" height="12" rx="6" fill="#b16c5b"/><circle cx="963" cy="680" r="28" fill="#b16c5b"/><text x="963" y="690" class="num">5</text>
+ <text x="800" y="740" class="en" font-size="27" font-weight="700">ASK, DON'T LABEL</text><text x="800" y="825" class="ur">سوال کریں، لیبل نہیں</text><text x="800" y="870" class="small">Observation is not diagnosis</text>
+
+ <rect x="1098" y="635" width="430" height="12" rx="6" fill="#327f83"/><circle cx="1476" cy="680" r="28" fill="#327f83"/><text x="1476" y="690" class="num">6</text>
+ <text x="1313" y="740" class="en" font-size="27" font-weight="700">AGREE &amp; REVIEW</text><text x="1313" y="825" class="ur">اگلا قدم اور جائزہ</text><text x="1313" y="870" class="small">Owner · date · follow-up</text>
+</g>
+<path d="M515 390 H565 M1028 390 H1078 M1313 555 V610 M1078 775 H1028 M565 775 H515" stroke="#8298aa" stroke-width="8" stroke-linecap="round"/><path d="M554 375 l18 15 -18 15 M1067 375 l18 15 -18 15 M1298 594 l15 18 15 -18 M1043 760 l-18 15 18 15 M530 760 l-18 15 18 15" fill="none" stroke="#8298aa" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="120" y="965" width="1360" height="90" rx="22" fill="url(#head)"/>
+<text x="800" y="1024" class="white">بچے کی عزت ہر ریکارڈ، نمبر اور تشخیص سے مقدم ہے</text>
+</svg>
