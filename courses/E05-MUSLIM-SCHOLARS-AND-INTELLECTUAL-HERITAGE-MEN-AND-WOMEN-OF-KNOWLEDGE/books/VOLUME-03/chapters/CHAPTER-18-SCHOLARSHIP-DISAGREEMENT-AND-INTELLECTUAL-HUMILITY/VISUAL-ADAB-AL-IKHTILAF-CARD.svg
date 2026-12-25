@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1080" role="img" aria-labelledby="title desc">
+<title id="title">ادب الاختلاف کا عملی کارڈ</title>
+<desc id="desc">چھ مرحلوں پر مشتمل گفتگو کا راستہ: مسئلہ واضح کرنا، ماخذ کی تحقیق، مخالف موقف کی درست نمائندگی، دلیل پر گفتگو، اپنی حد پہچاننا، اور باوقار اختتام۔</desc>
+<defs>
+<style>
+.h1{font:700 42px "Noto Naskh Arabic","Noto Sans Arabic",sans-serif;fill:#172b4d}
+.sub{font:500 23px "Noto Naskh Arabic","Noto Sans Arabic",sans-serif;fill:#52627a}
+.eng{font:700 24px Arial,sans-serif;fill:#17324f}
+.urd{font:600 29px "Noto Naskh Arabic","Noto Sans Arabic",sans-serif;fill:#223b5b}
+.small{font:500 21px "Noto Naskh Arabic","Noto Sans Arabic",sans-serif;fill:#52627a}
+.num{font:700 25px Arial,sans-serif;fill:#fff}
+</style>
+<marker id="arrow" markerWidth="12" markerHeight="12" refX="8" refY="6" orient="auto"><path d="M0 0L10 6L0 12Z" fill="#8395ac"/></marker>
+</defs>
+<rect width="1600" height="1080" fill="#f4f7fb"/>
+<text id="header" x="800" y="84" text-anchor="middle" class="h1" direction="rtl" unicode-bidi="plaintext">ادب الاختلاف — گفتگو کا ذمہ دارانہ طریقہ</text>
+<text x="800" y="128" text-anchor="middle" class="sub" direction="rtl" unicode-bidi="plaintext">مقصد: حقیقت کی تلاش، امانتِ علمی اور انسانی حرمت</text>
+<g stroke="#8395ac" stroke-width="5" fill="none" marker-end="url(#arrow)">
+<path d="M505 325H555"/><path d="M1045 325H1095"/>
+<path d="M1320 485V600H1320"/><path d="M1095 740H1045"/><path d="M555 740H505"/>
+</g>
+<g>
+<rect x="70" y="190" width="435" height="295" rx="28" fill="#fff" stroke="#c7d4e3" stroke-width="3"/>
+<circle cx="122" cy="245" r="30" fill="#2c638f"/><text x="122" y="254" text-anchor="middle" class="num">1</text>
+<text x="285" y="252" text-anchor="middle" class="eng">Define the question</text>
+<text x="285" y="320" text-anchor="middle" class="urd" direction="rtl" unicode-bidi="plaintext">مسئلہ واضح کریں</text>
+<text x="285" y="375" text-anchor="middle" class="small" direction="rtl" unicode-bidi="plaintext">موضوع کو محدود اور صاف لکھیں</text>
+<text x="285" y="414" text-anchor="middle" class="small" direction="rtl" unicode-bidi="plaintext">مشترک اور مختلف امور الگ کریں</text>
+</g>
+<g>
+<rect x="555" y="190" width="490" height="295" rx="28" fill="#fff" stroke="#c7d4e3" stroke-width="3"/>
+<circle cx="610" cy="245" r="30" fill="#2c638f"/><text x="610" y="254" text-anchor="middle" class="num">2</text>
+<text x="800" y="252" text-anchor="middle" class="eng">Verify the source</text>
+<text x="800" y="320" text-anchor="middle" class="urd" direction="rtl" unicode-bidi="plaintext">ماخذ کی تحقیق کریں</text>
+<text x="800" y="375" text-anchor="middle" class="small" direction="rtl" unicode-bidi="plaintext">اصل عبارت، ایڈیشن اور سیاق دیکھیں</text>
+<text x="800" y="414" text-anchor="middle" class="small" direction="rtl" unicode-bidi="plaintext">غیر مصدقہ قول آگے نہ بڑھائیں</text>
+</g>
+<g>
+<rect x="1095" y="190" width="435" height="295" rx="28" fill="#fff" stroke="#c7d4e3" stroke-width="3"/>
+<circle cx="1145" cy="245" r="30" fill="#2c638f"/><text x="1145" y="254" text-anchor="middle" class="num">3</text>
+<text x="1320" y="252" text-anchor="middle" class="eng">Represent fairly</text>
+<text x="1320" y="320" text-anchor="middle" class="urd" direction="rtl" unicode-bidi="plaintext">موقف درست بیان کریں</text>
+<text x="1320" y="375" text-anchor="middle" class="small" direction="rtl" unicode-bidi="plaintext">مخالف کی بات تحریف نہ کریں</text>
+<text x="1320" y="414" text-anchor="middle" class="small" direction="rtl" unicode-bidi="plaintext">اس کے دلائل کو سمجھیں</text>
+</g>
+<g>
+<rect x="1095" y="600" width="435" height="295" rx="28" fill="#fff" stroke="#c7d4e3" stroke-width="3"/>
+<circle cx="1145" cy="655" r="30" fill="#5b806d"/><text x="1145" y="664" text-anchor="middle" class="num">4</text>
+<text x="1320" y="662" text-anchor="middle" class="eng">Discuss the evidence</text>
+<text x="1320" y="730" text-anchor="middle" class="urd" direction="rtl" unicode-bidi="plaintext">دلیل پر گفتگو کریں</text>
+<text x="1320" y="785" text-anchor="middle" class="small" direction="rtl" unicode-bidi="plaintext">شخصیت نہیں، استدلال پر تنقید</text>
+<text x="1320" y="824" text-anchor="middle" class="small" direction="rtl" unicode-bidi="plaintext">زبان متناسب اور منصفانہ رکھیں</text>
+</g>
+<g>
+<rect x="555" y="600" width="490" height="295" rx="28" fill="#fff" stroke="#c7d4e3" stroke-width="3"/>
+<circle cx="610" cy="655" r="30" fill="#5b806d"/><text x="610" y="664" text-anchor="middle" class="num">5</text>
+<text x="800" y="662" text-anchor="middle" class="eng">Know your limits</text>
+<text x="800" y="730" text-anchor="middle" class="urd" direction="rtl" unicode-bidi="plaintext">اپنی حد پہچانیں</text>
+<text x="800" y="785" text-anchor="middle" class="small" direction="rtl" unicode-bidi="plaintext">اہلِ اختصاص سے رہنمائی لیں</text>
+<text x="800" y="824" text-anchor="middle" class="small" direction="rtl" unicode-bidi="plaintext">ضرورت پر رائے میں رجوع کریں</text>
+</g>
+<g>
+<rect x="70" y="600" width="435" height="295" rx="28" fill="#fff" stroke="#c7d4e3" stroke-width="3"/>
+<circle cx="122" cy="655" r="30" fill="#5b806d"/><text x="122" y="664" text-anchor="middle" class="num">6</text>
+<text x="285" y="662" text-anchor="middle" class="eng">Close with dignity</text>
+<text x="285" y="730" text-anchor="middle" class="urd" direction="rtl" unicode-bidi="plaintext">وقار کے ساتھ اختتام</text>
+<text x="285" y="785" text-anchor="middle" class="small" direction="rtl" unicode-bidi="plaintext">اتفاق نہ ہو تب بھی حقوق محفوظ</text>
+<text x="285" y="824" text-anchor="middle" class="small" direction="rtl" unicode-bidi="plaintext">ضرورت پر ثالثی اختیار کریں</text>
+</g>
+<rect x="70" y="950" width="1460" height="72" rx="22" fill="#e2ebf4"/>
+<text x="800" y="996" text-anchor="middle" class="urd" direction="rtl" unicode-bidi="plaintext">یاد رکھیں: اختلاف علم کا سوال ہو سکتا ہے؛ تحقیر اس کا جواب نہیں۔</text>
+</svg>

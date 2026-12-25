@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" role="img" aria-labelledby="title desc">
+<title id="title">تنازع کے مطالعے کا کیس بُک</title>
+<desc id="desc">چار مرحلوں کا تاریخی تجزیاتی فریم: اصل ماخذ، واقعات کی ترتیب، مختلف تاریخی تعبیرات، اور اثرات؛ نیچے ثبوت، سیاق، اختلافِ محققین، اختیار اور انسانی نتائج کی جانچ فہرست ہے۔</desc>
+<defs>
+<style>
+.h1{font:700 42px "Noto Naskh Arabic","Noto Sans Arabic",sans-serif;fill:#172b4d}
+.sub{font:500 23px "Noto Naskh Arabic","Noto Sans Arabic",sans-serif;fill:#52627a}
+.eng{font:700 23px Arial,sans-serif;fill:#17324f}
+.urd{font:600 27px "Noto Naskh Arabic","Noto Sans Arabic",sans-serif;fill:#223b5b}
+.small{font:500 20px "Noto Naskh Arabic","Noto Sans Arabic",sans-serif;fill:#52627a}
+</style>
+<marker id="arrow" markerWidth="12" markerHeight="12" refX="8" refY="6" orient="auto"><path d="M0 0L10 6L0 12Z" fill="#8395ac"/></marker>
+</defs>
+<rect width="1600" height="1120" fill="#f4f7fb"/>
+<text x="800" y="78" text-anchor="middle" class="h1" direction="rtl" unicode-bidi="plaintext">تاریخی تنازع کا مطالعہ — کیس بُک</text>
+<text x="800" y="120" text-anchor="middle" class="sub" direction="rtl" unicode-bidi="plaintext">واقعہ، ماخذ، تعبیر اور اخلاقی نتیجہ الگ الگ جانچیں</text>
+<g fill="none" stroke="#8395ac" stroke-width="5" marker-end="url(#arrow)">
+<path d="M405 340H435"/><path d="M800 340H830"/><path d="M1195 340H1225"/>
+</g>
+<g>
+<rect x="65" y="185" width="340" height="330" rx="24" fill="#fff" stroke="#c7d4e3" stroke-width="3"/>
+<rect x="65" y="185" width="340" height="14" rx="7" fill="#2c638f"/>
+<text x="235" y="255" text-anchor="middle" class="eng">01 · Sources</text>
+<text x="235" y="315" text-anchor="middle" class="urd" direction="rtl" unicode-bidi="plaintext">اصل ماخذ</text>
+<text x="235" y="375" text-anchor="middle" class="small" direction="rtl" unicode-bidi="plaintext">مصنف اور زمانہ</text>
+<text x="235" y="417" text-anchor="middle" class="small" direction="rtl" unicode-bidi="plaintext">نسخہ، سند اور سیاق</text>
+<text x="235" y="459" text-anchor="middle" class="small" direction="rtl" unicode-bidi="plaintext">بنیادی یا ثانوی مواد؟</text>
+</g>
+<g>
+<rect x="435" y="185" width="365" height="330" rx="24" fill="#fff" stroke="#c7d4e3" stroke-width="3"/>
+<rect x="435" y="185" width="365" height="14" rx="7" fill="#5b806d"/>
+<text x="617" y="255" text-anchor="middle" class="eng">02 · Event sequence</text>
+<text x="617" y="315" text-anchor="middle" class="urd" direction="rtl" unicode-bidi="plaintext">واقعات کی ترتیب</text>
+<text x="617" y="375" text-anchor="middle" class="small" direction="rtl" unicode-bidi="plaintext">کیا ہوا اور کب؟</text>
+<text x="617" y="417" text-anchor="middle" class="small" direction="rtl" unicode-bidi="plaintext">کون سے حقائق ثابت ہیں؟</text>
+<text x="617" y="459" text-anchor="middle" class="small" direction="rtl" unicode-bidi="plaintext">تاریخوں میں اختلاف کہاں ہے؟</text>
+</g>
+<g>
+<rect x="830" y="185" width="365" height="330" rx="24" fill="#fff" stroke="#c7d4e3" stroke-width="3"/>
+<rect x="830" y="185" width="365" height="14" rx="7" fill="#9b7b45"/>
+<text x="1012" y="255" text-anchor="middle" class="eng">03 · Interpretations</text>
+<text x="1012" y="315" text-anchor="middle" class="urd" direction="rtl" unicode-bidi="plaintext">مختلف تعبیرات</text>
+<text x="1012" y="375" text-anchor="middle" class="small" direction="rtl" unicode-bidi="plaintext">مؤرخین کے دلائل</text>
+<text x="1012" y="417" text-anchor="middle" class="small" direction="rtl" unicode-bidi="plaintext">سیاسی اور علمی سیاق</text>
+<text x="1012" y="459" text-anchor="middle" class="small" direction="rtl" unicode-bidi="plaintext">کون سا نتیجہ غیر ثابت ہے؟</text>
+</g>
+<g>
+<rect x="1225" y="185" width="310" height="330" rx="24" fill="#fff" stroke="#c7d4e3" stroke-width="3"/>
+<rect x="1225" y="185" width="310" height="14" rx="7" fill="#755f91"/>
+<text x="1380" y="255" text-anchor="middle" class="eng">04 · Consequences</text>
+<text x="1380" y="315" text-anchor="middle" class="urd" direction="rtl" unicode-bidi="plaintext">اثرات</text>
+<text x="1380" y="375" text-anchor="middle" class="small" direction="rtl" unicode-bidi="plaintext">علمی آزادی</text>
+<text x="1380" y="417" text-anchor="middle" class="small" direction="rtl" unicode-bidi="plaintext">ادارہ جاتی اختیار</text>
+<text x="1380" y="459" text-anchor="middle" class="small" direction="rtl" unicode-bidi="plaintext">انسانی نتائج</text>
+</g>
+<rect x="65" y="585" width="1470" height="390" rx="28" fill="#e7eef6" stroke="#c7d4e3" stroke-width="2"/>
+<text x="800" y="650" text-anchor="middle" class="h1" direction="rtl" unicode-bidi="plaintext">تجزیے سے پہلے پانچ جانچیں</text>
+<g>
+<circle cx="200" cy="745" r="33" fill="#2c638f"/><text x="200" y="755" text-anchor="middle" fill="#fff" font-family="Arial" font-size="25" font-weight="700">1</text>
+<text x="270" y="738" class="urd" direction="rtl" unicode-bidi="plaintext">ثبوت</text><text x="270" y="780" class="small" direction="rtl" unicode-bidi="plaintext">اصل دستاویز یا قابلِ اعتماد نقل؟</text>
+<circle cx="710" cy="745" r="33" fill="#2c638f"/><text x="710" y="755" text-anchor="middle" fill="#fff" font-family="Arial" font-size="25" font-weight="700">2</text>
+<text x="780" y="738" class="urd" direction="rtl" unicode-bidi="plaintext">سیاق</text><text x="780" y="780" class="small" direction="rtl" unicode-bidi="plaintext">زمانہ، مقام اور ادارہ کیا تھا؟</text>
+<circle cx="1210" cy="745" r="33" fill="#2c638f"/><text x="1210" y="755" text-anchor="middle" fill="#fff" font-family="Arial" font-size="25" font-weight="700">3</text>
+<text x="1280" y="738" class="urd" direction="rtl" unicode-bidi="plaintext">محققین</text><text x="1280" y="780" class="small" direction="rtl" unicode-bidi="plaintext">مختلف توضیحات کیا ہیں؟</text>
+<circle cx="455" cy="875" r="33" fill="#5b806d"/><text x="455" y="885" text-anchor="middle" fill="#fff" font-family="Arial" font-size="25" font-weight="700">4</text>
+<text x="525" y="868" class="urd" direction="rtl" unicode-bidi="plaintext">اختیار</text><text x="525" y="910" class="small" direction="rtl" unicode-bidi="plaintext">کس کے پاس فیصلہ یا سزا کا اختیار تھا؟</text>
+<circle cx="1000" cy="875" r="33" fill="#5b806d"/><text x="1000" y="885" text-anchor="middle" fill="#fff" font-family="Arial" font-size="25" font-weight="700">5</text>
+<text x="1070" y="868" class="urd" direction="rtl" unicode-bidi="plaintext">انسانی اثر</text><text x="1070" y="910" class="small" direction="rtl" unicode-bidi="plaintext">کس کو فائدہ، دباؤ یا نقصان پہنچا؟</text>
+</g>
+<rect x="65" y="1010" width="1470" height="65" rx="20" fill="#dce7f1"/>
+<text x="800" y="1052" text-anchor="middle" class="urd" direction="rtl" unicode-bidi="plaintext">کسی ایک تعبیر کو حقیقت نہ کہیں جب تک شواہد اور متبادل توضیحات نہ جانچ لیں۔</text>
+</svg>
