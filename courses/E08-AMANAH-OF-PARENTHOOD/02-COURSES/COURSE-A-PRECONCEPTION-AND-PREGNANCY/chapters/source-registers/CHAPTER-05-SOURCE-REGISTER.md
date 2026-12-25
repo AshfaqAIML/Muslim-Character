@@ -82,3 +82,12 @@ No prevalence estimate is used in the learner chapter. This avoids transferring 
 - WHO 2017 clinical handbook checked by text extraction for urgent postpartum emergency boundary; screenshot request failed; clinical reviewer must check currentness.
 
 **No source is VERIFIED-FOR-SCOPE. All specialist appointments and decisions remain open.**
+
+
+## Addendum — current WHO public information check, 25 December 2026
+
+| ID | Source and type | Chapter use | Limits, currency and review |
+|---|---|---|---|
+| A05-S12 | World Health Organization. (2025). “Mental health.” *World Health Day 2025: Key Messages*. https://www.who.int/campaigns/world-health-day/2025/key-messages | TEXT-COLLATED. Public-facing WHO material describes postpartum psychosis as rare but very serious and identifies it as a medical emergency requiring urgent care. Used only to reinforce a broad urgent-referral boundary. | Not a diagnostic checklist or care protocol. Learners must not identify, diagnose or manage postpartum psychosis. Perinatal specialist review remains pending. |
+
+The learner manuscript's urgent-referral paragraph and bibliography were updated to use this 2025 WHO source for the broad public-facing claim. This does not replace the required clinical review or the outstanding page-image review of the older provider handbook and NHM SSBSK PDF.
