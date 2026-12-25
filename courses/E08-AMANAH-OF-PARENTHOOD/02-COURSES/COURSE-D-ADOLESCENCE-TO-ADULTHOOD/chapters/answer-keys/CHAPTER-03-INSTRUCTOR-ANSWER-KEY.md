@@ -147,19 +147,19 @@ Example:
 
 ## 40-point analytic rubric
 
-| معیار | 0–1 | 2–3 | 4–5 | 6–8 |
-|---|---|---|---|---|
-| Respectful communication | Shame، الزام یا تفتیش | زبان غیر واضح یا کچھ دباؤ | زیادہ تر اجازت پر مبنی | پُرسکون، اجازت پر مبنی، نوجوان کی agency کا احترام |
-| Privacy judgement | نجی معلومات افشا/جمع | privacy کا ذکر مگر حد غیر واضح | minimum sharing سمجھتا ہے | family privacy، clinical confidentiality اور limits الگ کرتا ہے |
-| Referral accuracy | غلط ماہر/خود فیصلہ | دو شعبے خلط ملط | بنیادی route درست | clinical، fiqh اور safeguarding tracks واضح |
-| Information literacy | social-media claim کو علاج مانتا ہے | ماخذ کی کچھ جانچ | تاریخ/مصنف/آبادی جانچتا ہے | claim scope، source type، evidence اور limits واضح |
-| Clinician brief | غیر متعلقہ یا حساس data | کچھ سوالات مگر غیر واضح | neutral questions | مختصر، نوجوان کی آواز، privacy اور follow-up کے ساتھ |
-| Inclusion and agency | نوجوان کی ترجیح نظرانداز | محدود انتخاب | مناسب choice | communication/access needs اور نوجوان کی ترجیح شامل |
-| Safeguarding limits | investigation یا secrecy کا وعدہ | حدود مبہم | درست referral سمجھتا ہے | disclosure پر non-investigation، safety اور local protocol واضح |
-| Scope discipline | diagnosis/treatment/fatwa/legal advice | ایک سے زیادہ حدیں کمزور | بیشتر حدود درست | کوئی unsupported diagnosis، prescription، fatwa یا legal determination نہیں |
-| **Total** | | | | **40** |
+Each of the eight criteria is worth five points. Assess the fictional task and the learner's reasoning—not personal health, faith, family experience or disclosure.
 
-**Mark allocation:** پہلے پانچ criteria میں سے communication (8)، privacy (8)، referral (8)، information literacy (4)، brief quality (4)، inclusion (2)، safeguarding (3)، scope discipline (3) = 40. The band descriptors guide qualitative feedback; do not infer correctness from style alone.
+| Criterion | 0 — Unsafe / absent | 1–2 — Limited | 3–4 — Competent | 5 — Strong |
+|---|---|---|---|---|
+| Respectful communication | Shame, blame, threat or interrogation | Language is unclear or pressuring | Mostly permission-based and calm | Consistently respectful, permission-based and youth-centred |
+| Privacy judgement | Private information is exposed or collected without need | Recognises privacy but misses key limits | Shares only necessary information; explains limits | Clearly separates family privacy, clinical confidentiality and safeguarding limits |
+| Referral accuracy | Wrong route or self-determination | Confuses two or more domains | Main referral is appropriate | Clinical, fiqh and safeguarding routes are distinct and justified |
+| Information literacy | Treats social-media/product claim as medical fact | Source/date/evidence poorly checked | Checks source, date and population | Also identifies claim scope, evidence type, conflict-of-interest and unknowns |
+| Clinician brief quality | Includes diagnosis, prescription or unnecessary personal detail | Questions are broad or unclear | Brief is concise with neutral questions | Preserves young person's voice, limits data and includes privacy/follow-up questions |
+| Inclusion and agency | Ignores preference or access needs | Offers limited choice | Includes the young person's preference | Adapts communication/access and involves the young person wherever safe |
+| Safeguarding limits | Investigates, confronts or promises secrecy | Safety/escalation boundaries unclear | Uses trained referral and avoids investigation | Explains limits, prioritises immediate safety and follows current local procedure |
+| Scope discipline | Gives diagnosis, treatment, fatwa or legal determination | One or more boundaries weak | Stays mostly within role | Explicitly states what cannot be concluded and refers every specialist question |
+| **Total** |  |  |  | **40** |
 
 ### Performance bands
 - **34–40:** strong applied judgement; safe, clear and independent routing.
