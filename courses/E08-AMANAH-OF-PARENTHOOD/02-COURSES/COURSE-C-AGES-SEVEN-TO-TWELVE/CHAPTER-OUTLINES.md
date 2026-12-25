@@ -4,7 +4,7 @@
 **Outline revision:** C-OUTLINE v1.1  
 **State:** REVISED OUTLINE DRAFT — CURRICULUM-OWNER AND SPECIALIST REVIEW REQUIRED  
 **Chapter count:** 8 (sequence retained; scopes and assessments revised)  
-**Production gate:** HOLD for C07–C08. C01–C06 have chapter-specific `DRAFT-AUTHORIZED` working-draft exceptions only; this does not approve C-OUTLINE v1.1, accept source plans or permit publication.
+**Production gate:** HOLD for C08. C01–C07 have chapter-specific `DRAFT-AUTHORIZED` working-draft exceptions only; this does not approve C-OUTLINE v1.1, accept source plans or permit publication.
 
 > **Revision purpose:** Convert Course C from another general middle-childhood parenting guide into an applied school-age family-support and decision-making laboratory. C03 and C05 remain the owners of foundational child development, Islamic parenting, faith/character, discipline, peer relationships, digital risk, responsibility and safeguarding; C04 remains the owner of foundational parental roles and shared educational responsibility. This revision follows the [E08 overlap audit](../../09-PROGRESS-TRACKING/OVERLAP-AUDIT.md) and is a proposed editorial revision, not an approval decision.
 
@@ -324,3 +324,8 @@ C05 v0.1 working package has been committed to `main` following the chapter-spec
 ## C06 limited working-draft production addendum — 25 December 2026
 
 The curriculum owner directed continuation to C06 through the instruction “nxt” after C05. This records a limited C06 v0.1 working-package exception only: Urdu-first learner manuscript, instructor answer key, preliminary source register and two separate SVG working assets. It does not approve C-OUTLINE v1.1, the source plan, any clinical claim, reviewer appointment, platform integration or publication. C07–C08 remain on hold. Required paediatric/public-health, registered dietitian/public-health nutrition, physical/adapted-activity, disability-inclusion/body-respect, evidence-methods and Urdu reviewers remain unassigned. All source verification and independent Urdu/accessibility review remain pending. No source is VERIFIED-FOR-SCOPE.
+
+
+## C07 limited working-draft production addendum — 25 December 2026
+
+The curriculum owner directed continuation to C07 through the instruction “nxt” after C06. This records a limited C07 v0.1 working-package exception only: Urdu-first learner manuscript, instructor answer key, preliminary source register and two separate SVG working assets. It does not approve C-OUTLINE v1.1, accept source plans, appoint reviewers, provide legal or safeguarding sign-off, or permit platform integration or publication. C08 remains on hold. The chapter is a family media governance and agreement-design laboratory, not a generic risk catalogue, platform-settings tutorial, surveillance model or forensic-investigation manual. NCPCR's December 2026 social-media/gaming guidelines must be labelled a draft public-consultation document; statutory claims must distinguish Act enactment from commencement and cite the original Gazette timetable plus later amendments. Required child online-safety, digital/media-literacy, privacy/data-protection, child-development/family, safeguarding, Urdu/accessibility and (if statutory claims remain) legal reviewers remain unassigned. No source is VERIFIED-FOR-SCOPE.
