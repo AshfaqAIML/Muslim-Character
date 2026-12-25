@@ -66,7 +66,7 @@ E08 is therefore designed as an **advanced interdisciplinary and comparative ext
 
 | Course | Working title | Lifecycle / specialist focus | Chapters |
 |---|---|---|---:|
-| A | Preconception and Pregnancy | Readiness, reproductive-health literacy, pregnancy, maternal wellbeing, father support, birth and postpartum transition | 8 |
+| A | Preconception and Pregnancy | Advanced perinatal family systems, maternal-health information literacy, shared care and respectful maternity communication | 8 |
 | B | Birth to Six Years | Newborn care, maternal recovery, infant feeding, responsive care, early learning, spirituality and safety | 8 |
 | C | Ages Seven to Twelve | Development, faith, learning, guidance, peers, wellbeing, digital life and responsibility | 8 |
 | D | Adolescence to Adulthood | Puberty, religious literacy, health, identity, relationships, education, autonomy and adult transition | 10 |
@@ -81,16 +81,18 @@ Each course README explains the scope, objectives, subjects and overlap boundari
 
 ### Course A — Preconception and Pregnancy
 
-[Course overview](02-COURSES/COURSE-A-PRECONCEPTION-AND-PREGNANCY/README.md) · [All eight chapter outlines](02-COURSES/COURSE-A-PRECONCEPTION-AND-PREGNANCY/CHAPTER-OUTLINES.md)
+[Course overview](02-COURSES/COURSE-A-PRECONCEPTION-AND-PREGNANCY/README.md) · [All eight revised chapter outlines](02-COURSES/COURSE-A-PRECONCEPTION-AND-PREGNANCY/CHAPTER-OUTLINES.md)
 
-1. Parenthood as Amanah: Readiness Beyond the Announcement
-2. Reproductive Health, Fertility and Compassionate Decision-Making
-3. Understanding Pregnancy and Antenatal Care
-4. Maternal Nutrition, Rest and Evidence Literacy
-5. Maternal Mental Health, Spiritual Life and Supportive Environments
-6. The Father's Role During Pregnancy
-7. Childbirth Preparation, Consent and Respectful Care
-8. The Fourth Trimester: Postpartum Recovery and Family Transition
+1. Family-Systems Readiness: Expectations, Support and Care-Work Mapping
+2. Reproductive-Health Information Literacy: Fertility, Uncertainty and Compassionate Referral
+3. Antenatal Information Navigation: Appointments, Questions and Referral Boundaries
+4. Maternal Nutrition Claims: Evidence, Access and Individualised Advice
+5. Perinatal Mental-Health Literacy: Dignity, Agency and Supportive Response
+6. Father Engagement in the Perinatal Period: A Measurable Shared-Care Plan
+7. Respectful Maternity Care: Consent, Communication and Flexible Birth Preferences
+8. Postpartum Family Systems: Recovery Support, Care Rotas and Adaptive Planning
+
+**Revision state:** A-OUTLINE v1.1 is a proposed revision, not approved. Learner manuscripts remain blocked.
 
 ### Course B — Birth to Six Years
 
@@ -284,6 +286,6 @@ courses/E08-AMANAH-OF-PARENTHOOD/
 
 This initial workspace commit creates the charter, syllabus, five course overviews, 42 chapter outlines, three specialist pathways, source-register framework, assessment and review infrastructure, and progress records.
 
-It does **not** create the 42 learner manuscripts, answer keys or chapter SVGs. Those are future production tasks. Religious sources are not certified by the existence of a register. Clinical, developmental, legal, comparative-religion, safeguarding, language and accessibility reviews remain open.
+A Course A outline revision (A-OUTLINE v1.1) has now been drafted to address the cross-course overlap audit. It remains unapproved. This change does **not** create any learner manuscript, answer key or chapter SVG. The remaining four course outlines are still awaiting their own rework. Religious sources are not certified by the existence of a register. Clinical, developmental, legal, comparative-religion, safeguarding, language and accessibility reviews remain open.
 
 See [E08 progress](09-PROGRESS-TRACKING/E08-PROGRESS.md) and [pending catalogue decisions](09-PROGRESS-TRACKING/CATALOGUE-AND-OVERLAP-DECISIONS.md).

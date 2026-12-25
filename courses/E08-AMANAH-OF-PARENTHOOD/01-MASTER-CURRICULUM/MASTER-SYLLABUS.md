@@ -15,7 +15,7 @@
 
 | Sequence | Course | Subjects | Chapters | Guided hours |
 |---|---|---|---:|---:|
-| 1 | A — Preconception and Pregnancy | Readiness; reproductive-health literacy; pregnancy; maternal wellbeing; father support; birth and transition | 8 | 22 |
+| 1 | A — Preconception and Pregnancy | Family-systems readiness; reproductive-health information literacy; antenatal information navigation; nutrition-claim appraisal; perinatal mental-health literacy; measurable father engagement; respectful maternity communication; postpartum support design | 8 | 22 |
 | 2 | B — Birth to Six Years | Newborn transition; maternal recovery; feeding; responsive care; sleep and regulation; play and language; spiritual environment; safety | 8 | 24 |
 | 3 | C — Ages Seven to Twelve | Development; faith and character; learning; discipline; peers; health; digital safety; responsibility | 8 | 20 |
 | 4 | D — Adolescence to Adulthood | Puberty; fiqh boundaries; reproductive health; mental wellbeing; identity; relationships; careers; digital citizenship; autonomy; adulthood | 10 | 28 |
@@ -27,9 +27,9 @@ Hours are planning assumptions, not approved credit values.
 
 ## Course A — Preconception and Pregnancy
 
-Subject areas: readiness and family systems; reproductive-health literacy; pregnancy and antenatal care; nutrition and evidence literacy; mental, emotional and spiritual support; father involvement; childbirth and postpartum planning.
+**Advanced focus:** perinatal family systems and maternal-health information literacy. Course A is an advanced extension to C03 and C04, not a second introduction to Islamic parenting or parental duties. Its proposed eight chapters cover family-systems readiness and care-work mapping; reproductive-health information literacy; antenatal information navigation; maternal nutrition claim appraisal; perinatal mental-health literacy; measurable father engagement; respectful maternity communication; and adaptive postpartum support design.
 
-Controlling outline: [Course A chapter outlines](../02-COURSES/COURSE-A-PRECONCEPTION-AND-PREGNANCY/CHAPTER-OUTLINES.md)
+Controlling outline: [Course A revised chapter outlines](../02-COURSES/COURSE-A-PRECONCEPTION-AND-PREGNANCY/CHAPTER-OUTLINES.md) — revision A-OUTLINE v1.1, pending owner and specialist approval.
 
 ## Course B — Birth to Six Years
 

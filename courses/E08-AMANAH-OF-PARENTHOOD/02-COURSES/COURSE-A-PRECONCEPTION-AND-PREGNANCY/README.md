@@ -1,32 +1,53 @@
 # Course A — Preconception and Pregnancy
 
-**Lifecycle:** before conception, pregnancy, childbirth preparation and postpartum transition.  
-**Proposed size:** 8 chapters · approximately 22 guided hours.  
-**Status:** chapter-outline draft; clinical, religious and overlap reviews pending.
+**Advanced focus:** perinatal family systems and maternal-health information literacy.  
+**Lifecycle:** preconception, pregnancy, childbirth communication and postpartum transition.  
+**Proposed size:** 8 chapters · approximately 22 guided hours (planning estimate only).  
+**Outline revision:** A-OUTLINE v1.1.  
+**Status:** revised outline draft; curriculum-owner and specialist approval pending.  
+**Manuscript status:** not started; production hold remains active.
 
 ## Purpose
 
-Develop parent readiness and pregnancy literacy through an integrated view of Islamic ethics, maternal dignity, reproductive-health information, family support and evidence appraisal. The course is not prenatal medical training and does not prescribe a pregnancy routine.
+Course A is designed as an advanced extension to existing Islamic parenting and parental-responsibility courses. It develops the learner's capacity to navigate reproductive and maternal-health information, organise respectful family support, evaluate claims, participate in consent-based communication and design practical shared-care arrangements.
 
-## Subjects
+It is not a medical course. It does not diagnose, prescribe, issue clinical protocols or replace qualified obstetric, midwifery, reproductive-health, dietetic or mental-health care. It does not independently issue fiqh rulings.
 
-1. Parenthood readiness, amanah and family systems.
-2. Reproductive-health and fertility literacy.
-3. Pregnancy development and antenatal-care literacy.
-4. Maternal nutrition and evidence-informed wellbeing.
-5. Emotional, psychological and spiritual support.
-6. Father's direct role during pregnancy.
-7. Childbirth preparation, consent and respectful care.
-8. Postpartum planning and the transition to parenthood.
+## Prerequisites and overlap boundary
+
+Learners should complete the relevant chapters of C03 — Parenting in Islam and C04 — Mothers, Fathers and Their Responsibilities, or demonstrate equivalent knowledge. The exact prerequisite references are recorded in each chapter outline.
+
+C03 retains foundational teaching on parenthood, child dignity, preparation, spiritual home, infancy, attachment and parent partnership. C04 retains foundational mother/father roles, maternal care, fatherhood, financial and household responsibility, decision-making and family support.
+
+E08 Course A will not repeat those lessons. It instead assesses family-systems mapping, evidence appraisal, information navigation, measurable support agreements, consent-oriented communication and adaptive postpartum planning.
+
+See the [E08 cross-course overlap audit](../../09-PROGRESS-TRACKING/OVERLAP-AUDIT.md) and the [revised chapter outlines](CHAPTER-OUTLINES.md).
+
+## Subject sequence
+
+| Chapter | Revised title | Distinct E08 contribution |
+|---|---|---|
+| 01 | Family-Systems Readiness: Expectations, Support and Care-Work Mapping | Map capacity, unpaid care, constraints, support and boundaries without a moralised readiness test. |
+| 02 | Reproductive-Health Information Literacy: Fertility, Uncertainty and Compassionate Referral | Evaluate claims, reduce stigma and prepare clinician questions; no diagnosis or treatment. |
+| 03 | Antenatal Information Navigation: Appointments, Questions and Referral Boundaries | Audit information and prepare consent-based appointment support; no clinical protocol. |
+| 04 | Maternal Nutrition Claims: Evidence, Access and Individualised Advice | Distinguish population guidance from individual advice and detect misinformation. |
+| 05 | Perinatal Mental-Health Literacy: Dignity, Agency and Supportive Response | Provide non-diagnostic support and verified referral navigation without replacing care. |
+| 06 | Father Engagement in the Perinatal Period: A Measurable Shared-Care Plan | Translate responsibilities into feasible, consent-based task ownership and backup. |
+| 07 | Respectful Maternity Care: Consent, Communication and Flexible Birth Preferences | Prepare questions and access preferences without directing clinical care. |
+| 08 | Postpartum Family Systems: Recovery Support, Care Rotas and Adaptive Planning | Design a flexible support rota, privacy boundaries and referral-aware contingency plan. |
 
 ## Outcomes
 
-Learners should be able to create a family support map, recognise the limits of general pregnancy information, evaluate a prenatal-development claim, describe practical father involvement and prepare a postpartum support plan.
+Learners should be able to produce a family-systems map; evaluate reproductive-health and maternal-nutrition claims; audit antenatal information; prepare consent-based appointment questions; respond supportively and non-diagnostically to perinatal distress; create a measurable shared-care agreement; prepare respectful maternity-care questions; and design an adaptive postpartum support plan.
 
-## Overlap boundary
+The assessments do not grade fertility, pregnancy outcome, feeding outcome, family wealth or structure, maternal mood or a child's health.
 
-C03 already contains preparation for parenthood and C04 addresses maternal care and parental responsibilities. E08 Course A must be an advanced, evidence-literacy and family-support extension. It must not repeat introductory Islamic parenting content or replace obstetric/midwifery care.
+## Source and review requirements
 
-## Controlling outline
+Source leads include current WHO guidance, current Indian national and relevant local maternal-health resources, peer-reviewed research, recognised clinical/professional guidance and relevant family-support evidence. Exact editions, dates, population scope and current applicability must be recorded before manuscripts are written.
 
-See [Chapter Outlines](CHAPTER-OUTLINES.md). A later manuscript must cite the approved outline revision.
+Required specialist review includes obstetrics/midwifery, reproductive health, public-health nutrition, perinatal mental health, family systems/social work, accessibility, safeguarding, Urdu language and qualified Islamic scholarship for any specific religious claim. Each reviewer must remain within their competence.
+
+## Production gate
+
+A-OUTLINE v1.1 is not approved. The curriculum owner must approve the scope, prerequisites, title, outcomes and assessments, and named reviewers must be assigned before source collation and learner-manuscript production. No learner manuscript, instructor key or chapter visual is claimed as complete.
