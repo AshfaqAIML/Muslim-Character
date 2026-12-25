@@ -84,7 +84,7 @@ For each decision, record the decision-maker, role/authority, date, outline vers
 | D01 | Supporting Developmental Variation: Parent Communication and Autonomy | PENDING | Adolescent-development specialist; education specialist; safeguarding; Urdu |
 | D02 | Biological Puberty, Fiqh Bulūgh and Civil Status: A Parent-Communication Boundary Lab | PENDING | Qualified Hanafi mufti/scholar; adolescent-health professional; jurisdiction-specific legal reviewer; Urdu/Arabic |
 | D03 | Reproductive-Health Conversations: Privacy, Dignity and Professional Referral | DRAFT-AUTHORIZED (owner direction, 25 Dec 2026; draft only) | Adolescent-health professional; safeguarding; privacy; qualified Hanafi scholar for religious boundary; Urdu |
-| D04 | Adolescent Distress: Supportive Conversation and Referral Navigation | PENDING | Qualified adolescent mental-health professional; safeguarding; Islamic ethics; Urdu |
+| D04 | Adolescent Distress: Supportive Conversation and Referral Navigation | DRAFT-AUTHORIZED (owner direction, 25 Dec 2026; draft only) | Child/adolescent psychiatrist or clinical psychologist; adolescent-medicine clinician; safeguarding; social worker/service navigator; privacy; Urdu |
 | D05 | Sustaining Belonging: Parent Support for Identity, Faith and Mentorship | PENDING | Adolescent-development educator; qualified Islamic scholar; safeguarding; Urdu |
 | D06 | Relationship and Safeguarding Concerns: Parent Response, Consent and Referral | PENDING | Safeguarding/child-protection professional; adolescent-health professional; qualified legal reviewer; Urdu |
 | D07 | Education and Work Transitions: Strengths-Based Family Decision Support | PENDING | Career/education specialist; adolescent-development educator; inclusion reviewer; Urdu |
@@ -222,3 +222,8 @@ The curriculum owner directed continuation to B03 through the instruction “nxt
 
 
 - **25 December 2026 — Course C, C04 only:** The curriculum owner instructed `nxt` following the completed C03 working package. Recorded as `DRAFT-AUTHORIZED` for source collation and preparation of a C04 working learner manuscript, instructor key, preliminary source register and draft visuals only. This does not approve C-OUTLINE v1.1, the programme architecture, any source claim or religious interpretation, appoint reviewers, or permit publication. The chapter must not re-teach foundational discipline, prescribe punishment, diagnose behaviour or present a family routine as a treatment. Required family-systems/parenting, child-development, safeguarding and Urdu reviewers remain unappointed; a qualified Hanafi/Ahl-e-Sunnat scholar is required if specific religious claims are added.
+
+
+## D04 limited working-draft direction — 25 December 2026
+
+The curriculum owner directed continuation to Course D Chapter 04 through the instruction “nxt” after D03. This authorises preparation of the D04 v0.1 Urdu-first learner manuscript, instructor answer key, preliminary source register and two SVG working assets only. It does not approve D-OUTLINE v1.1, accept the source plan, appoint reviewers, provide clinical/legal/religious sign-off or permit publication. The chapter is a non-diagnostic parent-support and referral-navigation lab; it does not teach therapy, screening, suicide-risk scoring or medication. Required child/adolescent mental-health, adolescent-medicine, safeguarding, local service-navigation, privacy, Urdu and accessibility reviewers remain unassigned. No source is VERIFIED-FOR-SCOPE.
