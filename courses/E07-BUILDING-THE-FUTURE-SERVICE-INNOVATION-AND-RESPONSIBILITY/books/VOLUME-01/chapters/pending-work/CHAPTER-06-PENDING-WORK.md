@@ -73,3 +73,17 @@
 - [ ] Lock print editions and references for the chapter after review.
 
 **Do not mark the chapter approved, published as teaching material, or fully integrated until these tasks are completed and independently evidenced.**
+
+ 
+## First-pass review record — 25 December 2026
+
+- [x] Compare the learner manuscript with the controlling Chapter 06 outline and record first-pass structural/editorial findings.
+- [x] Check the Chapter 05 needs-assessment hand-off and D07 commercial fiqh/Islamic-finance boundary.
+- [x] Confirm that the two SVG paths embedded in the learner Markdown exist in the repository.
+- [x] Record findings in [Chapter 06 Review and QA](../reviews/CHAPTER-06-REVIEW-AND-QA.md).
+- [ ] Verify all religious, historical, institutional and modern research sources; all register entries remain UNVERIFIED.
+- [ ] Complete specialist, legal/financial, educational, safeguarding and Urdu review.
+- [ ] Perform SVG XML validation, native-size render and visual inspection; then browser/mobile, print and accessibility QA.
+- [ ] Produce and inspect separate learner/instructor DOCX/PDF editions; complete LMS/CMS integration and independent publication approval.
+
+**The completed first-pass review is not scholarly approval, visual QA, legal/financial advice or publication clearance.**
