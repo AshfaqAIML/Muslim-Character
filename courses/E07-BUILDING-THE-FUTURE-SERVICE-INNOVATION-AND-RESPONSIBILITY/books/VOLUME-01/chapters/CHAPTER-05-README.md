@@ -40,3 +40,9 @@ The controlling questions are addressed: how to conduct a community needs assess
 Source collation; qualified Hanafi/Ahl-e-Sunnat and Hadith review; ABCD/needs-assessment research review; educational pilot; safeguarding/privacy review; Urdu proofreading; SVG/XML and browser rendering; accessibility inspection; DOCX/PDF production and QA; learning-platform integration; editorial and publication approval.
 
 **No DOCX/PDF, rendered SVG QA or LMS/CMS integration is claimed. No manuscript is approved.**
+
+
+## Coordinated review
+
+- [Chapter 05 review and QA record](reviews/CHAPTER-05-REVIEW-AND-QA.md) — first-pass comparison with the controlling outline, learner manuscript, instructor key, source register and SVG source files. Chapter 05 identifies and validates a need; Chapter 06 develops a sustainable response.
+- All source entries remain UNVERIFIED. SVG XML/render/visual QA, specialist review, DOCX/PDF production and platform integration remain open.
