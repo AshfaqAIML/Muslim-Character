@@ -5,7 +5,7 @@
 **Proposed size:** 10 chapters · approximately 28 guided hours (planning estimate only).  
 **Outline revision:** D-OUTLINE v1.1.  
 **Status:** revised outline draft; curriculum-owner and specialist approval pending.  
-**Manuscript status:** D01 v0.1 owner-directed working draft created; Chapters 02–10 not started.
+**Manuscript status:** D01 and D02 v0.1 owner-directed working drafts created; Chapters 03–10 not started.
 
 ## Purpose
 
@@ -45,6 +45,16 @@ See the [E08 cross-course overlap audit](../../09-PROGRESS-TRACKING/OVERLAP-AUDI
 
 The D01 working-draft direction is not formal approval of D-OUTLINE v1.1. It does not appoint reviewers, verify the sources, or authorise platform publication.
 
+## Chapter production status
+
+| Chapter | Working package | Status |
+|---|---|---|
+| 01 | [Learner manuscript](chapters/CHAPTER-01-SUPPORTING-DEVELOPMENTAL-VARIATION.md) · [Instructor key](chapters/answer-keys/CHAPTER-01-INSTRUCTOR-ANSWER-KEY.md) · [Source register](chapters/source-registers/CHAPTER-01-SOURCE-REGISTER.md) | v0.1 working draft; internal SVG render QA complete; external review pending |
+| 02 | [Learner manuscript](chapters/CHAPTER-02-BIOLOGICAL-PUBERTY-FIQH-BULUGH-AND-CIVIL-STATUS.md) · [Instructor key](chapters/answer-keys/CHAPTER-02-INSTRUCTOR-ANSWER-KEY.md) · [Source register](chapters/source-registers/CHAPTER-02-SOURCE-REGISTER.md) · [Pending work](chapters/CHAPTER-02-PENDING-WORK.md) | v0.1 working draft; internal SVG render QA pending; legal, fiqh and specialist review pending |
+| 03–10 | No learner packages | Not started; remain on hold |
+
+D02 preserves the existing C05-04 UNVERIFIED status for Hanafi age/sign questions; it contains no threshold, personal calculation or individual ruling. Its legal illustration is limited to a dated Jammu and Kashmir adaptation/case context and requires official-copy and legal review.
+
 ## Outcomes
 
 Learners should prepare developmental-context conversation plans; classify medical, fiqh and civil-status questions; develop reproductive-health communication and referral plans; navigate mental-health support without diagnosing; support belonging and safe mentorship; respond appropriately to safeguarding disclosures; compare education/work options; co-create digital autonomy agreements; plan supported decision-making; and negotiate adult-family boundaries.
@@ -61,4 +71,4 @@ Required review includes qualified Sunni Hanafi/Ahl-e-Sunnat scholarship, adoles
 
 ## Production gate
 
-D-OUTLINE v1.1 remains formally unapproved. D01 is a limited owner-directed working package only; source verification, named reviewer appointments, external accessibility/Urdu review, DOCX/PDF exports, platform integration and publication approval remain pending. Chapters 02–10 remain on hold. The working draft does not authorise clinical/legal advice, unsupervised religious instruction or public release.
+D-OUTLINE v1.1 remains formally unapproved. D01 and D02 are limited owner-directed working packages only. D02 source verification, official court-copy collation, named reviewer appointments, external accessibility/Urdu review, DOCX/PDF exports, platform integration and publication approval remain pending. Chapters 03–10 remain on hold. The working drafts do not authorise clinical/legal advice, unsupervised religious instruction or public release.
