@@ -192,6 +192,14 @@ WHO کی سفارش اور کسی ایک ماہر کی مثال ایک جیسی 
 
 UNICEF کے disability-inclusive مواد میں اس بات پر زور دیا جاتا ہے کہ تمام بچوں کو صرف موجود ہونے نہیں بلکہ سرگرمی میں حقیقی شرکت کا موقع بھی ملے۔ معذوری کے ساتھ بچے کی رسائی میں ماحول، رویے، وسائل اور سماجی رکاوٹیں اثر انداز ہو سکتی ہیں؛ بعض بچوں کے لیے کھیل اور stimulation کے مختلف طریقے درکار ہوتے ہیں۔ [B04-S05] [B04-S06]
 
+WHO اور UNICEF کے 2026 کے thematic brief میں واضح کیا گیا ہے کہ developmental delays یا disabilities رکھنے والے بچوں کو بھی nurturing care درکار ہے، مگر ان کی ضروریات یکساں نہیں ہوتیں۔ بعض خاندانوں کو عام سرگرمی میں چھوٹی تبدیلی کافی ہو سکتی ہے، جبکہ بعض کو صحت، تعلیم، rehabilitation اور سماجی خدمات کے درمیان مربوط اور خاندان کے حالات کے مطابق معاونت درکار ہوتی ہے۔ اس کا مطلب یہ نہیں کہ ہر فرق کو بیماری سمجھا جائے؛ بلکہ learner یہ سمجھے کہ سرگرمی کو قابلِ رسائی بنانا اہم ہے، اور اس کے باوجود مخصوص ضرورت باقی ہو تو خاندان کی رضامندی سے اہل ماہر یا خدمت سے رابطے کا راستہ معلوم کیا جا سکتا ہے۔ اس brief کو therapy manual یا diagnostic checklist نہ سمجھیں۔ [B04-S13]
+
+### بھارت کا قومی ابتدائی بچپن کا فریم ورک
+
+بھارت کی Ministry of Women and Child Development اپنی سرکاری Early Childhood Care and Education معلومات میں دو 2024 قومی فریم ورک درج کرتی ہے: **Navchetana** پیدائش سے تین سال تک کی stimulation اور responsive caregiving کے لیے، اور **Aadharshila** تین سے چھ سال کے بچوں کی early childhood care and education کے لیے۔ یہ Poshan Bhi Padhai Bhi اور Anganwadi نظام کے وسیع قومی تناظر میں رکھے گئے ہیں؛ سرکاری خلاصہ ابتدائی سیکھنے، کھیل اور معذوری رکھنے والے بچوں کی شمولیت و referral پر توجہ بھی بیان کرتا ہے۔ [B04-S14]
+
+یہ فریم ورک learner کو بھارت کے قومی پروگرام کا سیاق سمجھنے میں مدد دیتے ہیں؛ یہ کسی مخصوص بچے کی تشخیص، therapy plan یا ہر مقامی مرکز میں کسی خاص خدمت کی دستیابی کا ثبوت نہیں۔ اس باب میں ان کے activity calendars یا تفصیلی developmental checklists نقل نہیں کیے جا رہے۔ کسی مقامی سہولت، تربیت یافتہ worker یا referral کی موجودگی متعلقہ ضلع/ادارے سے الگ تصدیق طلب کرتی ہے۔
+
 ### 1. جسمانی رسائی
 
 - چیز کو بچے کی پہنچ میں رکھیں؛
@@ -408,5 +416,5 @@ UNICEF اور WHO کے مواد میں روزمرہ routines اور کھیل ک�
 - Indian/Jammu and Kashmir service pathways کو اس باب میں بطور تصدیق شدہ فہرست شامل نہیں کیا گیا۔
 - کسی بچے یا caregiver کی تشخیص، treatment، milestone scoring یا attachment classification شامل نہیں۔
 - Accessibility اور اردو رسم الخط کی بیرونی جانچ باقی ہے۔
-- SVGs کی داخلی rendering check الگ سے درج کی جائے گی۔
+- دونوں SVGs کی داخلی rendering check 1600 × 1120 پر مکمل اور Course B chapter index / E08 progress register میں درج ہے؛ بیرونی اردو، accessibility اور specialist review باقی ہے۔
 - DOCX/PDF review editions، platform integration اور publication approval شامل نہیں۔
