@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1120" viewBox="0 0 1600 1120">
+<defs>
+  <style>
+    .bg{fill:#f7f8fb}.ink{fill:#18212f}.muted{fill:#526174}.card{fill:#ffffff;stroke:#cbd5e1;stroke-width:2}.accent{fill:#243b63}.accent2{fill:#e8eef8}.line{stroke:#718096;stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round}
+    .urdu{font-family:'Noto Nastaliq Urdu','Noto Naskh Arabic',serif;fill:#18212f;text-anchor:middle;direction:rtl;unicode-bidi:plaintext}
+    .en{font-family:Arial,sans-serif;fill:#526174;text-anchor:middle}
+    .title{font-size:42px;font-weight:700}.sub{font-size:24px}.head{font-size:30px;font-weight:700}.body{font-size:25px}.small{font-size:22px}
+  </style>
+  <marker id="arrow" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#718096"/></marker>
+</defs>
+<rect class="bg" width="1600" height="1120"/>
+<text class="urdu title" x="800" y="76">گھر واپسی کے بعد نگہداشت کا تسلسل</text>
+<text class="en sub" x="800" y="116">NEWBORN TRANSITION — A FAMILY HANDOVER MAP</text>
+<rect x="130" y="155" width="1340" height="92" rx="18" class="accent2" stroke="#a9bad3" stroke-width="2"/>
+<text class="urdu head" x="800" y="210">طبی فیصلہ طبی ٹیم کے پاس؛ معلومات اور انتظامی ذمہ داریاں واضح</text>
+
+<g>
+<rect class="card" x="130" y="305" width="400" height="210" rx="24"/>
+<circle cx="330" cy="348" r="25" fill="#243b63"/>
+<text x="330" y="357" class="en" fill="#fff" font-size="24" font-weight="700">1</text>
+<text class="urdu head" x="330" y="410">ماخذ محفوظ کریں</text>
+<text class="urdu body" x="330" y="456">کس نے ہدایت دی؟</text>
+<text class="urdu body" x="330" y="493">کب اور کس دستاویز میں؟</text>
+
+<rect class="card" x="600" y="305" width="400" height="210" rx="24"/>
+<circle cx="800" cy="348" r="25" fill="#243b63"/>
+<text x="800" y="357" class="en" fill="#fff" font-size="24" font-weight="700">2</text>
+<text class="urdu head" x="800" y="410">اطلاق سمجھیں</text>
+<text class="urdu body" x="800" y="456">یہ ہدایت کس کے لیے ہے؟</text>
+<text class="urdu body" x="800" y="493">کیا اس کی کوئی حد ہے؟</text>
+
+<rect class="card" x="1070" y="305" width="400" height="210" rx="24"/>
+<circle cx="1270" cy="348" r="25" fill="#243b63"/>
+<text x="1270" y="357" class="en" fill="#fff" font-size="24" font-weight="700">3</text>
+<text class="urdu head" x="1270" y="410">بات واضح درج کریں</text>
+<text class="urdu body" x="1270" y="456">اصل ہدایت اور سمجھ</text>
+<text class="urdu body" x="1270" y="493">اندازہ شامل نہ کریں</text>
+</g>
+<path class="line" d="M535 410 H590" marker-end="url(#arrow)"/>
+<path class="line" d="M1005 410 H1060" marker-end="url(#arrow)"/>
+
+<g>
+<rect class="card" x="130" y="590" width="400" height="210" rx="24"/>
+<circle cx="330" cy="633" r="25" fill="#536f9a"/>
+<text x="330" y="642" class="en" fill="#fff" font-size="24" font-weight="700">4</text>
+<text class="urdu head" x="330" y="695">ذمہ داری بانٹیں</text>
+<text class="urdu body" x="330" y="741">کون سا انتظامی کام</text>
+<text class="urdu body" x="330" y="778">کس کے سپرد ہے؟</text>
+
+<rect class="card" x="600" y="590" width="400" height="210" rx="24"/>
+<circle cx="800" cy="633" r="25" fill="#536f9a"/>
+<text x="800" y="642" class="en" fill="#fff" font-size="24" font-weight="700">5</text>
+<text class="urdu head" x="800" y="695">سوال باقی رکھیں</text>
+<text class="urdu body" x="800" y="741">کیا بات واضح نہیں؟</text>
+<text class="urdu body" x="800" y="778">کس سے پوچھنا ہے؟</text>
+
+<rect class="card" x="1070" y="590" width="400" height="210" rx="24"/>
+<circle cx="1270" cy="633" r="25" fill="#536f9a"/>
+<text x="1270" y="642" class="en" fill="#fff" font-size="24" font-weight="700">6</text>
+<text class="urdu head" x="1270" y="695">اگلا رابطہ طے کریں</text>
+<text class="urdu body" x="1270" y="741">تصدیق شدہ وقت اور مقام</text>
+<text class="urdu body" x="1270" y="778">فوری رابطے کا راستہ</text>
+</g>
+<path class="line" d="M1270 525 V570" marker-end="url(#arrow)"/>
+<path class="line" d="M1060 695 H1008" marker-end="url(#arrow)"/>
+<path class="line" d="M590 695 H538" marker-end="url(#arrow)"/>
+
+<rect x="130" y="860" width="1340" height="120" rx="20" fill="#fff2e8" stroke="#d6a17c" stroke-width="2"/>
+<text class="urdu head" x="800" y="912">غیر واضح یا متضاد طبی بات؟ خود فیصلہ نہ بنائیں</text>
+<text class="urdu body" x="800" y="955">متعلقہ care team سے وضاحت لیں؛ فوری تشویش میں معمول کی ملاقات کا انتظار نہ کریں۔</text>
+<text class="en small" x="800" y="1036">Family coordination supports care — it does not replace clinical judgment.</text>
+</svg>
