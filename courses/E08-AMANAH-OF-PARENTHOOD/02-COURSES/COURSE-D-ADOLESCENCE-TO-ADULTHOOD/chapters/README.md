@@ -2,7 +2,7 @@
 
 **Course:** E08 — Amanah of Parenthood / Course D — Adolescence to Adulthood  
 **Outline:** D-OUTLINE v1.1  
-**Status:** D01–D06 manuscript package artifacts present; D03–D06 are DRAFT-AUTHORIZED working drafts; current owner-decision register shows D01–D02 as PENDING. All specialist, source, language and publication reviews remain open.
+**Status:** D01–D07 manuscript package artifacts present; D03–D07 are DRAFT-AUTHORIZED working drafts; current owner-decision register shows D01–D02 as PENDING. All specialist, source, language and publication reviews remain open.
 
 | Chapter | Learner manuscript | Instructor key | Source register | Visuals | Status |
 |---|---|---|---|---|---|
@@ -12,7 +12,7 @@
 | D04 | [Adolescent Distress and Referral](CHAPTER-04-ADOLESCENT-DISTRESS-SUPPORTIVE-CONVERSATION-AND-REFERRAL-NAVIGATION.md) | [Instructor answer key](answer-keys/CHAPTER-04-INSTRUCTOR-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-04-SOURCE-REGISTER.md) · [Pending-work record](CHAPTER-04-PENDING-WORK.md) | [Supportive first response](visuals/CHAPTER-04-SUPPORTIVE-FIRST-RESPONSE.svg) · [Referral and urgent-safety pathway](visuals/CHAPTER-04-REFERRAL-AND-URGENT-SAFETY-PATHWAY.svg) | DRAFT-AUTHORIZED v0.1; both SVGs rendered at 1600 × 1120 and visually inspected; clinical, safeguarding, local-service, Urdu/accessibility and publication review pending |
 | D05 | [Sustaining Belonging: Parent Support for Identity, Faith and Mentorship](CHAPTER-05-SUSTAINING-BELONGING-PARENT-SUPPORT-FOR-IDENTITY-FAITH-AND-MENTORSHIP.md) | [Instructor answer key](answer-keys/CHAPTER-05-INSTRUCTOR-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-05-SOURCE-REGISTER.md) · [Pending-work record](CHAPTER-05-PENDING-WORK.md) | [Belonging conversation cycle](visuals/CHAPTER-05-BELONGING-CONVERSATION-CYCLE.svg) · [Safe mentor selection](visuals/CHAPTER-05-SAFE-MENTOR-SELECTION.svg) | DRAFT-AUTHORIZED v0.1; both SVGs rendered at 1600 × 1120 and visually inspected; scholarly, mentoring, safeguarding, legal, Urdu/accessibility and publication review pending |
 | D06 | [Relationship and Safeguarding Concerns: Parent Response, Consent and Referral](CHAPTER-06-RELATIONSHIP-AND-SAFEGUARDING-CONCERNS-PARENT-RESPONSE-CONSENT-AND-REFERRAL.md) | [Instructor answer key](answer-keys/CHAPTER-06-INSTRUCTOR-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-06-SOURCE-REGISTER.md) · [Pending-work record](CHAPTER-06-PENDING-WORK.md) | [Safe disclosure response](visuals/CHAPTER-06-SAFE-DISCLOSURE-RESPONSE.svg) · [Safeguarding referral route](visuals/CHAPTER-06-SAFEGUARDING-REFERRAL-ROUTE.svg) | DRAFT-AUTHORIZED v0.1; both SVGs rendered at 1600 × 1120 and visually inspected after label/header corrections; child-protection, legal, adolescent-health, privacy, Urdu/accessibility and publication review pending |
-| D07–D10 | Not started | Not started | Not started | Not started | Remain pending owner decisions and source-plan gates |
+| D07 | [Education and Work Transitions: Strengths-Based Family Decision Support](CHAPTER-07-EDUCATION-AND-WORK-TRANSITIONS-STRENGTHS-BASED-FAMILY-DECISION-SUPPORT.md) | [Instructor answer key](answer-keys/CHAPTER-07-INSTRUCTOR-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-07-SOURCE-REGISTER.md) · [Pending-work record](CHAPTER-07-PENDING-WORK.md) | [Verify before enrolment](visuals/CHAPTER-07-VERIFY-BEFORE-ENROLMENT.svg) · [Family decision matrix](visuals/CHAPTER-07-FAMILY-DECISION-MATRIX.svg) | DRAFT-AUTHORIZED v0.1; both SVGs rendered at 1600 × 1120 and visually inspected after Urdu label correction; education/vocational, labour-market, disability-inclusion, Urdu/accessibility and publication review pending |\n| D08–D10 | Not started | Not started | Not started | Not started | Remain pending owner decisions and source-plan gates |
 
 ## D02 control notes
 
@@ -45,7 +45,7 @@
 
 ## Course-wide production boundary
 
-The current owner-decision register records D03–D06 as DRAFT-AUTHORIZED; D01 and D02 package artifacts remain present but their current owner-decision rows are PENDING. These drafts/artifacts do not formally approve D-OUTLINE v1.1, create reviewer appointments or waive claim-level, scholarly, clinical, legal, safeguarding, language, accessibility or publication review. D07–D10 remain pending owner decisions and source-plan gates. No learner should be asked to disclose personal bodily, religious, health, legal or family information in a class or graded assessment.
+The current owner-decision register records D03–D07 as DRAFT-AUTHORIZED; D01 and D02 package artifacts remain present but their current owner-decision rows are PENDING. These drafts/artifacts do not formally approve D-OUTLINE v1.1, create reviewer appointments or waive claim-level, scholarly, clinical, legal, safeguarding, language, accessibility or publication review. D07–D10 remain pending owner decisions and source-plan gates. No learner should be asked to disclose personal bodily, religious, health, legal or family information in a class or graded assessment.
 
 
 ## D05 control notes
@@ -68,3 +68,16 @@ The current owner-decision register records D03–D06 as DRAFT-AUTHORIZED; D01 a
 - POCSO/JJ Act material is a legal locator only. Current consolidated law, amendments, POCSO Rules 2020, J&K applicability and reporting duties require qualified local legal review. The MWCD 2025–26 report screenshot/page-image attempt failed and only extracted text is recorded.
 - Both D06 SVGs were parsed, rendered at 1600 × 1120 and visually inspected after correcting caption/header alignment. External Urdu/accessibility approval remains pending.
 - No D06 source is VERIFIED-FOR-SCOPE; specialist appointments, local route verification, DOCX/PDF, platform and publication remain open.
+
+
+## D07 control notes
+
+- D07 is a family decision-support laboratory, not a career-prediction exercise or repeat of C05-11/C03-09/C03-17/C04-06/C04-07 foundations.
+- It compares specific academic, vocational, apprenticeship and work options using source/date, programme authority, total cost, access, outcomes evidence, uncertainty, youth preference and review date.
+- UGC Public Advisory dated 17 November 2026 supplies a four-part due-diligence checklist. Official UGC PDF text was collated; screenshot verification returned access denied/maintenance and is recorded in the D07 source register.
+- NIRF ranking, accreditation and programme recognition are explicitly distinguished. NAPS/NATS vacancies, eligibility and stipend arrangements are dynamic; no permanent job is guaranteed.
+- NSP 2026–27 scheme dates differ; some visible renewal deadlines were already past at access, so no universal deadline is printed. Check the live scheme.
+- PLFS 2025 reports January–December 2025 and a sample-design change from January 2025; relevant PDF screenshot attempts failed. No labour-market rate is reproduced in D07.
+- DEPwD reasonable-accommodation summary and J&K University of Kashmir/University of Jammu career-support references are used with scope limits; specific access/service eligibility requires local confirmation.
+- Both D07 SVGs were parsed, rendered at 1600 × 1120 and visually inspected. The decision matrix's Urdu row labels were centred and reduced after an initial overlap with the first option column. External Urdu/accessibility approval remains pending.
+- No D07 source is VERIFIED-FOR-SCOPE; specialist appointments, current local guidance, DOCX/PDF, platform and publication work remain open.
