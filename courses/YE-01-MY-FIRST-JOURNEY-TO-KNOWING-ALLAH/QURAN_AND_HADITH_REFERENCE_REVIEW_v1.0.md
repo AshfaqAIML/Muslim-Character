@@ -88,3 +88,10 @@ Before final publication:
 - Qualified scholarly sign-off. No sign-off is claimed in this register.
 
 **Status:** Initial cross-reference review completed; the book remains an editorial and scholarly draft.
+
+
+## Chapter 01 v0.2 reference-scope note — 25 December 2026
+
+The v0.2 learner edit retains the same Qur'anic and Hadith reference leads for Chapter 01: Al-Fatihah 1:2, Ash-Shura 42:11 (excerpt), Al-Ikhlas 112:1–4, Az-Zumar 39:53 (excerpt), Sahih Muslim 2754 and Sahih al-Bukhari 5999. The two Hadith collection references are treated as parallel reports of the same narrated incident, not as two events. The learner's Hadith passage is explicitly a child-friendly summary, not a word-for-word translation.
+
+Public online locators were re-opened on 25 December 2026 to check that the relevant passage references are reachable. This is locator checking only. The selected printed Mushaf, the selected Kanz-ul-Iman edition and the Hadith Arabic matn, edition-specific numbering, variants, narrator and grading still require source collation and qualified review. No reference is advanced to VERIFIED; no Aqeedah, tafsir or Hadith scholarly approval is claimed.
