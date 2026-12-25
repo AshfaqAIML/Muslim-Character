@@ -32,6 +32,6 @@ WHO 2021 provider guidance, WHO AA-HA! second edition (2023), India NHM/RKSK Mod
 
 ## QA and approvals
 
-Internal Markdown package and two SVG source files created. SVGs have not yet been locally rendered and visually inspected. Specialist reviews, official policy collation, current local-service verification, external Urdu/accessibility review, DOCX/PDF exports, platform integration and publication approval remain pending.
+Internal Markdown package and both SVG source files were rendered at 1600 × 1120 using Inkscape and visually inspected. A label collision and connector-arrow direction were corrected, then both figures were rerendered and checked; no visible overlap or clipping remained. Specialist reviews, official policy collation, current local-service verification, external Urdu/accessibility review, DOCX/PDF exports, platform integration and publication approval remain pending.
 
 D03 is a v0.1 working draft only. D-OUTLINE v1.1 remains formally unapproved.
