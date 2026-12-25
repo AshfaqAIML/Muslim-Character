@@ -1803,6 +1803,8 @@ The table below follows the current Master Curriculum Catalogue. A course marked
 
 **Parent course:** A01 · **Pathway:** Young Explorers · **Age:** 7–10 · **Working edition:** 12 chapters · **Language:** Urdu-first.
 
+**Editorial refinement state (25 December 2026):** Chapters 01–02 have v0.2 learner manuscripts and aligned answer keys; four non-depictive SVGs are committed and internally rendered/inspected. These are draft refinements only; independent educational, Urdu/RTL, safeguarding, accessibility and qualified scholarly review remain pending.
+
 - [Open the edited child-edition chapter list](../../courses/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/edition-drafts/README.md)
 - [Open the source chapter recovery inventory](../../courses/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/chapters/README.md)
 - [Open the completion-status record](../../courses/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/YE-01-COMPLETION-STATUS_v1.0.md)
@@ -1810,8 +1812,8 @@ The table below follows the current Master Curriculum Catalogue. A course marked
 
 | Chapter | Draft manuscript | Separate answer key | Content status | Review / publication status |
 |---:|---|---|---|---|
-| 01 | [Chapter 1](../../courses/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/edition-drafts/CHAPTER-01-ALLAH-TAALA-KON-HAIN.md) | [Key](../../courses/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/edition-drafts/answer-keys/CHAPTER-01-ANSWER-KEY.md) | Drafted | Review pending |
-| 02 | [Chapter 2](../../courses/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/edition-drafts/CHAPTER-02-ALLAH-TAALA-HAMARE-KHALIQ-HAIN.md) | [Key](../../courses/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/edition-drafts/answer-keys/CHAPTER-02-ANSWER-KEY.md) | Drafted | Review pending |
+| 01 | [Chapter 1 v0.2](../../courses/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/edition-drafts/CHAPTER-01-ALLAH-TAALA-KON-HAIN.md) | [Key v0.2](../../courses/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/edition-drafts/answer-keys/CHAPTER-01-ANSWER-KEY.md) | Refined draft | Review pending |
+| 02 | [Chapter 2 v0.2](../../courses/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/edition-drafts/CHAPTER-02-ALLAH-TAALA-HAMARE-KHALIQ-HAIN.md) | [Key v0.2](../../courses/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/edition-drafts/answer-keys/CHAPTER-02-ANSWER-KEY.md) | Refined draft | Review pending |
 | 03 | [Chapter 3](../../courses/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/edition-drafts/CHAPTER-03-ALLAH-TAALA-EK-HAIN.md) | [Key](../../courses/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/edition-drafts/answer-keys/CHAPTER-03-ANSWER-KEY.md) | Drafted | Review pending |
 | 04 | [Chapter 4](../../courses/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/edition-drafts/CHAPTER-04-ALLAH-TAALA-HAMARE-MALIK-AUR-PARWARDIGAR-HAIN.md) | [Key](../../courses/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/edition-drafts/answer-keys/CHAPTER-04-ANSWER-KEY.md) | Drafted | Review pending |
 | 05 | [Chapter 5](../../courses/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/edition-drafts/CHAPTER-05-ALLAH-TAALA-KI-KHUBSOORAT-SIFAAT.md) | [Key](../../courses/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/edition-drafts/answer-keys/CHAPTER-05-ANSWER-KEY.md) | Drafted | Review pending |
