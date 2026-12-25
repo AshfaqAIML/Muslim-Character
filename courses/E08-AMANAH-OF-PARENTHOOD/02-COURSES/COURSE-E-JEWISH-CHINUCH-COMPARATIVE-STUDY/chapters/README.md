@@ -49,7 +49,7 @@ Both E03 SVGs were rendered at 1600 × 1100 with Inkscape and visually inspected
 
 ## Course E chapter development standard
 
-All E chapters follow [CHAPTER-DEVELOPMENT-STANDARD.md](../CHAPTER-DEVELOPMENT-STANDARD.md), modelled on Course C learner/instructor architecture. E01, E02 and E03 are v0.2 expanded teaching units. E04 and E05 are new chapters authored to the standard from their first full drafts; E07–E08 must follow the same standard.
+All E chapters follow [CHAPTER-DEVELOPMENT-STANDARD.md](../CHAPTER-DEVELOPMENT-STANDARD.md), modelled on Course C learner/instructor architecture. E01, E02 and E03 are v0.2 expanded teaching units. E04–E08 were required to use the standard from their first full drafts; the consolidated audit records the remaining E05 depth, SVG-embedding and render-QA work.
 
 ## Production rules
 
@@ -59,11 +59,13 @@ All E chapters follow [CHAPTER-DEVELOPMENT-STANDARD.md](../CHAPTER-DEVELOPMENT-S
 4. Do not generalise from one authority, denomination, community, school, family or study sample to all Jews.
 5. No source is VERIFIED-FOR-SCOPE until claim-level collation and qualified human review are recorded.
 6. DRAFT-AUTHORIZED permits only the named limited working package and its recorded pedagogical expansion; it is not formal outline approval or publication approval.
-7. Do not begin E08 while its owner decision remains PENDING.
+7. E01–E08 are DRAFT-AUTHORIZED for limited working packages only. Do not treat this status as formal outline approval or publication permission; E-OUTLINE v1.1 contains eight chapters and no E09.
 
 ## Current review state
 
-E01, E02 and E03 are DRAFT-AUTHORIZED v0.2; E04 and E05 are DRAFT-AUTHORIZED v0.1. These are limited working packages only; none has formal outline, scholarly or publication approval. Formal E-OUTLINE v1.1 approval, accepted source plans, Jewish textual/community-context review, comparative-method review, research-methods appraisal, early-childhood review, Urdu/English review, accessibility review, platform integration and publication approval remain open. E08 remains PENDING.
+E01–E03 are DRAFT-AUTHORIZED v0.2; E04–E08 are DRAFT-AUTHORIZED v0.1. All eight are limited working packages only; none has formal outline, scholarly or publication approval. The owner register records 8/8 limited draft directions, 0/8 formal outline approvals and 0 publication approvals. No chapter source is VERIFIED-FOR-SCOPE; named specialist appointments, accepted source plans, primary-text/translation collation, research appraisal, Urdu/English review, independent accessibility review, platform integration and publication approval remain open.
+
+The [Course E consolidated package audit](`../../../09-PROGRESS-TRACKING/COURSE-E-CONSOLIDATED-AUDIT-2026-12-25.md`) records the cross-chapter findings. In particular, E05 needs a substantial depth retrofit; E04, E05 and E08 need their two indexed SVGs embedded in the learner manuscript; and E05/E06 still require internal SVG rendering and inspection.
 
 
 ## E01 v0.2 teaching-unit retrofit — 25 December 2026
