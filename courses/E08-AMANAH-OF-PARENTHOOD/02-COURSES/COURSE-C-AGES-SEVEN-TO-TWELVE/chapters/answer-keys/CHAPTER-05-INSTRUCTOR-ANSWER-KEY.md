@@ -175,6 +175,6 @@ No reviewer names, appointments or approvals are recorded.
 - Learner manuscript: DRAFT.
 - Instructor answer key: DRAFT.
 - Source register: preliminary; source-by-source and specialist verification pending.
-- SVGs: draft assets; render QA and independent accessibility/Urdu review must be recorded separately.
+- SVGs: both draft assets rendered at 1600 × 1100 with Inkscape and visually inspected; independent accessibility and Urdu review remain pending.
 - Course C outline: revised draft; formal owner approval pending.
 - Publication: NOT APPROVED.
