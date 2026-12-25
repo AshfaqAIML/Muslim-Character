@@ -4,7 +4,7 @@
 
 **Programme:** E08 — امانتِ والدین  
 **Course:** D — Adolescence to Adulthood  
-**Version:** 0.1 — limited owner-directed working draft  
+**Version:** 0.2 — Course D teaching-unit retrofit  
 **Date:** 25 December 2026  
 **Status:** DRAFT-AUTHORIZED for D09 only; formal outline approval, source-plan acceptance and specialist review remain pending.  
 **Primary language:** اردو؛ English technical terms صرف ضرورت کے مطابق  
@@ -290,6 +290,122 @@ Review میں یہ سوالات پوچھیں:
 
 Review کا مقصد blame نہیں بلکہ سیکھنا ہے۔ کسی فیصلے کا نتیجہ توقع کے مطابق نہ نکلے تو اس کا مطلب لازماً یہ نہیں کہ نوجوان نااہل تھا یا والدین نے ناکامی کی۔ بعض نتائج غیر یقینی یا دوسرے لوگوں کے عمل پر منحصر ہوتے ہیں۔
 
+
+
+### قانونی متن کو درست حد میں سمجھنا
+
+Rights of Persons with Disabilities Act, 2016 کو پڑھتے وقت تین الگ باتیں یاد رکھیں:
+
+1. **Section 13** قانونی شناخت، ملکیت اور مالی امور پر اختیار، support arrangements، undue influence سے تحفظ، autonomy، dignity اور privacy سے متعلق ہے۔
+2. Section 13(3) میں کسی مخصوص مالی، property یا economic transaction میں support دینے والے اور متعلقہ شخص کے درمیان حقیقی conflict of interest پیدا ہو تو supporter اس transaction میں support دینے سے abstain کرے۔ اسی provision میں یہ بھی واضح ہے کہ محض blood، affinity یا adoption کا رشتہ بذاتِ خود conflict کا presumption پیدا نہیں کرتا۔
+3. **Section 14** خاندان کو عمومی guardianship اختیار نہیں دیتا۔ اس میں District Court یا notified designated authority کا کردار ہے؛ متن adequate and appropriate support دیے جانے کے بعد قانونی طور پر binding فیصلہ کرنے سے متعلق مخصوص صورت پر بات کرتا ہے۔ محدود guardianship کو joint decision arrangement کہا گیا ہے، جو مخصوص مدت، مخصوص فیصلہ اور situation تک محدود اور متعلقہ شخص کی will کے مطابق ہونا چاہیے۔ یہ خلاصہ کسی فرد کی legal capacity یا موجودہ legal status کا فیصلہ نہیں کرتا۔ [S02]
+
+یہ فرق عملی طور پر اہم ہے: کسی رشتہ دار کے مددگار ہونے سے خود بخود conflict ثابت نہیں ہوتا، لیکن اگر اسی transaction سے مددگار کو ذاتی فائدہ پہنچے تو اس امکان کو نظرانداز بھی نہیں کیا جا سکتا۔ کسی حقیقی معاملے میں support arrangement، legal authority، appeal یا transaction کے اثرات qualified Indian/J&K legal professional سے verify کیے جائیں۔
+
+### ایک فیصلہ، ایک وقت، ایک سیاق
+
+نوجوان کی رائے مختلف حالات میں بدل سکتی ہے۔ ایک دن وہ معلومات سمجھنے کے لیے مدد مانگ سکتا ہے، دوسرے دن خود ادارے سے بات کرنا چاہ سکتا ہے۔ اسے inconsistent یا incapable قرار دینے کے بجائے پوچھیں کہ کیا معلومات، ماحول، وقت یا ترجیح بدلی ہے۔
+
+فیصلہ سازی میں ان تین چیزوں کو الگ رکھیں:
+
+- **فیصلے کا موضوع:** تعلیم، سفر، خریداری، ملکیت، گھر کا خرچ یا کوئی مالی transaction؛
+- **موجودہ مدد:** کون سی وضاحت، communication aid، وقت یا شخص نوجوان خود چاہتا ہے؛
+- **قانونی اختیار:** کیا کوئی قانون، عدالتی حکم یا ادارہ جاتی procedure اس مخصوص عمل کے لیے اختیار مقرر کرتا ہے؟ اس کی تصدیق خاندان خود نہ کرے۔
+
+کسی ایک کام میں مدد کی ضرورت سے یہ نتیجہ نہیں نکلتا کہ نوجوان ہر دوسرے معاملے میں بھی فیصلہ نہیں کر سکتا۔ اسی طرح ایک اچھا فیصلہ کر لینے سے یہ ثابت نہیں ہوتا کہ کسی دوسرے پیچیدہ معاملے میں اسے کسی مدد کی ضرورت نہیں ہوگی۔ یہ تربیتی اصول ہے، capacity assessment نہیں۔
+
+## حصہ ہفتم — ڈیجیٹل قرض، Key Fact Statement اور مجموعی ذمہ داری
+
+موبائل پر فوری قرض یا قسط کی پیشکش آسان دکھائی دے سکتی ہے، مگر app کا خوبصورت design یا تیز approval اس کے محفوظ، کم خرچ یا قانونی ہونے کا ثبوت نہیں۔ RBI کی FAME چوتھی اشاعت ڈیجیٹل lending کے بارے میں بتاتی ہے کہ ممکنہ borrower کو lending app کا متعلقہ bank/NBFC سے تعلق اس regulated lender کی اپنی ویب سائٹ پر verify کرنا چاہیے؛ SMS یا social-media link سے app install کرنے سے گریز کرنا چاہیے۔ اس میں Annual Percentage Rate (APR)، Key Fact Statement (KFS)، sanction letter، privacy permissions اور grievance officer کی معلومات دیکھنے پر بھی زور دیا گیا ہے۔ [S03]
+
+کسی فرضی قرض کی پیشکش کا audit کرتے ہوئے یہ سوالات پوچھیں:
+
+- اصل lender کون ہے، اور app کس bank/NBFC یا Lending Service Provider سے منسلک ہونے کا دعویٰ کرتی ہے؟
+- کیا یہی تعلق lender کی اپنی official website پر دکھایا گیا ہے؟
+- KFS میں APR، مجموعی لاگت، ادائیگیوں کی تاریخ، فیس، تاخیر کے charges اور دیگر شرائط واضح ہیں؟
+- کیا sanction letter اور اہم دستاویزات درست ادارے کے نام اور قابلِ تصدیق رابطے کے ساتھ موجود ہیں؟
+- app کون سی phone permissions مانگتی ہے، اور کیا وہ اس service کے لیے ضروری دکھائی دیتی ہیں؟
+- شکایت کے لیے کون سا grievance officer بتایا گیا ہے، اور اسے official lender page سے کیسے verify کیا جا سکتا ہے؟
+
+**احتیاط:** اس فہرست سے کسی app کو محفوظ قرار نہیں دیا جا سکتا، نہ یہ کسی شخص کو قرض لینے یا نہ لینے کا مشورہ ہے۔ اگر معلومات غائب، متضاد یا سمجھ سے باہر ہوں تو فیصلہ روک کر آزاد اور qualified مدد لینا مناسب تعلیمی قدم ہے۔ PIN، password، OTP، مکمل card credentials یا banking login کسی supporter، caller یا app operator کے ساتھ share نہ کریں۔ [S03]
+
+### اشتہار، قسط اور اصل لاگت میں فرق
+
+ایک اشتہار صرف ماہانہ قسط دکھا سکتا ہے، جبکہ اصل ذمہ داری میں مدت، فیس، taxes، processing cost، late charges، optional add-ons یا cancellation conditions بھی شامل ہو سکتے ہیں۔ نوجوان کو صرف “ماہانہ کتنی رقم؟” نہیں بلکہ “پوری مدت میں کل کتنی ادائیگی اور کن شرائط کے ساتھ؟” پوچھنے کی عادت سکھائیں۔
+
+RBI کی National Strategy for Financial Inclusion 2025–30 مالی تعلیم، محفوظ digital usage اور over-indebtedness سے بچاؤ کو اہم قرار دیتی ہے۔ اس حکمتِ عملی میں repayment burden کے بارے میں جو household-level rule of thumb بیان ہوا ہے، اسے ہر فرد، ہر قرض یا ہر خاندان پر لاگو ہونے والا universal affordability formula نہ بنائیں؛ اس کی footnote مخصوص RBI microfinance regulatory framework سے مربوط ہے۔ یہ باب کسی شخص کے لیے قرض کی اہلیت، محفوظ debt ratio یا borrowing recommendation متعین نہیں کرتا۔ [S04]
+
+## حصہ ہشتم — مددگار کا کردار، آزاد رائے اور شفاف ریکارڈ
+
+کسی بھی support plan میں یہ واضح ہونا چاہیے کہ supporter کیا کرے گا اور کیا نہیں کرے گا۔ مثال کے طور پر وہ official document پڑھنے میں مدد دے سکتا ہے، لیکن نوجوان کی جگہ اس کی رضامندی کے بغیر معاہدہ قبول نہیں کرے گا؛ وہ charges سمجھا سکتا ہے، مگر اپنے فائدے کے لیے نوجوان کو کسی خاص provider کی طرف نہیں دھکیلے گا؛ وہ reminder دے سکتا ہے، مگر PIN یا OTP اپنے پاس نہیں رکھے گا۔
+
+### Supporter boundary card
+
+| سوال | محفوظ اصول |
+|---|---|
+| نوجوان کون سا کام خود کرنا چاہتا ہے؟ | اسے خود کرنے دیں، اور صرف مانگی گئی مدد دیں۔ |
+| کیا supporter کو transaction سے فائدہ ہو سکتا ہے؟ | فائدہ واضح کریں؛ ضرورت پر الگ، آزاد support تلاش کریں۔ |
+| کیا نوجوان آزادانہ طور پر “نہیں” کہہ سکتا ہے؟ | اختلاف یا وقت مانگنے کی اجازت واضح رکھیں۔ |
+| کیا معلومات قابلِ فہم ہیں؟ | format، زبان، pace اور communication aid تبدیل کریں۔ |
+| کیا قانونی اختیار غیر واضح ہے؟ | خاندان کے اندازے کے بجائے qualified legal review لیں۔ |
+| کیا ریکارڈ ضرورت سے زیادہ نجی ہے؟ | passwords، PIN، OTP، account number اور غیر ضروری documents درج نہ کریں۔ |
+
+### آزاد مدد کا مطلب خاندان کو خارج کرنا نہیں
+
+Independent support کی ضرورت اس وقت ہو سکتی ہے جب supporter خود transaction کا فریق ہو، کسی مالی فائدے کی توقع رکھتا ہو، نوجوان کو اختلاف سے خوف ہو، یا legal/financial سوال ایسا ہو جسے خاندان کی تعلیم یا تجربہ حل نہیں کر سکتا۔ اس کا مطلب یہ نہیں کہ خاندان ہمیشہ غیر معتبر ہے۔ اصل سوال یہ ہے کہ کیا نوجوان اپنی رائے آزادانہ طور پر ظاہر کر سکتا ہے اور کیا supporter اس کے فیصلے سے ذاتی فائدہ اٹھا سکتا ہے؟
+
+اگر کسی transaction میں حقیقی conflict پیدا ہو تو RPwD Act کے statutory الفاظ کو عام تربیتی تصور سے الگ رکھیں؛ ذاتی legal outcome کی تشریح qualified legal adviser کرے۔ رشتہ دار ہونا بذاتِ خود conflict ثابت نہیں کرتا، مگر فائدے اور دباؤ کے حقیقی شواہد کو نظرانداز نہیں کرنا چاہیے۔ [S02]
+
+### اگر نوجوان خاندان سے الگ قانونی بات کرنا چاہے
+
+کچھ معاملات میں نوجوان کسی آزاد legal adviser یا legal-services institution سے نجی طور پر بات کرنا چاہ سکتا ہے۔ Jammu & Kashmir Legal Services Authority اپنی سرکاری site پر DLSA/TLSC directory اور legal-aid information دیتی ہے؛ NALSA کی official guidance قانونی مدد کے لیے متعلقہ State/District/Taluk Legal Services Authority سے رابطے کی وضاحت کرتی ہے۔ یہ directories صرف راستہ شناخت کرنے کے لیے ہیں؛ eligibility، office hours اور رابطے کی تفصیل ہر استعمال سے پہلے live official page پر دوبارہ verify کریں۔ [S08]
+
+### دستاویز اور گفتگو کا مختصر جائزہ
+
+کسی اہم فیصلے کے بعد ریکارڈ میں صرف وہی معلومات رکھیں جو نوجوان کی اجازت اور مناسب عمل کے لیے ضروری ہوں: فیصلہ کیا تھا، نوجوان نے کیا ترجیح ظاہر کی، کون سا information source دیکھا، کون سی بات نامعلوم رہی، مدد کس نے اور کس مقصد سے دی، ممکنہ conflict کا کیا جائزہ لیا، اور review کب ہوگا۔ ریکارڈ کو نوجوان کی نگرانی یا اسے شرمندہ کرنے کے لیے استعمال نہ کریں۔
+
+## اضافی عملی کیسز
+
+### کیس D — فوری ڈیجیٹل قرض کی پیشکش
+
+فرضی نوجوان سمیع کو ایک social-media message سے app کا link ملتا ہے۔ پیغام کہتا ہے کہ “چند منٹ میں قرض، کوئی کاغذی کارروائی نہیں”۔ app فون کے کئی غیر متعلق permissions مانگتی ہے اور فوری شناختی معلومات فراہم کرنے کا دباؤ ڈالتی ہے۔
+
+**مناسب reasoning:** لنک سے app install نہ کریں؛ پہلے اصل lender کا نام اور متعلقہ bank/NBFC کے official website پر اس app/LSP کا تعلق verify کرنے کی ضرورت پہچانیں؛ KFS، APR، تمام charges، data permissions اور grievance contact دیکھیں؛ PIN/OTP/password یا غیر ضروری معلومات نہ دیں؛ معلومات غیر واضح ہوں تو transaction روک کر آزاد مدد حاصل کریں۔ سمیع کو اس لیے شرمندہ نہ کریں کہ اس نے پیشکش پر غور کیا۔
+
+### کیس E — خاندان کا فرد خود transaction سے فائدہ اٹھا سکتا ہے
+
+فرضی نوجوان ندا کسی خریداری یا property-related transaction کے لیے اپنے ایک رشتہ دار سے مدد لیتی ہے۔ بعد میں معلوم ہوتا ہے کہ supporter کو اسی transaction سے commission یا ذاتی مالی فائدہ مل سکتا ہے۔
+
+**مناسب reasoning:** فوراً رشتہ داری کی بنیاد پر بدعنوانی کا الزام نہ لگائیں، مگر فائدے کو بھی نظرانداز نہ کریں۔ ندا سے نجی اور قابلِ رسائی انداز میں پوچھیں کہ وہ کیا چاہتی ہے؛ اسے الگ، آزاد adviser سے بات کرنے کا اختیار دیں؛ supporter کو conflict کے جائزے میں خود کو واحد معلوماتی ذریعہ نہ بننے دیں؛ حقیقی legal consequences qualified legal adviser سے verify کریں۔ Section 13(3) کے statutory context میں family relationship alone conflict کا presumption نہیں بناتا، جبکہ حقیقی conflict کی صورت میں الگ قانونی سوال پیدا ہوتا ہے۔ [S02]
+
+### کیس F — معلومات سمجھنے کے لیے اضافی وقت
+
+فرضی نوجوان ہادی کسی معاہدے کی طویل تحریر پڑھنے کے بجائے audio summary اور ایک visual comparison table چاہتا ہے۔ گھر کے ایک فرد کا کہنا ہے کہ “اگر ابھی جواب نہیں دیا تو وہ فیصلہ نہیں کر سکتا۔”
+
+**مناسب reasoning:** مطلوبہ format فراہم کریں، اہم شرائط ایک ایک کر کے سمجھائیں، ہادی کو سوال اور توقف کا وقت دیں، اور اس کے اپنے الفاظ میں سمجھ کی تصدیق کریں۔ اگر وضاحت ابھی کافی نہ ہو تو format یا pace بدلیں۔ خاموشی کو رضامندی یا مزید وقت مانگنے کو incapacity نہ سمجھیں۔ legal signature authority کا سوال الگ verify ہوگا۔
+
+## اضافی سرگرمی — معلومات کو قابلِ رسائی بنائیں
+
+تین فرضی افراد کے لیے ایک ہی معلوماتی صفحہ تین formats میں تبدیل کریں: plain-language summary، visual options table، اور audio/step-by-step explanation۔ ہر format کے بعد لکھیں کہ نوجوان اپنی ترجیح کیسے ظاہر کر سکتا ہے، سوال کہاں پوچھ سکتا ہے، اور اسے فیصلہ مؤخر کرنے کا اختیار کیسے بتایا جائے گا۔
+
+**کامیابی کا معیار:** learner معلومات آسان بنائے مگر اہم cost، شرط، risk یا uncertainty حذف نہ کرے؛ اور format کا انتخاب نوجوان سے پوچھے، اس پر مسلط نہ کرے۔
+
+## اضافی worksheet — Financial Offer and Supporter Check
+
+**فرضی case ID:**  
+**اصل lender/provider یا transaction party:**  
+**سرکاری website یا register جس پر verify کرنا ہے:**  
+**KFS/APR/total cost information موجود ہے؟**  
+**اضافی charges، late-payment اور cancellation terms:**  
+**کون سی phone/data permissions مانگی گئی ہیں؟**  
+**کیا فوری ادائیگی یا guaranteed benefit کا دباؤ ہے؟**  
+**کیا supporter یا family member transaction سے فائدہ لے سکتا ہے؟**  
+**کیا نوجوان کو الگ اور آزاد مدد کا موقع ملا؟**  
+**کون سی بات قانونی/مالی ماہر سے verify کرنا باقی ہے؟**  
+**محفوظ اگلا قدم اور review date:**  
+
+یہ worksheet کسی app، قرض، purchase یا financial product کی recommendation نہیں کرتی۔ اس میں حقیقی اکاؤنٹ نمبر، password، PIN، OTP، شناختی دستاویز یا private family transaction کی تفصیل نہ درج کریں۔
+
 ## عملی کیس لیبارٹری
 
 ### کیس A — مختلف communication support کے ساتھ خریداری کا فیصلہ
@@ -430,4 +546,4 @@ Review کا مقصد blame نہیں بلکہ سیکھنا ہے۔ کسی فیصل
 
 ## D09 تدریسی اور اشاعتی نوٹ
 
-یہ D09 v0.1 limited working package ہے۔ دو SVG visuals اصل chapter-specific teaching aids ہیں۔ مالی literacy content عمومی اور institution-neutral رکھا گیا ہے؛ کوئی investment، credit یا personal financial recommendation نہیں۔ RPwD Act اور CRPD کا ذکر محدود تعلیمی خلاصہ ہے، legal opinion نہیں۔ No source is VERIFIED-FOR-SCOPE. Named financial-capability, disability/inclusion, legal, safeguarding, Urdu and accessibility review؛ DOCX/PDF export؛ platform integration اور publication approval باقی ہیں۔
+یہ D09 v0.2 Course D teaching-unit working package ہے۔ دو SVG visuals اصل chapter-specific teaching aids ہیں۔ مالی literacy content عمومی اور institution-neutral رکھا گیا ہے؛ کوئی investment، credit یا personal financial recommendation نہیں۔ RPwD Act اور CRPD کا ذکر محدود تعلیمی خلاصہ ہے، legal opinion نہیں۔ No source is VERIFIED-FOR-SCOPE. Named financial-capability, disability/inclusion, legal, safeguarding, Urdu and accessibility review؛ DOCX/PDF export؛ platform integration اور publication approval باقی ہیں۔
