@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1120" viewBox="0 0 1600 1120" role="img" aria-labelledby="title desc">
+<title id="title">BIRTH PREFERENCES AS A CONVERSATION</title><desc id="desc">ترجیحاتِ ولادت کو گفتگو میں بدلنے کے پانچ مراحل</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8fafc"/><stop offset="1" stop-color="#edf2f6"/></linearGradient>
+<linearGradient id="navy" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#20364e"/><stop offset="1" stop-color="#345773"/></linearGradient>
+<filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="4" stdDeviation="7" flood-color="#15243a" flood-opacity=".10"/></filter>
+<style>
+.en{font-family:'Aptos','DejaVu Sans',sans-serif;font-size:25px;font-weight:700;fill:#20364e;text-anchor:middle}
+.carden{font-family:'Aptos','DejaVu Sans',sans-serif;font-size:19px;font-weight:700;fill:#20364e;text-anchor:middle}
+.ur{font-family:'Noto Nastaliq Urdu',serif;font-size:29px;fill:#293c50;text-anchor:middle;direction:rtl;unicode-bidi:plaintext}
+.small{font-family:'Aptos','DejaVu Sans',sans-serif;font-size:18px;fill:#516273;text-anchor:middle}
+.num{font-family:'Aptos','DejaVu Sans',sans-serif;font-size:25px;font-weight:700;fill:#fff;text-anchor:middle}
+.white{font-family:'Noto Nastaliq Urdu',serif;font-size:22px;fill:#fff;text-anchor:middle;direction:rtl;unicode-bidi:plaintext}
+</style></defs>
+<rect width="1600" height="1120" rx="30" fill="url(#bg)"/>
+<text x="800" y="66" class="en">BIRTH PREFERENCES → A CONVERSATION</text>
+<text x="800" y="128" class="ur">ترجیحاتِ ولادت کو گفتگو میں بدلیں</text>
+<g filter="url(#shadow)"><rect x="65" y="245" width="270" height="465" rx="24" fill="#fff" stroke="#d3dde5" stroke-width="2"/></g>
+<rect x="65" y="245" width="270" height="9" rx="4" fill="#315e82"/><circle cx="293" cy="288" r="24" fill="#315e82"/><text x="293" y="297" class="num">1</text>
+<text x="200" y="350" class="carden">NAME PRIORITIES</text><text x="200" y="440" class="ur">ترجیحات بتائیں</text><text x="200" y="650" class="small">What matters to the person?</text>
+<path d="M340 485 l26 16 l-26 16 z" fill="#8ea0b2"/>
+<g filter="url(#shadow)"><rect x="370" y="245" width="270" height="465" rx="24" fill="#fff" stroke="#d3dde5" stroke-width="2"/></g>
+<rect x="370" y="245" width="270" height="9" rx="4" fill="#4f7c67"/><circle cx="598" cy="288" r="24" fill="#4f7c67"/><text x="598" y="297" class="num">2</text>
+<text x="505" y="350" class="carden">ASK THE TEAM</text><text x="505" y="440" class="ur">ٹیم سے سوال کریں</text><text x="505" y="650" class="small">Options and explanations</text>
+<path d="M645 485 l26 16 l-26 16 z" fill="#8ea0b2"/>
+<g filter="url(#shadow)"><rect x="675" y="245" width="270" height="465" rx="24" fill="#fff" stroke="#d3dde5" stroke-width="2"/></g>
+<rect x="675" y="245" width="270" height="9" rx="4" fill="#98754b"/><circle cx="903" cy="288" r="24" fill="#98754b"/><text x="903" y="297" class="num">3</text>
+<text x="810" y="350" class="carden">CONSENT &amp; VOICE</text><text x="810" y="440" class="ur">رضامندی اور آواز</text><text x="810" y="650" class="small">Explain, ask, listen</text>
+<path d="M950 485 l26 16 l-26 16 z" fill="#8ea0b2"/>
+<g filter="url(#shadow)"><rect x="980" y="245" width="270" height="465" rx="24" fill="#fff" stroke="#d3dde5" stroke-width="2"/></g>
+<rect x="980" y="245" width="270" height="9" rx="4" fill="#78629a"/><circle cx="1208" cy="288" r="24" fill="#78629a"/><text x="1208" y="297" class="num">4</text>
+<text x="1115" y="350" class="carden">SUPPORT &amp; ACCESS</text><text x="1115" y="440" class="ur">مدد اور رسائی</text><text x="1115" y="650" class="small">Companion, language, access</text>
+<path d="M1255 485 l26 16 l-26 16 z" fill="#8ea0b2"/>
+<g filter="url(#shadow)"><rect x="1285" y="245" width="250" height="465" rx="24" fill="#fff" stroke="#d3dde5" stroke-width="2"/></g>
+<rect x="1285" y="245" width="250" height="9" rx="4" fill="#327e82"/><circle cx="1493" cy="288" r="24" fill="#327e82"/><text x="1493" y="297" class="num">5</text>
+<text x="1410" y="350" class="carden">REVISIT</text><text x="1410" y="440" class="ur">دوبارہ دیکھیں</text><text x="1410" y="650" class="small">Plans can change</text>
+<text x="800" y="820" class="en">A PREFERENCE SHEET IS NOT A CLINICAL ORDER OR GUARANTEE</text>
+<text x="800" y="900" class="ur">ترجیحی تحریر حکم یا ضمانت نہیں</text>
+<rect x="135" y="1012" width="1330" height="78" rx="18" fill="url(#navy)"/>
+<text x="800" y="1060" class="white">ترجیحات سنی جائیں، وضاحت دی جائے، حالات کے مطابق نظرثانی ہو۔</text>
+</svg>
