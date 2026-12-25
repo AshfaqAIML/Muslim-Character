@@ -3,7 +3,7 @@
 
 **Last updated:** 25 December 2026  
 **Canonical repository:** AshfaqAIML/Muslim-Character · branch main  
-**Coordinated review frontier:** Chapter 09 — Environmental Responsibility first-pass review completed; Chapter 10 is next  
+**Coordinated review frontier:** Chapter 10 — Community Institutions and Voluntary Service first-pass review completed; Chapter 11 is next  
 **Drafting status:** All 16 official chapter packages are present; Chapter 16 is the final chapter in the sequence
 
 ## Production status
@@ -143,8 +143,8 @@
 - **Source register:** [Preliminary source register](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/source-registers/CHAPTER-10-SOURCE-REGISTER.md)
 - **Visuals:** [Institution life-cycle diagram](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/visuals/CHAPTER-10-INSTITUTION-LIFE-CYCLE.svg) · [Institution diagnosis sheet](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/visuals/CHAPTER-10-INSTITUTION-DIAGNOSIS-SHEET.svg)
 - **Pending work:** [Review and publication checklist](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/pending-work/CHAPTER-10-PENDING-WORK.md)
-- **Read-back:** Repository read-back and structural SVG checks are completed; these checks do not constitute browser, print or assistive-technology approval.
-- **Review:** All source-register entries remain UNVERIFIED. No waqf ruling, organisational legal advice, volunteer employment classification, safeguarding certification, financial audit or governance approval is claimed. DOCX/PDF, browser/print visual QA, accessibility conformance and LMS/CMS integration remain open.
+- **Read-back:** The learner manuscript, package README, instructor key, source register, pending checklist, both SVGs, controlling outline, volume index and tracker were fetched from main after the review updates. Both SVG paths and relative Markdown references are confirmed. XML parser validation, native rendering, visual inspection, browser/print and assistive-technology QA were not performed.
+- **Review:** First-pass outline/package review recorded at [Chapter 10 Review and QA](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/reviews/CHAPTER-10-REVIEW-AND-QA.md). The E05/E06/E07 boundary is explicit. All sources remain UNVERIFIED. No waqf ruling, organisational legal advice, volunteer employment classification, safeguarding certification, financial audit or governance approval is claimed. DOCX/PDF, browser/print visual QA, accessibility conformance and LMS/CMS integration remain open.
 
 ### Chapter 11 — Research and Evidence-Based Decision-Making
 
@@ -349,3 +349,17 @@ This is a first-pass editorial record only; Chapter 08 remains unapproved.
 - **Next coordinated review in syllabus order:** Chapter 10 — Community Institutions and Voluntary Service.
 
 This is a first-pass editorial record only; Chapter 09 remains unapproved.
+
+
+## Chapter 10 coordinated review — 25 December 2026
+
+- **Chapter 10 — Community Institutions and Voluntary Service:** First-pass outline/package review recorded at [CHAPTER-10-REVIEW-AND-QA.md](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/reviews/CHAPTER-10-REVIEW-AND-QA.md).
+- All three official topics, nine subtopics, both key questions and the institution-diagnosis practical application are substantially covered.
+- The E05/E06/E07 boundary has been clarified in the learner manuscript: E05 owns historical/civilisational institution study, E06 owns deeper leadership/governance/justice, and E07 applies continuity, volunteer care and practical strengthening to contemporary service organisations.
+- Waqf and association are distinguished conceptually, not treated as interchangeable legal forms. Volunteer safety, employment classification, expenses, supervision, safeguarding, role boundaries and succession require jurisdiction-specific review; no legal, financial, fiqh or governance approval is claimed.
+- All source-register entries remain UNVERIFIED. Qualified Hanafi/Ahl-e-Sunnat, Hadith, waqf/fiqh, legal, financial, governance, volunteer/employment, safeguarding, educational and Urdu review remain open.
+- Both SVG assets exist and their relative paths are confirmed. XML validation, native rendering, visual inspection, browser/print/RTL and assistive-technology QA were not performed in this review.
+- DOCX/PDF production, LMS/CMS integration and independent publication approval remain open. Approved manuscripts remain 0/16; D-03 and D-04 remain OPEN.
+- **Next coordinated review in syllabus order:** Chapter 11 — Research and Evidence-Based Decision-Making.
+
+This is a first-pass editorial record only; Chapter 10 remains unapproved.
