@@ -25,7 +25,7 @@ PENDING → LOCATED → COLLATED → APPRAISED → REVIEWED → ACCEPTED-FOR-CHA
 | ID | Chapter | Source domains to collate | Status |
 |---|---|---|---|
 | A01 | Family-systems readiness | Family systems; unpaid-care/time-use; disability-inclusive support; social determinants; social work. | LOCATED — preliminary A01 register created; specialist appraisal pending |
-| A02 | Reproductive-health information literacy | WHO; Indian MoHFW/NHM; clinical guidance; peer-reviewed reproductive-health and health-communication research. | PENDING |
+| A02 | Reproductive-health information literacy | WHO; Indian MoHFW/NHM; clinical guidance; peer-reviewed reproductive-health and health-communication research. | LOCATED — preliminary A02 dossier created; clinical/evidence/privacy review pending |
 | A03 | Antenatal information navigation | WHO antenatal guidance; Indian national/local maternal guidance; midwifery standards; shared-decision and health-literacy research. | PENDING |
 | A04 | Maternal nutrition claims | WHO/Indian nutrition guidance; systematic reviews; food-security; misinformation and commercial-conflict research. | PENDING |
 | A05 | Perinatal mental-health literacy | WHO; Indian mental-health/maternal pathways; perinatal research; social-work literature; verified local referral contacts. | PENDING |
@@ -99,3 +99,8 @@ Use these as discovery indexes, then add exact source entries and chapter-specif
 ## Release condition
 
 A completed source dossier does not itself approve a chapter. Owner-approved outline, exact source collation, relevant specialist reviews, safeguarding and language checks remain separate gates. No manuscript is authorised by the existence of this tracker.
+
+
+### A02 status note — 25 December 2026
+
+A02 has a preliminary chapter-specific dossier at `02-COURSES/COURSE-A-PRECONCEPTION-AND-PREGNANCY/chapters/source-registers/CHAPTER-02-SOURCE-REGISTER.md`. The dossier records current WHO sources, India ART registry/legal locators, and selected health-communication literature. No source is marked VERIFIED-FOR-SCOPE; clinical, evidence, safeguarding/privacy and any religion-specific review remain open. LOCATED is not approval of a source plan for publication.
