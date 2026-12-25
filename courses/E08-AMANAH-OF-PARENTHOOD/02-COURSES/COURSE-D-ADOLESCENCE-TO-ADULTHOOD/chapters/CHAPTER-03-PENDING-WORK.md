@@ -37,9 +37,9 @@
 
 ## Internal production
 
-- [ ] Render both SVGs locally at 1600 × 1120 using Inkscape or an equivalent SVG renderer.
-- [ ] Visually inspect text shaping, RTL alignment, contrast, arrows, clipping and margins.
-- [ ] Check figure placement and meaningful alternative descriptions.
+- [x] Render both SVGs locally at 1600 × 1120 using Inkscape.
+- [x] Visually inspect text shaping, RTL alignment, contrast, arrows, clipping and margins; first-pass label/connector issues were corrected and rerendered.
+- [x] Check figure references and add meaningful alternative descriptions in the learner manuscript.
 - [ ] Run Markdown link and heading checks.
 - [ ] Generate DOCX/PDF review exports only after the content is stable; inspect pagination and Urdu font rendering.
 - [ ] Record any correction with commit reference and rerender affected assets.
