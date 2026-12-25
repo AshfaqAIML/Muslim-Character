@@ -214,3 +214,8 @@ The curriculum owner directed continuation to Course D Chapter 03 through the in
 
 
 - 25 December 2026 — curriculum owner directed a limited B03 working draft. B03 v0.1 learner manuscript and instructor answer key were present on main; the source dossier was strengthened with WHO 2026 marketing-status evidence and two source-appraisal/support SVGs were added and embedded in the learner chapter. This remains DRAFT-AUTHORIZED only. It does not approve B-OUTLINE v1.1, accept the source plan, appoint specialists or permit publication. Paediatric, qualified lactation, public-health nutrition, evidence-methods, safeguarding/privacy and Urdu review remain required. Qualified Hanafi/Ahl-e-Sunnat scholarly review is required only if specific tafsir/fiqh interpretation of Qur'an 2:233 is added; legal review is required before any section-level IMS Act interpretation.
+
+
+## B03 limited working-draft direction — 25 December 2026
+
+The curriculum owner directed continuation to B03 through the instruction “nxt” following B02. This authorises the B03 v0.1 learner manuscript, instructor answer key, preliminary source register and two SVG working assets only. It does not approve B-OUTLINE v1.1, accept the source plan, appoint reviewers, grant clinical or legal sign-off, or permit publication. Required paediatric, lactation, public-health nutrition, evidence-methods, safeguarding/privacy and Urdu reviewers remain unassigned. Legal/regulatory review is required before any detailed IMS Act interpretation; qualified Sunni Hanafi/Ahl-e-Sunnat review is required only if detailed Qur'an 2:233 interpretation or fiqh is later added. No source is VERIFIED-FOR-SCOPE.
