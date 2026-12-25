@@ -189,10 +189,10 @@ E05's v0.2 chapter-specific source register records ten external locators: Mishn
 ### D10 — Parent–Adult Child Partnership: Boundaries, Consultation and Family Transition
 
 - **Working source dossier:** [D10 source register](../02-COURSES/COURSE-D-ADOLESCENCE-TO-ADULTHOOD/chapters/source-registers/CHAPTER-10-SOURCE-REGISTER.md)
-- **Current state:** LOCATED — eight preliminary research and official-rights entries mapped to bounded claims.
-- **Domains:** Adult-development and emerging-adulthood research; family-systems review; US and Hong Kong parent–adult child studies; India-focused joint-family and intergenerational-care studies; CRPD Article 19; India RPwD Act 2016 Section 5.
-- **Cautions:** Samples are context-specific; no universal family model is inferred. No marriage, living-arrangement, maintenance, property, legal-majority or religious ruling is offered. Specific legal/religious claims require exact sources and qualified review.
-- **Verification:** No source VERIFIED-FOR-SCOPE. Full-text research appraisal, current Indian/Kashmir-context evidence, family-systems, adult-development, disability/supported-living, safeguarding, legal (if required), Urdu/accessibility and specialist review remain pending.
+- **Current state:** LOCATED — ten preliminary research, disability-rights, older-person participation and policy/normative entries mapped to bounded claims for the v0.2 teaching unit.
+- **Domains:** Adult-development and emerging-adulthood research; family-systems review; US and Hong Kong parent–adult child studies; India-focused joint-family and intergenerational-care studies; CRPD Article 19; India RPwD Act 2016 Section 5; WHO UN Decade of Healthy Ageing; UN Principles for Older Persons.
+- **Cautions:** Samples are context-specific; no universal family model is inferred. WHO/UN ageing sources are not legal determinations or family-care protocols. No marriage, living-arrangement, maintenance, property, legal-majority or religious ruling is offered. Specific legal/religious claims require exact sources and qualified review.
+- **Verification:** No source VERIFIED-FOR-SCOPE. Full-text research appraisal, current Indian/Kashmir-context evidence, family-systems, adult-development, disability/supported-living, social-work/care, safeguarding, legal (if required), Urdu/accessibility and specialist review remain pending.
 
 
 ### E07 status note — 25 December 2026
