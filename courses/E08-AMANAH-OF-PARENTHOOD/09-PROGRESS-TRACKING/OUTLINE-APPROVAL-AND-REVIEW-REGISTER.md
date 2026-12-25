@@ -89,7 +89,7 @@ For each decision, record the decision-maker, role/authority, date, outline vers
 | D06 | Relationship and Safeguarding Concerns: Parent Response, Consent and Referral | DRAFT-AUTHORIZED (owner direction, 25 Dec 2026; draft only) | Safeguarding/child-protection professional; qualified India/J&K legal professional; adolescent-health professional; trauma-informed social worker; privacy reviewer; Urdu/accessibility |
 | D07 | Education and Work Transitions: Strengths-Based Family Decision Support | DRAFT-AUTHORIZED (owner direction, 25 Dec 2026; draft only) | School/career counsellor; vocational/skills specialist; higher-education/admissions advisor; disability/employment inclusion reviewer; labour-market/evidence researcher; Urdu/accessibility |
 | D08 | Adolescent Digital Autonomy: Privacy, AI Content and Family Agreements | DRAFT-AUTHORIZED (owner direction, 25 Dec 2026; limited teaching-unit package only) | Digital-safety/AI-literacy specialist; adolescent-development educator; safeguarding; Urdu |
-| D09 | Supported Decision-Making: Autonomy, Money and Family Risk | PENDING | Financial-capability educator; disability/inclusion specialist; legal reviewer; safeguarding; Urdu |
+| D09 | Supported Decision-Making: Autonomy, Money and Family Risk | DRAFT-AUTHORIZED (owner direction, 25 Dec 2026; limited teaching-unit package only) | Financial-capability educator; disability/inclusion specialist; legal reviewer; safeguarding; Urdu |
 | D10 | Parent–Adult Child Partnership: Boundaries, Consultation and Family Transition | PENDING | Family-systems educator; adult-development specialist; qualified Islamic scholar; Urdu |
 
 ## Course E — Jewish Chinuch: Comparative Study
@@ -327,3 +327,14 @@ Paediatric/developmental, safeguarding, health-literacy, Urdu, disability/access
 ## E02 v0.2 teaching-unit expansion — 25 December 2026
 
 The curriculum owner directed continuation to E02 with the instruction “nxt” following the E01 retrofit. The existing E02 DRAFT-AUTHORIZED package has now been pedagogically expanded from v0.1 to v0.2: learner manuscript, separate instructor guide, chapter-specific source register, pending-work record and two existing SVG assets. This is an expansion of the same limited authorization, not a new outline approval or publication permission. The source plan remains unaccepted; no reviewer is appointed; no source is VERIFIED-FOR-SCOPE. Specialist collation, Jewish textual/community-context, comparative-method, research-methods, Urdu and accessibility reviews remain pending.
+
+
+## D09 owner direction — 25 December 2026
+
+The curriculum owner continued the Course D sequence with “nxt” after D08. This authorises the limited D09 working package: Urdu-first learner manuscript, separate instructor guide, preliminary source register, pending-work record, package README and two SVG working assets. D09 is recorded as **DRAFT-AUTHORIZED** only. D-OUTLINE v1.1 remains formally unapproved.
+
+The Course D [Chapter Development and Teaching Standard](../02-COURSES/COURSE-D-ADOLESCENCE-TO-ADULTHOOD/CHAPTER-DEVELOPMENT-STANDARD.md) controls teaching-unit architecture. D09 must focus on supported decision-making, transfer of decision responsibility, accessibility of information and communication, youth will/preferences, conflicts of interest, money-risk literacy and review arrangements. It must not repeat basic budgeting, general parental financial provision or the foundational responsibility ladder owned by C05/C04.
+
+This direction does not approve legal capacity, guardianship, banking, credit, investment or family-law advice. Disability-related support and limited guardianship must be described only within exact statutory/source boundaries and referred for qualified legal review. The chapter is not investment advice or a recommendation to open accounts, borrow, invest or transact.
+
+No named reviewer is appointed; source-plan acceptance, source certification, specialist review, Urdu/accessibility review, platform integration and publication approval remain pending. D10 remains PENDING.
