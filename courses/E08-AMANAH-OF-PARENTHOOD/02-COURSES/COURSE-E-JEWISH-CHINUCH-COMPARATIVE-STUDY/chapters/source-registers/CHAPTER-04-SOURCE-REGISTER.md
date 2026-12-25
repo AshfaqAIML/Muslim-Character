@@ -1,9 +1,10 @@
 # E04 — Chapter-Specific Source Register
 ## Home, Ritual and Early Childhood Learning in Selected Jewish Contexts
 
-**Version:** v0.1 preliminary dossier  
+**Version:** v0.2 preliminary dossier  
+**Access/metadata check:** 25 December 2026  
 **Status:** DRAFT-AUTHORIZED only; source plan not accepted; no source VERIFIED-FOR-SCOPE  
-**Purpose:** record exact locators, source type, context, permissible claims, exclusions and review gaps.
+**Purpose:** record exact locators, source type, context, permissible claims, exclusions and review gaps. The v0.2 teaching-unit expansion does not elevate any source status.
 
 ## Status vocabulary
 
@@ -81,24 +82,24 @@ No source in this preliminary dossier is marked TEXT-COLLATED, SPECIALIST-REVIEW
 
 - **Reference:** Mark Rosen, CASJE and Child Trends, “Defining and Measuring Jewish Engagement among Families with Young Children: Brief 2 — Lessons Learned” (2020). [CASJE record](https://www.casje.org/resources/defining-measuring-jewish-engagement-brief-2-lessons-learned).
 - **Source type:** research brief based on key-informant interviews, focus groups and site visits.
-- **Context:** three targeted US metropolitan communities: Chicago, Seattle and Greater Washington, DC; the brief describes practices and barriers for families with young children in Jewish early childhood settings.
-- **Claim supported:** educator-family relationships, access, family needs, quality and supports for children with special needs feature in practice recommendations.
-- **Permitted use:** discuss institutional engagement practices and the importance of context and access.
-- **Not permitted:** claim that every Jewish ECE centre follows these practices; assume one US programme model applies globally; treat recommendations as measured child outcomes.
-- **Status:** LOCATED-ONLINE.
-- **Outstanding:** full brief appraisal, participant-role counts, site selection, exact recommendation locators and specialist review.
+- **Context:** the CASJE/Child Trends page identifies site visits in three targeted US metropolitan communities: Chicago, Seattle and Greater Washington, DC. It describes key-informant interviews and focus groups across those communities.
+- **Claim supported:** the brief discusses educator-family engagement practices and barriers, including busy family schedules, programme quality and supports for children with special needs.
+- **Permitted use:** discuss the brief's reported practitioner/informant lessons for those selected US site contexts; use it to generate access questions, not to rank families.
+- **Not permitted:** claim that every Jewish ECE centre follows these practices; assume one US programme model applies globally; treat recommendations as measured child outcomes or proof of causal impact.
+- **Status:** LOCATED-ONLINE; official CASJE brief page metadata checked 25 December 2026; full brief and methods appendix not independently collated in this update.
+- **Outstanding:** full brief appraisal, participant-role counts, site selection, exact page/recommendation locators and specialist review.
 
 ### E04-S07 — Bnei Menashe home–preschool language and community case
 
 - **Reference:** Mila Schwartz, Orit Dror and Asnat Dor, “‘Preschool complements home; home complements preschool’: Immigrant parents, teachers, and community intercultural mediators in interaction,” *Learning, Culture and Social Interaction* 57 (2026), article 100985. DOI: [10.1016/j.lcsi.2026.100985](https://doi.org/10.1016/j.lcsi.2026.100985); [University of Haifa research record](https://cris.haifa.ac.il/en/publications/preschool-complements-home-home-complements-preschool-immigrant-p/).
 - **Source type:** peer-reviewed ethnographic case study.
-- **Sample/context:** one preschool in a linguistically diverse Israeli town; children aged 3–4; includes families from the Bnei Menashe community, teachers and intercultural mediators. The article preview notes Mizu as a home language in the studied community context.
-- **Method:** interviews with parents, teachers and mediators, plus classroom observations; thematic analysis.
-- **Claim supported:** in this particular preschool case, home–school continuity, language, parent–teacher communication and mediation were important themes.
+- **Sample/context:** one preschool in a linguistically and culturally diverse Israeli town; includes parents from the Bnei Menashe immigrant community, teachers and intercultural mediators. The current University of Haifa research record identifies the article as published in April 2026 and confirms the one-preschool case; the abstract identifies the participant groups and setting.
+- **Method:** interviews with parents and intercultural mediators, interviews with teachers, and classroom observations; theory-informed thematic analysis. The record identifies themes of parental expectations, patterns of teacher–parent communication and home–preschool continuity.
+- **Claim supported:** in this particular preschool case, home–school continuity, language policy, parent–teacher communication and cultural mediation were important themes.
 - **Permitted use:** a sharply bounded example of language and institutional context; discuss the value of including parent and mediator perspectives.
-- **Not permitted:** generalise to all Bnei Menashe families, all Jews, all Israeli preschools or all Mizu-speaking children; treat the case as evidence of a universal Jewish custom.
-- **Status:** LOCATED-ONLINE (article metadata and abstract/preview located; full article appraisal pending).
-- **Outstanding:** full-text review; community self-representation and terminology check; participant/sample details; ethical and positionality discussion; specialist community-context, language-education and research-methods review.
+- **Not permitted:** generalise to all Bnei Menashe families, all Jews, all Israeli preschools or all children; do not assert child ages or home-language prevalence beyond what has been checked in the accessible bibliographic/abstract record.
+- **Status:** LOCATED-ONLINE (publisher page inaccessible in this review; University of Haifa research record and abstract-level metadata checked 25 December 2026; full article appraisal pending).
+- **Outstanding:** full-text review; community self-representation and terminology check; participant/sample details; child age and language claims if retained; ethical and positionality discussion; specialist community-context, language-education and research-methods review.
 
 ### E04-S08 — CASJE Shabbat Dinner Study
 
@@ -106,10 +107,21 @@ No source in this preliminary dossier is marked TEXT-COLLATED, SPECIALIST-REVIEW
 - **Source type:** exploratory mixed-method research programme.
 - **Context/method:** project page describes qualitative key-informant interviews and focus groups, an experimental gathering comparison, observational surveys and in-depth interviews. Most reported project data were collected between early 2024 and early 2025.
 - **Claim supported:** specific Shabbat dinner gatherings among younger, mostly Jewish American adults were studied in relation to social connectedness and loneliness.
-- **Permitted use:** distinguish adult social-connectedness research from research on young children's learning; note that ritual gatherings may be studied as social settings.
+- **Permitted use:** distinguish adult social-connectedness research from research on young children's learning; note that ritual gatherings may be studied as social settings. A current CASJE page describes this as a separate study of Shabbat dinners and social connectedness among younger, primarily adult participants.
 - **Not permitted:** apply adult findings to infants or preschool children; present the project as proof of a child-development effect; generalise beyond the studied population.
-- **Status:** LOCATED-ONLINE.
+- **Status:** LOCATED-ONLINE; current project page checked 25 December 2026. This does not elevate the material to a peer-reviewed child-development source.
 - **Outstanding:** examine technical reports and instruments; study population and recruitment; experimental/observational phase distinctions; peer-reviewed publication status and independent appraisal.
+
+## Metadata check and claim-boundary addendum — 25 December 2026
+
+The following current institutional records were rechecked for bibliographic and scope metadata only:
+
+- **S05 — CASJE final report:** the official CASJE record dates the final report to 4 March 2020 and says the project used multiple data-collection approaches to study associations between Jewish ECE and Jewish engagement. The project description does not itself establish a causal effect; the full report, technical appendices and analytic choices still require appraisal.
+- **S06 — Research Brief 2:** the official CASJE page describes site visits in Chicago, Seattle and Greater Washington, DC, with key-informant interviews and focus groups. The page mentions schedule constraints and supports for children with special needs as relevant practice concerns. These are reported lessons from selected sites, not measured universal outcomes.
+- **S07 — 2026 preschool case:** the University of Haifa research record confirms publication in *Learning, Culture and Social Interaction*, volume 57, article 100985, in April 2026. Its abstract identifies one preschool in an Israeli town and interviews/observations involving parents, teachers and intercultural mediators. The publisher page was not accessible in this review; no full-text or participant-level claim is certified.
+- **S08 — Shabbat Dinner Study:** this is kept separate from E04's early-childhood research. It concerns primarily younger adults and social connectedness; it is not evidence of a child learning outcome.
+
+These checks confirm current public bibliographic metadata and the source types described above. They do not change the operative source status: every entry remains LOCATED-ONLINE; no source is TEXT-COLLATED, SPECIALIST-REVIEW or VERIFIED-FOR-SCOPE.
 
 ## Claim-to-source map
 
