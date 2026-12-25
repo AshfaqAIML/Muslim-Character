@@ -78,56 +78,6 @@ A fictional teenager receives an audio note that sounds like a teacher requestin
 
 **Family Agreement Workshop:** A good agreement records the young person's priorities, privacy limits, image/voice consent, AI verification, transparent oversight, trusted help route, response after mistakes and a review date. It is short enough to use and should be revised collaboratively.
 
-## 8. Assessment rubric — 40 points
-
-| Criterion | Points |
-|---|---:|
-| Distinguishes AI-generated, AI-assisted, edited and unverified media | 5 |
-| Uses provenance, context and independent corroboration | 5 |
-| Identifies personal-data and privacy risks | 5 |
-| Applies consent and respects third-party dignity | 5 |
-| Designs transparent and proportionate oversight | 5 |
-| Produces a usable family agreement with youth participation | 5 |
-| Responds safely to harm without blame, circulation or investigation | 5 |
-| Records uncertainty, legal boundaries and appropriate referral | 5 |
-| **Total** | **40** |
-
-**Performance guide:** 32–40 strong; 24–31 competent with revisions; 16–23 substantial gaps; 0–15 resubmit after guided teaching. Any critical error in Section 9 requires correction regardless of score.
-
-## 9. Critical errors requiring reassessment
-
-- Treating an AI detector or visual clue as conclusive proof.
-- Sharing, downloading or circulating sexualised/exploitative material involving a minor.
-- Blaming a young person for manipulated or non-consensual content.
-- Advising covert surveillance or indiscriminate access as the default.
-- Encouraging confrontation, retaliation or amateur investigation.
-- Presenting the NCPCR consultation draft as binding law.
-- Presenting DPDP Act provisions as commenced before their notified commencement date.
-- Giving legal advice or inventing a reporting contact.
-
-## 10. Debrief questions
-
-1. What evidence would change your confidence in a viral video?
-2. Why can a true-looking image still be misleading?
-3. What information might a young person unintentionally reveal to an AI tool?
-4. How can a parent explain oversight without threatening trust?
-5. What should a young person expect if they report a mistake or harm?
-6. Which parts of a family agreement need a review date?
-7. When should a facilitator stop the exercise and refer?
-
-## 11. Review and release gates
-
-Required reviewers: digital-safety/AI-literacy specialist; adolescent-development educator; privacy/data-protection specialist; safeguarding/child-protection professional; India/J&K legal reviewer if legal claims remain; Urdu and accessibility reviewers.
-
-Before release:
-- verify the DPDP Act and Rules commencement against the latest Official Gazette;
-- verify the exact status of NCPCR consultation guidance;
-- check current cybercrime portal reporting routes and platform reporting mechanisms;
-- review the chapter's privacy/consent language against current law;
-- conduct safeguarding review of all scenarios;
-- verify Urdu RTL shaping, SVG accessibility and exported DOCX/PDF.
-
-
 ## 7A. Facilitator preparation and learning environment
 
 Before the session:
@@ -261,6 +211,55 @@ The existing eight criteria remain five points each (40 total). Apply the descri
 ## 7I. Follow-up and transfer
 
 At the end of the session, learners should choose one fictional or general family rule to review (not disclose a private incident). At 4–6 weeks, they can use the Family Review Record to ask whether the agreement is understandable, fair, accessible and trusted. A new platform, account, feature, school policy or family circumstance is a reason to recheck the relevant claim and review the agreement—not to assume that an old screenshot remains current.
+
+## 8. Assessment rubric — 40 points
+
+| Criterion | Points |
+|---|---:|
+| Distinguishes AI-generated, AI-assisted, edited and unverified media | 5 |
+| Uses provenance, context and independent corroboration | 5 |
+| Identifies personal-data and privacy risks | 5 |
+| Applies consent and respects third-party dignity | 5 |
+| Designs transparent and proportionate oversight | 5 |
+| Produces a usable family agreement with youth participation | 5 |
+| Responds safely to harm without blame, circulation or investigation | 5 |
+| Records uncertainty, legal boundaries and appropriate referral | 5 |
+| **Total** | **40** |
+
+**Performance guide:** 32–40 strong; 24–31 competent with revisions; 16–23 substantial gaps; 0–15 resubmit after guided teaching. Any critical error in Section 9 requires correction regardless of score.
+
+## 9. Critical errors requiring reassessment
+
+- Treating an AI detector or visual clue as conclusive proof.
+- Sharing, downloading or circulating sexualised/exploitative material involving a minor.
+- Blaming a young person for manipulated or non-consensual content.
+- Advising covert surveillance or indiscriminate access as the default.
+- Encouraging confrontation, retaliation or amateur investigation.
+- Presenting the NCPCR consultation draft as binding law.
+- Presenting DPDP Act provisions as commenced before their notified commencement date.
+- Giving legal advice or inventing a reporting contact.
+
+## 10. Debrief questions
+
+1. What evidence would change your confidence in a viral video?
+2. Why can a true-looking image still be misleading?
+3. What information might a young person unintentionally reveal to an AI tool?
+4. How can a parent explain oversight without threatening trust?
+5. What should a young person expect if they report a mistake or harm?
+6. Which parts of a family agreement need a review date?
+7. When should a facilitator stop the exercise and refer?
+
+## 11. Review and release gates
+
+Required reviewers: digital-safety/AI-literacy specialist; adolescent-development educator; privacy/data-protection specialist; safeguarding/child-protection professional; India/J&K legal reviewer if legal claims remain; Urdu and accessibility reviewers.
+
+Before release:
+- verify the DPDP Act and Rules commencement against the latest Official Gazette;
+- verify the exact status of NCPCR consultation guidance;
+- check current cybercrime portal reporting routes and platform reporting mechanisms;
+- review the chapter's privacy/consent language against current law;
+- conduct safeguarding review of all scenarios;
+- verify Urdu RTL shaping, SVG accessibility and exported DOCX/PDF.
 
 
 ## 12. Instructor guide status
