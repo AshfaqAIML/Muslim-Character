@@ -193,7 +193,8 @@
 | C5 | Crying varies and can exhaust caregivers | B05-S03, B05-S07, B05-S08 | Clinical/safeguarding review |
 | C6 | Caregiver education may reduce parental stress/anxiety | B05-S09 | Full-text methods and risk-of-bias review |
 | C7 | Sleep-duration guidance is distinct from safe-sleep environment | B05-S10 | Confirm no learner conflates the two |
-| C8 | Avoid jurisdiction-specific contact/eligibility transfer | B05-S06, B05-S07, B05-S08 | Local directory verification only if added in later edition |\n| C9 | Two IAP parent-facing publications from its 2020–2021 action plan contain different sleep-arrangement statements: one endorses mother–baby bed-sharing; the other says room-sharing but not bed-sharing and specifies a separate cot. | B05-S11, B05-S12, B05-S13 | IAP safe-sleep specialist / paediatric reviewer must reconcile before this is taught as a current unified IAP position |
+| C8 | Avoid jurisdiction-specific contact/eligibility transfer | B05-S06, B05-S07, B05-S08 | Local directory verification only if added in later edition |
+| C9 | Two IAP parent-facing publications from its 2020–2021 action plan contain different sleep-arrangement statements: one endorses mother–baby bed-sharing; the other says room-sharing but not bed-sharing and specifies a separate cot. | B05-S11, B05-S12, B05-S13 | IAP safe-sleep specialist / paediatric reviewer must reconcile before this is taught as a current unified IAP position |
 
 ## Comparison notes
 
@@ -205,7 +206,9 @@
 | AAP | US / professional association | Back sleeping, own space, firm/flat surface, remove soft items | Indian law or local service availability |
 | Lullaby Trust | UK / specialist charity | UK safer-sleep summary and product cautions | India's temperature, housing or legal requirements |
 | NHS | UK / health system | Safer-sleep advice and UK public service boundaries | Indian emergency numbers, eligibility or local pathways |
-| CDC | US / public health | Anti-shaking and caregiver-support prevention message | Indian hotline/contact details |\n| IAP Newborn guide 2020–21 | India / parent guide | Back position, firm mattress and a conflicting same-bed recommendation | Cannot be treated as a unified or updated IAP sleep policy |\n| IAP Normal Sleep guide 2020–21 | India / parent guide | Back position, room-sharing without bed-sharing, separate cot and clear space | Its date/context must be stated; does not resolve the separate IAP newborn-guide contradiction |
+| CDC | US / public health | Anti-shaking and caregiver-support prevention message | Indian hotline/contact details |
+| IAP Newborn guide 2020–21 | India / parent guide | Back position, firm mattress and a conflicting same-bed recommendation | Cannot be treated as a unified or updated IAP sleep policy |
+| IAP Normal Sleep guide 2020–21 | India / parent guide | Back position, room-sharing without bed-sharing, separate cot and clear space | Its date/context must be stated; does not resolve the separate IAP newborn-guide contradiction |
 | Bilgin et al. | International evidence / systematic review | Educational support and parent stress/anxiety findings | Guaranteed intervention effects or infant medication/supplement recommendations |
 | WHO 2019 | Global / guideline | Sleep duration is its own topic | Safe surface/position/SUID prevention protocol |
 
@@ -220,7 +223,8 @@
 
 ## Outstanding verification checklist
 
-- [ ] Re-attempt NHM SSBSK 2026 PDF page-image inspection when screenshot access is available.\n- [ ] Re-attempt IAP B05-S11 Q4 page-image inspection; retain its extracted-text-only status until then.
+- [ ] Re-attempt NHM SSBSK 2026 PDF page-image inspection when screenshot access is available.
+- [ ] Re-attempt IAP B05-S11 Q4 page-image inspection; retain its extracted-text-only status until then.
 - [ ] Re-attempt 2018 NHM booklet page-image inspection; retain its historical/appraisal-only boundary.
 - [ ] Directly inspect the detailed AAP 2022 policy statement and technical report; current claims remain limited to the AAP summary-page text until then.
 - [ ] Read and appraise the complete Bilgin et al. 2026 article, especially search strategy, risk-of-bias methods, subgroup/generalisation and outcomes.
