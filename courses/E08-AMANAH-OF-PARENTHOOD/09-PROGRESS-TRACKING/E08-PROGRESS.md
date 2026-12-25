@@ -27,7 +27,7 @@
 |---|---:|---:|---:|---:|---:|
 | A — Preconception and Pregnancy | 8 | 8 | 0 | 8 (A01–A08 v0.1) | 0 |
 | B — Birth to Six | 8 | 8 | 0 | 8 (B01–B08 v0.1) | 0 |
-| C — Ages Seven to Twelve | 8 | 8 | 0 | 8 (C01–C02 v0.2; C03–C08 v0.1) | 0 |
+| C — Ages Seven to Twelve | 8 | 8 | 0 | 8 (C01–C03 v0.2; C04–C08 v0.1) | 0 |
 | D — Adolescence to Adulthood | 10 | 10 | 0 | 10 (D01–D02 and D07 v0.2; D03–D06 and D08–D10 v0.1) | 0 |
 | E — Jewish Chinuch Comparative Study | 8 | 8 | 0 | 5 (E01–E03 v0.2; E04–E05 v0.1) | 0 |
 | **Total** | **42** | **42** | **0** | **38 DRAFT-AUTHORIZED chapter directions** | **0** |
