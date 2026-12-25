@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1120" viewBox="0 0 1600 1120" role="img" aria-labelledby="title desc">
+<title id="title">نوجوان اور والدین کا ڈیجیٹل خودمختاری معاہدہ</title>
+<desc id="desc">Six domains for a transparent family digital autonomy agreement: purpose and priorities, privacy, consent, AI verification, proportionate oversight, and help-seeking with review.</desc>
+<defs><style>
+.bg{fill:#f5f7fa}.navy{fill:#17324d}.card{fill:#fff;stroke:#b8c8d6;stroke-width:3}.soft{fill:#e8f0f6;stroke:#bdccd8;stroke-width:2}
+.h1{font-family:'Noto Nastaliq Urdu','Noto Naskh Arabic',sans-serif;font-size:42px;font-weight:700;fill:#fff;text-anchor:middle}
+.sub{font-family:'Noto Naskh Arabic',sans-serif;font-size:23px;fill:#e6eef5;text-anchor:middle}
+.head{font-family:'Noto Nastaliq Urdu','Noto Naskh Arabic',sans-serif;font-size:29px;font-weight:700;fill:#17324d;text-anchor:end}
+.body{font-family:'Noto Naskh Arabic',sans-serif;font-size:21px;fill:#2b3c4d;text-anchor:end}
+.foot{font-family:'Noto Naskh Arabic',sans-serif;font-size:23px;fill:#17324d;text-anchor:middle}
+.num{fill:#17324d}.nt{font:700 24px Arial;fill:#fff;text-anchor:middle}
+</style></defs>
+<rect class="bg" width="1600" height="1120"/><rect class="navy" width="1600" height="150"/>
+<text class="h1" x="800" y="72">نوجوان اور والدین کا ڈیجیٹل خودمختاری معاہدہ</text>
+<text class="sub" x="800" y="118">مشترکہ گفتگو، واضح حدود اور وقتاً فوقتاً نظرثانی</text>
+<g>
+<rect class="card" x="70" y="205" width="700" height="205" rx="22"/>
+<circle class="num" cx="710" cy="245" r="27"/><text class="nt" x="710" y="253">1</text>
+<text class="head" x="670" y="300">مقصد اور ترجیح</text>
+<text class="body" x="670" y="345">کون سے tools کیوں استعمال ہوں گے؟ نوجوان کی اپنی ترجیح کیا ہے؟</text>
+<rect class="card" x="830" y="205" width="700" height="205" rx="22"/>
+<circle class="num" cx="1470" cy="245" r="27"/><text class="nt" x="1470" y="253">2</text>
+<text class="head" x="1430" y="300">رازداری اور ذاتی معلومات</text>
+<text class="body" x="1430" y="345">نام، مقام، اسکول، تصاویر، آواز اور اکاؤنٹ معلومات کی حد کیا ہے؟</text>
+<rect class="card" x="70" y="455" width="700" height="205" rx="22"/>
+<circle class="num" cx="710" cy="495" r="27"/><text class="nt" x="710" y="503">3</text>
+<text class="head" x="670" y="550">رضامندی اور دوسروں کا احترام</text>
+<text class="body" x="670" y="595">کسی کی تصویر، آواز یا نجی گفتگو share کرنے سے پہلے اجازت لیں۔</text>
+<rect class="card" x="830" y="455" width="700" height="205" rx="22"/>
+<circle class="num" cx="1470" cy="495" r="27"/><text class="nt" x="1470" y="503">4</text>
+<text class="head" x="1430" y="550">AI مواد کی تصدیق</text>
+<text class="body" x="1430" y="595">اصل ماخذ، تاریخ، سیاق اور آزاد ثبوت جانچیں؛ غیر یقینی لکھیں۔</text>
+<rect class="card" x="70" y="705" width="700" height="205" rx="22"/>
+<circle class="num" cx="710" cy="745" r="27"/><text class="nt" x="710" y="753">5</text>
+<text class="head" x="670" y="800">شفاف اور متناسب نگرانی</text>
+<text class="body" x="670" y="845">مقصد، حد، مدت اور نظرثانی نوجوان کو واضح بتائیں۔</text>
+<rect class="card" x="830" y="705" width="700" height="205" rx="22"/>
+<circle class="num" cx="1470" cy="745" r="27"/><text class="nt" x="1470" y="753">6</text>
+<text class="head" x="1430" y="800">مدد اور جائزہ</text>
+<text class="body" x="1430" y="845">پریشانی میں کس سے بات کریں گے؟ معاہدہ کب دوبارہ دیکھیں گے؟</text>
+</g>
+<rect class="soft" x="150" y="950" width="1300" height="100" rx="20"/>
+<text class="foot" x="800" y="1010">یہ معاہدہ سزا یا خفیہ نگرانی نہیں — باہمی اعتماد اور محفوظ مدد کا منصوبہ ہے۔</text>
+</svg>
