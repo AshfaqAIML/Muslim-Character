@@ -2,7 +2,7 @@
 ## A Bounded Comparison: Selected Jewish Chinuch and Islamic Tarbiyah
 ### استاد کے لیے تدریسی اور تقابلی رہنما
 
-**Version:** v0.1 — limited working package  
+**Version:** v0.2 — expanded teaching and assessment guide  
 **Authorization:** DRAFT-AUTHORIZED for E07 only; outline and source plan remain unapproved  
 **Duration:** 115 minutes (90-minute adaptation provided)  
 **Audience:** advanced learners who have completed E01–E06 and D08 comparative-method prerequisites  
@@ -24,19 +24,19 @@
 - ذاتی مذہبی شناخت، خاندانی تقسیمِ کار یا حساس تجربے کے انکشاف پر اصرار نہ کریں۔
 - کسی halakhic یا Hanafi/Barelvi مسئلے پر فتویٰ نہ دیں؛ متعلقہ specialist سے رجوع ضروری ہے۔
 
-## 115 منٹ کا تدریسی منصوبہ
+## 120 منٹ کا تدریسی منصوبہ
 
 | وقت | مرحلہ | استاد کا کام | طالب علم کا ثبوت |
 |---:|---|---|---|
-| 0–10 | Opening claim | “Chinuch اور tarbiyah ایک ہی چیز ہیں؟” کے سوال پر ابتدائی classification لیں | اصطلاحی فرق |
-| 10–22 | Research question | وسیع تقابلی سوال کو ایک محدود اکائی میں تبدیل کروائیں | ایک جملے کا bounded question |
-| 22–40 | Jewish text pair | Deuteronomy 6:4–9 اور Kiddushin 29a–29b الگ پڑھیں | source/genre cards |
-| 40–58 | Islamic text pair | Qur'an 31:13–19 اور 66:6؛ Hadith Bukhari 7138 کی source categories | source/genre cards |
-| 58–70 | Interpretive layer | Rambam, tafsir اور selected research leads کی حیثیت واضح کریں | interpretation vs primary text |
-| 70–90 | Comparison matrix | similarity, difference, asymmetry, non-comparability کی مثالیں حل کریں | completed matrix |
-| 90–105 | Applied case lab | blog claim کو evidence-based bounded statement میں تبدیل کروائیں | audit response |
-| 105–112 | Assessment | آٹھ سوالات میں سے منتخب self-test | written answers |
-| 112–115 | Exit ticket | “ایک مماثلت، ایک فرق، ایک unknown” | تین bounded statements |
+| 0–8 | Opening classification | اصطلاحی دعوے کو پہلے سے طے شدہ جواب کے بغیر classify کروائیں | دو الگ context cards |
+| 8–20 | Question design | ایک وسیع سوال کو واضح unit اور bounded research question میں بدلیں | قابلِ جواب سوال |
+| 20–36 | Jewish source pair | Deuteronomy اور Kiddushin کو الگ genres کے طور پر پڑھائیں | source/genre/claim cards |
+| 36–52 | Islamic source pair | Qur'an 31، Qur'an 66، Hadith اور tafsir کے درجے الگ کریں | چار source-class records |
+| 52–66 | Interpretation layer | Rambam اور دو named tafsir examples کی حیثیت واضح کریں | text vs interpretation map |
+| 66–82 | Claim-fit lab | claim type کے مطابق موزوں اور ناموزوں evidence پہچنوائیں | completed claim-fit sheet |
+| 82–100 | Comparison matrix | similarity، difference، asymmetry، unknown اور non-comparability مکمل کروائیں | traceable matrix |
+| 100–114 | Fictional case lab | تین فرضی cases پر group calibration؛ کسی learner سے ذاتی disclosure نہ لیں | case verdict + correction |
+| 114–120 | Assessment/exit ticket | ایک similarity، ایک difference، ایک asymmetry اور دو unknowns لکھوائیں | bounded exit response |
 
 ### 90 منٹ کا متبادل
 افتتاح 5 منٹ؛ question design 8؛ Jewish reading 15؛ Islamic reading 15؛ matrix 20؛ case lab 17؛ exit ticket 10 منٹ۔ کم وقت میں بھی دونوں طرف primary-source reading حذف نہ کریں۔
@@ -45,12 +45,14 @@
 
 | Outcome | Assessment evidence | Acceptable performance |
 |---|---|---|
-| O1 — اصطلاحات | Chinuch/Tarbiyah context cards | الگ زبان، سیاق اور مفہوم |
-| O2 — source categories | source classification table | genre اور authority درست |
-| O3 — bounded question | one-sentence question | ایک واضح، قابلِ جواب unit |
-| O4 — two-sided reading | source notes | ہر روایت اپنے ماخذ سے |
-| O5 — comparison logic | comparison matrix | similarity/difference/asymmetry واضح |
-| O6 — bounded conclusion | 300–450 word response | قابلِ trace نتیجہ اور unknowns |
+| O1 — اصطلاحات | Chinuch/Tarbiyah context cards | دونوں اصطلاحات الگ language, context اور author-use کے ساتھ |
+| O2 — source categories | source classification table | scripture، Talmud، codification، Qur'an، Hadith اور tafsir درست الگ |
+| O3 — bounded question | one-sentence research question | واضح unit، audience اور scope |
+| O4 — two-sided reading | source notes | ہر روایت اپنے primary text/authority سے |
+| O5 — comparison logic | comparison matrix | similarity، difference، asymmetry، unknown اور non-comparability الگ |
+| O6 — diversity/limits | case verdict | کسی ایک فرد، ادارے یا مکتب کو پوری روایت کا نمائندہ نہ بنانا |
+| O7 — claim fit | claim-to-source sheet | textual، interpretive، normative اور empirical claims کے لیے موزوں evidence |
+| O8 — bounded conclusion | 450–600 word response | traceable conclusion، دو unknowns اور reviewer questions |
 
 ## Teaching notes: منتخب ماخذ
 
@@ -131,3 +133,49 @@
 - [ ] Matrix and visuals were used.
 - [ ] The conclusion stated at least one unknown.
 
+
+
+## v0.2 model-reading and case calibration
+
+### Model reading 1 — Deuteronomy 6:4–9 and Qur'an 31:13–19
+**Question:** Do both selected passages connect religious formation with the family?
+
+**Expected answer:** Yes, at a narrow thematic level: Deuteronomy links instruction and remembrance with children and ordinary daily settings; Qur'an 31 presents Luqman's advice to his son across theological and ethical themes. They are not the same genre or proposition. Deuteronomy is a Torah passage in the Shema context; Luqman is a Qur'anic admonitory narrative. The comparison cannot establish present-day household practice or equivalent legal duties.
+
+### Model reading 2 — Kiddushin and Bukhari 7138
+**Question:** Do both texts assign fathers the same teaching obligation?
+
+**Expected answer:** No. Kiddushin 29a:10 and 29b:8–9 discuss a particular father–son Torah teaching duty and a specific legal argument concerning women's obligation. Bukhari 7138 presents a wider stewardship/answerability framework, including differentiated household spheres. The Hadith should not be converted into a modern time-use survey, and the Talmudic discussion should not be treated as a family-practice census. The comparison identifies a shared concern with responsibility but an asymmetry in question and source genre.
+
+### Model reading 3 — Qur'an 66:6 and named tafsir
+**Question:** Is a commentary quote interchangeable with the verse?
+
+**Expected answer:** No. The verse is Qur'anic text; Ma'arif al-Qur'an and al-Qurtubi are named interpretive works. A reader should cite the verse and commentary separately, give edition/volume/page when available, and avoid claiming that two selected commentaries represent all tafsir or every legal school.
+
+### Fictional case calibration A — blog post and two unequal examples
+**Model verdict:** Reject the blog's broad “father vs mother” conclusion. It juxtaposes an institution description with one interview and hides source genre, sample and unit. Replace it with: “The selected sources discuss family education and responsibility in different genres; they do not establish a universal division of teaching labour.”
+
+### Fictional case calibration B — unlike schools
+**Model verdict:** Two institutions in different countries and with different age ranges cannot establish “Jewish education is curricular; Islamic education is domestic.” Ask for comparable settings, ages, subjects, time measures and recruitment. Limit the claim to the named schools until a balanced study exists.
+
+### Fictional case calibration C — verse and exegesis
+**Model verdict:** Record Qur'an 66:6, Ma'arif al-Qur'an and al-Qurtubi in separate rows. Compare their wording only after edition and passage collation. No single tafsir is to be called the only agreed meaning without qualified review.
+
+## Self-assessment answer guidance
+
+1. The terms come from different languages and intellectual histories; translation overlap does not prove equivalence.
+2. Deuteronomy associates instruction with home, travel, lying down and rising; translation choices must be named.
+3. Deuteronomy is Torah scripture; Kiddushin is a rabbinic legal discussion about a specific duty.
+4. Luqman 31:13–19 includes tawhid, gratitude, parents, prayer, ethical conduct, patience and humility.
+5. Verse 31:15 distinguishes kindness to parents from obedience in a matter that conflicts with faith; exact interpretation remains within tafsir scholarship.
+6. Bukhari 7138 is Hadith about stewardship/answerability; Kiddushin is a specific Talmudic legal discussion.
+7. Similarity is a shared feature; difference is a distinct feature; asymmetry is unequal evidence; non-comparability is where the units cannot be measured by one valid scale.
+8. One example lacks population coverage and cannot represent a full religious tradition.
+9. The verse and each named commentary must be separate citations with edition/location details.
+10. Collection, book/chapter, numbering and wording are needed to avoid false equivalence between parallel reports.
+11. Match country, age, community, setting, sample recruitment, measure and period, or explicitly state the mismatch.
+12. Stop or narrow the comparison where no defensible shared unit or adequate evidence exists.
+
+## Rubric calibration and critical-error response
+
+The existing 40-point rubric remains criterion-referenced. A response can score well only when the learner accurately classifies both sides, documents claim-to-source fit and states limits. A critical error is not offset by points elsewhere: ask the learner to correct religious stereotyping, unsupported universalisation, conflation of text and interpretation, or a legal/clinical conclusion before reassessment. The instructor must not resolve specialist religious questions from personal authority; log the question for qualified review.
