@@ -2,7 +2,7 @@
 
 **Last updated:** 25 December 2026  
 **Branch:** main  
-**State:** architecture created; C03/C04/C05 overlap desk audit complete; Courses A–E outline v1.1 revisions drafted (42/42); limited working-draft authorization is recorded for A01, A02, A03, A04, A05, A06, A07, A08, B01, B02, B03, B04, B05, B06, B07, B08, C01, C02, C03, C04, C05, C06, C07, C08, D01, D02, D03, D04, D05, D06, D07, D08, D09, D10, E01, E02, E03, E04, E05, E06, E07, E08 only; D02–D04 and D08 have completed v0.2 DRAFT-AUTHORIZED teaching-unit expansions; D01–D08 are v0.2 Course D packages and D09–D10 remain v0.1; no formal outline approvals or named reviewer appointments recorded.  
+**State:** architecture created; C03/C04/C05 overlap desk audit complete; Courses A–E outline v1.1 revisions drafted (42/42); limited working-draft authorization is recorded for A01, A02, A03, A04, A05, A06, A07, A08, B01, B02, B03, B04, B05, B06, B07, B08, C01, C02, C03, C04, C05, C06, C07, C08, D01, D02, D03, D04, D05, D06, D07, D08, D09, D10, E01, E02, E03, E04, E05, E06, E07, E08 only; D02–D08 have completed v0.2 DRAFT-AUTHORIZED teaching-unit expansions; D01–D08 are v0.2 Course D packages and D09–D10 remain v0.1; no formal outline approvals or named reviewer appointments recorded.  
 **Permanent catalogue status:** pending owner approval.
 
 ## Architecture inventory
@@ -16,7 +16,7 @@
 | Specialist pathway READMEs | 3 | 3 | Draft |
 | Source-register categories | 7 | 7 | Research leads only; verification pending |
 | Assessment/worksheet templates | 5 | 5 | Draft |
-| Visual standards | 1 | 1 | Draft; A01–A08, B01–B08, C01–C08, D01–D10 and E01–E08 each have two separate SVG sources; A08, B03, B07, B08, C01, C04, C06, C07, C08, D01, D02, D03, D04, D05, D06, D07, D09, D10 and E01–E08 rendered at 1600 × 1100 or chapter-specific dimensions and visually inspected; independent external Urdu/RTL and accessibility review pending |
+| Visual standards | 1 | 1 | Draft; A01–A08, B01–B08, C01–C08, D01–D10 and E01–E08 each have two separate SVG sources; A08, B03, B07, B08, C01, C04, C06, C07, C08, D01, D02, D03, D04, D05, D06, D07, D08, D09, D10 and E01–E08 rendered at 1600 × 1100 or chapter-specific dimensions and visually inspected; independent external Urdu/RTL and accessibility review pending |
 | Instructor resource framework | 1 | 1 | Draft; A01–A08, B01–B08, C01–C08, D01–D10 and E01–E08 instructor answer keys created, review pending |
 | Scholarly review framework | 2 | 2 | Framework and reviewer matrix present; appointments pending |
 | Progress / decision records | 4 | 6 | Includes approval and reviewer-assignment registers |
@@ -52,7 +52,7 @@ A revised outline draft is not formal approval. The live owner register records 
 | Educational assessment review | OPEN |
 | Urdu/Arabic language review | OPEN |
 | Visual/accessibility review | OPEN |
-| 42 learner/instructor chapter packages/artifact sets (A01–A08, B01–B08, C01–C08, D01–D10, E01–E08) | Present; D02–D04 v0.2 teaching-unit working packages are DRAFT-AUTHORIZED; specialist/legal/clinical review pending |
+| 42 learner/instructor chapter packages/artifact sets (A01–A08, B01–B08, C01–C08, D01–D10, E01–E08) | Present; D01–D08 are v0.2 Course D teaching-unit working packages and D09–D10 remain v0.1; specialist/source/language review pending |
 | Platform/CMS integration | NOT STARTED |
 | Publication | NOT STARTED |
 
