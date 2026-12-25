@@ -16,7 +16,7 @@
 | Specialist pathway READMEs | 3 | 3 | Draft |
 | Source-register categories | 7 | 7 | Research leads only; verification pending |
 | Assessment/worksheet templates | 5 | 5 | Draft |
-| Visual standards | 1 | 1 | Draft; A01–A08, B01–B06, C01–C06 and D01–D06 each have two separate SVG sources; A08, B03, C04, C06, D01, D02, D03, D04 and D05 rendered at 1600 × 1120 or chapter-specific dimensions and visually inspected; external review pending |
+| Visual standards | 1 | 1 | Draft; A01–A08, B01–B06, C01–C06 and D01–D06 each have two separate SVG sources; A08, B03, C04, C06, D01, D02, D03, D04, D05 and D06 rendered at 1600 × 1120 or chapter-specific dimensions and visually inspected; external review pending |
 | Instructor resource framework | 1 | 1 | Draft; A01–A08, B01–B06, C01–C06 and D01–D06 instructor answer keys created, review pending |
 | Scholarly review framework | 2 | 2 | Framework and reviewer matrix present; appointments pending |
 | Progress / decision records | 4 | 6 | Includes approval and reviewer-assignment registers |
