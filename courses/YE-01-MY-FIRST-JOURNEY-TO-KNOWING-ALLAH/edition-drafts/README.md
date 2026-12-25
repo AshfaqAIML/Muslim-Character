@@ -14,7 +14,7 @@ See the repository-level [PENDING-WORK.md](../../../progress-status/09-progress-
 
 | Chapter | Title | Draft | Answer key | Status |
 |---:|---|---|---|---|
-| 1 | اللہ تعالیٰ کون ہیں؟ | [Chapter 1](./CHAPTER-01-ALLAH-TAALA-KON-HAIN.md) | [Answer key](./answer-keys/CHAPTER-01-ANSWER-KEY.md) | First editorial rewrite completed; review pending |
+| 1 | اللہ تعالیٰ کون ہیں؟ | [Chapter 1 v0.2](./CHAPTER-01-ALLAH-TAALA-KON-HAIN.md) | [Answer key v0.2](./answer-keys/CHAPTER-01-ANSWER-KEY.md) | First editorial refinement complete; two SVGs embedded; independent review pending |
 | 2 | اللہ تعالیٰ ہمارے خالق ہیں | [Chapter 2](./CHAPTER-02-ALLAH-TAALA-HAMARE-KHALIQ-HAIN.md) | [Answer key](./answer-keys/CHAPTER-02-ANSWER-KEY.md) | First editorial rewrite completed; review pending |
 | 3 | اللہ تعالیٰ ایک ہیں | [Chapter 3](./CHAPTER-03-ALLAH-TAALA-EK-HAIN.md) | [Answer key](./answer-keys/CHAPTER-03-ANSWER-KEY.md) | First Urdu-first editorial rewrite completed; review pending |
 | 4 | اللہ تعالیٰ ہمارے مالک اور پروردگار ہیں | [Chapter 4](./CHAPTER-04-ALLAH-TAALA-HAMARE-MALIK-AUR-PARWARDIGAR-HAIN.md) | [Answer key](./answer-keys/CHAPTER-04-ANSWER-KEY.md) | First Urdu-first editorial rewrite completed; review pending |
@@ -77,7 +77,8 @@ See the repository-level [PENDING-WORK.md](../../../progress-status/09-progress-
 ## Editing principles used in Chapters 1–2
 
 - The original Word manuscript was inspected directly; the rewrite is not based only on flattened Markdown extraction.
-- Chapter 1 introduces Allah as Rabb, our relationship with Him, His mercy, His uniqueness and the message of Surah al-Ikhlas.
+- Chapter 1 v0.2 introduces Allah as Rabb, our relationship with Him, His mercy and uniqueness, and the message of Surah al-Ikhlas. It distinguishes prescribed worship from other good deeds, makes the boundary with Chapter 2 explicit, marks personal reflection optional/private and adapts the gratitude task for differing learner circumstances.
+- Chapter 1 now embeds two non-depictive SVGs: [Knowing Allah concept map](./visuals/CHAPTER-01-ALLAH-KNOWING-ALLAH-CONCEPT-MAP.svg) and [Qur'an / translation / explanation layers](./visuals/CHAPTER-01-QURAN-TRANSLATION-EXPLANATION-LAYERS.svg). Both were rendered at 1600 × 1100 and internally inspected; independent accessibility review remains pending.
 - Chapter 2 focuses on creation, natural signs, the distinction between human manufacturing and divine creation, and care for living things.
 - The two chapters were edited together to reduce repeated explanations.
 - Qur'anic Arabic excerpts are kept separate from child-friendly explanatory meanings.
@@ -88,7 +89,8 @@ See the repository-level [PENDING-WORK.md](../../../progress-status/09-progress-
 
 - Source recovery and duplicate/missing-section audit: complete for the supplied DOCX.
 - Chapter 1–2 structural outline and source-reference locator audit: complete.
-- Chapter 1–2 first editorial rewrite and answer keys: drafted.
+- Chapter 1 first editorial rewrite and answer key: refined to v0.2 with two internal-QA visuals; printed-source, language, educational and scholarly review pending.
+- Chapter 2 first editorial rewrite and answer key: drafted; review pending.
 - Chapter 3 first Urdu-first editorial rewrite and answer key: drafted; editorial, educational and scholarly review pending.
 - Chapter 4 first Urdu-first editorial rewrite and answer key: drafted; editorial, educational and scholarly review pending.
 - Chapter 5 first Urdu-first editorial rewrite and answer key: drafted; editorial, educational and scholarly review pending.
