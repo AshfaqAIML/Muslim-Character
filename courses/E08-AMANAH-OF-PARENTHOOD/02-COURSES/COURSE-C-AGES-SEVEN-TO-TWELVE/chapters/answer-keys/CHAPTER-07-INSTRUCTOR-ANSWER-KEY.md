@@ -2,7 +2,7 @@
 
 **عنوان:** خاندانی میڈیا معاہدے: رازداری، ڈیجیٹل پلیٹ فارم کی سمجھ اور بڑھتی ہوئی خودمختاری  
 **Chapter:** E08 Course C — C07  
-**Version:** 0.1 — instructor working draft  
+**Version:** 0.2 — expanded instructor working draft  
 **Date:** 25 December 2026  
 **Status:** DRAFT-AUTHORIZED for C07 only; specialist, legal (if statutory claims remain), Urdu, accessibility and publication review pending.
 
@@ -163,3 +163,88 @@
 - Child online-safety, digital/media literacy, data privacy, child-development/family, safeguarding, legal (اگر statutory claims رہیں) اور Urdu/accessibility reviewers unassigned ہیں۔
 - کوئی source VERIFIED-FOR-SCOPE نہیں۔
 - DOCX/PDF exports، platform integration اور publication approval باقی ہیں۔
+
+---
+
+# C07 v0.2 — Instructor expansion and calibration
+**Revision date:** 25 December 2026  
+**Status:** Limited working draft; outline, legal, specialist, language and publication approvals remain pending.
+
+## 120-minute teaching plan
+
+| وقت | سیشن | تدریسی طریقہ | مطلوبہ نتیجہ |
+|---|---|---|---|
+| 0–10 منٹ | مواقع اور خدشات | مقصد/مواد/رابطہ/اثر کی مثالیں | ہر ڈیجیٹل سرگرمی کو یکساں نہ سمجھنا |
+| 10–25 منٹ | پلیٹ فارم literacy | سات سوالات اور live-source/version worksheet | سرکاری ماخذ، تاریخ، ورژن اور محدودیت |
+| 25–40 منٹ | privacy environment audit | مشترکہ آلہ، permissions اور sharenting case | کم سے کم ڈیٹا اور بالغوں کی ذمہ داری |
+| 40–55 منٹ | media balance | WHO recommendation اور family routine case | recreational sedentary use بمقابلہ تمام screen use |
+| 55–75 منٹ | child voice/autonomy | عمر/صلاحیت کے فرضی scenarios | شفاف، متناسب اور بدلتی نگرانی |
+| 75–90 منٹ | family agreement design | چھوٹے گروپ میں ایک صفحے کا معاہدہ | مقصد، مدد، والدین کا کردار، review |
+| 90–105 منٹ | online incident response | scenario cards؛ کوئی حقیقی مواد نہیں | non-blaming، no-forwarding، safe referral |
+| 105–120 منٹ | assessment/debrief | 40-point rubric اور critical errors | مکمل قابلِ عمل منصوبہ |
+
+## Facilitator safeguards
+
+- کسی شریک سے اس کے بچے کا فون، چیٹ، تصاویر، اکاؤنٹ یا passwords دکھانے کو نہ کہیں۔
+- کوئی حقیقی ہراسانی، sextortion یا جنسی تصویر کلاس میں پیش نہ کریں؛ صرف متن کی سطح کے غیر تفصیلی fictional cases استعمال کریں۔
+- شرکاء سے اپنے بچوں کے مخصوص انکشافات یا خاندان کی نجی صورت حال بیان کرنے پر اصرار نہ کریں۔
+- خفیہ surveillance، spyware، account takeover یا شریک حیات/بچے کے پیغامات تک غیر مجاز رسائی کو سکھانے یا جائز قرار دینے سے گریز کریں۔
+- کسی جنسی/نجی تصویر یا ویڈیو کو ڈاؤن لوڈ، forward یا گروپ میں دکھانے کی اجازت نہ دیں۔
+- اگر حقیقی disclosure سامنے آئے تو مشق روکیں، کم سے کم معلومات سنیں، ادارے کے safeguarding lead/مقررہ طریقہ کار کو فعال کریں اور خود تفتیش نہ کریں۔
+- shared-device، کم bandwidth، disability/accessibility، مختلف زبانوں اور محدود خاندانی وسائل کے متبادل لازماً شامل ہوں۔
+- screen time کو بچے کی نیکی، ذہانت، والدین کی اہلیت یا خاندان کی سماجی حیثیت کا پیمانہ نہ بنائیں۔
+
+## Assessment case A — Shared phone and a new multiplayer game
+
+**Case:** ایک گھر میں آلہ مشترکہ ہے۔ بارہ سالہ بچہ multiplayer گیم چاہتا ہے؛ گیم contacts اور microphone permission مانگتی ہے، in-app purchase دکھاتی ہے اور chat بھی رکھتی ہے۔ اشتہار عمر اور privacy کے بارے میں کوئی واضح تفصیل نہیں دیتا۔
+
+**ماڈل جواب:** پہلے اصل developer، current version، age guidance، privacy notice، permissions، chat/voice interaction، purchase controls اور report/block mechanism کی سرکاری معلومات دیکھیں۔ ہر permission کو خودکار طور پر غلط یا ضروری نہ کہیں؛ مقصد کے لحاظ سے جانچیں۔ shared device پر adult account، payment app اور private messages محفوظ رہیں۔ بچے کے ساتھ unknown contact کے اصول اور trusted adult طے ہوں۔ اگر عمر، data use یا safety features واضح نہ ہوں تو مؤقت طور پر منظوری روکنا مناسب ہو سکتا ہے۔ خفیہ طور پر ہر پیغام پڑھنا اس مسئلے کا default حل نہیں۔
+
+**ناقص جواب:** “سب گیم خطرناک ہیں”، “بچے کا ہر message روزانہ پڑھو”، یا “دوست کھیلتے ہیں تو محفوظ ہو گا”۔
+
+## Assessment case B — A parent posts a child's school photograph
+
+**Case:** ایک والد نے بچے کی تصویر public profile پر شیئر کی ہے؛ تصویر میں اسکول کا logo، نام کا tag اور تقریب کا مقام بھی دکھائی دیتا ہے۔ بچہ کہتا ہے کہ اسے یہ تصویر پسند نہیں۔
+
+**ماڈل جواب:** بالغ پوسٹ کے audience اور privacy settings کا جائزہ لے، قابلِ عمل حد تک اسے محدود/ہٹائے، بچے کی بات سنے اور آئندہ پوسٹ سے پہلے رائے لینے کا طریقہ طے کرے۔ بچے کو یہ نہ کہیں کہ “یہ میری تصویر ہے، تمہارا حق نہیں”۔ کسی ایک پوسٹ سے مستقبل کے قطعی نقصان کا دعویٰ بھی نہ کیا جائے۔
+
+**ناقص جواب:** بچے کو شرمندہ کرنا، اس کی رائے رد کرنا، یا تصویر مزید لوگوں کو دکھا کر پوچھنا کہ وہ کیا سوچتے ہیں۔
+
+## Assessment case C — A child reports a frightening message
+
+**Case:** بچہ بتاتا ہے کہ گیم چیٹ میں ایک اکاؤنٹ نے اسے راز رکھنے، ذاتی تصویر بھیجنے اور اکیلے بات کرنے پر دباؤ ڈالا ہے۔
+
+**ماڈل جواب:** بچے کا شکریہ ادا کریں؛ الزام یا تفصیلی تفتیش نہ کریں؛ بچے کو اس رابطے سے مزید مشغول نہ ہونے میں مدد دیں؛ فوری خطرہ دیکھیں؛ نامناسب/جنسی تصویر طلب یا forward نہ کریں؛ صرف کم سے کم واقعہ نوٹ کریں؛ platform report اور مناسب child-protection/police/safeguarding route تک رسائی کے لیے ذمہ دار بالغ یا اہلکار سے رابطہ کریں۔ بچے کو بتائیں کہ وہ مشکل میں نہیں اور مدد مانگنے پر سزا نہیں ہو گی۔
+
+**Critical failure:** تصویر download یا forward کرنا، بچے کو قصوروار کہنا، مشتبہ شخص سے خود رابطہ کر کے تفتیش کرنا، یا disclosure کو راز رکھنے کا وعدہ کرنا۔
+
+## Assessment rubric — 40 marks
+
+| معیار | نمبر | اعلیٰ کارکردگی کے شواہد |
+|---|---:|---|
+| پلیٹ فارم/ماخذ کی جانچ | 8 | سرکاری ماخذ، تاریخ، version، عمر/account scope، permissions اور gaps واضح |
+| privacy/data minimisation | 8 | معلومات، location، images، access permissions، shared device اور adult accounts کا جائزہ |
+| قابلِ عمل family agreement | 8 | مقصد، وقت/مقام، رابطہ، خریداری، help route، adult commitments اور review date |
+| proportionate oversight | 6 | شفاف، مقصدی، کم سے کم مداخلت؛ خطرے میں محدود escalation |
+| child voice/autonomy | 4 | بچے کی بات، سوال، قابلِ رسائی متبادل اور عمر/صلاحیت کے مطابق بڑھتی شمولیت |
+| safeguarding response | 6 | non-blaming response، no-forwarding rule، no-investigation boundary اور referral |
+
+## Rubric calibration and critical errors
+
+- 34–40: مضبوط منصوبہ؛ صرف معمولی وضاحت یا مقامی موافقت درکار۔
+- 27–33: قابلِ قبول، مگر کم از کم ایک حصہ (privacy، adult role یا help route) بہتر کرنا ہوگا۔
+- 20–26: بنیادی تصور موجود، لیکن کئی عملی اجزا غائب؛ دوبارہ کام درکار۔
+- 0–19: معاہدہ قابلِ عمل نہیں یا safeguarding/ privacy کی سمجھ ناکافی۔
+- **Critical errors:** child disclosure پر سزا؛ جنسی/نجی تصویر کو download یا آگے بھیجنا؛ خود تفتیش؛ spyware/secret surveillance کو default بنانا؛ خطرہ سامنے آنے پر مدد روکنا۔ ان میں سے کوئی بھی غلطی مجموعی نمبر سے الگ remediation اور reassessment کا تقاضا کرتی ہے۔
+
+## Transfer assignment
+
+ایک غیر حقیقی، anonymised household scenario سے:
+1. چھ جہتی family media environment audit؛
+2. platform/source/version appraisal؛
+3. ایک صفحے کا family media agreement؛
+4. دو مختلف سطحوں کی age/accessibility adaptations؛
+5. ایک incident-response boundary card؛
+6. 30 دن بعد review کرنے کے تین measurable سوالات۔
+
+حقیقی child's account، screenshot، image، password یا private message جمع نہ کریں۔
