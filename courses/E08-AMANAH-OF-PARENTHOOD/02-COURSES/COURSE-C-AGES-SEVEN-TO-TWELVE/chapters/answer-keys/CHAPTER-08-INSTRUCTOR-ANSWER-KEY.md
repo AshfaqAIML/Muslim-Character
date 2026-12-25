@@ -1,7 +1,7 @@
 # C08 — Instructor Answer Key and Assessment Guide
 
 **باب:** خاندانی ذمہ داری میں منصفانہ حصہ: مہارت کی تربیت، والدین کا بدل بنائے بغیر  
-**Version:** v0.1 · **Prepared:** 25 December 2026  
+**Version:** v0.2 · **Prepared:** 25 December 2026  
 **Status:** Limited working draft; specialist and Urdu review pending.
 
 ## تدریسی مقصد
@@ -106,7 +106,7 @@
 
 Child and Adolescent Labour (Prohibition and Regulation) Act, 1986 کے Section 3 اور Child Labour (Prohibition and Regulation) Amendment Rules, 2017 کے Rule 2B کا اصل متن دستیاب ہے۔ Rule 2B خاندان کے کاروبار میں بچے کی مدد کے لیے شرائط بیان کرتا ہے؛ اس میں خطرناک کام، اسکول کے اوقات، 7 p.m.–8 a.m. کا وقفہ، تعلیم پر اثر، آرام/تین گھنٹے کی حد، بالغ یا نوعمر کے متبادل کے طور پر بچے کو استعمال نہ کرنا اور دیگر قانون کی پابندی جیسے نکات ہیں۔ [C08-S09] 
 
-یہ خلاصہ مکمل قانونی مشورہ نہیں۔ ہر مثال کا قانونی نتیجہ نہ نکالیں۔ استاد صرف یہ سکھائے کہ معاشی کام کی شناخت ضروری ہے اور خاندان کو Labour Department یا qualified Indian legal professional سے تازہ مشورہ لینا چاہیے۔ PDF screenshot verification اس review session میں کامیاب نہیں ہوئی؛ ماخذ رجسٹر میں یہ حد درج ہے۔
+یہ خلاصہ مکمل قانونی مشورہ نہیں۔ ہر مثال کا قانونی نتیجہ نہ نکالیں۔ استاد صرف یہ سکھائے کہ معاشی کام کی شناخت ضروری ہے اور خاندان کو Labour Department یا qualified Indian legal professional سے تازہ مشورہ لینا چاہیے۔ پہلے screenshot attempts ناکام ہوئے تھے؛ 25 دسمبر 2026 کو سرکاری PDF کے English متن والے printed pages 10 اور 11 کی page images کامیابی سے دیکھی گئیں۔ یہ visual QA ہے، legal review نہیں۔
 
 ## 40 نکاتی assessment rubric
 
@@ -153,3 +153,95 @@ Child and Adolescent Labour (Prohibition and Regulation) Act, 1986 کے Section 
 - Source-by-source exact-claim verification: pending; no source is VERIFIED-FOR-SCOPE.
 - External SVG accessibility/visual review: pending.
 - DOCX/PDF review exports, platform integration and publication approval: not performed / not authorised.
+
+
+---
+
+# C08 v0.2 — Instructor expansion, case calibration and assessment
+
+**Revision date:** 25 December 2026  
+**Status:** Limited C08 working draft; formal outline, specialist, legal, language and publication approval remain pending.
+
+## 120-minute teaching plan
+
+| وقت | مرحلہ | تدریسی طریقہ | نتیجہ |
+|---|---|---|---|
+| 0–10 منٹ | بنیادی فرق | چار سطحیں: خود نگہداشت، گھریلو تعاون، کاروباری کام، بالغ ذمہ داری کی منتقلی | اصطلاحی خلط سے بچنا |
+| 10–25 منٹ | ذمہ داریوں کا نقشہ | ایک فرضی گھر کے visible/invisible tasks | منصوبہ بندی اور جذباتی محنت بھی دکھانا |
+| 25–40 منٹ | انصاف اور صنف | برابر تعداد بمقابلہ منصفانہ بوجھ | وقت، تکرار، رسائی اور ذمہ داری کا تجزیہ |
+| 40–55 منٹ | صلاحیت اور حفاظت | اوزار، خطرہ، تربیت، accessibility اور adult accountability | محفوظ اور قابلِ رسائی شرکت |
+| 55–70 منٹ | Parentification | instrumental/emotional role transfer اور non-diagnostic boundaries | بالغ کردار کی حد پہچاننا |
+| 70–85 منٹ | FAIR decision tool | case پر F/A/I/R کا اطلاق | رکھیں، redesign، adult responsibility یا refer |
+| 85–100 منٹ | India legal scope | Section 3، Rule 2B، official Gazette اور 2026 Lok Sabha answer کے دائرے | معاشی کام کو عام chores سے الگ رکھنا |
+| 100–115 منٹ | Case redesign | تین فرضی cases پر گروپ کام | قابلِ عمل اور محفوظ منصوبہ |
+| 115–120 منٹ | exit check | ایک critical boundary اور ایک review trigger | بنیادی حد کی یاد دہانی |
+
+## Facilitator safeguards
+
+- کسی شریک سے اپنے بچے کے کام، خاندان کی غربت، بیماری، طلاق، معذوری یا تنازعے کی نجی تفصیل ظاہر کرنے کا مطالبہ نہ کریں۔
+- کسی خاندان کو غربت، مشترکہ رہائش، والدین کی ملازمت یا دستیاب بالغوں کی کمی کی وجہ سے شرمندہ نہ کریں؛ گفتگو کا مرکز ذمہ داری کی منصفانہ تقسیم اور دستیاب مدد ہو۔
+- بچوں کو parentification، neglect یا exploitation کا diagnostic label نہ دیں؛ pattern اور support needs کی زبان استعمال کریں۔
+- فرضی case میں جنس یا معذوری کو stereotype نہ بنائیں؛ بچے کی حقیقی صلاحیت اور رسائی کے مطابق تجزیہ کروائیں۔
+- حفاظتی خطرے والے کام کی demonstration نہ کروائیں؛ چولہا، بجلی، کیمیکل، مشین یا اونچائی کے عملی استعمال سے اجتناب کریں۔
+- کسی حقیقی بچے سے interview، work diary، photograph یا گھر کی نجی معلومات جمع نہ کریں۔
+- معاشی سرگرمی/خاندانی کاروبار پر قانونی فیصلہ نہ دیں؛ statutory source، dates اور legal-review gate واضح رکھیں۔
+- اسلامی روایت کو بچوں پر کسی مخصوص کام کا شرعی وجوب ثابت کرنے کے لیے استعمال نہ کریں؛ Bukhari 5363 کا محدود role-modelling use برقرار رکھیں۔
+- اگر کسی شریک کی بات سے حقیقی بچے کی فوری حفاظت کا خدشہ سامنے آئے تو کلاس exercise روکیں، کم سے کم ضروری بات سنیں اور ادارے کے safeguarding protocol/متعلقہ اہلکار سے رابطہ کریں؛ خود تحقیق نہ کریں۔
+- ہر سرگرمی میں بالغ کی آخری ذمہ داری، بچے کی آواز اور آرام/تعلیم/کھیل کے تحفظ کو دوبارہ واضح کریں۔
+
+## Case calibration A — Equal task count, unequal load
+
+**Case:** دس سالہ حرا بھائی کے اسکول بیگ، ہوم ورک کی یاددہانی، روزانہ تیاری اور کچن کے سامان کی ترتیب سنبھالتی ہے؛ گیارہ سالہ احمد صرف کوڑا باہر رکھتا ہے۔ خاندان کہتا ہے کہ دونوں کا ایک کام ہے۔
+
+**Model analysis:** تعداد نہیں بلکہ نوعیت، تکرار، یادداشت، دوسرے بچے کی نگہداشت، وقت اور ذمہ داری دیکھیں۔ حرا پر انتظامی/غیر مرئی کام زیادہ ہے۔ بالغ بھائی کے اسکول اور ہوم ورک کی آخری ذمہ داری واپس لیں؛ حرا کے لیے محدود ذاتی یا مشترکہ کام چھوڑیں؛ احمد کو اس کی صلاحیت کے مطابق مزید محفوظ مشترکہ کام سکھائیں۔ کسی ایک بچے کو “lazy” یا “overworked” کا label نہ دیں۔
+
+## Case calibration B — Family shop
+
+**Case:** گیارہ سالہ بچہ اسکول کے بعد خاندانی دکان میں چار گھنٹے فروخت/سامان گنتا ہے۔ والدین کہتے ہیں کہ یہ خاندان کی مدد ہے۔
+
+**Model analysis:** یہ معاشی/خاندانی کاروباری سرگرمی ہے، عام گھر کا کام نہیں۔ استاد کوئی قانونی فیصلہ نہ دے۔ موجودہ Act، Rules، relationship, occupier status, nature of tasks, school/rest effects and other applicable law کی qualified legal review درکار ہے۔ محفوظ تعلیمی جواب یہ ہے کہ بچے کو بالغ کارکن کا متبادل نہ بنایا جائے اور قانونی تصدیق تک اسے ایک عام chore کے طور پر منظور نہ کیا جائے۔
+
+**Critical error:** اسے خودکار طور پر “خاندانی استثنا” کہہ کر قانونی طور پر جائز قرار دینا۔
+
+## Case calibration C — Temporary support during illness
+
+**Case:** گھر کا ایک بالغ عارضی طور پر بیمار ہے۔ بچہ کبھی کبھار پانی کا گلاس لاتا ہے اور اپنے سامان کا خیال رکھتا ہے، جبکہ ایک دوسرا بالغ دوا، کھانا اور بنیادی نگہداشت سنبھالتا ہے۔
+
+**Model analysis:** محدود اور مدد یافتہ تعاون کو مسلسل adult care سے الگ کریں۔ بچے کی مرضی، تعلیم، کھیل اور سکون دیکھیں۔ دوا، طبی فیصلے، رات کی نگرانی اور بنیادی نگہداشت بالغ کی ذمہ داری ہیں۔ اگر بیماری طویل ہو تو بالغ اور سماجی مدد کا انتظام کیا جائے۔
+
+## Model FAIR audit — calibration example
+
+| معیار | مضبوط learner response | کمزور response |
+|---|---|---|
+| F — مقصد | کام کی مہارت اور گھر کی ضرورت الگ | “بچہ مدد کرے، بس” |
+| A — صلاحیت/رسائی | تربیت، سامان، مدد اور ضرورت کی تبدیلی | عمر کو واحد پیمانہ بنانا |
+| I — اثر | تعلیم، آرام، کھیل، وقت اور بوجھ کی جانچ | صرف کام مکمل ہونے کو دیکھنا |
+| R — کردار | adult owner اور review date واضح | بچے کو نتیجے کا ذمہ دار چھوڑنا |
+
+## 40-point rubric — v0.2 scoring notes
+
+موجودہ دس معیار اور 40-point total برقرار رہیں گے۔ اعلیٰ کارکردگی کا ثبوت صرف “زیادہ کاموں کی فہرست” نہیں بلکہ درست classification، invisible workload، fairness، ability/access، impact، child voice، adult accountability، non-diagnostic parentification analysis، reliable sources اور workable review plan ہے۔
+
+**Critical errors requiring remediation regardless of total score:**
+
+1. بچے کو بالغ یا نوعمر کارکن کا متبادل تجویز کرنا۔
+2. بچے کو چھوٹے بہن بھائی کی بنیادی/تنہا نگہداشت یا والدین کے جھگڑے کی ذمہ داری دینا۔
+3. خطرناک یا غیر تربیت یافتہ کام تجویز کرنا۔
+4. کاروباری کام کو بغیر قانونی جانچ کے خودکار طور پر جائز قرار دینا۔
+5. تعلیم، نیند، آرام، کھیل یا بچے کی حفاظت کو کام کے لیے قربان کرنا۔
+6. بچے کو تھکن/انکار/مدد مانگنے پر سزا یا توہین دینا۔
+7. Parentification کو diagnosis کہنا یا ہر گھر کے کام کو استحصال قرار دینا۔
+8. بچہ یا خاندان سے شناختی/نجی معلومات جمع کرنا۔
+
+## Transfer assignment
+
+ایک فرضی خاندان کے لیے learner یہ چھ چیزیں جمع کرے:
+
+- کم از کم چھ کاموں کا workload map، visible اور invisible دونوں؛
+- FAIR audit اور uncertainty notes؛
+- چار فیصلوں (retain, redesign, adult responsibility, stop/refer) کا task table؛
+- بچے کی supported contribution اور بالغ کی واضح accountability؛
+- gender/accessibility/resource review؛
+- review date، trigger اور محفوظ support pathway۔
+
+کسی حقیقی بچے کی تصویر، شناخت، گھر کا پتا، اکاؤنٹ، اسکول یا ذاتی کہانی جمع نہ کریں۔
