@@ -23,7 +23,7 @@ Never infer contemporary practice from an ancient text without evidence connecti
 | Source | Proposed use | Context warning and verification needed |
 |---|---|---|
 | Torah, Deuteronomy 6:4–9 | Selected discussion of teaching, remembrance and home context | Check Hebrew text, translation, Jewish commentary and different applications. A text does not establish uniform household practice. |
-| Babylonian Talmud, Kiddushin 29b:1 | Selected rabbinic discussion of parental obligations, including teaching Torah | The earlier broad locator “Kiddushin 29a” was imprecise for this specific passage. Verify the complete folio, translation and surrounding discussion with a qualified Jewish textual/rabbinic reviewer. It is not a complete description of all Jewish family practice or all modern communities. |
+| Babylonian Talmud, Kiddushin 29a:10 | Selected rabbinic discussion of parental obligations, including teaching Torah | The earlier broad locator “Kiddushin 29a” was imprecise for this specific passage. Verify the complete folio, translation and surrounding discussion with a qualified Jewish textual/rabbinic reviewer. It is not a complete description of all Jewish family practice or all modern communities. |
 | Selected Mishnah, Pirkei Avot and other rabbinic texts | Ethical education and intergenerational transmission | Do not cite a broad tractate without exact chapter/mishnah or passage and checked translation. |
 | Named later rabbinic commentaries and halakhic sources | Trace interpretation and application of selected passages | Identify author, date, community/authority and whether the source is descriptive, prescriptive or disputed. |
 | Sefaria Library | Searchable locator for Jewish primary texts and translations | Locator only. Check exact text, translation, edition, context and scholarly interpretation independently. |
@@ -65,7 +65,7 @@ Never infer contemporary practice from an ancient text without evidence connecti
 
 ## Starter links — discovery only
 
-- Sefaria, Kiddushin 29b:1: https://www.sefaria.org/Kiddushin.29b.1
+- Sefaria, Kiddushin 29a:10: https://www.sefaria.org/Kiddushin.29a.10
 - Sefaria, Deuteronomy 6: https://www.sefaria.org/Deuteronomy.6
 - My Jewish Learning, Jewish customs: https://www.myjewishlearning.com/article/jewish-customs/
 - Chabad, Pregnancy: https://www.chabad.org/library/article_cdo/aid/690899/jewish/Pregnancy.htm
@@ -77,6 +77,6 @@ Never infer contemporary practice from an ancient text without evidence connecti
 
 ## E01 locator clarification — 25 December 2026
 
-For the specific rabbinic discussion about a parent's duty to teach children Torah, the E01 preliminary research package uses the more precise Sefaria locator **Babylonian Talmud, Kiddushin 29b:1**. The previous generic starter reference to “Kiddushin 29a” has been corrected for this use. This is a locator correction, not a claim that the passage's translation, halakhic interpretation or application to contemporary Jewish communities has been approved. Those matters remain subject to full-text collation and qualified Jewish-studies/rabbinic review.
+The specific baraita concerning parental obligations, including teaching Torah and a trade, is located in the current Sefaria presentation at **Babylonian Talmud, Kiddushin 29a:10**. An earlier E01 edit incorrectly changed the locator to 29b:1; this has now been corrected. Full-text collation, selected edition, translation and rabbinic interpretation remain subject to specialist review. Those matters remain subject to full-text collation and qualified Jewish-studies/rabbinic review.
 
 See the [E01 preliminary source register](../../02-COURSES/COURSE-E-JEWISH-CHINUCH-COMPARATIVE-STUDY/pre-production/CHAPTER-01-SOURCE-REGISTER.md). No source in that register is VERIFIED-FOR-SCOPE.
