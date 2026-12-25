@@ -4,7 +4,7 @@
 **Outline revision:** D-OUTLINE v1.1  
 **State:** REVISED OUTLINE DRAFT — CURRICULUM-OWNER AND SPECIALIST REVIEW REQUIRED  
 **Chapter count:** 10 (sequence retained; scopes and assessments revised)  
-**Production gate:** HOLD on additional chapter production, platform integration or publication pending formal outline and specialist review. D01 and D03–D09 have chapter-specific `DRAFT-AUTHORIZED` working-package exceptions only; this does not approve D-OUTLINE v1.1, accept source plans or permit publication. D02 and D10 remain on hold.
+**Production gate:** HOLD on additional chapter production, platform integration or publication pending formal outline and specialist review. D01–D09 have chapter-specific `DRAFT-AUTHORIZED` working-package exceptions only; this does not approve D-OUTLINE v1.1, accept source plans or permit publication. D10 remains on hold.
 
 > **Revision purpose:** Convert Course D from a second general adolescence and life-skills course into an advanced parent-support and transition-planning laboratory. C03 and C05 retain foundational adolescent development, puberty, peer, identity, digital-safety and safeguarding instruction; C04 retains foundational parental and family responsibilities; A08 retains detailed Hanafi fiqh teaching. This revision follows the [E08 overlap audit](../../09-PROGRESS-TRACKING/OVERLAP-AUDIT.md). It is a proposed editorial revision, not an approval decision.
 
