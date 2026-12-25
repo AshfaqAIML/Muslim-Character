@@ -16,8 +16,8 @@
 | Specialist pathway READMEs | 3 | 3 | Draft |
 | Source-register categories | 7 | 7 | Research leads only; verification pending |
 | Assessment/worksheet templates | 5 | 5 | Draft |
-| Visual standards | 1 | 1 | Draft; A01–A08, B01–B08, C01–C08 and D01–D09 each have two separate SVG sources; A08, B03, B07, B08, C01, C04, C06, C07, C08, D01, D02, D03, D04, D05, D06, D07 and D09 rendered at 1600 × 1120 or chapter-specific dimensions and visually inspected; external review pending |
-| Instructor resource framework | 1 | 1 | Draft; A01–A08, B01–B08, C01–C08 and D01–D09 instructor answer keys created, review pending |
+| Visual standards | 1 | 1 | Draft; A01–A08, B01–B08, C01–C08, D01–D09 and E01–E04 each have two separate SVG sources; A08, B03, B07, B08, C01, C04, C06, C07, C08, D01, D02, D03, D04, D05, D06, D07, D09 and E04 rendered at 1600 × 1120 or chapter-specific dimensions and visually inspected; external review pending |
+| Instructor resource framework | 1 | 1 | Draft; A01–A08, B01–B08, C01–C08, D01–D09 and E01–E04 instructor answer keys created, review pending |
 | Scholarly review framework | 2 | 2 | Framework and reviewer matrix present; appointments pending |
 | Progress / decision records | 4 | 6 | Includes approval and reviewer-assignment registers |
 
@@ -30,7 +30,7 @@
 | C — Ages Seven to Twelve | 8 | 8 | 0 | 8 (C01 v0.2; C02–C08 v0.1) | 0 |
 | D — Adolescence to Adulthood | 10 | 10 | 0 | 8 (D01 v0.2; D03–D09; D02 artifacts PENDING) | 0 |
 | E — Jewish Chinuch Comparative Study | 8 | 8 | 0 | 4 (E01–E03 v0.2; E04 v0.1) | 0 |
-| **Total** | **42** | **42** | **0** | **35 DRAFT-AUTHORIZED chapter directions; D02 artifacts remain PENDING** | **0** |
+| **Total** | **42** | **42** | **0** | **36 DRAFT-AUTHORIZED chapter directions; D02 artifacts remain PENDING** | **0** |
 
 A revised outline draft is not formal approval. The live owner register records 36 chapters as DRAFT-AUTHORIZED (A01, A02, A03, A04, A05, A06, A07, A08, B01, B02, B03, B04, B05, B06, B07, B08, C01, C02, C03, C04, C05, C06, C07, C08, D01, D03, D04, D05, D06, D07, D08, D09, E01, E02, E03, E04). These decisions allow limited working packages only; the recorded pedagogical expansions do not constitute formal outline approval. There are 6 pending chapter-level owner decisions (D02, D10, E05–E08); none of the 42 outlines is formally APPROVED. Existing D02 learner/instructor artifacts remain present but its owner-decision row is PENDING.
 
@@ -42,7 +42,7 @@ A revised outline draft is not formal approval. The live owner register records 
 | C03/C04/C05 overlap desk audit | COMPLETE; owner acceptance pending |
 | Course A–E v1.1 outline revisions | DRAFTED; owner approval pending |
 | Programme-level decisions | PENDING |
-| Chapter-level owner decisions | 7 PENDING; 35 DRAFT-AUTHORIZED; 0 APPROVED |
+| Chapter-level owner decisions | 6 PENDING; 36 DRAFT-AUTHORIZED; 0 APPROVED |
 | Named reviewer appointments | UNASSIGNED |
 | Qur'an / tafsir / Hadith / historical source collation | OPEN |
 | Hanafi/Ahl-e-Sunnat scholarly review | OPEN |
@@ -52,7 +52,7 @@ A revised outline draft is not formal approval. The live owner register records 
 | Educational assessment review | OPEN |
 | Urdu/Arabic language review | OPEN |
 | Visual/accessibility review | OPEN |
-| 36 learner/instructor chapter packages/artifact sets (A01–A08, B01–B08, C01–C08, D01–D09, E01–E04) | Present; D02 package artifacts remain PENDING in the owner register |
+| 37 learner/instructor chapter packages/artifact sets (A01–A08, B01–B08, C01–C08, D01–D09, E01–E04) | Present; D02 package artifacts remain PENDING in the owner register |
 | Platform/CMS integration | NOT STARTED |
 | Publication | NOT STARTED |
 
