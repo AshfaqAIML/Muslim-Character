@@ -2,7 +2,7 @@
 
 **Course:** Muslim Scholars and Intellectual Heritage: Men and Women of Knowledge  
 **As of:** 25 December 2026  
-**Status:** Seventeen working chapter packages generated; no chapter approved.
+**Status:** Eighteen working chapter packages generated; no chapter approved.
 
 ## Chapter frontier
 
@@ -10,8 +10,8 @@
 |---|---:|---:|---:|
 | I — Classical Sunni Scholars and Schools | 1–10 | 10 / 10 | 0 |
 | II — Women Scholars and Islamic Educational Heritage | 11–13 | 3 / 3 | 0 |
-| III — South Asian Scholars, Spiritual Traditions and Modern Scholarship | 14–19 | 4 / 6 | 0 |
-| **Total** | **1–19** | **17 / 19** | **0 / 19** |
+| III — South Asian Scholars, Spiritual Traditions and Modern Scholarship | 14–19 | 5 / 6 | 0 |
+| **Total** | **1–19** | **18 / 19** | **0 / 19** |
 
 ## Generated packages
 
@@ -125,11 +125,18 @@
 - Historical cautions: distinguish mosque, madrasa, ribat, khanqah, library, bimaristan and observatory; present waqf as an important but not automatically autonomous or transparent funding mechanism; treat Maragha as collaborative research; do not equate historical hospitals with modern teaching hospitals; do not impose modern university categories on medieval institutions.
 - No approval is claimed. Primary-document collation, specialist review, Urdu proofreading, visual QA, DOCX/PDF production, LMS/CMS integration and publication gates remain open.
 
+### Chapter 18 — Scholarship, Disagreement and Intellectual Humility
+- 12 Urdu-first lessons; expanded reading edition; book plan; instructor guide; separate answer key.
+- Preliminary source register: 30 unique bibliographic leads, all UNVERIFIED; includes classical adab and legal-disagreement texts, works on debate method, and modern studies of the Miḥna and legal pluralism.
+- Two original accessible SVGs: an adab al-ikhtilaf conversation card and a controversy casebook analysis map; source structure checked, browser RTL/mobile and print visual QA pending.
+- Historical cautions: distinguish ikhtilaf, khilaf, ijtihad and ʿilm al-khilaf; distinguish legal pluralism from automatic validation of every opinion; present the Miḥna through multiple modern historical interpretations; do not convert historical disputes into present-day sectarian labels.
+- No approval is claimed. Edition/page collation, specialist review, Urdu proofreading, visual QA, DOCX/PDF production, LMS/CMS integration and publication gates remain open.
+
 ## Open gates
 
 All selected editions/page references, hadith matn/isnad/grading review, kalam/aqida/usul/fiqh specialist review, early Islamic history specialist review, manuscript/textual-history checks, South Asian scholarly-history review, educational pilot, Urdu proofreading, safeguarding review, SVG visual QA, DOCX/PDF production, LMS/CMS integration and publication approval remain open. These are first working drafts only.
 
 ## Continuation rule
 
-Before producing Chapter 18, re-read the live course architecture, Volume III book specification, Chapter 18 outline, this progress file and current repository tree. Do not regenerate completed working packages or mark them approved.
+Before producing Chapter 19, re-read the live course architecture, Volume III book specification, Chapter 19 outline, this progress file and current repository tree. Do not regenerate completed working packages or mark them approved.
 

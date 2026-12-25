@@ -9,9 +9,9 @@
 - **Volume:** III
 - **Chapter Number:** 18
 - **Target Learner:** 13–25
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Working package generated — review pending
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial working package generated.** The chapter manuscript package exists but has not been reviewed or approved by qualified scholars. Source verification, Urdu proofreading, educational review and publication gates remain open. Religious quotations are not reproduced in the package.
 
 ## Chapter Purpose
 
@@ -89,12 +89,19 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
-- Scholarly review: Not started
-- Educational review: Not started
-- Editorial review: Not started
-- Publication: Not started
+- Working manuscript package: Generated (12 lessons plus seven supporting Markdown files and two SVGs)
+- Source collation: 30 preliminary leads registered; all UNVERIFIED
+- Scholarly review: Pending
+- Educational review: Pending
+- Editorial and Urdu language review: Pending
+- Visual, DOCX/PDF and LMS/CMS work: Pending
+- Publication approval: Not started
+
+## Generated Package
+
+- [Chapter README and file inventory](../chapters/CHAPTER-18-SCHOLARSHIP-DISAGREEMENT-AND-INTELLECTUAL-HUMILITY/README.md)
+- [Expanded reading edition](../chapters/CHAPTER-18-SCHOLARSHIP-DISAGREEMENT-AND-INTELLECTUAL-HUMILITY/EXPANDED-READING-EDITION.md)
+- [Preliminary source register](../chapters/CHAPTER-18-SCHOLARSHIP-DISAGREEMENT-AND-INTELLECTUAL-HUMILITY/SOURCE-REGISTER.md) — all 30 entries UNVERIFIED
 
 ## Editorial Notes
 
