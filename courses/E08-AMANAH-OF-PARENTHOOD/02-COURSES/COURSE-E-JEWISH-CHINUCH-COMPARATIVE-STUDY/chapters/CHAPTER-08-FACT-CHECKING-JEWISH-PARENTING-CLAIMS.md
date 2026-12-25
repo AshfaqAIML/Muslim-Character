@@ -2,7 +2,7 @@
 ## Claim tracing, source context and careful public correction
 ### یہودی والدین سے متعلق دعووں کی جانچ اور ذمہ دارانہ ابلاغ
 
-**Version:** v0.1 — limited working teaching unit  
+**Version:** v0.2 — expanded limited working teaching unit  
 **Status:** DRAFT-AUTHORIZED only; no outline approval, source-plan acceptance, specialist sign-off or publication approval  
 **Prerequisites:** Course E01–E07; D08 Chapters 01, 02 and 12  
 **Core skill:** trace a public claim to its earliest reliable source where possible, test exactly what the source supports, distinguish community-specific guidance from universal practice and scientific efficacy, and communicate a bounded correction without stereotyping.
@@ -21,25 +21,27 @@
 
 ## سیکھنے کے نتائج اور ان کے ثبوت
 
-باب کے اختتام پر طالب علم:
+باب کے اختتام پر طالب علم یہ قابلِ مشاہدہ کام کر سکے گا:
 
-1. ایک viral claim کو الگ الگ factual, prevalence, purpose اور causal/effectiveness دعووں میں تقسیم کرے گا۔
-2. دعوے کو اس کے ممکنہ earliest reliable source تک trace کرنے کی کوشش کرے گا اور اپنی search strategy درج کرے گا۔
-3. بنیادی متن، ربیّانی/قانونی بحث، community guidance، custom، interview، survey، systematic review اور clinical guidance کی صنف میں فرق کرے گا۔
-4. quote، translation، date، author، institutional affiliation، footnote، context اور sample کی جانچ کرے گا۔
-5. “unverified”، “unsupported”، “partly supported”، “misleading”، “contradicted” اور “supported within scope” جیسے status labels درست استعمال کرے گا۔
-6. مذہبی/روحانی مفہوم کو clinical یا scientific proof کے طور پر پیش کرنے سے بچے گا۔
-7. ایک مختصر correction اور 5–7 منٹ کی evidence-checking presentation تیار کرے گا۔
+1. ایک viral claim کو practice، identity، prevalence، stated purpose اور causal/effectiveness کے الگ sub-claims میں تقسیم کرے گا۔
+2. دعوے کے ممکنہ earliest reliable source تک پہنچنے کی کوشش، search log اور source trail محفوظ کرے گا۔
+3. primary text، rabbinic/legal discussion، community guidance، minhag، interview، survey، systematic review اور clinical/public-health information میں فرق کرے گا۔
+4. quotation، translation، date، author، institutional affiliation، footnote، context، sample اور method کا audit کرے گا۔
+5. ہر sub-claim کے لیے مناسب status اور confidence کی وجہ لکھے گا، اور “unverified” کو “false” کا مترادف نہیں بنائے گا۔
+6. religious meaning، community advice اور empirical/clinical efficacy کو الگ رکھے گا؛ maternal blame اور population stereotyping سے بچے گا۔
+7. ایک traceable، respectful public correction اور 5–7 منٹ کی evidence-checking presentation تیار کرے گا۔
+8. نئی معتبر evidence آنے پر verdict کو تاریخ اور version کے ساتھ revise کرے گا، سابقہ نتیجہ اور تبدیلی کی وجہ محفوظ رکھے گا۔
 
 | Learning outcome | قابلِ مشاہدہ ثبوت |
 |---|---|
-| O1 — claim decomposition | ایک دعوے کے الگ factual حصے |
-| O2 — source tracing | source-provenance log اور earliest-source تلاش |
-| O3 — genre/context | source-type اور community-context card |
-| O4 — evidence assessment | claim-to-source matrix |
-| O5 — status judgement | ہر sub-claim کا متناسب status |
-| O6 — ethical correction | غیر تحقیر آمیز public correction |
-| O7 — presentation | 5–7 منٹ کی traceable fact-check presentation |
+| O1 — claim decomposition | sub-claim map؛ ہر دعوے کی الگ evidence need |
+| O2 — source tracing | provenance log؛ earliest-source attempt اور search limits |
+| O3 — genre/context | source card؛ source type، authority، community، date اور sample |
+| O4 — evidence fit | claim-to-source matrix؛ source صرف اسی claim کے لیے استعمال |
+| O5 — verdict calibration | status + confidence + written rationale |
+| O6 — ethical communication | non-stereotyping، non-blaming correction |
+| O7 — presentation | 5–7 minute traceable presentation with citations |
+| O8 — evidence updating | dated correction/version log and revised verdict |
 
 ## باب کی حدود اور پیشگی مطالعہ
 
@@ -138,6 +140,34 @@ Source tracing کے لیے یہ سوالات پوچھیں:
 یہودی pregnancy customs کی مثال میں Chabad.org کے ایک سوال و جواب کے صفحے میں Torah study classes، اضافی charity، Psalms اور بعض دوسرے customs کا ذکر ہے۔ اسی صفحے کے عنوان اور تحریر کو Chabad.org کی community-facing guidance کے طور پر شناخت کرنا چاہیے۔ صفحہ خود بعض اعمال کو “some”, “in certain communities” اور “various Jewish communities” جیسی محدود زبان سے بیان کرتا ہے۔ اس بنا پر اسے تمام یہودی خواتین یا تمام Jewish denominations کی نمائندگی میں تبدیل کرنا غلط ہو گا۔
 
 ایک دوسرے Chabad-community مضمون میں بعض رواجوں کو الگ انداز سے بیان کیا گیا ہے۔ 2026 کے ایک Anash.org سوال و جواب میں Rabbi Chaim Hillel Raskin ایک مخصوص custom کے بارے میں یہ نکتہ بیان کرتے ہیں کہ اسے عام لوگوں کے لیے عمومی directive نہیں سمجھنا چاہیے۔ یہ مثال بتاتی ہے کہ ایک ہی community-related practice کے اندر بھی مشورہ، مخصوص روایت، فرد کو دی گئی ہدایت اور عام حکم الگ ہو سکتے ہیں۔
+
+### تین source-reading cards: ایک مذہبی/کمیونٹی ماخذ، ایک rabbinic-community جواب، ایک empirical review
+
+**Card A — Chabad.org کا pregnancy-customs صفحہ**
+
+- **ماخذ:** Chana اور Dovid Zaklikowski، “Are There Jewish Customs for Pregnancy and Birth?”
+- **صنف اور context:** Chabad.org پر شائع community-facing سوال و جواب؛ یہ ایک مخصوص ادارہ جاتی/مذہبی پلیٹ فارم کا بیان ہے۔
+- **کیا دکھاتا ہے؟** صفحہ بعض pregnancy اور birth customs بیان کرتا ہے۔ اس میں “some” اور “certain communities” جیسے الفاظ دائرہ محدود کرتے ہیں؛ footnote پانچویں مہینے تک pregnancy public نہ کرنے کی custom کو Chabad-Lubavitch سے منسوب کرتا ہے۔
+- **کیا ثابت نہیں کرتا؟** یہ تمام Jewish communities کی نمائندگی، prevalence survey، universal halakhic ruling یا clinical effect کا ثبوت نہیں۔ صفحے کے روحانی/جسمانی اثرات کے بیانات کو peer-reviewed medical evidence کا بدل نہ سمجھیں۔
+- **Learner task:** متن میں تمام qualifiers اور footnotes نشان زد کریں؛ پھر ایک ایسا جملہ لکھیں جو source کے دائرے سے آگے نہ جائے۔
+
+**Card B — Anash.org کا named rabbinic جواب**
+
+- **ماخذ:** Rabbi Chaim Hillel Raskin، “Pregnancy Minhagim?”, 11 January 2026۔
+- **صنف اور context:** Anash.org پر “Ask the Rov” کے تحت شائع Chabad/Anash community Q&A؛ جواب ایک نامزد rabbi سے منسوب ہے۔
+- **کیا دکھاتا ہے؟** مضمون منتخب pregnancy practices پر گفتگو کرتا ہے اور ایک مخصوص custom کے بارے میں بیان کرتا ہے کہ اسے عام لوگوں کے لیے عمومی directive نہ سمجھا جائے۔
+- **کیا ثابت نہیں کرتا؟** یہ ہر Jewish community کا حکم، پورے Chabad کی مکمل practice survey، یا medical recommendation نہیں۔ کسی خاص custom کی halakhic حیثیت پر حتمی فیصلہ اس مختصر مضمون سے اخذ نہ کریں۔
+- **Learner task:** “custom”، “individual advice”، “general directive” اور “binding obligation” کے فرق کو الگ لکھیں۔
+
+**Card C — prenatal language-learning کی 2026 systematic review**
+
+- **ماخذ:** Rachida Ganga، Kexin Du، Frank Wijnen اور Aoju Chen، “Prenatal learning relevant to early language development: A systematic review”، *Acta Psychologica* 270 (October 2026)، article 107626۔
+- **صنف اور دائرہ:** PubMed پر درج systematic review؛ اس نے 25 articles شامل کیے۔ outcomes میں maternal-language recognition، speech rhythm/prosody، emotional prosody، vowel sensitivity اور language-specific neural patterns شامل ہیں۔
+- **اہم حد:** مصنفین نے small samples، مختلف experimental paradigms اور limited replication کو confidence/generalizability محدود کرنے والی methodological shortcomings قرار دیا۔
+- **کیا ثابت نہیں کرتا؟** یہ prenatal Hebrew lessons سے طویل مدتی fluency، literacy، IQ یا school success کی ضمانت نہیں دیتا؛ نہ mathematics exercises کو test کرتا ہے۔
+- **Learner task:** review کے outcome کو viral post کے دعوے سے ملائیں؛ اگر outcome مختلف ہو تو اسے “support” نہ کہیں۔
+
+یہ تین cards ایک ہی درجے کے ماخذ نہیں: A community guidance ہے، B ایک نامزد community/rabbinic جواب ہے، اور C empirical systematic review ہے۔ ان کی authority، سوال اور evidence limits الگ رہیں گے۔
 
 ## حصہ چہارم: Required case — “ریاضی سے ذہین بچہ” دعوے کی جانچ
 
@@ -321,6 +351,47 @@ NICHD اور NHS pregnancy anxiety resources عام stress/worry اور اس anx
 ### Step 5 — safeguard
 حاملہ شخص سے یہ نہ پوچھیں کہ وہ کتنی بار روتی ہے یا کتنی “positive” رہتی ہے۔ اس کی ذاتی صحت، جذبات اور خاندان کی معلومات public audit یا classroom discussion کا مواد نہیں۔
 
+## اضافی case-calibration laboratory — تین مختلف evidence problems
+
+یہ تینوں scenarios **فرضی تدریسی مثالیں** ہیں؛ یہ حقیقی interview، خاندان یا خبر کی رپورٹ نہیں۔ مقصد فیصلہ کرنے سے پہلے evidence کی قسم پہچاننا ہے۔
+
+### Case A — ایک شخص کا تجربہ، پوری کمیونٹی کا دعویٰ
+
+ایک public post میں ایک فرد کہتا ہے: “میں نے حمل کے دوران روزانہ ریاضی کے سوال حل کیے؛ اس لیے یہ یہودی ماؤں کا عام طریقہ ہے۔”
+
+**جانچ:**
+- اگر فرد، بیان اور اجازت قابلِ تصدیق ہوں تو یہ ایک شخص کے تجربے کا ثبوت ہو سکتا ہے۔
+- اس سے یہ ثابت نہیں ہوتا کہ عمل مذہبی حکم ہے، کسی مخصوص community کا custom ہے، عام یا widespread ہے، یا fetal intelligence بڑھاتا ہے۔
+- نمائندہ sample، واضح تعریف، مناسب survey اور وقت/مقام کے بغیر prevalence کا دعویٰ نہ کریں۔
+
+**موزوں verdict:** ذاتی تجربہ **SUPPORTED WITH SCOPE** ہو سکتا ہے؛ اسے پوری کمیونٹی پر پھیلانے والا دعویٰ **UNSUPPORTED BY SOURCES REVIEWED** رہے گا۔
+
+### Case B — prenatal audio سے بچے کی fluency کی ضمانت
+
+ایک فرضی educational video کہتی ہے: “حمل کے دوران عبرانی audio سنانے سے بچہ پیدا ہوتے ہی عبرانی روانی سے بولے گا۔”
+
+**جانچ:**
+- Ganga et al. (2026) review prenatal speech exposure اور چند ابتدائی perceptual/neural abilities پر ہے، نہ کہ پیدا ہوتے ہی fluent speech، بعد کی literacy یا school achievement پر۔
+- 25 articles کا شامل ہونا خودبخود high certainty نہیں بناتا؛ review خود small samples، heterogeneity اور limited replication بتاتا ہے۔
+- “recognition/sensitivity” کو “fluency” اور “guarantee” میں تبدیل کرنا outcome inflation اور causal overstatement ہے۔
+
+**موزوں verdict:** fluency guarantee **NOT ESTABLISHED BY AVAILABLE EVIDENCE**؛ review کا محدود auditory/language finding الگ اور احتیاط سے بیان کیا جا سکتا ہے۔
+
+### Case C — ایک Chabad custom کو لازمی universal rule کہنا
+
+ایک فرضی post کہتی ہے: “حمل کے نویں مہینے میں ہر یہودی خاندان کو synagogue ark کھولنے کی رسم لازماً ادا کرنی ہوتی ہے۔”
+
+**جانچ:**
+- Chabad اور Anash کے منتخب صفحات مخصوص customs بیان کرتے ہیں؛ Anash کے 11 January 2026 جواب میں ایک خاص practice کے بارے میں یہ فرق واضح ہے کہ اسے عام لوگوں کے لیے عمومی directive نہیں سمجھنا چاہیے۔
+- “کچھ لوگ/ایک community” کو “ہر خاندان” اور “custom” کو “لازمی حکم” بنانا source scope اور authority دونوں کو بدل دیتا ہے۔
+- کسی قانونی/halakhic obligation کے بارے میں نتیجہ دینے سے پہلے اصل حوالہ، متعلقہ halakhic authority، community context اور اہل reviewer کی ضرورت ہے۔
+
+**موزوں verdict:** universal wording **MISLEADING / OVERGENERALIZED**؛ قانونی حیثیت کا سوال **NEEDS SPECIALIST REVIEW**۔
+
+### Case calibration کا اصول
+
+ہر verdict کے ساتھ یہ چار سوالات لکھیں: **(1)** اصل ماخذ کس بات کے لیے معتبر ہے؟ **(2)** کس آبادی/کمیونٹی کو cover کرتا ہے؟ **(3)** کون سا outcome حقیقتاً ناپا یا بیان کیا گیا؟ **(4)** کون سا لفظ source سے زیادہ مضبوط نتیجہ بنا رہا ہے؟
+
 ## حصہ دوازدہم: سرگرمیاں اور final portfolio
 
 ### سرگرمی 1 — Source provenance audit
@@ -328,6 +399,18 @@ NICHD اور NHS pregnancy anxiety resources عام stress/worry اور اس anx
 
 ### سرگرمی 2 — Claim-to-evidence dossier
 کم از کم تین evidence types استعمال کریں: (1) بنیادی/کمیونٹی ماخذ، (2) named interpretation یا historical study، (3) relevant empirical/health evidence جہاں claim ایسا تقاضا کرے۔ ہر source کے لیے یہ بتائیں کہ وہ کیا support کرتا ہے، کیا نہیں، اور اس کی reliability/limitation کیا ہے۔ اگر claim religious practice کا ہے تو clinical study اس کی prevalence ثابت نہیں کرے گی؛ اگر claim scientific effect کا ہے تو community page efficacy ثابت نہیں کرے گا۔
+
+### سرگرمی 3 — Verdict revision and correction log
+
+استاد ایک اضافی source card فراہم کرے: مثلاً ایک قابلِ اجازت، authenticated interview جس سے ایک فرد کے ذاتی عمل کی تصدیق ہو۔ طالب علم اپنی پہلے کی verdict sheet کے ساتھ نئی evidence رکھ کر یہ کام کرے:
+
+1. پہلے verdict، تاریخ، source set اور confidence کو محفوظ رکھے؛ اسے خاموشی سے overwrite نہ کرے۔
+2. نئی evidence کا source type، provenance، community/context، consent اور reliability درج کرے۔
+3. صرف متعلقہ sub-claim بدلے۔ ایک فرد کے عمل کی تصدیق سے prevalence یا universal religious status خودبخود تبدیل نہیں ہوتا۔
+4. “پہلے کیا کہا تھا؟ اب کیا بدلا؟ کس evidence نے بدلا؟ کون سی بات بدستور unverified ہے؟” کے جواب لکھے۔
+5. corrected public wording جاری کرے، update date لگائے اور پرانے غلط wording کو مزید amplify کیے بغیر correction کا حوالہ دے۔
+
+**درکار ثبوت:** دو versions کا مختصر تقابل، ایک واضح reason-for-change، اور وہ sub-claims جن کا status تبدیل نہیں ہوا۔ نئی evidence ناکافی ہو تو verdict نہ بدلنا بھی ایک درست تحقیقی فیصلہ ہو سکتا ہے۔
 
 ### Final assessment — 5–7 minute presentation
 ایک مختصر evidence-checking presentation تیار کریں جس میں:
@@ -360,6 +443,11 @@ Presentation میں کسی مذہبی گروہ کے بارے میں joke، caric
 | Status label and confidence |  |
 | Search terms / databases / date |  |
 | Safe corrected wording |  |
+| Source ID and source role for each sub-claim |  |
+| Confidence level and reason |  |
+| What new evidence could change this verdict? |  |
+| Verdict date and version number |  |
+| What changed since the previous version? |  |
 | Specialist review still needed |  |
 
 **Conclusion template:**
@@ -378,6 +466,8 @@ Presentation میں کسی مذہبی گروہ کے بارے میں joke، caric
 8. عام stress/worry اور persistent anxiety میں communication کے لحاظ سے کیا فرق ہے؟
 9. ایک public correction کو respectful اور traceable بنانے کے لیے کون سی معلومات شامل ہونی چاہییں؟
 10. ایک شخص کے interview سے تمام یہودی خاندانوں کی practice کیوں ثابت نہیں ہوتی؟
+11. ایک authenticated personal account کس محدود دعوے کی تائید کر سکتا ہے، اور prevalence کے لیے کیا اضافی ثبوت درکار ہو گا؟
+12. نئی evidence آنے پر verdict کو revise کرتے ہوئے پرانا فیصلہ، تاریخ اور scope محفوظ رکھنا کیوں ضروری ہے؟
 
 **مختصر تحریری امتحان:** 350–500 الفاظ میں required mathematics claim کا audit لکھیں۔ کم از کم ایک community source، ایک prenatal-learning research source اور ایک health communication source استعمال کریں۔ یہ واضح رکھیں کہ کون سا source کس sub-claim کو answer کرتا ہے۔
 
@@ -401,6 +491,10 @@ Presentation میں کسی مذہبی گروہ کے بارے میں joke، caric
 | Unsupported | زیرِ جائزہ شواہد دعوے کی تائید نہیں کرتے |
 | Misleading | الفاظ یا context ایسا ہو کہ غلط تاثر پیدا ہو |
 | Bounded conclusion | ایسا نتیجہ جو شواہد کی حد سے آگے نہ جائے |
+| Generalisability | کسی نتیجے کو اصل sample سے بڑی آبادی پر لاگو کرنے کی گنجائش |
+| Confidence | نتیجے پر اعتماد کی سطح، جو evidence quality اور gaps کے مطابق ہو |
+| Correction log | پہلے اور بعد کے فیصلے، تاریخ اور تبدیلی کی وجہ کا record |
+| Versioned verdict | تاریخ/ورژن کے ساتھ محفوظ کیا گیا تحقیقی فیصلہ |
 
 ## خلاصہ
 
@@ -414,4 +508,9 @@ Presentation میں کسی مذہبی گروہ کے بارے میں joke، caric
 
 [Chapter E08 Source Register](source-registers/CHAPTER-08-SOURCE-REGISTER.md) میں search log، claim-to-source map، community and science source categories اور باقی collation درج ہیں۔ [Instructor Answer Key](answer-keys/CHAPTER-08-INSTRUCTOR-ANSWER-KEY.md) تدریسی منصوبہ، model answers اور 40-point rubric فراہم کرتا ہے۔ [Pending Work](CHAPTER-08-PENDING-WORK.md) میں review اور publication gates درج ہیں۔
 
-**اہم حد:** یہ v0.1 working unit ہے۔ کوئی source VERIFIED-FOR-SCOPE نہیں۔ Chabad material کو community-specific ہی رکھا گیا ہے۔ عبرانی/آرامی متن، selected editions، medical evidence appraisal، Urdu/English translation، Jewish-studies، maternal-health/developmental, research-methods اور media-literacy review باقی ہیں۔ یہ باب نہ medical advice ہے، نہ halakhic ruling، نہ تمام یہودی خاندانوں کی نمائندگی۔
+**اہم حد:** یہ v0.2 expanded working unit ہے۔ کوئی source VERIFIED-FOR-SCOPE نہیں۔ Chabad material کو community-specific ہی رکھا گیا ہے۔ عبرانی/آرامی متن، selected editions، medical evidence appraisal، Urdu/English translation، Jewish-studies، maternal-health/developmental, research-methods اور media-literacy review باقی ہیں۔ یہ باب نہ medical advice ہے، نہ halakhic ruling، نہ تمام یہودی خاندانوں کی نمائندگی۔
+
+
+## v0.2 teaching-unit update — 25 December 2026
+
+اس expansion میں آٹھ observable outcomes، تین source-reading cards، تین فرضی case-calibration scenarios، verdict-revision activity، expanded Claim Audit Sheet اور بارہ self-assessment items شامل کیے گئے ہیں۔ یہ pedagogical expansion ہے، source verification یا specialist approval نہیں۔ دس external locators اب بھی LOCATED-ONLINE ہیں؛ کوئی source VERIFIED-FOR-SCOPE نہیں۔ دونوں پہلے سے embedded SVGs برقرار رکھے گئے ہیں؛ اس متن کے لیے نیا render، DOCX/PDF export یا external accessibility approval claim نہیں کیا گیا۔
