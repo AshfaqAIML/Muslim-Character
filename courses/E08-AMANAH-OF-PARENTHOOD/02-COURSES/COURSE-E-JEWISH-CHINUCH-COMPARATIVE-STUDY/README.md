@@ -49,7 +49,9 @@ Required reviewers include Jewish-studies and rabbinic/community specialists, a 
 
 ## Production gate
 
-E-OUTLINE v1.1 is a proposed revision only. The curriculum owner and named specialists must approve scope, community representation, sources, outcomes and assessments before manuscript production. No learner manuscript, instructor key or chapter visual is formally approved. Limited working packages E01–E04 are present; all remain drafts pending independent review and governance gates.
+E-OUTLINE v1.1 remains a proposed revision only. E01–E08 now exist as limited **DRAFT-AUTHORIZED** working packages; this direction does not formally approve the outline, accept the source plan, appoint reviewers, certify sources or permit publication. Formal outline approvals remain 0/8, sources VERIFIED-FOR-SCOPE remain 0, and publication approvals remain 0. Independent scholarly, community-context, research-methods, language, accessibility and specialist review gates remain open.
+
+The [Course E consolidated package audit](`../../09-PROGRESS-TRACKING/COURSE-E-CONSOLIDATED-AUDIT-2026-12-25.md`) records the remaining pedagogical, visual-embedding, render-QA and tracking harmonisation work.
 
 
 ## Chapter 01 pre-production work
