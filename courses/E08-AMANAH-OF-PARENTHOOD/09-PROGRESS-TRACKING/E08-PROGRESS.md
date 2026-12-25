@@ -2,7 +2,7 @@
 
 **Last updated:** 25 December 2026  
 **Branch:** main  
-**State:** architecture created; C03/C04/C05 overlap desk audit complete; Courses A–E outline v1.1 revisions drafted (42/42); limited working-draft authorization is recorded for A01–A08, B01–B08, C01–C08, D01–D10 and E01–E08 only; D01–D10 are v0.2 Course D teaching-unit packages; E01–E07 are v0.2 Course E teaching-unit packages and E08 remains v0.1; no formal outline approvals or named reviewer appointments recorded.  
+**State:** architecture created; C03/C04/C05 overlap desk audit complete; Courses A–E outline v1.1 revisions drafted (42/42); limited working-draft authorization is recorded for A01–A08, B01–B08, C01–C08, D01–D10 and E01–E08 only; D01–D10 are v0.2 Course D teaching-unit packages; E01–E08 are v0.2 Course E teaching-unit packages; no formal outline approvals or named reviewer appointments recorded.  
 **Permanent catalogue status:** pending owner approval.
 
 ## Architecture inventory
@@ -29,7 +29,7 @@
 | B — Birth to Six | 8 | 8 | 0 | 8 (B01–B08 v0.1) | 0 |
 | C — Ages Seven to Twelve | 8 | 8 | 0 | 8 (C01–C08 v0.2) | 0 |
 | D — Adolescence to Adulthood | 10 | 10 | 0 | 10 (D01–D10 v0.2) | 0 |
-| E — Jewish Chinuch Comparative Study | 8 | 8 | 0 | 8 (E01–E07 v0.2; E08 v0.1) | 0 |
+| E — Jewish Chinuch Comparative Study | 8 | 8 | 0 | 8 (E01–E08 v0.2) | 0 |
 | **Total** | **42** | **42** | **0** | **42 DRAFT-AUTHORIZED chapter directions** | **0** |
 
 A revised outline draft is not formal approval. The live owner register records 42 chapters as DRAFT-AUTHORIZED (A01, A02, A03, A04, A05, A06, A07, A08, B01, B02, B03, B04, B05, B06, B07, B08, C01, C02, C03, C04, C05, C06, C07, C08, D01, D02, D03, D04, D05, D06, D07, D08, D09, D10, E01, E02, E03, E04, E05, E06, E07, E08). These decisions allow limited working packages only; the recorded pedagogical expansions do not constitute formal outline approval. There are 0 pending chapter-level owner decisions; none of the 42 outlines is formally APPROVED. D02–D04 are DRAFT-AUTHORIZED for limited v0.2 working packages only; no formal outline approval, source-plan acceptance or publication permission is implied.
@@ -408,3 +408,6 @@ The two existing E06 SVGs remain embedded and unchanged. Their prior internal In
 E07 has been expanded from v0.1 to v0.2 within its existing limited DRAFT-AUTHORIZED direction. The learner package now has eight outcomes, three source-reading cards, three fictional case calibrations, three activities, a reusable evidence-asymmetry worksheet and twelve self-assessment questions. The instructor guide includes a 120-minute plan, eight-outcome map, three model readings, case verdicts and answer guidance. The source register remains preliminary: ten external locators are LOCATED-ONLINE; none is VERIFIED-FOR-SCOPE.
 
 Both E07 SVGs remain embedded and unchanged. Existing 1600 × 1100 internal render/inspection is retained; no fresh render or external accessibility approval is claimed. E-OUTLINE v1.1 remains unapproved; Jewish/Islamic specialist, comparative-method, language, accessibility, source-collation, platform and publication gates remain open.
+
+
+- 25 December 2026 — Course E E08 expanded in place from v0.1 to v0.2 under the same limited DRAFT-AUTHORIZED direction. The learner manuscript now has eight outcomes, three source-reading cards, three fictional case calibrations, three activities, an expanded audit sheet and twelve self-assessment questions. Instructor guide aligned to 120 minutes, eight-outcome map and answer guidance. Public metadata refreshed for Chabad.org, Anash.org, Ganga et al. (2026), NICHD, NHS and UNESCO; all ten external locators remain LOCATED-ONLINE and no source is VERIFIED-FOR-SCOPE. Existing embedded SVGs and prior internal render record are retained; no new render/export or external accessibility review is claimed. Formal outline approval, source-plan acceptance, reviewer appointments, platform integration and publication remain pending.
