@@ -52,7 +52,7 @@ Required review includes inclusive education, educational psychology, school lea
 
 ## Production gate
 
-C-OUTLINE v1.1 is not approved. The curriculum owner must approve the scope, prerequisites, title, outcomes and assessments, and named reviewers must be assigned before source collation and learner-manuscript production. C01 has a limited draft package only; it is not approved or publishable. DOCX/PDF exports, specialist review, source verification and accessibility sign-off remain outstanding. No C02–C08 manuscript, instructor key or visual is authorised.
+C-OUTLINE v1.1 is not approved. The curriculum owner must approve the scope, prerequisites, title, outcomes and assessments, and named reviewers must be assigned before source collation and learner-manuscript production. C01 and C02 have limited draft packages only; neither is approved or publishable. DOCX/PDF exports, source verification, specialist review and accessibility sign-off remain outstanding. No C03–C08 manuscript, instructor key or visual is authorised.
 
 
 ## C01 working-package index
@@ -64,3 +64,14 @@ C-OUTLINE v1.1 is not approved. The curriculum owner must approve the scope, pre
 - [Visual 2 — Observation and assessment boundary](chapters/visuals/CHAPTER-01-OBSERVATION-TO-ASSESSMENT-BOUNDARY.svg)
 
 **Production status:** Both SVGs were rendered at 1600 × 1100 using Inkscape and visually inspected for Urdu shaping, contrast, label placement and clipping. DOCX/PDF review exports have not been created. Human specialist and Urdu review remain pending.
+
+
+## C02 working-package index
+
+- [Learner manuscript](chapters/CHAPTER-02-DIFFICULT-QUESTIONS-AND-MORAL-DIALOGUE.md)
+- [Instructor answer key](chapters/answer-keys/CHAPTER-02-INSTRUCTOR-ANSWER-KEY.md)
+- [Source register](chapters/source-registers/CHAPTER-02-SOURCE-REGISTER.md)
+- [Visual 1 — Six-stage conversation process](chapters/visuals/CHAPTER-02-SIX-STAGES-OF-DIFFICULT-QUESTION-DIALOGUE.svg)
+- [Visual 2 — Source and interpretation boundaries](chapters/visuals/CHAPTER-02-SOURCE-AND-INTERPRETATION-BOUNDARIES.svg)
+
+**Production status:** Both SVGs were rendered at 1600 × 1100 with Inkscape and visually inspected for Nastaliq Urdu shaping, contrast, spacing and clipping. DOCX/PDF review exports have not been created. Specialist, religious, safeguarding and Urdu review remain pending.
