@@ -83,7 +83,7 @@ For each decision, record the decision-maker, role/authority, date, outline vers
 |---|---|---|---|
 | D01 | Supporting Developmental Variation: Parent Communication and Autonomy | PENDING | Adolescent-development specialist; education specialist; safeguarding; Urdu |
 | D02 | Biological Puberty, Fiqh Bulūgh and Civil Status: A Parent-Communication Boundary Lab | PENDING | Qualified Hanafi mufti/scholar; adolescent-health professional; jurisdiction-specific legal reviewer; Urdu/Arabic |
-| D03 | Reproductive-Health Conversations: Privacy, Dignity and Professional Referral | PENDING | Adolescent-health professional; safeguarding; qualified Islamic scholar for religious framing; Urdu |
+| D03 | Reproductive-Health Conversations: Privacy, Dignity and Professional Referral | DRAFT-AUTHORIZED (owner direction, 25 Dec 2026; draft only) | Adolescent-health professional; safeguarding; privacy; qualified Hanafi scholar for religious boundary; Urdu |
 | D04 | Adolescent Distress: Supportive Conversation and Referral Navigation | PENDING | Qualified adolescent mental-health professional; safeguarding; Islamic ethics; Urdu |
 | D05 | Sustaining Belonging: Parent Support for Identity, Faith and Mentorship | PENDING | Adolescent-development educator; qualified Islamic scholar; safeguarding; Urdu |
 | D06 | Relationship and Safeguarding Concerns: Parent Response, Consent and Referral | PENDING | Safeguarding/child-protection professional; adolescent-health professional; qualified legal reviewer; Urdu |
@@ -206,3 +206,8 @@ The curriculum owner directed continuation to B02 through the instruction “nxt
 
 
 - **25 December 2026 — Course C, C03 only:** The curriculum owner instructed `nxt` following the completed C02 working package. Recorded as `DRAFT-AUTHORIZED` for source collation and preparation of a C03 working learner manuscript, instructor key, preliminary source register and draft visuals only. This does not approve C-OUTLINE v1.1, the programme architecture, any legal entitlement or source claim, appoint reviewers, establish a school's local procedure, or permit publication. State/UT and school-management applicability must be checked before any jurisdiction-specific policy is stated. Required school/education, inclusion, educational-psychology, safeguarding and Urdu reviewers remain unappointed.
+
+
+## D03 limited working-draft direction — 25 December 2026
+
+The curriculum owner directed continuation to Course D Chapter 03 through the instruction “nxt” after D02. This authorises preparation of the D03 v0.1 Urdu-first learner manuscript, instructor answer key, preliminary source dossier and two SVG working assets only. It does not approve D-OUTLINE v1.1, accept the source plan, appoint reviewers, provide clinical/legal/religious sign-off or permit publication. The package is a parent communication and referral laboratory, not clinical care or a menstrual-hygiene manual. Required adolescent-health/gynaecology, safeguarding, privacy, legal (if jurisdiction-specific claims are added), qualified Hanafi/Ahl-e-Sunnat (for boundary review) and Urdu/accessibility reviewers remain unassigned. Sources remain subject to claim-level review; none is VERIFIED-FOR-SCOPE.
