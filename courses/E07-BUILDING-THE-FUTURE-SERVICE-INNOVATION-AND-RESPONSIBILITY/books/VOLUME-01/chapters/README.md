@@ -71,7 +71,7 @@
 - [Pending-work checklist](pending-work/CHAPTER-05-PENDING-WORK.md)
 - [Controlling chapter outline](../chapter-outlines/CHAPTER-05-OUTLINE.md)
 
-**Chapter status:** Initial Urdu-first editorial draft; source, scholarly, education/development research, safeguarding, language, visual, accessibility and publication reviews remain open.
+**Chapter status:** Initial Urdu-first editorial draft; first-pass outline/package review recorded. All source, scholarly, education/development research, safeguarding, language, visual, accessibility and publication reviews remain open. See [Chapter 05 coordinated review and QA](reviews/CHAPTER-05-REVIEW-AND-QA.md). SVG XML/render/visual QA has not been completed.
 
 ## Chapter 06 — Social Entrepreneurship
 
