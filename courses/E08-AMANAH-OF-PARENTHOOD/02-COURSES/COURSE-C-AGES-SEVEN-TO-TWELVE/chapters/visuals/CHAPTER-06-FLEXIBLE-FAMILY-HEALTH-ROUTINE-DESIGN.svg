@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" aria-labelledby="title desc">
+<title id="title">ایک لچک دار اور سب کو شامل کرنے والا خاندانی صحت منصوبہ</title>
+<desc id="desc">An Urdu-first family routine design map. Four supportive domains—food literacy, accessible movement, rest, and body respect—are connected to a four-step process: understand context, listen to the child, choose one small adaptable routine, and review access and wellbeing without weight targets.</desc>
+<defs>
+ <style>
+  .bg{fill:#f6f8fb}.header{fill:#17324d}
+  .card{fill:#ffffff;stroke:#b9c8d8;stroke-width:3}
+  .pillar{fill:#e9f1f6;stroke:#9eb7ca;stroke-width:3}
+  .step{fill:#ffffff;stroke:#94adbf;stroke-width:3}
+  .h1{font-family:'Noto Nastaliq Urdu','Noto Naskh Arabic',sans-serif;font-size:42px;font-weight:700;fill:#fff;text-anchor:middle}
+  .sub{font-family:'Noto Naskh Arabic',sans-serif;font-size:22px;fill:#e5edf5;text-anchor:middle}
+  .heading{font-family:'Noto Nastaliq Urdu','Noto Naskh Arabic',sans-serif;font-size:30px;font-weight:700;fill:#17324d;text-anchor:middle}
+  .body{font-family:'Noto Naskh Arabic',sans-serif;font-size:22px;fill:#263746;text-anchor:middle}
+  .stephead{font-family:'Noto Nastaliq Urdu','Noto Naskh Arabic',sans-serif;font-size:30px;font-weight:700;fill:#17324d;text-anchor:middle}
+  .stepbody{font-family:'Noto Naskh Arabic',sans-serif;font-size:21px;fill:#263746;text-anchor:middle}
+  .footer{font-family:'Noto Naskh Arabic',sans-serif;font-size:23px;fill:#334e68;text-anchor:middle}
+  .line{stroke:#6c879d;stroke-width:5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+  .pill{fill:#17324d}
+  .pilltext{font-family:Arial,sans-serif;font-size:20px;font-weight:700;fill:#fff;text-anchor:middle}
+ </style>
+ <marker id="arrow" markerWidth="12" markerHeight="12" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6c879d"/></marker>
+</defs>
+<rect class="bg" width="1600" height="1100"/>
+<rect class="header" width="1600" height="150"/>
+<text class="h1" x="800" y="72">لچک دار خاندانی صحت کا معمول</text>
+<text class="sub" x="800" y="118">بچے کو ناپنے کے بجائے گھر کے ماحول کو بہتر بنائیں</text>
+
+<!-- Four supportive domains -->
+<g>
+ <rect class="pillar" x="50" y="190" width="355" height="250" rx="24"/>
+ <text class="heading" x="227" y="252">غذا کی سمجھ</text>
+ <text class="body" x="227" y="310"><tspan x="227">مقامی دستیابی اور بجٹ</tspan><tspan x="227" dy="38">تنوع، ثقافت اور ضرورت</tspan><tspan x="227" dy="38">کھانے میں سکون اور احترام</tspan></text>
+</g>
+<g>
+ <rect class="pillar" x="440" y="190" width="355" height="250" rx="24"/>
+ <text class="heading" x="617" y="252">خوش گوار حرکت</text>
+ <text class="body" x="617" y="310"><tspan x="617">کھیل اور پسندیدہ سرگرمی</tspan><tspan x="617" dy="38">محفوظ اور قابلِ رسائی جگہ</tspan><tspan x="617" dy="38">ضرورت کے مطابق وقفہ</tspan></text>
+</g>
+<g>
+ <rect class="pillar" x="830" y="190" width="355" height="250" rx="24"/>
+ <text class="heading" x="1007" y="252">آرام اور نیند</text>
+ <text class="body" x="1007" y="310"><tspan x="1007">گھر کے اوقات کو سمجھیں</tspan><tspan x="1007" dy="38">پُرسکون وقت اور مناسب جگہ</tspan><tspan x="1007" dy="38">لچک دار روزمرہ ترتیب</tspan></text>
+</g>
+<g>
+ <rect class="pillar" x="1220" y="190" width="330" height="250" rx="24"/>
+ <text class="heading" x="1385" y="252">جسم کا احترام</text>
+ <text class="body" x="1385" y="310"><tspan x="1385">موازنہ اور مذاق نہیں</tspan><tspan x="1385" dy="38">نرم اور غیر ملامتی زبان</tspan><tspan x="1385" dy="38">بچے کی بات سنیں</tspan></text>
+</g>
+
+<text class="heading" x="800" y="505">منصوبہ بنانے کے چار مرحلے</text>
+
+<!-- steps -->
+<g>
+ <rect class="step" x="50" y="560" width="355" height="260" rx="24"/>
+ <rect class="pill" x="190" y="580" width="75" height="40" rx="20"/>
+ <text class="pilltext" x="227" y="607">1</text>
+ <text class="stephead" x="227" y="680">حالات سمجھیں</text>
+ <text class="stepbody" x="227" y="730"><tspan x="227">وقت، بجٹ، جگہ، صحت اور</tspan><tspan x="227" dy="34">رسائی کی رکاوٹیں دیکھیں۔</tspan></text>
+</g>
+<g>
+ <rect class="step" x="440" y="560" width="355" height="260" rx="24"/>
+ <rect class="pill" x="580" y="580" width="75" height="40" rx="20"/>
+ <text class="pilltext" x="617" y="607">2</text>
+ <text class="stephead" x="617" y="680">بچے کی بات سنیں</text>
+ <text class="stepbody" x="617" y="730"><tspan x="617">پسند، مشکل اور مناسب</tspan><tspan x="617" dy="34">انتخاب معلوم کریں۔</tspan></text>
+</g>
+<g>
+ <rect class="step" x="830" y="560" width="355" height="260" rx="24"/>
+ <rect class="pill" x="970" y="580" width="75" height="40" rx="20"/>
+ <text class="pilltext" x="1007" y="607">3</text>
+ <text class="stephead" x="1007" y="680">ایک چھوٹی تبدیلی</text>
+ <text class="stepbody" x="1007" y="730"><tspan x="1007">قابلِ عمل معمول اور</tspan><tspan x="1007" dy="34">ضروری موافقت منتخب کریں۔</tspan></text>
+</g>
+<g>
+ <rect class="step" x="1220" y="560" width="330" height="260" rx="24"/>
+ <rect class="pill" x="1347" y="580" width="75" height="40" rx="20"/>
+ <text class="pilltext" x="1385" y="607">4</text>
+ <text class="stephead" x="1385" y="680">جائزہ اور اصلاح</text>
+ <text class="stepbody" x="1385" y="730"><tspan x="1385">رسائی، سکون اور شرکت</tspan><tspan x="1385" dy="34">دیکھ کر معمول بدلیں۔</tspan></text>
+</g>
+
+<!-- directional connectors -->
+<path class="line" marker-end="url(#arrow)" d="M410 690 L430 690"/>
+<path class="line" marker-end="url(#arrow)" d="M800 690 L820 690"/>
+<path class="line" marker-end="url(#arrow)" d="M1190 690 L1210 690"/>
+
+<rect x="50" y="875" width="1500" height="130" rx="24" fill="#e8f0f6" stroke="#b9c8d8" stroke-width="2"/>
+<text class="footer" x="800" y="925">کامیابی کا پیمانہ: شرکت، آرام، رسائی، لطف اور معمول کا قابلِ عمل ہونا</text>
+<text class="footer" x="800" y="970">وزن، کیلوریز، جسمانی شکل یا دوسروں سے مقابلہ کامیابی کا پیمانہ نہیں۔</text>
+</svg>
