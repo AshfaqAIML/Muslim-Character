@@ -32,6 +32,9 @@ E05 · Volume III · Chapter 15
 - [مکتوبات پڑھنے کا تحقیقی رہنما](VISUAL-MAKTUBAT-RESEARCH-GUIDE.svg)
 - [نقشبندی مجددی روابط کا زمانی و علاقائی خاکہ](VISUAL-MUJADDIDI-NETWORK-MAP.svg)
 
+## محفوظ شدہ سابقہ مسودہ
+- [CHAPTER-15-WORKING-MANUSCRIPT.md](CHAPTER-15-WORKING-MANUSCRIPT.md) — یہ فائل اس package سے پہلے موجود ایک الگ working draft ہے۔ اسے بطور reference محفوظ رکھا گیا ہے؛ اس کی source verification یا specialist review اس نئے 12-lesson package سے الگ اور ابھی pending ہے۔
+
 ## تحقیقی اصول
 سرہندی کے اپنے خطوط، مغلیہ دربار کی یادداشتیں، بعد کی نقشبندی مناقب اور جدید academic studies کو الگ رکھا گیا ہے۔ 1619ء کی قید کے واقعے میں متعارض بیانیے دکھائے گئے ہیں؛ مجددی روایت کو ایک مرکزی ادارے کے بجائے متنوع علمی و روحانی نیٹ ورک کے طور پر سمجھایا گیا ہے۔ مکتوبات کی تعداد اور ترتیب کو منتخب edition کے مطابق verify کرنا باقی ہے۔
 
