@@ -60,3 +60,16 @@
 - [ ] D-04 — approve the proposed Parts grouping; remains OPEN.
 
 **Current package limits:** Initial learner manuscript, instructor key, preliminary source register, package README, pending-work checklist and two standalone SVG source files are committed. DOCX/PDF editions, browser/print visual approval, accessibility conformance, site-specific technical approval and LMS/CMS integration have not been completed or claimed.
+
+
+## First-pass coordinated review — 25 December 2026
+
+- [x] First-pass outline/package review recorded in [CHAPTER-09-REVIEW-AND-QA.md](../reviews/CHAPTER-09-REVIEW-AND-QA.md).
+- [x] Confirmed both SVG assets exist and both relative image references appear in the learner manuscript.
+- [x] Clarified the D06/E07 boundary in the learner manuscript and package README.
+- [ ] Add stop-and-escalate guidance to the environmental screen for contamination, protected habitat/species, major water impacts, hazardous materials, displacement, significant pollution, structural/electrical danger and statutory assessment triggers.
+- [ ] Map scientific claims in the learner manuscript to exact, verified report sections; record report date, data period, geography, method and confidence/uncertainty wording.
+- [ ] Pilot the screen worksheet with target-age learners; ensure it cannot be mistaken for permission to proceed or technical competence.
+- [ ] XML-validate, natively render and visually inspect both SVGs; then conduct browser/print/RTL/accessibility review.
+
+**Decision:** This review is not approval. All religious and scientific source entries remain UNVERIFIED; scientific, local environmental, legal, technical, educational, safeguarding, Urdu and publication gates remain open.
