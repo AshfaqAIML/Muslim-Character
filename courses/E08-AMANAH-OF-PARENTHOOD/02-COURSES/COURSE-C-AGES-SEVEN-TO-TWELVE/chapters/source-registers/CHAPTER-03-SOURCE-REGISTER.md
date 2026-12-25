@@ -96,3 +96,35 @@ No reviewer names, appointments or approvals are recorded.
 - Course C outline: revised draft; formal owner and specialist approval pending.
 - Reviewer appointments: none recorded.
 - Publication: NOT APPROVED.
+
+
+---
+
+## v0.2 — اضافی source collation اور claim boundaries
+
+**Research check:** 25 December 2026. اس توسیع میں درج ذیل آن لائن مواد کو محدود تدریسی دعووں کے لیے دوبارہ دیکھا گیا۔ یہ source register ابتدائی ہے؛ کسی ماخذ کو VERIFIED-FOR-SCOPE قرار نہیں دیا گیا۔
+
+| ID | Source | متعلقہ مواد | حیثیت اور حدود |
+|---|---|---|---|
+| C03-P06 | National Curriculum Framework for School Education 2023 — official digital Chapter 4, “Community and Family Engagement”: https://ncfse.frappe.cloud/home/chapter-4-community-and-familyengagement | والدین اور خاندان کو بچے کی تعلیم و نشوونما میں شریک فریق قرار دینے، اور رابطے کو مسلسل رکھنے کی رہنمائی۔ | LOCATED-ONLINE / TEXT-COLLATED from official digital chapter page. یہ تعلیمی فریم ورک ہے؛ بذاتِ خود ہر اسکول میں کسی مخصوص سہولت یا انفرادی قانونی حق کا ثبوت نہیں۔ Official NCERT NCF portal lists NCF-SE 2023 publication date as 23 August 2023: https://ncf.ncert.gov.in/ncf-se-2023 |
+| C03-I04 | UNICEF Innocenti, **Caregivers’ Guide to Inclusive Education** (2022), report page and caregiver guide: https://www.unicef.org/innocenti/reports/caregivers-guide-inclusive-education | والدین/سرپرستوں کو تعلیمی نظام میں رہنمائی، شمولیتی ماحول میں شرکت، رکاوٹوں کی شناخت اور عملی حل پر غور کرنے میں مدد دینے کے لیے تیار کردہ guide۔ صفحہ 8 کے دستیاب اقتباس میں رسمی و غیر رسمی رابطہ، کامیابی پر مثبت feedback اور مشکلات پر تعمیری گفتگو کی سفارش ملتی ہے۔ | LOCATED-ONLINE / TEXT-COLLATED from UNICEF report page and page extract. یہ عمومی international practice guide ہے، بھارت یا جموں و کشمیر کے قانون، اہلیت یا مقامی service availability کا متبادل نہیں۔ |
+| C03-I05 | UNICEF Innocenti, **School Guide to Supporting Marginalized Families of Children with Disabilities** (2022): https://www.unicef.org/innocenti/media/4021/file/UNICEF-Caregivers-Guide-Inclusive-Education-School-Guide-2022.pdf | صفحہ 14 میں اسکول اور caregiver کے درمیان واضح سوالات: مطلوبہ تبدیلیاں/اہداف اور اسکول یا استاد کے ممکنہ اقدامات۔ مقامی caregiver organizations اور مدد کے روابط کی دستیابی پر بھی گفتگو۔ | LOCATED-ONLINE / TEXT-COLLATED from relevant page extract. یہ اسکولوں کے لیے عمومی رہنمائی ہے؛ مقامی تنظیم یا خدمت کی موجودگی الگ سے چیک کی جائے۔ |
+| C03-I06 | UNICEF Innocenti, **Workbook: Tools to Support Caregivers of Children with Disabilities** (2022): https://www.unicef.org/innocenti/media/4001/file/UNICEF-Caregivers-Guide-Inclusive-Education-Workbook-2022.pdf | صفحہ 27 کے دستیاب اقتباس میں school/district officials سے بات کرتے ہوئے مسئلے کو واضح کرنے، پھر سوال پوچھنے اور ملاقات سے جواب و follow-up معلوم کرکے نکلنے کی عملی تجویز۔ | LOCATED-ONLINE / TEXT-COLLATED from excerpt. اس کا script مقامی قانونی یا انتظامی طریقۂ کار نہیں؛ اسے مقامی نظام کے مطابق ڈھالنا ہوگا۔ |
+
+### v0.2 کے دعووں کی حدود
+
+- میٹنگ بریف، کھلے سوالات، عمل نامہ اور پیروی کا پیغام E08 کے تعلیمی اوزار ہیں؛ انہیں validated psychological assessment، سرکاری فارم یا قانونی درخواست نہ کہیں۔
+- UNICEF مواد caregiver-school dialogue اور inclusive education پر عمومی رہنمائی ہے؛ اس سے کسی بھارتی اسکول میں مخصوص ماہر، مترجم، accommodation یا فنڈنگ کی دستیابی ثابت نہیں ہوتی۔
+- NCERT/NCF رہنمائی کو curriculum framework کے طور پر بیان کریں، نہ کہ ہر اسکول پر لاگو ایک ہی شکایتی یا انفرادی service procedure کے طور پر۔
+- Munthe & Westergård (2023) کا systematic review 33 studies اور 13 countries کا احاطہ کرتا ہے؛ یہ میٹنگ کے کردار اور رابطے کے مطالعے کا خلاصہ ہے، اس باب کے عین templates کی توثیق یا بھارتی اسکولوں کے لیے واحد بہترین طریقہ ثابت نہیں کرتا۔
+- اگر ریاست، یونین ٹیریٹری، school board، management type، SMC یا کسی قانونی حق کا ذکر ہو تو موجودہ بنیادی سرکاری متن اور applicability کی الگ تصدیق لازم ہے۔
+- کسی بچے کی تعلیمی، طبی یا نفسیاتی تشخیص، disability eligibility یا statutory accommodation اس باب کے دائرے سے باہر ہے۔
+- safeguarding، school leadership/teaching، inclusion، educational psychology، پالیسی/قانون (جہاں متعلق ہو) اور Urdu review ابھی بھی درکار ہیں۔
+
+### Open verification tasks
+
+1. NCF-SE PDF کے متعلقہ صفحات کی مکمل page-image inspection اور exact page references۔
+2. UNICEF caregiver/school guide extracts کی مکمل page-level collation، علاقائی موافقت اور زبان کا جائزہ۔
+3. 2026 SMC Guidelines کے مکمل تازہ سرکاری متن اور ہر school category پر applicability کی ماہر سے جانچ، اگر کسی آئندہ نسخے میں تفصیل برقرار رکھی جائے۔
+4. Jammu and Kashmir/متعلقہ ضلع کی کسی مقامی service، رابطہ، school process یا complaint route کا دعویٰ شامل کرنے سے پہلے تازہ سرکاری تصدیق۔
+5. کوئی source VERIFIED-FOR-SCOPE نہیں؛ reviewer appointments خالی ہیں۔
