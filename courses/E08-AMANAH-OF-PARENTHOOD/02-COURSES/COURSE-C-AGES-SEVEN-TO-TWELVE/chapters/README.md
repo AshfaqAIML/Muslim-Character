@@ -16,7 +16,7 @@
 | C05 | Responding to Peer Harm: Parent–School Coordination and Child Inclusion | v0.2 expanded teaching package committed | DRAFT-AUTHORIZED only; review pending |
 | C06 | Family Health Routines: Food Literacy, Movement, Rest and Body Respect | v0.2 expanded teaching package committed | DRAFT-AUTHORIZED only; review pending |
 | C07 | Family Media Agreements: Privacy, Platform Literacy and Growing Autonomy | v0.2 expanded teaching package committed | DRAFT-AUTHORIZED only; review pending |
-| C08 | Fair Household Contribution: Skill-Building Without Parentification | v0.1 package committed | DRAFT-AUTHORIZED only; review pending |
+| C08 | Fair Household Contribution: Skill-Building Without Parentification | v0.2 expanded teaching package committed | DRAFT-AUTHORIZED only; review pending |
 
 ## C01 package
 
@@ -145,3 +145,8 @@ The existing C06 package has been expanded in place. The learner manuscript adds
 ## C07 v0.2 expansion
 
 The existing C07 package has been expanded in place. The Urdu-first learner manuscript adds a six-dimension family media environment audit, impact-based screen-use review, age/accessibility-sensitive autonomy framework, shared-device and low-resource adaptations, safe incident-response protocol, complete family agreement, worked health/media claim appraisal and a family planning worksheet. The instructor key adds a 120-minute teaching plan, three case calibrations (shared game/device, sharenting and coercive online contact), facilitator safeguards, 40-point rubric, critical-fail conditions and transfer assignment. The source register adds UNICEF sharenting and negative-experience support pages, the WHO 5–17 sedentary-behaviour recommendation, official India Code DPDP Act text, official DPDP Rules Gazette locator and the dated PIB confirmation of the NCPCR consultation draft. Existing C07 SVGs are retained unchanged; only their prior internal render/inspection is recorded, with no fresh render claimed. The NCPCR later pages and the 2026 Removal of Difficulties Order PDF remain visual/legal verification limitations. No source is VERIFIED-FOR-SCOPE. Specialist review, DOCX/PDF, formal outline approval and publication remain pending.
+
+
+## C08 v0.2 expansion
+
+The existing C08 package has been expanded in place. The Urdu-first learner manuscript adds a four-level responsibility classification, a full visible/invisible workload map, a structured FAIR decision process, low-resource and accessibility-sensitive adaptations, three applied cases (unequal gendered workload, family-enterprise activity and temporary support during illness), a family contribution agreement and referral boundaries. Both existing SVGs are now embedded inline at the FAIR audit and adult/child responsibility sections with Urdu alt text and captions. The instructor key adds a 120-minute session, facilitator safeguards, three model case calibrations, explicit critical errors and remediation, and a transfer assignment; the existing 40-point rubric is retained. The source register adds an official 9 March 2026 Lok Sabha answer and corrects the earlier Rule 2B screenshot limitation: English text on Gazette printed pages 10–11 was successfully visually inspected on 25 December 2026. No source is VERIFIED-FOR-SCOPE. Specialist, legal, Islamic-ethics, safeguarding, Urdu, accessibility and publication reviews remain pending. DOCX/PDF exports were not created and no fresh SVG render is claimed.
