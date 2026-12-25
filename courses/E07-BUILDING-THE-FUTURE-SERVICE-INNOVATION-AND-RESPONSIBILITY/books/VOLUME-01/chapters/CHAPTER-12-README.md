@@ -33,6 +33,7 @@ Both key questions are addressed: what supports youth capability and what makes 
 - The Ibn Abbas report is used only as an example of encouragement in learning, not as a complete modern mentoring-programme model.
 - The covenant is an educational and organisational template, not a religious contract.
 - Youth participation is distinguished from symbolic presence; meaningful influence, resources, boundaries and accountability are considered.
+- E06 owns wider leadership, governance and justice foundations; this chapter applies those foundations to youth participation, mentoring and a bounded youth-led initiative. Chapter 10, 11 and 14 remain the deeper homes for voluntary-institution continuity, project evidence/M&E and sustainable-project development respectively.
 - Mentorship is not a substitute for parents/guardians, qualified scholars, professional care or legal advice.
 - Safeguarding, privacy, consent, reporting and institutional controls are explicit, especially where minors participate.
 - Project examples are illustrative; no research outcome, success rate or universal benchmark is invented.
@@ -40,6 +41,12 @@ Both key questions are addressed: what supports youth capability and what makes 
 ## Visual integration
 
 Both original SVGs are stored in the chapter's dedicated `visuals/` folder and embedded in the learner Markdown with relative Markdown image references. Urdu labels are concise and panels have generous internal spacing. Both files passed XML parsing and were rendered at native canvas size with Inkscape; the resulting PNGs were visually inspected for clipping, overflow and major alignment defects. This is a static native-size render check only. Responsive browser, production-platform, print and assistive-technology inspection remains pending.
+
+## First-pass coordinated review — 25 December 2026
+
+The first-pass outline/package review is recorded in [Chapter 12 Review and QA](reviews/CHAPTER-12-REVIEW-AND-QA.md). All three topics and their nine subtopics are substantially covered. The learner manuscript now states the E06/E07 boundary, adds a documented contemporary-case-study task and makes mentoring safeguards more operational for minors and adults. However, no specific contemporary youth-led case has yet been selected and verified; this remains a material completion item for the outline's “today's youth-led successes studied” subtopic. Every source-register entry remains UNVERIFIED. The manuscript remains an editorial draft, not approved teaching material.
+
+Both SVGs are embedded through correct relative paths. Earlier package QA recorded XML validation, native-size Inkscape rendering and visual inspection; this review did not repeat those renders. Responsive/browser, narrow-screen, print, assistive-technology and production-font RTL checks remain open.
 
 ## Review gates
 
