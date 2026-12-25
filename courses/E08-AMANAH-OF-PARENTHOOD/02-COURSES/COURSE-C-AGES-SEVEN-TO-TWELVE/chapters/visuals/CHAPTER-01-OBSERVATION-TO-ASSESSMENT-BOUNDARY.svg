@@ -6,7 +6,7 @@
  <linearGradient id="head" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#193a55"/><stop offset="1" stop-color="#315f79"/></linearGradient>
  <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="5" stdDeviation="8" flood-color="#203040" flood-opacity=".12"/></filter>
  <style>
- .en{font-family:'DejaVu Sans',sans-serif;fill:#22384a;text-anchor:middle}
+ .en{font-family:'DejaVu Sans',sans-serif;fill:#22384a;text-anchor:middle}.light{fill:#fff}
  .small{font-family:'DejaVu Sans',sans-serif;font-size:19px;fill:#536778;text-anchor:middle}
  .ur{font-family:'Noto Nastaliq Urdu',serif;font-size:32px;fill:#243d52;text-anchor:middle;direction:rtl;unicode-bidi:plaintext}
  .white{font-family:'Noto Nastaliq Urdu',serif;font-size:27px;fill:#fff;text-anchor:middle;direction:rtl;unicode-bidi:plaintext}
@@ -14,7 +14,7 @@
 </defs>
 <rect width="1600" height="1100" rx="28" fill="url(#bg)"/>
 <rect x="0" y="0" width="1600" height="165" rx="28" fill="url(#head)"/>
-<text x="800" y="68" class="en" font-size="34" font-weight="700" fill="#fff">C01 | FACT, QUESTION, PROFESSIONAL REVIEW</text>
+<text x="800" y="68" class="en light" font-size="34" font-weight="700" fill="#fff">C01 | FACT, QUESTION, PROFESSIONAL REVIEW</text>
 <text x="800" y="130" class="white">مشاہدہ، سوال اور اہل ماہر کی جانچ</text>
 <g filter="url(#shadow)">
  <rect x="75" y="255" width="430" height="535" rx="28" fill="#fff" stroke="#cbd8e2" stroke-width="2"/>
@@ -24,9 +24,9 @@
 <rect x="75" y="255" width="430" height="82" rx="24" fill="#376a8c"/>
 <rect x="585" y="255" width="430" height="82" rx="24" fill="#987448"/>
 <rect x="1095" y="255" width="430" height="82" rx="24" fill="#4d806c"/>
-<text x="290" y="309" class="en" font-size="30" font-weight="700" fill="#fff">FACT</text>
-<text x="800" y="309" class="en" font-size="30" font-weight="700" fill="#fff">OPEN QUESTION</text>
-<text x="1310" y="309" class="en" font-size="30" font-weight="700" fill="#fff">PROFESSIONAL REVIEW</text>
+<text x="290" y="309" class="en light" font-size="30" font-weight="700" fill="#fff">FACT</text>
+<text x="800" y="309" class="en light" font-size="30" font-weight="700" fill="#fff">OPEN QUESTION</text>
+<text x="1310" y="309" class="en light" font-size="30" font-weight="700" fill="#fff">PROFESSIONAL REVIEW</text>
 <text x="290" y="410" class="ur">مشاہدہ</text>
 <text x="800" y="410" class="ur">کھلا سوال</text>
 <text x="1310" y="410" class="ur">اہل ماہر کی جانچ</text>
@@ -38,6 +38,6 @@
 <text x="1310" y="650" class="small">The family shares relevant evidence</text><text x="1310" y="682" class="small">and asks about next steps.</text>
 <path d="M520 525 H565 M1060 525 H1075" stroke="#8298aa" stroke-width="8" stroke-linecap="round"/><path d="M550 507 l18 18 -18 18 M1050 507 l18 18 -18 18" fill="none" stroke="#8298aa" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="150" y="865" width="1300" height="145" rx="26" fill="#9c4b4b"/>
-<text x="800" y="925" class="en" font-size="26" font-weight="700" fill="#fff">NEVER TURN A PARENT OBSERVATION INTO A DIAGNOSIS</text>
+<text x="800" y="925" class="en light" font-size="26" font-weight="700" fill="#fff">NEVER TURN A PARENT OBSERVATION INTO A DIAGNOSIS</text>
 <text x="800" y="980" class="white">والدین کا مشاہدہ تشخیص نہیں ہوتا</text>
 </svg>
