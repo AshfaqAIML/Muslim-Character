@@ -2,7 +2,7 @@
 
 **Course:** E — Jewish Chinuch: A Comparative Study  
 **Outline:** E-OUTLINE v1.1  
-**Working packages:** E01, E02 and E03 v0.1  
+**Working packages:** E01–E02 v0.1; E03 v0.2 expanded teaching unit  
 **Formal outline approvals:** 0/8  
 **Publication approvals:** 0
 
@@ -10,9 +10,9 @@
 
 | Chapter | Working title | State |
 |---|---|---|
-| E01 | Researching Jewish Family Education: Text, Interpretation, Practice and Evidence | DRAFT-AUTHORIZED v0.1; independent review pending |
-| E02 | Jewish Texts and Community Diversity in Family Education | DRAFT-AUTHORIZED v0.1; independent review pending |
-| E03 | Pregnancy and Birth in Selected Jewish Sources and Communities | DRAFT-AUTHORIZED v0.1; independent review pending |
+| E01 | Researching Jewish Family Education: Text, Interpretation, Practice and Evidence | DRAFT-AUTHORIZED v0.1; Course C pedagogical retrofit pending; independent review pending |
+| E02 | Jewish Texts and Community Diversity in Family Education | DRAFT-AUTHORIZED v0.1; Course C pedagogical retrofit pending; independent review pending |
+| E03 | Pregnancy and Birth in Selected Jewish Sources and Communities | DRAFT-AUTHORIZED v0.2; Course C teaching-unit structure applied; independent review pending |
 | E04 | Home, Ritual and Early Childhood Learning in Selected Jewish Contexts | PENDING |
 | E05 | Chinuch and Gradual Religious Learning: Textual Meaning and Interpretive Diversity | PENDING |
 | E06 | Parental Education, Gender and Family Roles: Texts, Interpretations and Lived Context | PENDING |
@@ -47,6 +47,10 @@ Both E02 SVGs were rendered at 1600 × 1100 with Inkscape and visually inspected
 
 Both E03 SVGs were rendered at 1600 × 1100 with Inkscape and visually inspected. No visible overlap or clipping was found. External Jewish-studies/rabbinic, community-context, maternal-health/research-methods as applicable, Urdu and accessibility review remain pending.
 
+## Course E chapter development standard
+
+All E chapters follow [CHAPTER-DEVELOPMENT-STANDARD.md](../CHAPTER-DEVELOPMENT-STANDARD.md), modelled on Course C learner/instructor architecture. E03 is the first v0.2 expanded teaching unit. E01 and E02 remain earlier v0.1 drafts and need retrofit before Course E is described as uniformly aligned. E04–E08 must use the standard in their first complete drafts.
+
 ## Production rules
 
 1. Follow E-OUTLINE v1.1 and the E08 Academic Standards.
@@ -59,4 +63,4 @@ Both E03 SVGs were rendered at 1600 × 1100 with Inkscape and visually inspected
 
 ## Current review state
 
-E01, E02 and E03 have limited DRAFT-AUTHORIZED status only. Formal E-OUTLINE v1.1 approval, accepted source plans, Jewish textual/community-context review, comparative-method review, Urdu/English review, accessibility review, platform integration and publication approval remain open. E04–E08 remain PENDING.
+E01 and E02 are limited DRAFT-AUTHORIZED v0.1 drafts; E03 is DRAFT-AUTHORIZED v0.2 and pedagogically expanded. None has formal outline, scholarly or publication approval. Formal E-OUTLINE v1.1 approval, accepted source plans, Jewish textual/community-context review, comparative-method review, research-methods appraisal, Urdu/English review, accessibility review, platform integration and publication approval remain open. E01 and E02 pedagogical retrofits remain outstanding. E04–E08 remain PENDING.

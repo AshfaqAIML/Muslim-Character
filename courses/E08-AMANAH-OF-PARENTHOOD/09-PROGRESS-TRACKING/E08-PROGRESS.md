@@ -29,7 +29,7 @@
 | B — Birth to Six | 8 | 8 | 0 | 7 (B01–B07 v0.1) | 0 |
 | C — Ages Seven to Twelve | 8 | 8 | 0 | 7 (C01–C07 v0.1) | 0 |
 | D — Adolescence to Adulthood | 10 | 10 | 0 | 5 (D03–D07 v0.1; D01–D02 artifacts PENDING) | 0 |
-| E — Jewish Chinuch Comparative Study | 8 | 8 | 0 | 3 (E01–E03 v0.1) | 0 |
+| E — Jewish Chinuch Comparative Study | 8 | 8 | 0 | 3 (E01–E02 v0.1; E03 v0.2) | 0 |
 | **Total** | **42** | **42** | **0** | **30 DRAFT-AUTHORIZED chapter directions; D01–D02 artifacts remain PENDING** | **0** |
 
 A revised outline draft is not formal approval. The live owner register records 30 chapters as DRAFT-AUTHORIZED (A01, A02, A03, A04, A05, A06, A07, A08, B01, B02, B03, B04, B05, B06, B07, C01, C02, C03, C04, C05, C06, C07, D03, D04, D05, D06, D07, E01, E02, E03). These decisions allow limited v0.1 working packages only; none is formal outline approval. There are 12 pending chapter-level owner decisions (B08, C08, D01–D02, D08–D10, E04–E08); none of the 42 outlines is formally APPROVED. Existing D01–D02 learner/instructor artifacts remain present but their owner-decision rows are PENDING.
@@ -207,3 +207,9 @@ B07's final source-to-practice diagram label was shortened to “PEDAGOGY” aft
 The curriculum owner directed continuation to E03 after E02. E03 is DRAFT-AUTHORIZED for a limited v0.1 Urdu-first learner manuscript, separate instructor answer key, preliminary source register, pending-work record and two SVG working assets only. E-OUTLINE v1.1 remains formally unapproved; the E03 source plan is not accepted; no independent reviewer is appointed; and no source is VERIFIED-FOR-SCOPE.
 
 The package distinguishes a Chabad-hosted pregnancy/birth guidance page, a named Jewish birth-ritual study, qualitative accounts of selected Jewish women's experiences and scientific literature used only to correct misinformation. It does not establish a universal Jewish pregnancy practice or provide clinical guidance. Both SVG diagrams were rendered at 1600 × 1100 with Inkscape and visually inspected; no visible overlap or clipping was found. E04–E08 remain PENDING. Specialist review, translation/edition collation, maternal-health and research-methods review as applicable, Urdu/accessibility review, formal outline approval, platform integration and publication approval remain open.
+
+## Course E pedagogical alignment update — 25 December 2026
+
+After comparing the live Course C learner chapters, instructor keys, source registers and visual indexes with Course E, the owner requested that Course E follow the Course C teaching-unit architecture. A course-specific [Chapter Development Standard](../02-COURSES/COURSE-E-JEWISH-CHINUCH-COMPARATIVE-STUDY/CHAPTER-DEVELOPMENT-STANDARD.md) has been added.
+
+E03 is expanded to v0.2 with an introduction, central principle, observable outcomes, prerequisites and boundaries, eight structured teaching parts, worked source examples, applied case laboratory, two activities, reusable dossier and claim-audit forms, self-assessment, glossary, summary, separate instructor guide, timed teaching sequence and 40-point rubric. Its source dossier is expanded to 15 source/locator entries with claim boundaries and review gaps. This is pedagogical expansion only: no source is VERIFIED-FOR-SCOPE, no reviewer is appointed, no outline is formally approved and publication remains on hold. E01 and E02 remain v0.1 working drafts and require the same retrofit. E04–E08 must follow the standard from the first full draft.

@@ -1,95 +1,115 @@
-# Chapter 03 — Source Register
+# E03 — Preliminary Source Register and Evidence Dossier
 
-## حمل اور ولادت: منتخب یہودی متون اور جماعتی روایات
+## حمل اور ولادت: منتخب یہودی متون، رسوم اور جماعتی سیاق
 
-**Course:** E — Jewish Chinuch: A Comparative Study  
-**Chapter ID:** E03  
-**Register:** v0.1 — preliminary source dossier  
+**Version:** v0.2 — expanded chapter source dossier  
 **Prepared:** 25 December 2026  
-**Overall state:** LOCATED-ONLINE / preliminary  
+**Overall source state:** LOCATED-ONLINE / preliminary  
 **Verification rule:** No source is VERIFIED-FOR-SCOPE.
 
-> LOCATED-ONLINE کا مطلب صرف یہ ہے کہ قابلِ شناخت online locator یا publication record دستیاب ہے۔ اس کا مطلب selected Hebrew/Aramaic edition کی collation، مکمل research appraisal، specialist review یا claim-level approval نہیں۔
+> اس register میں online locators، selected source metadata اور claim boundaries درج ہیں۔ Primary Hebrew/Aramaic text، chosen translation، edition collation، historical-source verification اور specialist review مکمل ہونے تک کوئی source VERIFIED-FOR-SCOPE نہیں ہوگا۔ Abstract یا webpage کا دستیاب ہونا مکمل appraisal کے برابر نہیں۔
 
-## A. Primary Jewish texts and rabbinic locators
+## A. Source status vocabulary
 
-| ID | Source / exact locator | Type | Proposed use | Status and limitation |
-|---|---|---|---|---|
-| E03-S01 | Leviticus 12:1–8. Sefaria: https://www.sefaria.org/Leviticus.12.1-8 | Torah / biblical ritual-law passage | Show how a biblical text addresses postpartum ritual status and offerings | LOCATED-ONLINE. Select Hebrew edition and translation; obtain Jewish textual/halakhic review. Not clinical guidance or proof of present-day practice. |
-| E03-S02 | Genesis 30:20–21. Sefaria: https://www.sefaria.org/Genesis.30.20-21 | Torah / narrative | Leah's naming of Zevulun and Dina; narrative basis later discussed in birth-naming literature | LOCATED-ONLINE. Narrative, not prescription of a universal ceremony. |
-| E03-S03 | Psalm 121:1–8. Sefaria: https://www.sefaria.org/Psalms.121 | Biblical psalm / prayer | Scriptural text referenced by a Chabad-hosted birth-guidance page | LOCATED-ONLINE. The psalm itself does not establish a pregnancy custom; community attribution comes from S07. Verify selected Hebrew and Urdu/English translation. |
-| E03-S04 | Babylonian Talmud, Bava Kamma 80a | Talmud / rabbinic discussion | Deracheha discusses shevua ha-ben / yeshu'a ha-ben and later interpretations | LOCATED-ONLINE through secondary study. Check selected Talmud edition, exact passage and commentaries before use. |
-| E03-S05 | Masechet Semachot 2:3 | Minor tractate / rabbinic text | Deracheha cites a reference to shevua ha-bat alongside shevua ha-ben | LOCATED-ONLINE through secondary study. Textual status, edition and translation require specialist review; do not overstate the historical conclusion. |
-| E03-S06 | Novick, Laurie. “Birth Rituals.” Deracheha / Torat Har Etzion, Lesson 114; editors Rav Ezra Bick, Ilana Elzufon and Shayna Goldberg. Page date displayed 03.09.2026. https://etzion.org.il/en/halakha/studies-halakha/women-and-mitzvot/birth-rituals | Secondary Jewish halakhic/educational study | Historical discussion of shevua ha-ben / ha-bat, Hollekreisch, Iraqi Sheshe, zeved ha-bat, simchat bat and naming | LOCATED-ONLINE. The article cites earlier texts and secondary works. Verify every primary citation against a selected edition; identify each custom by period/community. It is not a survey of all Jewish households. |
-
-## B. Community guidance
-
-| ID | Source | Type / context | Proposed E03 use | Limitation |
-|---|---|---|---|---|
-| E03-S07 | Zaklikowski, Chana & Dovid. “Are There Jewish Customs for Pregnancy and Birth?” Chabad.org. https://www.chabad.org/library/article_cdo/aid/484409/jewish/Are-There-Jewish-Customs-for-Pregnancy-and-Birth.htm | Chabad-hosted religious/pastoral guidance page; no publication date visible in page extract; accessed 25 Dec 2026 | Examples of charity, Torah study, Psalms, Psalm 121 during birth and other customs described by the page | LOCATED-ONLINE. Explicitly attribute to Chabad.org. Footnote calls one custom Chabad-Lubavitch; not all list items should be assumed unique to Chabad or universal. Page includes spiritual and medical-sounding statements; do not treat them as clinical evidence or repeat them as medical instructions. Maternal-health and Jewish community review pending. |
-
-## C. Qualitative studies of lived experience
-
-| ID | Full reference | Sample / method / context | Proposed E03 use | Limits and status |
-|---|---|---|---|---|
-| E03-S08 | Teman, Elly, and Tsipy Ivry. “Pregnancy and the Reproductive Habitus of Ultra-Orthodox Jewish Women.” *Medical Anthropology* 40(8) (2021): 772–784. DOI: https://doi.org/10.1080/01459740.2021.1961244 | Abstract reports interviews with 49 Haredi women in Israel and the United States; published Nov–Dec 2021 | Illustrate how selected Haredi women describe pregnancy, childbirth, religious devotion and repeated childbearing | LOCATED-ONLINE. Abstract-level description recorded; full methods, recruitment, sample composition, interview language and claims require research-methods appraisal. Not all Haredi or Jewish women; not a prevalence survey or clinical study. |
-| E03-S09 | Noble, Anita, Lawrence M. Noble, Rachel Spector, Michal Liebergall-Wischnitzer, Rachel Yaffa Zisk Rony, and Anna C. Kienski Woloski Wruble. “Spiritual Interventions Used by Jewish Women to Facilitate the Family Continuum: A Qualitative Study.” *Journal of Integrative and Complementary Medicine* 28(6) (2022): 507–516. DOI: https://doi.org/10.1089/jicm.2021.0359 | Ethnographic study; abstract reports 53 observant and non-observant Jewish women; interviews, text review and field study | Describe the variety of spiritual practices women reported, including prayers/Psalms, good deeds, special foods, amulets and visits to holy sites or spiritual leaders | LOCATED-ONLINE. Full article appraisal, recruitment and geography require review. Does not measure prevalence, safety or clinical effectiveness of practices. |
-
-## D. Scientific claims used only to correct misinformation
-
-| ID | Full reference | Research question / finding | Permitted E03 use | Prohibited expansion |
-|---|---|---|---|---|
-| E03-S10 | Movalled, Kobra, Anis Sani, Leila Nikniaz, and Morteza Ghojazadeh. “The Impact of Sound Stimulations During Pregnancy on Fetal Learning: A Systematic Review.” *BMC Pediatrics* 23, 183 (20 Apr 2023). DOI: https://doi.org/10.1186/s12887-023-03990-7 | Systematic review retrieved 3,930 records and included eight studies; review describes stimulus-specific sound/music/speech responses and notes selection/detection bias risks in most included studies | Explain that some studies examine neonatal recognition or response to prenatally heard sounds | Does not establish increased IQ, school mathematics skill, the benefit of mothers solving arithmetic, or a Jewish practice. Do not translate sound recognition into general intelligence. |
-| E03-S11 | Schleger, Franziska, et al. “Magnetoencephalographic Signatures of Numerosity Discrimination in Fetuses and Neonates.” *Developmental Neuropsychology* 39(4) (2014): 316–329. DOI: https://doi.org/10.1080/87565641.2014.914212 | Study examined neural responses to auditory sequences with different numerosity in fetuses, neonates and adults; abstract reports 30 pregnant women with healthy fetuses in the last trimester and 30 healthy term neonates | Illustrate a narrowly defined auditory numerosity discrimination task | This is not teaching arithmetic to a fetus and not an intelligence or later achievement study. Sample and method require full appraisal. |
-
-## E. Internal controlling records
-
-| ID | Internal source | Use |
+| Status | Meaning | E03 current use |
 |---|---|---|
-| E03-I01 | Course E CHAPTER-OUTLINES.md, Chapter 03 | Purpose, exclusions, learning outcomes, source domains and assessment |
-| E03-I02 | E08 Academic Standards and Editorial Rules | Evidence hierarchy, status labels, community-context, health and dignity rules |
-| E03-I03 | E08 Scholarly Review README and Reviewer Assignment Matrix | Required independent specialist gates and unassigned roles |
-| E03-I04 | Course E Chapter 01 — research method and source classification | Immediate source-tracing prerequisite; still awaiting independent review |
-| E03-I05 | Course E Chapter 02 — text layers and community diversity | Immediate context prerequisite; still awaiting independent review |
-| E03-I06 | Course A Chapters 01–08 | Cross-reference only for Islamic family-support and health-literacy comparison; not evidence of Jewish practice |
+| UNLOCATED | Proposed source not yet identified | No current external source in this category |
+| LOCATED-ONLINE | A credible locator/publication record exists | Current preliminary source state |
+| TEXT-COLLATED | Text and bibliographic metadata checked against a selected edition | 0 |
+| SPECIALIST-REVIEW | Relevant qualified reviewer has reviewed the specific claim and use | 0 |
+| VERIFIED-FOR-SCOPE | Exact source/claim pair verified for the recorded scope | 0 |
+| REJECTED | Inaccurate or unsuitable for this use | 0 formal rejection decisions |
 
-## F. Claim-to-source boundaries
+## B. Primary Jewish texts and rabbinic locators
 
-| Proposed claim | Supporting source | Permitted scope | Prohibited expansion |
+| ID | Source and exact locator | Type | Proposed claim/use | Status and limitation |
+|---|---|---|---|---|
+| E03-S01 | Leviticus 12:1–8. Sefaria locator: https://www.sefaria.org/Leviticus.12.1-8 | Torah / ritual-law passage | Example of a biblical text addressing postpartum ritual status and offerings | LOCATED-ONLINE. Select Hebrew edition and approved translation; contextual Jewish textual/halakhic review required. Not clinical maternity guidance or proof of present-day practice. |
+| E03-S02 | Genesis 30:20–21. Sefaria locator: https://www.sefaria.org/Genesis.30.20-21 | Torah / narrative | Leah's naming of Zevulun and Dina | LOCATED-ONLINE. Narrative reference only; not a universal naming ceremony or a prescription for contemporary families. |
+| E03-S03 | Psalm 121:1–8. Sefaria locator: https://www.sefaria.org/Psalms.121 | Tanakh / prayer | Scriptural text referenced by Chabad.org in a birth context | LOCATED-ONLINE. Psalm text and the custom attributed by a later community source are separate claims. Hebrew and selected translation require collation. |
+| E03-S04 | Babylonian Talmud, Bava Kamma 80a | Talmud / rabbinic discussion | Deracheha cites this passage for shevua ha-ben / yeshu’a ha-ben and discusses Rashi and Tosafot interpretations | LOCATED-ONLINE via S10 secondary source. Verify exact Talmud edition, wording, translation and commentaries. Do not present one interpretation as unanimous. |
+| E03-S05 | Masechet Semachot 2:3 | Minor tractate / rabbinic text | Deracheha cites shevua ha-bat and shevua ha-ben | LOCATED-ONLINE via S10. Confirm textual status, selected edition, exact wording and interpretive use with Jewish textual specialist. |
+| E03-S06 | Bava Batra 91a; Rabbeinu Gershom on Bava Batra 91a | Talmud and named commentary | Deracheha uses the passage in discussing celebratory feasts connected with births and family milestones | LOCATED-ONLINE through S10. Direct collation and translation required; scope limited to the interpretation presented by the secondary study. |
+| E03-S07 | Bereishit Rabbah, No’ach 37 and Lech Lecha 45:4 | Midrash / rabbinic literature | Deracheha cites these passages in its discussion of naming and the zeved ha-bat liturgical context | LOCATED-ONLINE through S10. Exact textual edition, translation and interpretive context require review. |
+| E03-S08 | Maharam Mintz, Responsa 19 | Responsa / historical rabbinic source | Deracheha cites this for the medieval Ashkenazi Hollekreisch naming practice and the use of secular/vernacular names | LOCATED-ONLINE through S10. Direct responsum collation and historical/language review required. |
+| E03-S09 | Siddur Me’ah Berachot (1687), pp. 181–182 | Historical prayer book / liturgical source | Deracheha cites this as a historical zeved ha-bat liturgical reference | LOCATED-ONLINE through S10. Verify the selected printed/digital facsimile, pagination and Hebrew text. Do not infer current use by all Sephardi communities. |
+
+## C. Historical, halakhic and community-context study
+
+| ID | Full reference | Source type and context | Proposed use | Limitation |
+|---|---|---|---|---|
+| E03-S10 | Novick, Laurie. “Birth Rituals.” Deracheha — Women & Mitzvot, Lesson 114; editors Rav Ezra Bick, Ilana Elzufon and Shayna Goldberg. Page date displayed as 03.09.2026. https://etzion.org.il/en/halakha/studies-halakha/women-and-mitzvot/birth-rituals | Secondary Jewish halakhic/educational study; published by the Deracheha project / Torat Har Etzion | Historical discussion of shevua ha-ben / ha-bat, yeshu’a ha-ben, Hollekreisch, Iraqi Sheshe, zeved ha-bat, simchat bat and naming traditions | LOCATED-ONLINE. Date is recorded as displayed; exact date format should be confirmed in editorial collation. The article is a secondary source that cites primary texts and historical sources; do not treat it as a population survey. Verify every key locator against selected editions. |
+
+## D. Community and institutional guidance
+
+| ID | Source | Type / context | Proposed use | Limitation |
+|---|---|---|---|---|
+| E03-S11 | Zaklikowski, Chana & Dovid. “Are There Jewish Customs for Pregnancy and Birth?” Chabad.org. https://www.chabad.org/library/article_cdo/aid/484409/jewish/Are-There-Jewish-Customs-for-Pregnancy-and-Birth.htm | Chabad.org-hosted community/pastoral guidance; page publication date not displayed in current page extract; accessed 25 Dec 2026 | Examples involving charity, Torah learning, Psalms, mezuzah inspection, Psalm 121 at birth and other practices the page describes as found in various Jewish communities | LOCATED-ONLINE. Page host is Chabad.org, but it presents some examples as practices in various communities. Its footnote specifically identifies the fifth-month disclosure custom as Chabad-Lubavitch and describes a proposed reason as speculation. Do not label every item exclusive to Chabad or universal. Medical-sounding language on the page is not clinical evidence. |
+
+## E. Qualitative research: lived experience
+
+| ID | Full reference | Sample and method | Permitted E03 use | Limitations |
+|---|---|---|---|---|
+| E03-S12 | Teman, Elly, and Tsipy Ivry. “Pregnancy and the Reproductive Habitus of Ultra-Orthodox Jewish Women.” *Medical Anthropology* 40(8) (2021): 772–784. DOI: https://doi.org/10.1080/01459740.2021.1961244. PubMed PMID 34614380. | Abstract reports interviews with 49 ultra-Orthodox/Haredi women in Israel and the US who had given birth to as many as 16 children; article published Nov–Dec 2021 | Illustrate selected Haredi women's accounts of pregnancy, childbirth, reproductive routines and religious devotion | LOCATED-ONLINE. Full-text appraisal required for recruitment, sample composition, interview language, analytical method and limitations. Not a representative survey, medical trial or statement about all Haredi/Jewish women. |
+| E03-S13 | Noble, Anita, Lawrence M. Noble, Rachel Spector, Michal Liebergall-Wischnitzer, Rachel Yaffa Zisk Rony, and Anna C. Kienski Woloski Wruble. “Spiritual Interventions Used by Jewish Women to Facilitate the Family Continuum: A Qualitative Study.” *Journal of Integrative and Complementary Medicine* 28(6) (2022): 507–516. DOI: https://doi.org/10.1089/jicm.2021.0359. PubMed PMID 35467947. | Ethnographic study; abstract reports 53 observant and non-observant Jewish women; interviews, text review and field study | Describe spiritual practices participants reported, including prayers/Psalms, good deeds, special foods, amulets, and visits to holy sites or spiritual leaders | LOCATED-ONLINE. Full study appraisal needed for recruitment, geography, language, participant characteristics, reflexivity and analysis. Does not establish prevalence, safety or clinical effectiveness of the reported practices. |
+
+## F. Scientific studies used only to correct misinformation
+
+| ID | Full reference | Question and method | Permitted use | Prohibited expansion |
+|---|---|---|---|---|
+| E03-S14 | Movalled, Kobra, Anis Sani, Leila Nikniaz, and Morteza Ghojazadeh. “The Impact of Sound Stimulations During Pregnancy on Fetal Learning: A Systematic Review.” *BMC Pediatrics* 23, 183 (20 Apr 2023). DOI: https://doi.org/10.1186/s12887-023-03990-7. Open access: https://pmc.ncbi.nlm.nih.gov/articles/PMC10116668/ | Systematic review retrieved 3,930 records and included eight intervention studies. Authors note high risk of selection and detection bias in most included studies and considerable variation in sound stimulation and outcome measurement. | Explain the narrow research domain of prenatal sound exposure and stimulus-specific neonatal responses | Does not establish increased IQ, general intelligence, later mathematics skill, benefit from maternal arithmetic practice, or any Jewish religious custom. Do not convert a memory/response result into a broad development claim. |
+| E03-S15 | Schleger, Franziska, Karin Landerl, Jana Muenssinger, Rossitza Draganova, Maren Reinl, Isabelle Kiefer-Schmidt, Magdalene Weiss, Annette Wacker-Gußmann, Minna Huotilainen, and Hubert Preissl. “Magnetoencephalographic Signatures of Numerosity Discrimination in Fetuses and Neonates.” *Developmental Neuropsychology* 39(4) (2014): 316–329. DOI: https://doi.org/10.1080/87565641.2014.914212. PubMed PMID 24854775. | Auditory oddball paradigm comparing sequences with different numerosity; abstract reports 30 pregnant women with healthy fetuses in the last trimester, 30 healthy term neonates and 14 adults. Eligible fetal recordings showed numerical mismatch responses in 74% of the fetal data. | Explain one narrow experiment on fetal/neonatal auditory numerosity discrimination | Not arithmetic instruction, maternal mathematics practice, IQ testing, general learning ability or later school achievement. Full methods and eligible-data denominator require review. |
+
+## G. Claim-to-source mapping
+
+| Chapter claim | Supporting sources | Permitted wording | Wording not supported |
 |---|---|---|---|
-| Leviticus 12:1–8 contains a postpartum ritual-law passage | S01 | Text and selected translation in its historical/legal context | Modern clinical instruction or statement about all present-day practice |
-| Genesis 30:20–21 narrates Dina's naming | S02 | Biblical narrative only | Proof of a fixed contemporary naming ceremony |
-| Psalm 121 is a scriptural prayer | S03 | Psalm text | Claim that all Jewish women read it during labour |
-| Chabad.org presents charity, Psalms and Psalm 121 as pregnancy/birth-related guidance | S07 | The page as a Chabad-hosted community source | Universal Jewish rule, medical benefit or clinical recommendation |
-| Zeved ha-bat has a documented history in some Sephardi communities | S06 and cited Siddur Me’ah Berachot (1687), pp. 181–182 | The historical and contemporary settings described by the study | All Sephardi families or all Jews |
-| Simchat bat can be flexible and personalized | S06 | Contemporary examples and the sources discussed | A universal prescribed form |
-| Some Haredi women described particular pregnancy experiences | S08 | The interviewed sample in Israel/US | Every Haredi woman, all Orthodox communities or all Jews |
-| Some Jewish women reported varied spiritual interventions | S09 | The study participants and themes reported | Prevalence, medical efficacy or uniform practice |
-| Prenatal sound stimuli may be associated with stimulus-specific neonatal responses | S10 | The systematic review's defined question and limitations | Increased IQ, arithmetic learning or an intervention recommendation |
-| Fetuses in a small study showed responses to auditory numerosity sequences | S11 | The laboratory task in that study | Maternal mathematics practice or increased intelligence |
+| Leviticus 12:1–8 is a postpartum ritual-law passage | S01 | “The Torah passage addresses postpartum ritual status and offerings in its textual/legal context.” | “This is modern medical guidance.” |
+| Genesis 30:20–21 includes Dina's naming | S02; S10 | “The narrative records Leah naming Dina.” | “This establishes one universal contemporary naming ceremony.” |
+| Psalm 121 is a biblical psalm and is referenced in a birth context by Chabad.org | S03; S11 | “Chabad.org's page describes keeping Psalm 121 at hand during birth.” | “All Jewish women must keep or recite it during labour.” |
+| Rabbinic sources discuss shevua ha-ben / ha-bat and yeshu’a ha-ben | S04; S05; S10 | “The secondary study discusses these locators and differing interpretations.” | “There is one uncontested historical explanation.” |
+| Hollekreisch is documented in medieval Ashkenazi and Worms material cited by Deracheha | S08; S10 | “The study presents a named medieval Ashkenazi/Worms example.” | “Every Ashkenazi family practises it today.” |
+| Sheshe is described for certain Iraqi Jewish communities | S10 | “The study identifies an Iraqi community example.” | “It is universal to all Mizrahi/Sephardi Jews.” |
+| Zeved ha-bat has a historical liturgical reference in Siddur Me’ah Berachot | S09; S10 | “The study cites this historical siddur reference and discusses some Sephardi contexts.” | “Every Sephardi family performs the same ceremony.” |
+| Chabad.org page describes pregnancy/birth practices and guidance | S11 | “This Chabad-hosted page presents selected customs/guidance; the fifth-month disclosure footnote specifically names Chabad-Lubavitch.” | “All items are universal Jewish law or exclusive to all Chabad families.” |
+| Selected Haredi women described pregnancy and childbearing experiences | S12 | “The 2021 interview study involved 49 Haredi women in Israel and the US.” | “All Haredi women share this experience.” |
+| Selected Jewish women reported spiritual interventions | S13 | “The qualitative study included 53 observant and non-observant participants and reports their described practices.” | “These practices are prevalent, safe or clinically effective.” |
+| Prenatal sound stimulation has been studied for stimulus-specific neonatal responses | S14 | “A 2023 systematic review included eight studies and identified bias/heterogeneity limitations.” | “Prenatal sound increases IQ or school performance.” |
+| A study examined fetal/neonatal auditory numerosity discrimination | S15 | “The study examined neural responses to auditory sequences that differed in numerosity.” | “The fetus was taught mathematics or gained intelligence.” |
 
-## G. Required collation and review
+## H. Evidence gaps and required work
 
-- [ ] Select and collate Hebrew text for Leviticus 12:1–8, Genesis 30:20–21 and Psalm 121 in a named edition.
-- [ ] Select Urdu/English translations and record translators, edition and page/verse mapping.
-- [ ] Have qualified Jewish textual/rabbinic reviewer assess the use and context of S01–S05.
-- [ ] Verify Bava Kamma 80a and Masechet Semachot 2:3 against selected editions; check Deracheha's quotations and interpretive history.
-- [ ] Confirm page date, authorship and institutional context of S06 and verify each primary/historical locator it cites.
-- [ ] Have a Jewish community-context reviewer assess the boundaries used for Chabad, Ashkenazi, Iraqi and Sephardi examples. Do not infer one community's practice from another.
-- [ ] Appraise the full texts of S08 and S09: method, recruitment, geography, language, demographics, sample limitations and reflexivity.
-- [ ] Appraise the full texts and risk-of-bias details for S10 and S11; use only for narrow misinformation correction.
-- [ ] Obtain maternal-health review for any future clinical statement. This package intentionally makes no recommendations about care, diet, medication, screening, fertility or treatment.
-- [ ] Obtain Urdu review for terms and explanations; accessibility and visual reviewer for SVG/RTL presentation.
-- [ ] Appoint named reviewers and record role, scope, date, decision and response to comments. No reviewer is appointed by this package.
+- [ ] Select the Hebrew edition and approved translation for Leviticus 12:1–8, Genesis 30:20–21 and Psalm 121; record editor, translator, publisher, date and page/verse mapping.
+- [ ] Check all biblical passages in surrounding literary context, not as isolated quotations.
+- [ ] Verify Bava Kamma 80a, Masechet Semachot 2:3 and cited commentary against selected Talmud editions.
+- [ ] Verify Deracheha's use of Bava Batra 91a, Rabbeinu Gershom, Maharam Mintz 19, Orchot Chayyim, Tosafot, Worms community material, Siddur Me’ah Berachot and Bereishit Rabbah against suitable editions/facsimiles.
+- [ ] Confirm page date format as displayed for S10 and complete a full article/source collation.
+- [ ] Distinguish the Chabad.org publication host from the attribution of each practice; obtain Jewish community-context review of S11.
+- [ ] Appraise full methods and sample details for S12 and S13; do not rely on abstracts for a publication-level research assessment.
+- [ ] Appraise complete methods, outcomes and bias tables for S14 and S15; verify that the learner's description does not claim an IQ, mathematics or intervention outcome.
+- [ ] Obtain Jewish-studies/rabbinic-text review; named community-context review; research-methods review; Urdu language review; and visual/accessibility review.
+- [ ] Any clinical claim added in later revisions must be separately sourced to current authoritative health guidance and reviewed by a qualified maternal-health professional. This chapter currently gives no clinical recommendation.
+- [ ] Record reviewer name/role, authority/credentials, date, scope, decision and unresolved comments. No reviewer is appointed by this draft.
 
-## H. Source status summary
+## I. Current QA and status
 
-| Status | Count | Meaning |
-|---|---:|---|
-| LOCATED-ONLINE | 11 external sources | Online locators or publication records found |
-| TEXT-COLLATED | 0 | No primary text has been fully collated to a selected authoritative edition |
-| SPECIALIST-REVIEW | 0 | No independent specialist decision recorded |
-| VERIFIED-FOR-SCOPE | 0 | No source/claim pair approved for this chapter |
-| REJECTED | 0 | No formal rejection decision recorded |
+| Item | Current state |
+|---|---|
+| Learner manuscript | v0.2 pedagogically expanded; internal content draft |
+| Instructor key | v0.2 expanded teaching and assessment guide |
+| Source register | v0.2 preliminary dossier; 15 external source/locator entries |
+| Two SVG source files | Present; prior internal render inspection recorded; external visual/accessibility review pending |
+| Exact Hebrew/Aramaic collation | OPEN |
+| Historical source collation | OPEN |
+| Qualitative research full-text appraisal | OPEN |
+| Clinical/health review | NOT APPLICABLE to current non-clinical teaching claims; required if clinical advice is later added |
+| Jewish textual/rabbinic review | OPEN; reviewer unassigned |
+| Jewish community-context review | OPEN; reviewer unassigned |
+| Research-methods review | OPEN; reviewer unassigned |
+| Urdu/accessibility review | OPEN; reviewers unassigned |
+| Formal E-OUTLINE v1.1 approval | OPEN |
+| Source-plan acceptance | OPEN |
+| Platform integration | NOT STARTED |
+| Publication approval | NOT GRANTED |
 
-**Release condition:** E03 DRAFT-AUTHORIZED permits only its limited v0.1 working package. It does not approve E-OUTLINE v1.1, accept the source plan, appoint reviewers, certify sources or permit publication.
+**Release condition:** DRAFT-AUTHORIZED covers this limited working package only. It does not certify any source, approve the outline, appoint reviewers or permit publication.

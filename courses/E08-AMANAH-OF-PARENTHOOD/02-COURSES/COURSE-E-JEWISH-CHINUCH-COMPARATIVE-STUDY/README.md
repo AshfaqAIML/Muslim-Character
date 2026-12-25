@@ -4,7 +4,7 @@
 **Proposed size:** 8 chapters · approximately 18 guided hours (planning estimate).  
 **Outline revision:** E-OUTLINE v1.1.  
 **Status:** revised outline draft; curriculum-owner, Jewish-studies, Islamic-scholarly and comparative-method approval pending.  
-**Manuscript status:** E01, E02 and E03 v0.1 limited working packages present under DRAFT-AUTHORIZED; independent review and publication hold remain active.
+**Manuscript status:** E01 and E02 v0.1 working drafts; E03 v0.2 pedagogically expanded to the Course C teaching-unit standard. All remain DRAFT-AUTHORIZED only, with independent review and publication hold active.
 
 ## Purpose
 
@@ -80,3 +80,8 @@ Following the E02 package, the curriculum owner directed the next syllabus chapt
 
 The [E03 learner manuscript](chapters/CHAPTER-03-PREGNANCY-AND-BIRTH-IN-SELECTED-JEWISH-SOURCES-AND-COMMUNITIES.md) distinguishes biblical and rabbinic references, Chabad-hosted guidance, named birth/naming customs, qualitative accounts and scientific evidence used only to correct misinformation. Its claims remain bounded by their community, date and sample; no clinical guidance or universal Jewish pregnancy rule is offered. The [source register](chapters/source-registers/CHAPTER-03-SOURCE-REGISTER.md), [instructor answer key](chapters/answer-keys/CHAPTER-03-INSTRUCTOR-ANSWER-KEY.md) and [pending-work record](chapters/CHAPTER-03-PENDING-WORK.md) identify unresolved work. Both SVG diagrams were rendered and visually inspected locally; independent language, accessibility and scholarly review remain pending. E04–E08 remain PENDING.
 
+## Course E chapter development standard
+
+Course E follows the learner/instructor design established in Course C — Ages Seven to Twelve. The pedagogical structure is adopted without importing Course C subject matter into Jewish studies. Each E chapter must function as a teachable learning unit: introduction and central principle; observable outcomes; prerequisites and scope boundaries; structured teaching parts; worked examples; applied case laboratory; learner activities; reusable worksheet or dossier; self-assessment; glossary; summary and sources; two chapter-specific SVGs; and a separate instructor key with lesson timing, outcome mapping, model responses, analytic rubric and teaching safeguards.
+
+See [Course E — Chapter Development and Teaching Standard](CHAPTER-DEVELOPMENT-STANDARD.md). E03 v0.2 is the first expanded retrofit. E01 and E02 require the same pedagogical retrofit; E04–E08 must use the standard from the outset. The E08 Academic Standards, E-OUTLINE v1.1 and independent review gates remain controlling.

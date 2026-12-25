@@ -118,3 +118,7 @@ The E02 learner package and source register use these as preliminary locators on
 ### E03 scope note — 25 December 2026
 
 These E03 items are preliminary online locators only. The learner chapter distinguishes biblical text, rabbinic citation, Chabad-hosted guidance, secondary ritual history, qualitative lived-experience research and scientific studies. It does not infer that Chabad guidance represents all Jewish women or that selected birth rituals represent all Sephardi/Ashkenazi/Iraqi families. No primary Hebrew/Aramaic text has been collated to a selected authoritative edition; no source is VERIFIED-FOR-SCOPE. Full-method appraisal, community-context scrutiny, maternal-health review where relevant, Urdu review and formal outline/source-plan decisions remain pending.
+
+### E03 v0.2 expanded source-map note — 25 December 2026
+
+The expanded E03 source register uses the following distinctions: S01–S03 are selected biblical texts; S04–S09 are rabbinic, midrashic, responsa, historical or liturgical locators (some located through the secondary study only); S10 is Laurie Novick's Deracheha “Birth Rituals” study; S11 is the Chabad.org pregnancy/birth guidance page; S12 and S13 are qualitative lived-experience studies; S14 is a systematic review of prenatal sound stimulation; S15 is a laboratory study of auditory numerosity discrimination. These sources must not be collapsed into one evidence class. No item is VERIFIED-FOR-SCOPE, and direct collation/reviewer decisions remain pending.

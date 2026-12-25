@@ -244,6 +244,10 @@ These categories must not be collapsed. A text does not automatically prove univ
 
 **Applied assessment:** Produce a 5–7 minute evidence-checking presentation and a written audit sheet for the required prenatal-mathematics claim plus one additional selected claim. Include search method, source hierarchy, exact quotation/context, community scope, evidence limits and corrected wording.
 
+## Teaching-unit production standard
+
+All eight chapters must use the [Course E Chapter Development Standard](CHAPTER-DEVELOPMENT-STANDARD.md), modelled on Course C's learner/instructor pedagogy. A chapter is not complete as a teaching unit merely because a short manuscript, key, source register and two diagrams exist. It must also contain observable outcomes, an articulated learning sequence, worked examples, applied practice, a reusable learner tool, self-assessment, glossary, summary and a separately teachable instructor guide with timings and a rubric. Subject-specific evidence and Jewish community boundaries remain controlled by this outline and the E08 Academic Standards.
+
 ## Course E completion evidence
 
 The proposed learner portfolio contains:
