@@ -67,7 +67,7 @@ For each decision, record the decision-maker, role/authority, date, outline vers
 | Chapter | Proposed subject | Owner decision | Specialist roles required before manuscript |
 |---|---|---|---|
 | C01 | Strengths-Based Observation: Individual Learning Needs and Support Decisions | DRAFT-AUTHORIZED (owner direction, 25 Dec 2026; C01 working draft only) | Child-development/education specialist; inclusive/special education specialist; educational psychologist; safeguarding; Urdu |
-| C02 | Difficult Questions and Moral Dialogue: A Parent Facilitation Laboratory | PENDING | Child-development educator; qualified Islamic scholar for religious content; safeguarding; Urdu |
+| C02 | Difficult Questions and Moral Dialogue: A Parent Facilitation Laboratory | DRAFT-AUTHORIZED (owner direction, 25 Dec 2026; C02 working draft only) | Child-development educator; qualified Sunni Hanafi/Ahl-e-Sunnat scholar for religious content; safeguarding; Urdu/Arabic |
 | C03 | Parent–School Partnership: Learning Support, Communication and Follow-Through | PENDING | School/education specialist; inclusion specialist; safeguarding; Urdu |
 | C04 | Family Routine Improvement: Boundaries, Repair and Consistent Follow-Through | PENDING | Family-systems/parenting educator; child-development specialist; safeguarding; Urdu |
 | C05 | Responding to Peer Harm: Parent–School Coordination and Child Inclusion | PENDING | Safeguarding/child-protection professional; school specialist; inclusion specialist; Urdu |
@@ -193,3 +193,5 @@ The curriculum owner directed “move to B CH 1”. This authorises preparation 
 ## A07 limited working-draft direction — 25 December 2026
 
 The curriculum owner directed the next chapter by the instruction “nxt” after A06. This authorises preparation of the A07 v0.1 learner manuscript, instructor answer key, preliminary source dossier and two SVG working assets only. It is not formal outline approval, source-plan acceptance, reviewer appointment, clinical/legal/religious sign-off or publication permission. Required obstetric, midwifery, patient-rights/health-advocacy, disability-access, safeguarding and Urdu reviewers remain unassigned. The chapter will avoid jurisdiction-specific legal conclusions and new religious rulings; a legal or scholarly review is required if either scope is added. No source is VERIFIED-FOR-SCOPE.
+
+- **25 December 2026 — Course C, C02 only:** The curriculum owner instructed `nxt` immediately after the completed C01 package. Recorded as `DRAFT-AUTHORIZED` for source collation and working-draft preparation of C02 only. This is not formal approval of C-OUTLINE v1.1, any religious interpretation, the source plan, specialist review or publication. C03–C08 remain `PENDING`. C02 religious and child-development reviewers remain unappointed.
