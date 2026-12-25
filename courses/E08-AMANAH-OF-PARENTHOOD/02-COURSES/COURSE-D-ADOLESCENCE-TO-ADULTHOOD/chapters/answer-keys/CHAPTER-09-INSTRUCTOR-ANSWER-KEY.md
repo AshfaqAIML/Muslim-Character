@@ -2,7 +2,7 @@
 
 **Chapter:** Supported Decision-Making: Autonomy, Money and Family Risk  
 **Urdu:** معاونت کے ساتھ فیصلہ سازی: خودمختاری، مالی معاملات اور خاندانی خطرات  
-**Version:** 0.1 — limited owner-directed working draft  
+**Version:** 0.2 — Course D teaching-unit retrofit  
 **Status:** DRAFT-AUTHORIZED only; not legal, financial, guardianship or disability-assessment advice.
 
 ## 1. Purpose
@@ -78,6 +78,137 @@ A fictional young person receives a message promising a guaranteed large return 
 **Supported Decision Map:** A competent answer includes the exact decision, the young person's preference, accessible information needs, available options, verified facts, unknowns, possible conflicts, safeguards, next steps and review date.
 
 **Financial-risk claim audit:** “Guaranteed return” and “today only” should trigger independent verification, not automatic acceptance. Learners must identify the entity and regulator, seek official evidence and record missing information. Do not score learners on choosing a product or financial strategy.
+
+
+## 7A. Facilitator preparation and protected learning environment
+
+Before the session:
+
+- Read the learner chapter and all eight source records. Mark any dated route or legal statement that needs rechecking before the session.
+- Prepare only fictional cases. Do not ask learners to display real banking apps, documents, statements, properties, debts, disability certificates, legal orders, passwords, PINs, OTPs or private family messages.
+- Make blank copies of the Supported Decision Record, Supporter Boundary Card and Financial Offer and Supporter Check.
+- Identify the organisation's current safeguarding lead and the correct process for an actual disclosure of coercion, exploitation or abuse. Do not improvise a legal or financial referral.
+- Offer accessible formats and allow learners to pause or decline an exercise without explaining why.
+- Clarify that this unit assesses facilitation and evidence reasoning, not a learner's own financial competence or family circumstances.
+
+Suggested opening script:
+
+“آج ہم فرضی مثالوں پر کام کریں گے۔ کسی کی حقیقی رقم، معذوری، property، legal status یا family conflict بیان کرنا ضروری نہیں۔ اس باب میں ہم یہ سیکھیں گے کہ فیصلہ کیسے واضح کیا جاتا ہے، نوجوان کی آواز کیسے سنی جاتی ہے، معلومات کیسے قابلِ رسائی بنائی جاتی ہیں، اور حقیقی قانونی یا مالی سوال کب ماہر کے پاس بھیجنا چاہیے۔”
+
+## 7B. Detailed case answer keys
+
+### Case D — Digital lending app
+
+**Expected reasoning:**
+1. Do not use the SMS/social-media link as the starting point.
+2. Identify the claimed lender, and use the bank/NBFC's own official website to check whether the app/LSP is associated with it.
+3. Ask for the Key Fact Statement and check APR, total charges, repayment schedule, late-payment terms and other relevant contract information.
+4. Read privacy/data permissions; question any permission that appears unrelated to the service.
+5. Identify the lender's official grievance officer and current route. Do not promise that a complaint will cancel the debt or recover money.
+6. Do not give the young person a loan recommendation. If a real contract or dispute exists, refer to a qualified professional and the appropriate official channel.
+
+**Model conclusion:** “The speed of approval does not verify the lender or the total cost. We need the lender's own official confirmation and complete documents before we can understand the claim. No payment or credential-sharing should occur under pressure.”
+
+### Case E — Supporter may benefit from a transaction
+
+**Expected reasoning:**
+- Do not presume conflict merely because the supporter is a relative.
+- Identify the actual benefit, commission, ownership interest or other personal interest.
+- Hear the young person's preference in a private, accessible and non-pressured way.
+- Offer a different independent supporter/adviser where appropriate.
+- Keep the statutory issue separate: Section 13(3) of the RPwD Act addresses an actual conflict in a particular transaction and contains an express statement that kinship alone does not create a presumption of conflict. It is not for the facilitator to adjudicate a legal conflict.
+- If the legal effect or transaction validity is in question, refer for qualified legal advice.
+
+**Model conclusion:** “We should not accuse the relative merely because of the family relationship. We should, however, make the possible benefit transparent, ensure the young person can express a preference freely, and obtain independent advice if the conflict could affect the transaction.”
+
+### Case F — Accessible information and more time
+
+**Expected reasoning:** Offer the format requested by the young person; keep cost, risk and obligations visible; provide adequate time; ask which part remains unclear; change the explanation if teach-back is difficult; record the person's expressed preference and any unresolved questions. Do not equate silence, slower communication or a request for more time with consent or incapacity.
+
+**Model conclusion:** “Hadi has identified a format that helps him take part. We should provide it and give him time. The question of legal authority to sign, if relevant, is separate and must be verified.”
+
+## 7C. Additional activity guidance
+
+### Activity 3 — Accessible Information Redesign (15 minutes)
+
+**Materials:** one fictional, jargon-heavy purchase or training-programme offer; three blank format cards.
+
+**Task:** Redesign the same information as:
+- a plain-language summary;
+- a visual comparison table;
+- an audio/step-by-step explanation plan.
+
+**Expected evidence:** all three formats preserve the same price, conditions, risks, unknowns and cancellation terms. Learners explain how the young person can choose a preferred format, ask questions, pause or decline.
+
+**Critical teaching point:** Simplifying language must not remove a material condition or make an uncertain claim sound certain. The young person selects the support format; the facilitator does not assign one based only on a diagnosis or assumption.
+
+### Activity 4 — Supporter Boundary and Conflict Check (15 minutes)
+
+**Materials:** fictional supporter profiles and the Supporter Boundary Card.
+
+**Task:** Learners identify what help is being offered, what the supporter might gain, whether the young person can say no, whether independent advice is appropriate, and which facts remain unknown.
+
+**Expected evidence:** a transparent, non-accusatory boundary plan that preserves the young person's participation and records a safe next step.
+
+**Critical teaching point:** Do not presume conflict from kinship alone, and do not ignore a real financial interest merely because the supporter is family.
+
+These two activities can replace part of the existing scenario-analysis block in the 110-minute sequence; they should not be added as compulsory extra time.
+
+## 7D. Legal and rights teaching note
+
+Teach the CRPD Article 12 as an international rights framework and the RPwD Act, 2016 as Indian domestic legislation. Do not state that the two texts are identical or that an educational summary settles a particular legal question.
+
+For the bounded statutory illustration:
+- Section 13(3) addresses an actual conflict of interest between the supporter and person with disability in a particular financial, property or other economic transaction. It requires the supporter to abstain from supporting the person in that transaction, while also stating that blood, affinity or adoption relationship alone does not create a presumption of conflict.
+- Section 13(5) requires a person providing support not to exercise undue influence and to respect autonomy, dignity and privacy.
+- Section 14 describes limited guardianship within a statutory process involving a District Court or notified designated authority, following adequate and appropriate support and the relevant statutory finding. Its explanation refers to joint decision-making for a specific period, decision and situation in accordance with the person's will.
+
+Do not tell a family that it can appoint itself as a limited guardian. Do not assess legal capacity, eligibility, age, bank-signature authority or whether a transaction is valid. The current rules, local authority route and interaction with other laws require qualified Indian/J&K legal advice. The statutory summary is a teaching prompt only; exact official text collation and specialist legal review remain a release gate.
+
+## 7E. Financial-literacy and digital-lending teaching note
+
+RBI FAME Fourth Edition (February 2024) is institution- and product-neutral financial-awareness material, not personal financial advice. Its digital-lending section points learners to the lender's own website to check an app's association with a regulated bank/NBFC, and to read APR, KFS, sanction and privacy documents. The instructor must keep the claim bounded to that source and check whether later directions or a newer FAME edition exist before future delivery.
+
+RBI's NSFI 2025–30 is a national policy strategy. It discusses safe financial usage and guarding against over-indebtedness. A household repayment rule of thumb cited in the strategy is connected by footnote to a specific microfinance regulatory direction; do not teach that number as a universal threshold for every family, individual or credit product.
+
+SEBI's fraud-awareness pages are for investor education. They support recognition of warning signs such as guaranteed high returns, urgency and unsolicited offers; they do not authorise the instructor to recommend an investment, assess suitability or select a product.
+
+## 7F. Complaint and legal-aid route boundaries
+
+- RBI Sachet concerns specified unauthorised deposit-taking and related activities; it is not a universal financial complaint portal.
+- NCH 2.0 is a consumer-grievance route for relevant purchase/service complaints. It is not a financial adviser, regulator, emergency response or guarantee of refund.
+- A banking or payment issue may require the relevant bank/payment provider and a distinct regulator/complaint route. Check the official current procedure for the exact issue.
+- For a real legal-capacity, property, guardianship or family-rights question in Jammu & Kashmir, the J&K Legal Services Authority's DLSA/TLSC directory and NALSA legal-aid information are institutional locators. Check eligibility, current office details and referral arrangements live; do not quote an old contact number.
+- Actual exploitation, coercion or abuse requires the institution's safeguarding process and appropriate professional/legal assistance. Do not confront or investigate the suspected person.
+
+## 7G. Rubric performance descriptors
+
+The eight existing criteria remain five points each (40 total). Apply the following common descriptors:
+
+| Score | Descriptor |
+|---:|---|
+| 5 | Accurate, independent and complete; preserves the person's agency; records risks, uncertainty and legal limits. |
+| 4 | Sound and safe, with one minor omission that does not change the decision. |
+| 3 | Mostly sound but needs a clear correction, accessible adjustment or additional evidence. |
+| 2 | Significant gap in youth participation, information quality, financial-risk understanding or safeguards. |
+| 1 | Major misunderstanding; requires guided reconstruction before use. |
+| 0 | Unsafe, materially incorrect or no evidence supplied. |
+
+**Critical-error override:** a high score cannot compensate for treating disability as automatic incapacity; asserting family authority over an adult's money without verification; recommending a real loan/investment/guarantee; ignoring a real conflict; collecting credentials; or giving an unsupported guardianship or legal-capacity conclusion. Such work must be corrected before it can be marked competent.
+
+## 7H. Common misconceptions to correct
+
+- “A diagnosis tells us who should decide.” No; this chapter does not assess capacity. Provide appropriate communication support and verify any legal question separately.
+- “Parents always decide the financial matter.” Relationship alone does not prove legal authority over every adult decision.
+- “Every relative is conflicted.” The statutory text does not presume conflict merely from kinship, but a real transaction-specific conflict still matters.
+- “A signature or app approval means the terms were understood.” The process must make information accessible and allow questions, time and refusal.
+- “A monthly instalment is the full cost.” Read the KFS, APR, fees, total obligation and contract conditions.
+- “A regulator warning means the educator can select a safe product.” No; the educator should teach verification, not provide recommendations.
+- “A family support plan is permanent.” Support should be reviewed and changed when the person requests it or circumstances change.
+
+## 7I. Follow-up and transfer
+
+Ask learners to select one fictional or general decision process to review after 4–6 weeks. Use the Supported Decision Record and Supporter Boundary Card to check whether the young person's preferences were heard, information was accessible, the supporter stayed within the requested role and the review date was honoured. Do not ask learners to disclose the outcome of their own family or financial decisions.
 
 ## 8. Assessment rubric — 40 points
 
