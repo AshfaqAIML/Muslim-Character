@@ -5,7 +5,7 @@
 **Proposed size:** 8 chapters · approximately 24 guided hours (planning estimate only).  
 **Outline revision:** B-OUTLINE v1.1.  
 **Status:** revised outline draft; curriculum-owner and specialist approval pending.  
-**Manuscript status:** B01–B03 v0.1 limited working drafts by owner direction; B04–B08 not started. Formal outline and specialist approval remain pending.
+**Manuscript status:** B01–B04 v0.1 limited working drafts by owner direction; B05–B08 not started. Formal outline and specialist approval remain pending.
 
 ## Purpose
 
@@ -52,4 +52,7 @@ Required specialist review includes paediatrics, neonatology/midwifery, lactatio
 
 ## Production gate
 
-B-OUTLINE v1.1 is not approved. By specific owner directions dated 25 December 2026, B01, B02 and B03 alone have limited v0.1 working packages. These narrow exceptions do not approve the scope, prerequisites, title, outcomes or assessments; they do not accept source plans, assign reviewers, verify sources for scope, or authorise publication. B04–B08 remain pending owner decisions. B03-specific reviews include paediatric, qualified lactation, public-health nutrition, evidence-methods, safeguarding/privacy and Urdu expertise. Qualified Hanafi/Ahl-e-Sunnat scholarly review is required only if Qur'anic/fiqh interpretation is added. All required specialist, clinical, safeguarding, accessibility and Urdu reviews remain open.
+B-OUTLINE v1.1 is not approved. By specific owner directions dated 25 December 2026, B01, B02, B03 and B04 alone have limited v0.1 working packages. These narrow exceptions do not approve the scope, prerequisites, title, outcomes or assessments; they do not accept source plans, assign reviewers, verify sources for scope, or authorise publication. B05–B08 remain pending owner decisions. B03-specific reviews include paediatric, qualified lactation, public-health nutrition, evidence-methods, safeguarding/privacy and Urdu expertise. Qualified Hanafi/Ahl-e-Sunnat scholarly review is required only if Qur'anic/fiqh interpretation is added. All required specialist, clinical, safeguarding, accessibility and Urdu reviews remain open.
+
+
+B04's draft focuses on evidence appraisal, observation versus interpretation, multimodal communication, disability-inclusive activity design, multilingual context and realistic caregiver capacity. It does not assess attachment, diagnose developmental conditions or prescribe therapy. Its preliminary sources include WHO, UNICEF and professional practice portals; no source is VERIFIED-FOR-SCOPE. Required reviews include early-childhood development, inclusive education, speech-language/occupational therapy for relevant adaptations, disability inclusion, evidence methods, safeguarding and Urdu. Its two SVG diagrams were rendered at 1600 × 1120 with Inkscape, visually inspected and embedded in the learner manuscript. DOCX/PDF exports, platform integration, formal outline approval and publication approval remain pending.
