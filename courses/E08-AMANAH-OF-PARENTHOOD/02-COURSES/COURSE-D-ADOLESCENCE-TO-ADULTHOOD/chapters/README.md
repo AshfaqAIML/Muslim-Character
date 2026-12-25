@@ -2,7 +2,7 @@
 
 **Course:** E08 — Amanah of Parenthood / Course D — Adolescence to Adulthood  
 **Outline:** D-OUTLINE v1.1  
-**Status:** D01–D09 package artifacts present; D01–D09 are DRAFT-AUTHORIZED working drafts. D01, D02 and D07 are pedagogically expanded to v0.2; D08 and D09 are v0.1. Specialist, source, language and publication reviews remain open.
+**Status:** D01–D10 package artifacts present; D01–D10 are DRAFT-AUTHORIZED limited working drafts. D01, D02 and D07 are pedagogically expanded to v0.2; D03–D06 and D08–D10 are v0.1. Specialist, source, language and publication reviews remain open.
 
 | Chapter | Learner manuscript | Instructor key | Source register | Visuals | Status |
 |---|---|---|---|---|---|
@@ -48,7 +48,7 @@
 
 ## Course-wide production boundary
 
-The current owner-decision register records D01–D09 as DRAFT-AUTHORIZED for limited working packages only. These drafts/artifacts do not formally approve D-OUTLINE v1.1, create reviewer appointments or waive claim-level, scholarly, clinical, legal, safeguarding, language, accessibility or publication review. D10 remains PENDING. No learner should be asked to disclose personal bodily, religious, health, legal or family information in a class or graded assessment.
+The current owner-decision register records D01–D10 as DRAFT-AUTHORIZED for limited working packages only. These drafts/artifacts do not formally approve D-OUTLINE v1.1, create reviewer appointments or waive claim-level, scholarly, clinical, legal, safeguarding, language, accessibility or publication review. No learner should be asked to disclose personal bodily, religious, health, legal or family information in a class or graded assessment.
 
 
 ## D05 control notes
