@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1100" viewBox="0 0 1200 1100" role="img" aria-labelledby="title desc">
+<title id="title">ایک صفحے کا شراکت نامہ</title>
+<desc id="desc">ایک صفحے کے partnership agreement کا تعلیمی خاکہ جس میں فریقین، مقصد، دائرۂ کار، ذمہ داریاں، وسائل، فیصلہ سازی، حفاظت، کریڈٹ، جائزہ، اختتام اور دستخط کے حصے شامل ہیں۔</desc>
+<rect x="12" y="12" width="1176" height="1076" rx="28" fill="#F8F8F3" stroke="#526B5B" stroke-width="3"/>
+<text x="600" y="68" text-anchor="middle" font-family="Noto Nastaliq Urdu, Noto Naskh Arabic, sans-serif" font-size="34" fill="#1E3529" direction="rtl">ایک صفحے کا شراکت نامہ</text>
+<text x="600" y="106" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="17" fill="#51665B">ONE-PAGE PARTNERSHIP AGREEMENT · EDUCATIONAL TEMPLATE</text>
+<rect x="65" y="135" width="1070" height="72" rx="16" fill="#294737"/>
+<text x="600" y="165" text-anchor="middle" font-family="Noto Nastaliq Urdu, Noto Naskh Arabic, sans-serif" font-size="23" fill="#FFFFFF" direction="rtl">مشترکہ مقصد ایک یا دو جملوں میں لکھیں</text>
+<text x="600" y="191" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="15" fill="#E2EEE4">WHAT WILL WE DO TOGETHER — AND FOR WHOM?</text>
+<g font-family="Noto Nastaliq Urdu, Noto Naskh Arabic, sans-serif" text-anchor="middle" direction="rtl">
+  <rect x="65" y="230" width="510" height="130" rx="16" fill="#E3EEE5" stroke="#70917A" stroke-width="2"/>
+  <text x="320" y="270" font-size="23" fill="#203C2B">فریقین اور اختیار</text>
+  <text x="320" y="309" font-size="17" fill="#385342">ادارے، مجاز نمائندے اور مدت</text>
+  <text x="320" y="338" font-size="15" fill="#52665A">PARTIES · AUTHORITY · TERM</text>
+
+  <rect x="625" y="230" width="510" height="130" rx="16" fill="#E5F0F4" stroke="#6A91A2" stroke-width="2"/>
+  <text x="880" y="270" font-size="23" fill="#1F3D4C">مقصد اور Scope</text>
+  <text x="880" y="309" font-size="17" fill="#314D5A">ضرورت، حدود اور خارج کام</text>
+  <text x="880" y="338" font-size="15" fill="#516B77">PURPOSE · SCOPE · BENEFICIARIES</text>
+
+  <rect x="65" y="385" width="510" height="130" rx="16" fill="#F4EEDC" stroke="#A68B4B" stroke-width="2"/>
+  <text x="320" y="425" font-size="23" fill="#594824">کردار اور وسائل</text>
+  <text x="320" y="464" font-size="17" fill="#6A5631">کام، رقم، سامان اور ذمہ دار شخص</text>
+  <text x="320" y="493" font-size="15" fill="#7A6842">ROLES · RESOURCES · DELIVERABLES</text>
+
+  <rect x="625" y="385" width="510" height="130" rx="16" fill="#ECE9F5" stroke="#8A7AA9" stroke-width="2"/>
+  <text x="880" y="425" font-size="23" fill="#40365D">فیصلے اور رپورٹ</text>
+  <text x="880" y="464" font-size="17" fill="#51466F">منظوری، رابطہ اور ریکارڈ</text>
+  <text x="880" y="493" font-size="15" fill="#665C7C">DECISIONS · REPORTING · RECORDS</text>
+
+  <rect x="65" y="540" width="510" height="130" rx="16" fill="#F4E8E1" stroke="#A67A65" stroke-width="2"/>
+  <text x="320" y="580" font-size="23" fill="#533528">اقدار اور تحفظ</text>
+  <text x="320" y="619" font-size="17" fill="#684737">رازداری، عدم امتیاز، شکایت</text>
+  <text x="320" y="648" font-size="15" fill="#856453">VALUES · SAFEGUARDING · PRIVACY</text>
+
+  <rect x="625" y="540" width="510" height="130" rx="16" fill="#E5EFEA" stroke="#6C9283" stroke-width="2"/>
+  <text x="880" y="580" font-size="23" fill="#203C2B">کریڈٹ اور ابلاغ</text>
+  <text x="880" y="619" font-size="17" fill="#395543">لوگو، تصویر، اشاعت اور اجازت</text>
+  <text x="880" y="648" font-size="15" fill="#52665A">CREDIT · MEDIA · PERMISSIONS</text>
+
+  <rect x="65" y="695" width="1070" height="128" rx="16" fill="#E6ECE4" stroke="#7A897C" stroke-width="2"/>
+  <text x="600" y="735" font-size="23" fill="#25382A">جائزہ، اختلاف اور اختتام</text>
+  <text x="600" y="775" font-size="17" fill="#52665A">نظرِ ثانی کی تاریخ، معطلی، نوٹس، منتقلی اور Exit Terms</text>
+  <text x="600" y="804" font-size="15" fill="#657467">REVIEW · DISPUTE · EXIT · CONTINUITY</text>
+</g>
+<rect x="65" y="848" width="1070" height="110" rx="16" fill="#F4EEDC" stroke="#A68B4B" stroke-width="2"/>
+<text x="600" y="884" text-anchor="middle" font-family="Noto Nastaliq Urdu, Noto Naskh Arabic, sans-serif" font-size="22" fill="#594824" direction="rtl">پہلا Early Win اور اس کی تاریخ</text>
+<text x="600" y="916" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="16" fill="#6A5631">FIRST DELIVERABLE · SUCCESS CRITERION · REVIEW DATE</text>
+<rect x="65" y="983" width="1070" height="70" rx="16" fill="#294737"/>
+<text x="600" y="1012" text-anchor="middle" font-family="Noto Nastaliq Urdu, Noto Naskh Arabic, sans-serif" font-size="19" fill="#FFFFFF" direction="rtl">مجاز نمائندوں کے دستخط، تاریخ اور منظوری</text>
+<text x="600" y="1038" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="14" fill="#E2EEE4">A PLANNING TEMPLATE — NOT A SUBSTITUTE FOR LEGAL REVIEW</text>
+</svg>
