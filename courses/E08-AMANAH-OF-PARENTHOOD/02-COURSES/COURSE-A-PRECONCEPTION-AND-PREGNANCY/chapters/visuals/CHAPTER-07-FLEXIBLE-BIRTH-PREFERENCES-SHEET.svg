@@ -38,7 +38,7 @@
 <text x="800" y="835" class="small">Questions for the care team • preferences to revisit • next contact</text>
 <line x1="165" y1="875" x2="1435" y2="875" stroke="#9aabba" stroke-width="2"/>
 </g>
-<rect x="135" y="992" width="1330" height="98" rx="18" fill="url(#navy)"/>
-<text x="800" y="1030" class="small" style="fill:#fff">A conversation aid only — not a clinical order, consent form or outcome promise.</text>
-<text x="800" y="1070" class="ur" style="fill:#fff">یہ گفتگو کا سانچہ ہے، طبی حکم یا ضمانت نہیں۔</text>
+<rect x="135" y="962" width="1330" height="128" rx="18" fill="url(#navy)"/>
+<text x="800" y="1012" class="small" style="fill:#fff">A conversation aid only — not a clinical order, consent form or outcome promise.</text>
+<text x="800" y="1080" class="ur" style="fill:#fff">یہ گفتگو کا سانچہ ہے، طبی حکم یا ضمانت نہیں۔</text>
 </svg>
