@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1120" viewBox="0 0 1600 1120" role="img" aria-labelledby="title desc">
+<title id="title">Three separate referral tracks</title>
+<desc id="desc">A central private question is classified into separate clinical health, Hanafi fiqh, and safeguarding or legal tracks. Family support protects privacy, shares minimum necessary information, and does not diagnose, issue a fatwa, or investigate.</desc>
+<defs><style>
+.bg{fill:#f5f8fc}.ink{fill:#18324b}.muted{fill:#52677d}.panel{fill:#fff;stroke:#d3dfe9;stroke-width:2}
+.head{font:700 27px sans-serif;fill:#fff}.body{font:22px sans-serif;fill:#18324b}
+.ur{font:600 31px 'Noto Naskh Arabic','Noto Sans Arabic','DejaVu Sans',sans-serif;fill:#18324b}
+.urw{font:600 30px 'Noto Naskh Arabic','Noto Sans Arabic','DejaVu Sans',sans-serif;fill:#fff}
+.small{font:19px sans-serif;fill:#52677d}.smallur{font:24px 'Noto Naskh Arabic','Noto Sans Arabic','DejaVu Sans',sans-serif;fill:#52677d}
+.arrow{stroke:#718da5;stroke-width:5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+</style><marker id="arr" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M0,0 L10,6 L0,12" fill="#718da5"/></marker></defs>
+<rect class="bg" x="0" y="0" width="1600" height="1120"/>
+<text x="800" y="62" text-anchor="middle" class="ink" font-size="40" font-family="sans-serif" font-weight="700">THREE DISTINCT REFERRAL TRACKS</text>
+<text x="800" y="112" text-anchor="middle" class="ur" font-size="38">سوال کی نوعیت کے مطابق تین الگ راستے</text>
+<rect x="430" y="155" width="740" height="132" rx="24" fill="#183f61"/>
+<text x="800" y="204" text-anchor="middle" class="head" font-size="28">A private question or concern</text>
+<text x="800" y="246" text-anchor="middle" class="urw">نوجوان کا نجی سوال یا تشویش</text>
+<path class="arrow" marker-end="url(#arr)" d="M800 287 V340 M800 340 H285 V390 M800 340 V390 M800 340 H1315 V390"/>
+<rect x="65" y="390" width="440" height="365" rx="24" class="panel"/>
+<rect x="65" y="390" width="440" height="78" rx="24" fill="#246b87"/>
+<text x="285" y="439" text-anchor="middle" class="head">1. CLINICAL HEALTH</text>
+<text x="285" y="516" text-anchor="middle" class="ur">طبی صحت</text>
+<text x="100" y="565" class="body">• Qualified clinician</text>
+<text x="100" y="608" class="body">• Adolescent-friendly service</text>
+<text x="100" y="651" class="body">• Ask about privacy and follow-up</text>
+<text x="285" y="704" text-anchor="middle" class="smallur">ڈاکٹر / مستند طبی ماہر</text>
+<rect x="580" y="390" width="440" height="365" rx="24" class="panel"/>
+<rect x="580" y="390" width="440" height="78" rx="24" fill="#386a4e"/>
+<text x="800" y="439" text-anchor="middle" class="head">2. HANAFI FIQH</text>
+<text x="800" y="516" text-anchor="middle" class="ur">حنفی فقہ</text>
+<text x="615" y="565" class="body">• Qualified Sunni Hanafi scholar</text>
+<text x="615" y="608" class="body">• A08 / C05 source boundary</text>
+<text x="615" y="651" class="body">• No online ruling by guesswork</text>
+<text x="800" y="704" text-anchor="middle" class="smallur">مستند اہلِ علم / مفتی</text>
+<rect x="1095" y="390" width="440" height="365" rx="24" class="panel"/>
+<rect x="1095" y="390" width="440" height="78" rx="24" fill="#825b31"/>
+<text x="1315" y="439" text-anchor="middle" class="head">3. SAFEGUARDING / LEGAL</text>
+<text x="1315" y="516" text-anchor="middle" class="ur">حفاظت / قانونی پہلو</text>
+<text x="1130" y="565" class="body">• Trained safeguarding professional</text>
+<text x="1130" y="608" class="body">• Current local pathway / legal advice</text>
+<text x="1130" y="651" class="body">• Protect safety; do not investigate</text>
+<text x="1315" y="704" text-anchor="middle" class="smallur">تربیت یافتہ حفاظتی ماہر</text>
+<path class="arrow" marker-end="url(#arr)" d="M285 755 V815 H800 V855 M800 755 V855 M1315 755 V815 H800"/>
+<rect x="155" y="855" width="1290" height="194" rx="24" fill="#e7eef5" stroke="#c2d2e0" stroke-width="2"/>
+<text x="800" y="902" text-anchor="middle" class="ink" font-size="29" font-family="sans-serif" font-weight="700">FAMILY SUPPORT — ACROSS ALL THREE TRACKS</text>
+<text x="800" y="949" text-anchor="middle" class="ur" font-size="32">خاندانی تعاون — تینوں راستوں میں</text>
+<text x="800" y="989" text-anchor="middle" class="body" font-size="20">Listen • protect privacy • share only what is needed • explain confidentiality limits</text>
+<text x="800" y="1025" text-anchor="middle" class="smallur">نہ تشخیص • نہ فتویٰ • نہ تفتیش • مناسب مدد تک ساتھ دیں</text>
+</svg>
