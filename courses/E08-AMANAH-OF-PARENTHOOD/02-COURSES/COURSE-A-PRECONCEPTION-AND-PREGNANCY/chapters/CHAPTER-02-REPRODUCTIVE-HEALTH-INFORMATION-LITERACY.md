@@ -69,7 +69,7 @@ WHO کے مطابق ابتدائی بانجھ پن اس صورت کو کہتے �
 
 حمل کا ضیاع ایک حساس تجربہ ہے، اور اس کی طبی وجوہ و حالات مختلف ہو سکتے ہیں۔ کسی ایک واقعے سے یہ نتیجہ نہ نکالیں کہ آئندہ حمل ناممکن ہے، کسی خاص فرد نے لاپرواہی کی، یا غم و افسوس ایمان کی کمزوری ہے۔ تشخیص، جسمانی نگہداشت، مستقبل کے امکانات اور مناسب طبی رابطے کا فیصلہ متعلقہ طبی ٹیم کرے گی۔
 
-کسی فرد کو اس کے تجربے کی تفصیل سنانے پر مجبور نہ کریں۔ کچھ لوگ اس بارے میں بات کرنا چاہتے ہیں؛ کچھ نہیں۔ پہلے اجازت لیں، پھر سنیں۔ “کم از کم آپ دوبارہ کوشش کر سکتے ہیں”، “یہ آپ کی غلطی ہو گی”، “فلاں وظیفہ کرتے تو ایسا نہ ہوتا” یا “اسے بھول جائیں” جیسے جملے تکلیف بڑھا سکتے ہیں۔ WHO بھی حمل یا بچے کے ضیاع کے بعد خواتین کے لیے باوقار، احترام پر مبنی نگہداشت اور ہمدردانہ مدد کی ضرورت پر زور دیتا ہے۔ [3]
+کسی فرد کو اس کے تجربے کی تفصیل سنانے پر مجبور نہ کریں۔ کچھ لوگ اس بارے میں بات کرنا چاہتے ہیں؛ کچھ نہیں۔ پہلے اجازت لیں، پھر سنیں۔ “کم از کم آپ دوبارہ کوشش کر سکتے ہیں”، “یہ آپ کی غلطی ہو گی”، “فلاں وظیفہ کرتے تو ایسا نہ ہوتا” یا “اسے بھول جائیں” جیسے جملے تکلیف بڑھا سکتے ہیں۔ WHO بھی حمل یا بچے کے ضیاع کے بعد خواتین کے لیے باوقار، احترام پر مبنی نگہداشت اور ہمدردانہ مدد کی ضرورت پر زور دیتا ہے۔ [3] تولیدی صحت کے بارے میں پیغام رسانی کی ایک peer-reviewed تحریر بھی خوف پھیلانے، الزام تراشی اور صرف عورت پر توجہ مرکوز کرنے سے بچنے، اور مرد و عورت دونوں کو مناسب طور پر شامل کرنے کی سفارش کرتی ہے۔ [9]
 
 ## 2. آبادی کی شرح کسی فرد کی پیش گوئی نہیں
 
@@ -133,7 +133,7 @@ WHO کی 28 نومبر 2025 کی معلوماتی دستاویز کے مطابق
 
 کیا مطالعے میں شرکاء کی تعداد کم تھی؟ کیا صرف ایک خاص عمر یا علاج کا گروہ شامل تھا؟ کیا follow-up مکمل تھا؟ کیا نتائج کئی برس پرانے ہیں؟ کیا مصنفین نے بتایا کہ اس تحقیق سے کیا ثابت نہیں ہوتا؟
 
-اچھی تحقیق اپنی حدود بتاتی ہے؛ “100% یقینی” یا “ہر شخص کے لیے” جیسے دعوے اضافی جانچ چاہتے ہیں۔
+اچھی تحقیق اپنی حدود بتاتی ہے؛ “100% یقینی” یا “ہر شخص کے لیے” جیسے دعوے اضافی جانچ چاہتے ہیں۔ WHO کی عمومی رہنمائی بھی یہ مشورہ دیتی ہے کہ صحت کی نئی معلومات پر عمل یا اسے آگے بھیجنے سے پہلے مصنف، اصل ماخذ، ادارے کی ساکھ اور تازہ سرکاری شواہد دیکھیں۔ [10] تولیدی صحت سے متعلق آن لائن گمراہ کن دعووں کے ایک narrative review نے مختلف موضوعات میں ایسے پیغامات کی نشان دہی کی جو پیشہ ورانہ رہنمائی سے مطابقت نہیں رکھتے یا غیر منسوب خطرات کو بڑھا چڑھا کر پیش کرتے ہیں۔ [8]
 
 ### تجارتی مفاد — کس کو فائدہ ہو سکتا ہے؟
 
@@ -345,6 +345,12 @@ C03/C04 میں والدین بننے کی بنیادی تیاری، ماں کے 
 [6] Government of India. *The Assisted Reproductive Technology (Regulation) Act, 2021*, Act No. 42 of 2021; enforced 25 January 2022. India Code: https://www.indiacode.nic.in/indiacode/handle/123456789/17031?view_type=browse ; Act text hosted by ICMR: https://www.icmr.gov.in/icmrobject/static/icmr/dist/images/pdf/portals/4_The_Assisted_Reproductive_Technology_Regulation_Act_2021.pdf. Legal claims must be checked against current rules/amendments and reviewed by a qualified Indian legal professional.
 
 [7] National Health Mission, Ministry of Health and Family Welfare, Government of India. “Maternal Health / RMNCH+A and SUMAN.” https://nhm.gov.in/index1.php?lang=1&level=2&lid=218&sublinkid=822. General national-system context only; local service availability and referral pathways require current state/UT verification.
+
+[8] John, J. N., Gorman, S., Scales, D., et al. (2025). “Online Misleading Information About Women’s Reproductive Health: A Narrative Review.” *Journal of General Internal Medicine*, 40, 1123–1131. Published online 7 November 2024. https://doi.org/10.1007/s11606-024-09118-6. A narrative review, not an India-specific prevalence study or a treatment guideline.
+
+[9] Mertes, H., Harper, J., Boivin, J., et al. (2023). “Stimulating Fertility Awareness: The Importance of Getting the Language Right.” *Human Reproduction Open*, 2023(2), hoad009. https://doi.org/10.1093/hropen/hoad009. Used for the communication safeguards of reproductive autonomy, empathy, inclusivity and avoiding blame/scaremongering.
+
+[10] World Health Organization. (6 February 2024). “Disinformation and Public Health.” https://www.who.int/news-room/questions-and-answers/item/disinformation-and-public-health. General health-information verification guidance; not fertility-specific.
 
 ---
 
