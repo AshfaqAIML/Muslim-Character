@@ -283,3 +283,10 @@ The proposed learner portfolio contains:
 **Not authorised:** learner manuscripts, instructor keys, chapter SVGs, broad claims about Jewish practice or publication.
 
 This revision may be superseded after curriculum-owner and specialist review. The progress dashboard records it as a revised draft only.
+
+
+## E06 production update — v0.2, 25 December 2026
+
+The existing E06 v0.1 working package has been expanded to v0.2 under the chapter-specific DRAFT-AUTHORIZED direction. Its defined scope remains source-and-context analysis of parental education, gender and family roles. The learner manuscript adds a claim-type framework; bounded readings of Rambam and Bais Yaakov; methods-aware analysis of U.S. longitudinal and Israeli household-duties research; three fictional case studies; a reusable claim-audit worksheet; a two-source dossier and transfer assignment. The instructor key adds a 120-minute lesson path, three calibrated cases and critical-error remediation.
+
+The source register corrects the *Kiddushin* 29b locator, Ilan Fuchs metadata and the Bais Yaakov scholarly chapter reference; refreshes contemporary study metadata and adds a YIVO historical locator. All sources remain LOCATED-ONLINE; no source is VERIFIED-FOR-SCOPE. Existing SVGs remain embedded and unchanged, with prior internal render/inspection retained and no fresh render claimed. This production update does not approve E-OUTLINE v1.1, accept the source plan, appoint reviewers, issue a halakhic conclusion or authorise publication.
