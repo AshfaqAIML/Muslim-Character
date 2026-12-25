@@ -2,7 +2,7 @@
 
 **Course:** C — Ages Seven to Twelve  
 **Outline revision:** C-OUTLINE v1.1  
-**Status:** Outline approval pending; C01–C06 have individual owner-directed working-draft authorization only  
+**Status:** Outline approval pending; C01–C07 have individual owner-directed working-draft authorization only  
 **Last updated:** 25 December 2026
 
 ## Chapter status
@@ -15,7 +15,7 @@
 | C04 | Family Routine Improvement: Boundaries, Repair and Consistent Follow-Through | v0.1 package committed | DRAFT-AUTHORIZED only; review pending |
 | C05 | Responding to Peer Harm: Parent–School Coordination and Child Inclusion | v0.1 package committed | DRAFT-AUTHORIZED only; review pending |
 | C06 | Family Health Routines: Food Literacy, Movement, Rest and Body Respect | v0.1 package committed | DRAFT-AUTHORIZED only; review pending |
-| C07 | Family Media Agreements: Privacy, Platform Literacy and Growing Autonomy | Not started | PENDING |
+| C07 | Family Media Agreements: Privacy, Platform Literacy and Growing Autonomy | v0.1 package committed | DRAFT-AUTHORIZED only; review pending |
 | C08 | Fair Household Contribution: Skill-Building Without Parentification | Not started | PENDING |
 
 ## C01 package
@@ -32,7 +32,7 @@
 
 **Still open:** DOCX/PDF review exports; source-by-source specialist verification; special/inclusive-education review; educational psychologist review; child safeguarding review; legal/education-policy review; Urdu language review; external accessibility sign-off; formal outline approval; publication approval.
 
-No named reviewer or approval is implied by the presence of these files. Owner directions are limited to C01, C02, C03, C04, C05 and C06 separately; they do not approve Course C v1.1 as a whole.
+No named reviewer or approval is implied by the presence of these files. Owner directions are limited to C01, C02, C03, C04, C05, C06 and C07 separately; they do not approve Course C v1.1 as a whole.
 
 
 ## C02 package
@@ -88,3 +88,14 @@ No named reviewer or approval is implied by the presence of these files. Owner d
 - [Visual 2 — Flexible family health routine design](visuals/CHAPTER-06-FLEXIBLE-FAMILY-HEALTH-ROUTINE-DESIGN.svg)
 
 **Production check:** Both SVGs rendered locally at 1600 × 1100 with Inkscape and were visually inspected for Urdu shaping, legibility, contrast, spacing, connector placement and clipping; no visible overlap or clipping was found. The RBSK 2.0 PDF page-image screenshot attempts failed and the limitation is recorded in the source register. DOCX/PDF review exports have not been generated. Paediatric/public-health, registered dietitian/nutrition, physical/adapted-activity, disability-inclusion/body-respect, evidence-methods and Urdu/accessibility reviews remain pending. C06 is DRAFT-AUTHORIZED only; no source is VERIFIED-FOR-SCOPE and no publication approval is implied.
+
+
+## C07 package
+
+- [Learner manuscript](CHAPTER-07-FAMILY-MEDIA-AGREEMENTS-PRIVACY-PLATFORM-LITERACY-AND-GROWING-AUTONOMY.md)
+- [Instructor answer key](answer-keys/CHAPTER-07-INSTRUCTOR-ANSWER-KEY.md)
+- [Preliminary source register](source-registers/CHAPTER-07-SOURCE-REGISTER.md)
+- [Visual 1 — Platform literacy seven-point check](visuals/CHAPTER-07-PLATFORM-LITERACY-SEVEN-POINT-CHECK.svg)
+- [Visual 2 — Family media agreement cycle](visuals/CHAPTER-07-FAMILY-MEDIA-AGREEMENT-CYCLE.svg)
+
+**Production check:** Both SVGs rendered locally at 1600 × 1100 with Inkscape and were visually inspected for Urdu shaping, text fit, contrast, card hierarchy, spacing and clipping; no visible overlap or clipping was found. The source register records failed screenshot checks for later NCPCR draft-guideline pages and failed automated access to the e-Gazette Removal of Difficulties Order. DOCX/PDF review exports have not been generated. Child online-safety, digital/media-literacy, privacy/data-protection, child-development/family, safeguarding, legal (if statutory claims remain), Urdu and accessibility reviews remain pending. C07 is DRAFT-AUTHORIZED only; no source is VERIFIED-FOR-SCOPE and no publication approval is implied.
