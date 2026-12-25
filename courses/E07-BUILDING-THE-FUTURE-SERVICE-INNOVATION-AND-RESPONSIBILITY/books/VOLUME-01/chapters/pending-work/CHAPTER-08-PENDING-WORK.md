@@ -80,3 +80,16 @@
 - [ ] Lock selected editions and local jurisdictional requirements before final publication.
 
 **Do not mark the chapter approved or publication-ready until all required reviews and production checks have been completed and independently evidenced.**
+
+
+## First-pass review disposition — 25 December 2026
+
+- [x] First-pass outline coverage and package review recorded in [CHAPTER-08-REVIEW-AND-QA.md](../reviews/CHAPTER-08-REVIEW-AND-QA.md).
+- [x] Confirmed both named SVG assets exist and are linked from the learner manuscript.
+- [ ] XML validation, native render and visual inspection of both SVGs (not performed in this review pass).
+- [ ] Browser/LMS, print, Urdu RTL/shaping, clipping and assistive-technology QA.
+- [ ] Complete all scholarly, Hanafi/Ahl-e-Sunnat, Hadith, waqf/zakat, finance-contract, legal, development, humanitarian, educational, safeguarding, privacy and Urdu reviews.
+- [ ] Complete learner/instructor DOCX/PDF production, page QA and LMS/CMS integration.
+- [ ] Obtain independent editorial and publication sign-off.
+
+**Decision:** The first-pass review is not approval. All source entries remain UNVERIFIED; no scholarly, financial/legal, educational, technical or publication clearance is claimed.
