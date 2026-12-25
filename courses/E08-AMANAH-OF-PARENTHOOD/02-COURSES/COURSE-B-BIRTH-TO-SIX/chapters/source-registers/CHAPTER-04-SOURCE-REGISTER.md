@@ -158,6 +158,31 @@
 - **Limits:** older practical supplement. The PDF has not been visually reviewed page-by-page in this pass; no specific exercise is reproduced.
 - **Status:** official catalogue page located; full document verification pending.
 
+
+### B04-S13 — WHO/UNICEF thematic brief: nurturing care for children with developmental delays and disabilities
+
+- **Issuing bodies:** World Health Organization; editors: WHO and UNICEF.
+- **Title:** *Nurturing care for children with developmental delays and disabilities: thematic brief*.
+- **Publication date:** 2 March 2026.
+- **Type:** normative guidance / thematic brief; 22 pages.
+- **Location:** https://www.who.int/publications/i/item/B09617
+- **Relevant scope:** explains why nurturing care applies to children with developmental delays and disabilities; identifies diverse needs and the need for varying levels of coordinated, family-centred support across policy, services, communities and caregiver capabilities.
+- **Use in chapter:** strengthen the disability-inclusion boundary: universal participation and nurturing care apply to all children, while some children and families may need coordinated, individualised support beyond an activity adaptation.
+- **Limits:** the official WHO publication page and overview were consulted; the full 22-page brief has not been reviewed page-by-page in this pass. No clinical, rehabilitation or screening protocol is reproduced. Specialist review remains required.
+- **Status:** official bibliographic record and overview inspected; full-document appraisal and claim-level review pending.
+
+### B04-S14 — Government of India: Early Childhood Care and Education / Navchetana and Aadharshila
+
+- **Issuer:** Ministry of Women and Child Development, Government of India.
+- **Title:** *Early Childhood Care and Education* (official programme page; includes Navchetana and Aadharshila framework summaries and document links).
+- **Type:** national programme and curriculum-framework overview; India.
+- **Location:** https://www.wcd.gov.in/offerings/early-childhood-care-and-education
+- **Publication context:** lists **Navchetana — National Framework for Early Childhood Stimulation 2024** for children from birth to three years and **Aadharshila — National Curriculum for Early Childhood Care and Education 2024** for children from three to six years.
+- **Relevant scope:** describes Poshan Bhi Padhai Bhi within the Saksham Anganwadi / Mission Poshan 2.0 context; the page summary refers to responsive caregiving, early learning, play-based activity, home/Anganwadi engagement, and attention to inclusion and referral for children with disabilities.
+- **Use in chapter:** provide an Indian national-framework reference for the birth-to-six age range and help learners distinguish a public programme curriculum from an individual child assessment or therapy plan.
+- **Limits:** only the official ministry webpage summary and document listing were consulted; the full Navchetana and Aadharshila documents have not been audited in this pass. The page does not confirm implementation, staff availability or local service access in a particular district/Anganwadi Centre. No local Jammu and Kashmir referral pathway is inferred.
+- **Status:** official programme page opened via search and current content collated; full framework review and state/local implementation verification pending.
+
 ## Claim-to-source map
 
 | Claim ID | Claim area | Preliminary sources | Remaining check |
@@ -165,10 +190,10 @@
 | C1 | WHO recommends responsive caregiving and early learning in first three years | B04-S01, B04-S02 | Full guideline and evidence annex audit |
 | C2 | Evidence should not become one universal activity prescription | B04-S01, B04-S02, B04-S03 | Evidence-methods review |
 | C3 | Caregiver, child and contextual factors shape interaction patterns | B04-S03 | Full text/methods and reviewer appraisal |
-| C4 | Universal design and targeted disability support are complementary | B04-S05, B04-S06 | Disability-inclusion specialist review |
+| C4 | Universal participation and targeted, coordinated family-centred support are complementary for children with developmental delays/disabilities. | B04-S05, B04-S06, B04-S13 | Disability-inclusion specialist and WHO 2026 brief full-text review |
 | C5 | Communication includes more than spoken words | B04-S08, B04-S09 | Speech-language specialist review |
 | C6 | Family-centred and culturally/linguistically responsive support matters | B04-S07, B04-S08 | Urdu and local-context review |
-| C7 | Structured caregiver skills programmes differ from informal activity design | B04-S10 | Full toolkit and local service-route review |
+| C7 | Structured caregiver skills programmes differ from informal activity design | B04-S10 | Full toolkit and local service-route review |\n| C8 | India has distinct national early-years frameworks for birth–3 and 3–6 within the Anganwadi/Poshan Bhi Padhai context. | B04-S14 | Review the full Navchetana/Aadharshila documents and verify local implementation before making service claims |
 
 ## Review requirements
 
@@ -181,7 +206,7 @@
 
 ## Outstanding verification checklist
 
-- [ ] Retrieve and audit the full WHO 2020 guideline and evidence annex directly.
+- [ ] Retrieve and audit the full WHO 2020 guideline and evidence annex directly.\n- [ ] Read the full WHO/UNICEF 2026 disability-inclusive nurturing-care thematic brief.\n- [ ] Review the full Navchetana (birth–3) and Aadharshila (3–6) frameworks before reproducing any specific activity or sequence.
 - [ ] Read the full 2026 scoping review and assess methods, settings and limitations.
 - [ ] Recheck exact current versions of dynamic ASHA portal pages before publication.
 - [ ] Inspect the full WHO Caregiver Skills Training manual before describing any programme activity.
