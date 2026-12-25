@@ -236,7 +236,7 @@ No separate planning-level key-question list is recorded for this chapter in the
 - Separate answer key: `courses/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/edition-drafts/answer-keys/CHAPTER-02-ANSWER-KEY.md`.
 - Edition assignment: single-book edition — *میرا پہلا سفر: اللہ تعالیٰ کی معرفت (My First Journey to Knowing Allah)*.
 - Target learner: 7–10 years.
-- Current chapter status: First editorial draft (in `edition-drafts/`) with separate answer key; first whole-book consistency pass recorded; full proofread, printed-source collation, translation collation, age-suitability review and qualified scholarly review pending.
+- Current chapter status: v0.2 editorial refinement of the learner manuscript and separate answer key; two non-depictive SVGs added and internally rendered/inspected; full Urdu proofread, printed Mushaf/Kanz-ul-Iman collation, Hadith text/edition/grading review, age-suitability, safeguarding, Aqeedah/Hadith scholarship and independent accessibility review pending.
 
 **Educational purpose**
 
@@ -246,16 +246,16 @@ Why it belongs here: the chapter carries the book's purpose at its own level wit
 
 **Learning objectives (verbatim from the current draft)**
 
-- سمجھ سکیں گے کہ خالق کسے کہتے ہیں۔
-- جان سکیں گے کہ اللہ تعالیٰ نے آسمان، زمین اور تمام مخلوقات کو پیدا فرمایا۔
-- زمین، سورج، چاند، بارش، پودوں اور جانوروں کو اللہ تعالیٰ کی نعمتوں کے طور پر پہچان سکیں گے۔
-- انسان کے چیزیں بنانے اور اللہ تعالیٰ کے پیدا فرمانے میں فرق سمجھ سکیں گے۔
-- جان سکیں گے کہ اللہ تعالیٰ کو کسی نے پیدا نہیں کیا۔
-- اپنی روزمرہ زندگی میں اللہ تعالیٰ کی نعمتوں کا شکر ادا کرنا سیکھیں گے۔
-- پودوں، جانوروں، ماحول اور دوسرے انسانوں کے ساتھ ذمہ داری اور نرمی سے پیش آنا سیکھیں گے۔
+- **خالق** اور **مخلوق** کے الفاظ کا آسان مطلب بتا سکیں گے۔
+- آسمان، زمین، پانی، پودوں، جانوروں اور انسان کی چند مثالیں دے سکیں گے۔
+- سمجھا سکیں گے کہ انسان موجود چیزوں سے نئی اشیا تیار کرتا ہے، جبکہ اللہ تعالیٰ حقیقی خالق ہیں۔
+- سورۃ الحدید کی آیت 3 کے منتخب الفاظ سے اللہ تعالیٰ کے اوّل ہونے کا بنیادی سبق بیان کر سکیں گے۔
+- جانوروں کے ساتھ نرمی کے متعلق ایک روایت کا بنیادی سبق بتا سکیں گے۔
+- نعمتوں کے شکر اور مخلوق کی حفاظت کے لیے کم از کم دو محفوظ اور عملی کام تجویز کر سکیں گے۔
 
-**Content structure (as implemented in the current draft; verbatim section headings)**
+**Content structure (as implemented in the v0.2 learner draft; verbatim section headings)**
 
+- اس باب کی حد
 - ایک ننھے سے بیج کی کہانی
 - خالق کسے کہتے ہیں؟
 - اللہ تعالیٰ نے آسمان اور زمین پیدا فرمائے
@@ -275,12 +275,13 @@ Why it belongs here: the chapter carries the book's purpose at its own level wit
 - باب کا خلاصہ
 - آئیے! اپنی سمجھ کو جانچتے ہیں
 - میری عملی سرگرمی — اللہ تعالیٰ کی تخلیق کا مشاہدہ
+- اگلے باب کی جھلک
 - میرے دل کی ڈائری
 - اہم الفاظ
 - مزید سیکھنے کے لیے
 - باب کی تکمیل کا نوٹ
 
-These headings are the current first draft's own structure. They remain subject to editorial, educational and scholarly review; this consolidation records them rather than approving them.
+These headings record the v0.2 learner draft's current structure. They remain subject to editorial, educational and scholarly review; this consolidation records them rather than approving them.
 
 **Key questions**
 
@@ -309,7 +310,9 @@ No separate planning-level key-question list is recorded for this chapter in the
 
 **Visual resources**
 
-- No visual exists yet for this chapter. Original non-depictive visuals remain to be commissioned per the standard (non-depictive of Allah, the Prophets, angels or the unseen; original or properly licensed; accessibility-checked with Urdu labels and alt-text).
+- [انسان کی تیاری اور اللہ تعالیٰ کی حقیقی تخلیق میں فرق](edition-drafts/visuals/CHAPTER-02-MAKING-AND-CREATING-DISTINCTION.svg): پہلے سے موجود مواد کو استعمال کرکے انسان کی تیاری اور اللہ تعالیٰ کے حقیقی خالق ہونے کا غیر مصور تقابلی خاکہ۔
+- [مخلوق، نعمت اور حفاظت کا نقشہ](edition-drafts/visuals/CHAPTER-02-CREATION-GIFT-CARE-MAP.svg): مخلوق کی مثالوں سے شکر، نرمی اور حفاظت تک پہنچنے والا غیر مصور تعلیمی خاکہ۔
+- دونوں SVG فائلیں 1600 × 1100 پر Inkscape میں render اور بصری طور پر دیکھی گئیں؛ آزاد Urdu/RTL، screen-reader اور accessibility review باقی ہے۔
 
 **Chapter production requirements**
 
@@ -317,7 +320,7 @@ No separate planning-level key-question list is recorded for this chapter in the
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter references registered with honest evidence-status labels (`UNVERIFIED` until checked); printed-source collation before any quotation.
 - Cross-references to preserve: parent-course alignment (A01 — Knowing Allah (child edition; the A01 architecture records YE-01 as an existing manuscript edition)); Young Explorers neighbours per the specification's relationship table.
-- Current production state: First editorial draft (in `edition-drafts/`) with separate answer key; first whole-book consistency pass recorded; full proofread, printed-source collation, translation collation, age-suitability review and qualified scholarly review pending.
+- Current production state: v0.2 editorial refinement of the learner chapter and separate answer key, with two non-depictive SVGs rendered and internally inspected. Urdu proofread, printed Mushaf and Kanz-ul-Iman collation, Hadith matn/edition/grading review, age-suitability, safeguarding, scholarly review and independent accessibility review remain pending.
 
 ---
 
