@@ -21,7 +21,7 @@
 | Browser/print/assistive visual QA | 0/12 | Rendered visual QA not recorded as complete |
 | Website/CMS integration | 0/12 | Not performed |
 
-**Counting rule:** Chapter 01 is not included because its earlier handoff was not found as a committed package in the current main read-back. The current 10-package count covers Chapters 02–12 only.
+**Counting rule:** Chapter 01 is not included because its earlier handoff was not found as a committed package in the current main read-back. The current 12-package count covers Chapters 02–13 only.
 
 ## Chapter frontier
 
