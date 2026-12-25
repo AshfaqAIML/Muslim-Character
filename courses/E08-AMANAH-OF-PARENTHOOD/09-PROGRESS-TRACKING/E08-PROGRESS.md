@@ -17,7 +17,7 @@
 | Source-register categories | 7 | 7 | Research leads only; verification pending |
 | Assessment/worksheet templates | 5 | 5 | Draft |
 | Visual standards | 1 | 1 | Draft; A01–A07, B01–B02, C01–C02 and D01–D02 each have two separate SVG sources; D01 and D02 rendered at 1600 × 1120 and visually inspected; external review pending |
-| Instructor resource framework | 1 | 1 | Draft; A01–A07, B01–B02, C01–C02 and D01 instructor answer keys created, review pending |
+| Instructor resource framework | 1 | 1 | Draft; A01–A07, B01–B02, C01–C02 and D01–D02 instructor answer keys created, review pending |
 | Scholarly review framework | 2 | 2 | Framework and reviewer matrix present; appointments pending |
 | Progress / decision records | 4 | 6 | Includes approval and reviewer-assignment registers |
 
