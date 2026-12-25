@@ -104,6 +104,8 @@ Return for correction before scoring if a submission diagnoses a child or caregi
 - UNICEF Global Parenting Support Framework (September 2025): programme framework, not individual assessment; twin-track disability inclusion; PDF page 28 visually inspected. [B04-S05]
 - ASHA Practice Portals: professional resources; do not present US law/service eligibility as Indian law or local pathway. [B04-S07] [B04-S08]
 - UNICEF disability and ECD resources: useful for participation barriers and strengths-based framing; not diagnostic tools. [B04-S06] [B04-S09]
+- WHO/UNICEF 2026 thematic brief: all children, including children with developmental delays and disabilities, need nurturing care; some families require coordinated, family-centred support beyond activity adaptation. The brief is not a diagnostic or therapy manual. [B04-S13]
+- India's WCD Navchetana (birth–3) and Aadharshila (3–6) 2024 frameworks: national early-years programme context under Poshan Bhi Padhai / Anganwadi; do not present their listing as proof of a local service, or their activities as an individual clinical plan. [B04-S14]
 
 ## Safeguarding, privacy and dignity
 
