@@ -47,6 +47,7 @@
 - **Use in chapter:** distinguish the birth–3 and 3–6 national frameworks; avoid wrongly applying NCF-FS or Aadharshila to infants.
 - **Limits:** the underlying 2024 framework PDFs and activity calendars are not page-by-page audited in this draft. An official page listing a framework does not prove that every local Anganwadi has the same materials, staff, implementation or language coverage.
 - **Status:** official WCD page and indexed FAQ/document listing collated; underlying documents and local implementation review pending.
+- **Editorial caution:** the WCD page's main overview identifies Navchetana as birth–3 and Aadharshila as 3–6. One FAQ question heading appears to attach the phrase “three to six years” to Navchetana, while the page's overview and named framework descriptions distinguish the two age bands. Do not rely on that ambiguous FAQ heading as the age authority; verify the original framework title/cover and relevant sections in the full official documents before final approval. The page's existence/listing is not a substitute for auditing the underlying frameworks.
 
 ### B06-S03 — NCERT NCF-FS language principles (official flipbook page extracts)
 
