@@ -113,7 +113,7 @@ Historical, date-labelled progress notes are retained as historical sequence rec
 | E05 | ~5,078 words (v0.2) | 10 | 2/2 | Complete |
 | E06 | ~5,454 words | 11 | 2/2 | Complete |
 | E07 | ~6,613 words (v0.2) | 10 | 2/2 | Prior internal render/inspection retained; SVGs unchanged in v0.2 |
-| E08 | v0.2 expanded learner manuscript (word count recorded after retrofit) | 10 | 2/2 | Prior internal render/inspection retained; no fresh v0.2 render claimed |
+| E08 | 7,636 words (v0.2) | 10 | 2/2 | Prior internal render/inspection retained; no fresh v0.2 render claimed |
 
 E05's ten external locators remain LOCATED-ONLINE only. E06's eleven external locators remain LOCATED-ONLINE only. Internal diagram rendering does not confer source, scholarly, language or accessibility approval. All chapters still require independent Urdu/RTL and accessibility review.
 
