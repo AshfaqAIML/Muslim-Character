@@ -1,13 +1,13 @@
 # E08 — Pending Work and Review Record
 
-**Status:** limited v0.1 working package; DRAFT-AUTHORIZED only  
+**Status:** limited v0.2 expanded working package; DRAFT-AUTHORIZED only  
 **Outline:** E-OUTLINE v1.1, Chapter 08; formally unapproved  
 **Course position:** final chapter in Course E  
 **Publication:** HOLD
 
 ## Included in this working package
-- Urdu-first learner manuscript with claim decomposition, source-provenance method, source hierarchy, required mathematics claim audit, additional community-claim audit, prenatal-learning evidence appraisal, non-blaming health communication, claim-status vocabulary, applied case lab, two activities, reusable claim-audit sheet, self-assessment, glossary and 5–7 minute presentation brief.
-- Separate instructor answer key with 110-minute lesson plan, outcome/evidence map, model judgements, common errors, safeguarding limits and 40-point analytic rubric.
+- Urdu-first learner manuscript with eight outcomes, three source-reading cards, required mathematics claim audit, additional community-claim audit, prenatal-learning evidence appraisal, non-blaming health communication, three added case-calibration scenarios, three activities, an expanded reusable Claim Audit Sheet, twelve self-assessment items, glossary and 5–7 minute presentation brief.
+- Separate instructor answer key with 120-minute lesson plan, eight-outcome evidence map, three source-reading calibrations, three case guides, answer guidance for twelve self-assessment items, common errors, safeguarding limits and 40-point analytic rubric.
 - Preliminary source register with bounded claim-to-source map, explicit search log and evidence limitations.
 - Two original SVG visual learning aids embedded and indexed.
 - Chapter README, Course E production index/course README, owner register, source-collation tracker and progress dashboard updates.
@@ -48,3 +48,16 @@ This chapter does not establish that no Jewish individual has ever practised pre
 
 ## Release gate
 Do not mark E08 approved, source-verified or published until the original-claim provenance limits are stated, primary/community source wording is collated, qualified Jewish and maternal-health/research-method reviewers have assessed the material, Urdu/English and accessibility reviews are complete, and the curriculum owner has separately approved the outline and publication.
+
+
+## v0.2 teaching-unit expansion — 25 December 2026
+
+The E08 learner and instructor materials have been expanded in place under the same limited DRAFT-AUTHORIZED direction.
+
+**Completed pedagogical additions:** eight observable outcomes; three source-reading cards (Chabad.org, Anash.org and the 2026 prenatal-language systematic review); three fictional case-calibration scenarios (personal anecdote/prevalence, prenatal audio/fluency guarantee, and community custom/universal obligation); a third activity on verdict revision; an expanded audit sheet; twelve self-assessment items and instructor answer guidance; 120-minute lesson sequence and eight-outcome evidence map.
+
+**Source metadata check:** on 25 December 2026, public metadata/context was checked for the Chabad pregnancy-customs page, the Anash.org 11 January 2026 answer, the PubMed record for Ganga et al. (October 2026; article date 22 August 2026; 25 articles), NICHD, NHS and UNESCO. This was a metadata/context check only. All ten external source entries remain LOCATED-ONLINE; none is TEXT-COLLATED, SPECIALIST-REVIEW or VERIFIED-FOR-SCOPE on this basis.
+
+**Visuals and production:** the two existing SVGs remain embedded and unchanged. Their prior 1600 × 1100 Inkscape render/inspection record is retained; no fresh render, DOCX/PDF export render, platform integration or independent accessibility approval is claimed.
+
+**Governance:** E08 remains DRAFT-AUTHORIZED for a limited working package only. E-OUTLINE v1.1 remains formally unapproved; the source plan is not accepted; reviewers remain unappointed; platform integration and publication remain on HOLD.
