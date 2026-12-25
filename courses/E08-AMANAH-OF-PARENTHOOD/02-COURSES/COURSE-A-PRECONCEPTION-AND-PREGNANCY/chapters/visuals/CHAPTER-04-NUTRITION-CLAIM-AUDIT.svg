@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1120" viewBox="0 0 1600 1120" role="img" aria-labelledby="title desc">
+<defs><style>
+.bg{fill:#f4f7fa}.card{fill:#fff;stroke:#d4dde6;stroke-width:2}.heading{font:700 37px Aptos,Arial,sans-serif;fill:#203a54;text-anchor:middle}.subheading{font:40px 'Noto Nastaliq Urdu',serif;fill:#203a54;text-anchor:middle;direction:rtl;unicode-bidi:plaintext}.en{font:700 27px Aptos,Arial,sans-serif;fill:#203a54;text-anchor:middle}.ur{font:37px 'Noto Nastaliq Urdu',serif;fill:#203a54;text-anchor:middle;direction:rtl;unicode-bidi:plaintext}.small{font:21px Aptos,Arial,sans-serif;fill:#596a7b;text-anchor:middle}.num{font:700 28px Aptos,Arial,sans-serif;fill:#fff;text-anchor:middle}.foot{font:34px 'Noto Nastaliq Urdu',serif;fill:#fff;text-anchor:middle;direction:rtl;unicode-bidi:plaintext}
+</style></defs>
+<title id="title">Evidence audit for maternal nutrition claims</title><desc id="desc">Eight questions in English and Urdu for appraising a nutrition claim.</desc>
+<rect class="bg" width="1600" height="1120" rx="28"/>
+<text class="heading" x="800" y="68">EVIDENCE AUDIT FOR MATERNAL NUTRITION CLAIMS</text>
+<text class="subheading" x="800" y="138">غذائی دعوے کو پرکھنے کے آٹھ سوال</text>
+<rect class="card" x="48" y="188" width="350" height="310" rx="24"/>
+<rect x="48" y="188" width="350" height="13" rx="6" fill="#356889"/>
+<circle cx="348" cy="252" r="28" fill="#356889"/>
+<text class="num" x="348" y="262">1</text>
+<text class="en" x="218" y="300">CLAIM</text>
+<text class="ur" x="223" y="376">دعویٰ کیا ہے؟</text>
+<text class="small" x="223" y="438">What exact outcome is promised?</text>
+<rect class="card" x="433" y="188" width="350" height="310" rx="24"/>
+<rect x="433" y="188" width="350" height="13" rx="6" fill="#4f806e"/>
+<circle cx="733" cy="252" r="28" fill="#4f806e"/>
+<text class="num" x="733" y="262">2</text>
+<text class="en" x="603" y="300">SOURCE</text>
+<text class="ur" x="608" y="376">کس نے کہا؟</text>
+<text class="small" x="608" y="438">Author, institution, qualification?</text>
+<rect class="card" x="818" y="188" width="350" height="310" rx="24"/>
+<rect x="818" y="188" width="350" height="13" rx="6" fill="#a47d4c"/>
+<circle cx="1118" cy="252" r="28" fill="#a47d4c"/>
+<text class="num" x="1118" y="262">3</text>
+<text class="en" x="988" y="300">DATE</text>
+<text class="ur" x="993" y="376">کب کہا؟</text>
+<text class="small" x="993" y="438">Publication, update, edition?</text>
+<rect class="card" x="1203" y="188" width="350" height="310" rx="24"/>
+<rect x="1203" y="188" width="350" height="13" rx="6" fill="#7b659c"/>
+<circle cx="1503" cy="252" r="28" fill="#7b659c"/>
+<text class="num" x="1503" y="262">4</text>
+<text class="en" x="1373" y="300">POPULATION</text>
+<text class="ur" x="1378" y="376">کس کے لیے؟</text>
+<text class="small" x="1378" y="438">Country, group, setting?</text>
+<rect class="card" x="48" y="583" width="350" height="310" rx="24"/>
+<rect x="48" y="583" width="350" height="13" rx="6" fill="#39898d"/>
+<circle cx="348" cy="647" r="28" fill="#39898d"/>
+<text class="num" x="348" y="657">5</text>
+<text class="en" x="218" y="695">METHOD</text>
+<text class="ur" x="223" y="771">ثبوت کی نوعیت؟</text>
+<text class="small" x="223" y="833">Trial, review, observation, story?</text>
+<rect class="card" x="433" y="583" width="350" height="310" rx="24"/>
+<rect x="433" y="583" width="350" height="13" rx="6" fill="#b2645e"/>
+<circle cx="733" cy="647" r="28" fill="#b2645e"/>
+<text class="num" x="733" y="657">6</text>
+<text class="en" x="603" y="695">OUTCOME</text>
+<text class="ur" x="608" y="771">نتیجہ کیسے ناپا؟</text>
+<text class="small" x="608" y="833">Measure, comparison, follow-up?</text>
+<rect class="card" x="818" y="583" width="350" height="310" rx="24"/>
+<rect x="818" y="583" width="350" height="13" rx="6" fill="#587fa6"/>
+<circle cx="1118" cy="647" r="28" fill="#587fa6"/>
+<text class="num" x="1118" y="657">7</text>
+<text class="en" x="988" y="695">LIMITS</text>
+<text class="ur" x="993" y="771">حدود اور غیر یقینی؟</text>
+<text class="small" x="993" y="833">Bias, confounding, contradictions?</text>
+<rect class="card" x="1203" y="583" width="350" height="310" rx="24"/>
+<rect x="1203" y="583" width="350" height="13" rx="6" fill="#946b89"/>
+<circle cx="1503" cy="647" r="28" fill="#946b89"/>
+<text class="num" x="1503" y="657">8</text>
+<text class="en" x="1373" y="695">INTEREST</text>
+<text class="ur" x="1378" y="771">تجارتی مفاد؟</text>
+<text class="small" x="1378" y="833">Sponsor, affiliate, sales pressure?</text>
+<rect x="135" y="1000" width="1330" height="66" rx="18" fill="#203a54"/>
+<text class="foot" x="800" y="1045">یہ تعلیمی خاکہ ہے؛ غذائی نسخہ یا علاج نہیں</text>
+</svg>
