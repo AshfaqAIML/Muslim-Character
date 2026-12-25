@@ -2,7 +2,7 @@
 
 **Chapter:** Education and Work Transitions: Strengths-Based Family Decision Support  
 **Urdu:** تعلیمی اور پیشہ ورانہ راستوں کی طرف منتقلی: صلاحیتوں پر مبنی خاندانی فیصلہ سازی  
-**Version:** 0.1 owner-directed working draft  
+**Version:** 0.2 pedagogically expanded working draft  
 **Prepared:** 25 December 2026  
 **Research state:** LOCATED — official source pages and selected text reviewed; claim-level reviewer appraisal pending  
 **Source-plan acceptance:** Not granted  
@@ -192,3 +192,10 @@ No reviewer is appointed by this register.
 - Claim-level reviewer appraisal: not started.
 - **VERIFIED-FOR-SCOPE sources: 0.**
 - **Source-plan acceptance and publication approval: not granted.**
+
+
+## Pedagogical alignment update — 25 December 2026
+
+The learner manuscript and instructor guide have been expanded to Course D's [Chapter Development and Teaching Standard](../../CHAPTER-DEVELOPMENT-STANDARD.md), modelled on Course C. Added elements include a claim-evaluation teaching sequence, a fictional case laboratory, two practical activities, a reusable Pathway Evidence Dossier, self-assessment and expanded glossary. The instructor guide now contains a 110-minute lesson plan, outcome-to-evidence map, model response and 40-point analytic rubric.
+
+This is a pedagogical expansion, not new source verification. The 11 existing source dossiers and all limitations above remain unchanged. No source is VERIFIED-FOR-SCOPE; specialist appraisal and all external review gates remain open.
