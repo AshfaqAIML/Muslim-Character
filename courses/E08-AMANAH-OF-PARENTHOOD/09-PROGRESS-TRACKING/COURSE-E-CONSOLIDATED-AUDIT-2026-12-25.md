@@ -113,7 +113,7 @@ Historical, date-labelled progress notes are retained as historical sequence rec
 | E05 | ~5,078 words (v0.2) | 10 | 2/2 | Complete |
 | E06 | ~5,454 words | 11 | 2/2 | Complete |
 | E07 | ~5,443 words | 10 | 2/2 | Complete |
-| E08 | ~6,226 words | 10 | 2/2 | Complete |
+| E08 | ~6,223 words | 10 | 2/2 | Complete |
 
 E05's ten external locators remain LOCATED-ONLINE only. E06's eleven external locators remain LOCATED-ONLINE only. Internal diagram rendering does not confer source, scholarly, language or accessibility approval. All chapters still require independent Urdu/RTL and accessibility review.
 
