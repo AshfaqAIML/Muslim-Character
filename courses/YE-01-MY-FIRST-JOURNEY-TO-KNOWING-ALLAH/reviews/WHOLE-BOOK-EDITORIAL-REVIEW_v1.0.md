@@ -116,3 +116,14 @@ The book specification was rewritten so its table of contents matches the chapte
 - [Central pending-work tracker](../../../progress-status/09-progress-tracking/PENDING-WORK.md)
 
 **Final status:** The first consistency pass is recorded and its listed editorial fixes are committed. This is not a final proofread, printed-source collation, scholarly approval or publication sign-off.
+
+
+## Chapter 01 v0.2 editorial refinement — 25 December 2026
+
+Chapter 01's existing first editorial draft has been refined in place rather than replaced. The update preserves its introductory focus on Allah as Rabb, the learner's relationship with Allah, mercy, uniqueness, Surah al-Ikhlas, repentance and gratitude. It makes the chapter boundary explicit: detailed creation examples belong to Chapter 02, while the detailed Tawhid lesson belongs to Chapter 03.
+
+The learner manuscript now distinguishes prescribed acts of worship from other good deeds, labels the Hadith narrative as a child-friendly summary rather than a verbatim translation, and preserves the fact that Sahih Muslim 2754 and Sahih al-Bukhari 5999 refer to the same reported incident. The gratitude activity now invites five to eight personally relevant examples and allows drawing or oral response. Private reflection is optional and is not to be read aloud or graded. The separate answer key has been expanded to cover Activity 5, the practical activity and learner adaptations.
+
+Two non-depictive SVG teaching aids are now embedded: a concept map connecting knowledge of Allah with worship, gratitude and good conduct; and a source-layer diagram separating Qur'anic Arabic, a selected printed Urdu translation and a child-friendly editorial explanation. Both SVG files were parsed and rendered at 1600 × 1100 with Inkscape and visually inspected. This is internal visual QA only; independent Urdu/RTL, screen-reader and accessibility review remains open.
+
+No Qur'anic or Hadith source status has been promoted. Online locators were checked for the cited passages, but the selected printed Mushaf, Kanz-ul-Iman edition and Hadith editions/matn/grading have not been collated and approved by qualified reviewers. The book's 12-chapter sequence remains a working editorial proposal, and publication remains on HOLD.
