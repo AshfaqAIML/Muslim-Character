@@ -1,53 +1,26 @@
-# E08-D01 — Chapter Production Record
+# Course D — Chapter Production Index
 
-**Chapter:** Supporting Developmental Variation: Parent Communication and Autonomy  
-**Urdu title:** مختلف نشوونمائی ضروریات کو سمجھنا: والدین کی گفتگو اور خودمختاری  
-**Chapter ID:** E08-D01  
+**Course:** E08 — Amanah of Parenthood / Course D — Adolescence to Adulthood  
 **Outline:** D-OUTLINE v1.1  
-**Manuscript:** v0.1 — owner-directed working draft, 25 December 2026  
-**Status:** Working draft created; specialist and editorial review pending  
-**Publication:** Not approved
+**Status:** D01–D02 owner-directed working drafts created; all specialist, source, language and publication reviews pending.
 
-## Package contents
+| Chapter | Learner manuscript | Instructor key | Source register | Visuals | Status |
+|---|---|---|---|---|---|
+| D01 | [Supporting Developmental Variation](CHAPTER-01-SUPPORTING-DEVELOPMENTAL-VARIATION.md) | [Instructor answer key](answer-keys/CHAPTER-01-INSTRUCTOR-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-01-SOURCE-REGISTER.md) | [Developmental context map](visuals/CHAPTER-01-DEVELOPMENTAL-CONTEXT-MAP.svg) · [Conversation cycle](visuals/CHAPTER-01-PARENT-CONVERSATION-CYCLE.svg) | Working draft v0.1; both SVGs rendered and visually inspected; specialist and final review pending |
+| D02 | [Biological Puberty, Fiqh Bulūgh and Civil Status](CHAPTER-02-BIOLOGICAL-PUBERTY-FIQH-BULUGH-AND-CIVIL-STATUS.md) | [Instructor answer key](answer-keys/CHAPTER-02-INSTRUCTOR-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-02-SOURCE-REGISTER.md) | [Four domains map](visuals/CHAPTER-02-FOUR-DOMAINS-MAP.svg) · [Question referral path](visuals/CHAPTER-02-QUESTION-REFERRAL-PATH.svg) | Working draft v0.1; internal SVG render QA pending; legal, religious and specialist review pending |
+| D03–D10 | Not started | Not started | Not started | Not started | Remain on hold pending their owner decisions and source-plan gates |
 
-| Deliverable | File | Status |
-|---|---|---|
-| Learner manuscript | [CHAPTER-01-SUPPORTING-DEVELOPMENTAL-VARIATION.md](CHAPTER-01-SUPPORTING-DEVELOPMENTAL-VARIATION.md) | Working draft v0.1 |
-| Instructor answer key | [CHAPTER-01-INSTRUCTOR-ANSWER-KEY.md](answer-keys/CHAPTER-01-INSTRUCTOR-ANSWER-KEY.md) | Working draft v0.1 |
-| Source register | [CHAPTER-01-SOURCE-REGISTER.md](source-registers/CHAPTER-01-SOURCE-REGISTER.md) | Preliminary; no source VERIFIED-FOR-SCOPE |
-| Visual 1 | [CHAPTER-01-DEVELOPMENTAL-CONTEXT-MAP.svg](visuals/CHAPTER-01-DEVELOPMENTAL-CONTEXT-MAP.svg) | Rendered at 1600 × 1120 and visually inspected; external review pending |
-| Visual 2 | [CHAPTER-01-PARENT-CONVERSATION-CYCLE.svg](visuals/CHAPTER-01-PARENT-CONVERSATION-CYCLE.svg) | Rendered at 1600 × 1120 and visually inspected; external review pending |
+## D02 control notes
 
-## Scope
+- D02 is a parent-communication and referral laboratory, not a second puberty primer.
+- C05-04/C05-05/A08 retain their foundational and detailed religious instruction.
+- C05-04's current source register records exact Hanafi age/sign positions as UNVERIFIED. D02 does not repeat or resolve them.
+- Legal illustration is limited to a dated adaptation/case example; official court copy and legal review remain pending.
+- No D02 source is marked VERIFIED-FOR-SCOPE.
+- Both D02 SVGs require local rendering and visual inspection.
+- DOCX/PDF review exports have not been generated.
+- No reviewer appointments, platform integration or publication approval are recorded.
 
-The chapter is an advanced parent-support practice lab. It focuses on differentiating observation from interpretation, listening to the young person, understanding contextual barriers, agreeing proportionate support and reviewing whether a referral is appropriate.
+## Course-wide production boundary
 
-It does not re-teach general adolescent development, puberty/taharah, identity, friendship, basic safeguarding, or detailed fiqh owned by C03–C05 and A08. It does not diagnose, provide treatment, conduct an investigation, issue a fatwa or give legal advice.
-
-## Review and evidence controls
-
-- Sources D01-S01 to D01-S04 are text-collated for limited claims; independent specialist review remains open.
-- Qur'anic references D01-S05 and D01-S06 are preliminary ethical leads. Exact Mushaf edition, Urdu translation and tafsir collation remain open.
-- No source is marked VERIFIED-FOR-SCOPE.
-- The five-step process and six-context map are original educational syntheses, not validated assessment tools.
-- Both SVG source files were rendered at 1600 × 1120 with Inkscape and visually inspected. Internal production render QA passed; external accessibility and Urdu reviewer approval remain pending.
-- DOCX/PDF convenience exports have not been generated.
-- Named reviewer appointments have not been made.
-- Platform/CMS integration and publication approval have not occurred.
-
-## Required review checklist
-
-- [ ] Adolescent-development specialist
-- [ ] Educational/clinical psychologist
-- [ ] Disability-inclusion reviewer
-- [ ] Family educator
-- [ ] Safeguarding reviewer
-- [ ] Qualified Sunni Hanafi/Ahl-e-Sunnat scholar
-- [ ] Urdu/Arabic language editor
-- [ ] Education/assessment reviewer
-- [ ] SVG/RTL/accessibility reviewer
-- [ ] Claim-level source verification
-- [ ] DOCX/PDF generation and independent rendering QA
-- [ ] Platform integration and publication approval
-
-The curriculum owner's direction to begin D01 authorises this working draft only. It does not convert the D-OUTLINE v1.1 revision into a formally approved outline or waive any review gate.
+D01 and D02 are owner-directed working drafts only. They do not formally approve D-OUTLINE v1.1, create reviewer appointments or waive claim-level, scholarly, medical, legal, safeguarding, language, accessibility or publication review. Chapters D03–D10 remain on hold. No learner should be asked to disclose personal bodily, religious, legal or family information in a class or graded assessment.
