@@ -278,3 +278,8 @@ This is not formal approval of C-OUTLINE v1.1, the wider Course C architecture, 
 ## Production update — 25 December 2026
 
 C01 v0.1 working package has been committed to the repository following the chapter-specific owner direction above. The package consists of the learner manuscript, instructor answer key, preliminary source register and two SVG diagrams. Both diagrams were rendered at 1600 × 1100 with Inkscape and visually inspected after a contrast correction. This does not approve C-OUTLINE v1.1 or the chapter for publication. DOCX/PDF exports, specialist review, source verification and final accessibility approval remain pending. C02–C08 remain PENDING/HOLD.
+
+
+## Owner decision addendum — C02, 25 December 2026
+
+The curriculum owner directed `nxt` following the C01 working package. Under the E08 decision-code rules this is recorded as `DRAFT-AUTHORIZED` for C02 only. It authorises preparation of a working learner manuscript, instructor key, preliminary source register and draft visual assets for *Difficult Questions and Moral Dialogue: A Parent Facilitation Laboratory*. It does not approve the overall Course C outline, the religious interpretation of any verse or hadith, the chapter's source plan, reviewer appointments or publication. All religious references remain subject to qualified scholarly review.
