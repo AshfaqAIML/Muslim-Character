@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 980" role="img" aria-labelledby="title desc">
+<title id="title">اسلامی علمی اداروں کے کردار اور روابط</title>
+<desc id="desc">مرکزی علمی جماعت کے گرد آٹھ ادارہ جاتی صورتیں دکھائی گئی ہیں: مسجد و حلقہ درس، مدرسہ، کتب خانہ، رباط و خانقاہ، وقف و مالی نظم، رصدگاہ، بیمارستان، اور استاد و شاگرد کی جماعت۔ ہر صورت کا ایک مخصوص کام ہے اور یہ سب ایک دوسرے سے مختلف انداز میں مربوط ہو سکتی ہیں۔</desc>
+<rect width="1400" height="980" rx="28" fill="#f7f5ef"/>
+<text x="700" y="70" text-anchor="middle" font-size="38" font-family="Noto Sans Arabic, Arial, sans-serif" fill="#203243" direction="rtl" unicode-bidi="plaintext">اسلامی علمی ادارے: کردار اور روابط</text>
+<text x="700" y="112" text-anchor="middle" font-size="21" fill="#5b6b76" font-family="Arial, sans-serif">Different institutions, distinct functions, connected knowledge systems</text>
+<g stroke="#8293a0" stroke-width="4" fill="none" stroke-linecap="round">
+<path d="M700 330 V380"/><path d="M700 380 L245 450"/><path d="M700 380 L525 450"/><path d="M700 380 L875 450"/><path d="M700 380 L1160 450"/>
+<path d="M700 630 V675"/><path d="M245 630 L245 675"/><path d="M525 630 L525 675"/><path d="M875 630 L875 675"/><path d="M1160 630 L1160 675"/>
+</g>
+<g>
+<rect x="465" y="175" width="470" height="155" rx="24" fill="#e7e9ed" stroke="#53697b" stroke-width="3"/>
+<text x="700" y="228" text-anchor="middle" font-size="30" font-family="Noto Sans Arabic, Arial, sans-serif" fill="#263d50" direction="rtl" unicode-bidi="plaintext">علمی جماعت</text>
+<text x="700" y="270" text-anchor="middle" font-size="20" fill="#4f6475">Scholars · Students · Staff · Patrons</text>
+<text x="700" y="300" text-anchor="middle" font-size="17" fill="#667987">Teaching · Research · Transmission · Public service</text>
+</g>
+<g>
+<rect x="60" y="450" width="370" height="180" rx="20" fill="#dce9e8" stroke="#426d70" stroke-width="3"/>
+<text x="245" y="496" text-anchor="middle" font-size="25" font-family="Noto Sans Arabic, Arial, sans-serif" fill="#173b3c" direction="rtl" unicode-bidi="plaintext">مسجد اور حلقۂ درس</text>
+<text x="245" y="540" text-anchor="middle" font-size="19" fill="#315b5c">Worship and teaching circles</text>
+<text x="245" y="577" text-anchor="middle" font-size="17" fill="#456a6c">Open learning · Recitation · Study</text>
+</g>
+<g>
+<rect x="475" y="450" width="300" height="180" rx="20" fill="#e9e1f0" stroke="#70568a" stroke-width="3"/>
+<text x="625" y="496" text-anchor="middle" font-size="25" font-family="Noto Sans Arabic, Arial, sans-serif" fill="#35294b" direction="rtl" unicode-bidi="plaintext">مدرسہ</text>
+<text x="625" y="540" text-anchor="middle" font-size="19" fill="#514267">Organised instruction</text>
+<text x="625" y="577" text-anchor="middle" font-size="17" fill="#68587a">Curriculum · Posts · Students</text>
+</g>
+<g>
+<rect x="820" y="450" width="260" height="180" rx="20" fill="#f2e6d5" stroke="#a47a42" stroke-width="3"/>
+<text x="950" y="496" text-anchor="middle" font-size="25" font-family="Noto Sans Arabic, Arial, sans-serif" fill="#62431f" direction="rtl" unicode-bidi="plaintext">کتب خانہ</text>
+<text x="950" y="540" text-anchor="middle" font-size="19" fill="#75542d">Books and manuscripts</text>
+<text x="950" y="577" text-anchor="middle" font-size="17" fill="#896b43">Cataloguing · Access · Preservation</text>
+</g>
+<g>
+<rect x="1125" y="450" width="230" height="180" rx="20" fill="#e1e8f3" stroke="#52759a" stroke-width="3"/>
+<text x="1240" y="496" text-anchor="middle" font-size="25" font-family="Noto Sans Arabic, Arial, sans-serif" fill="#294966" direction="rtl" unicode-bidi="plaintext">رباط / خانقاہ</text>
+<text x="1240" y="540" text-anchor="middle" font-size="18" fill="#456788">Residence and formation</text>
+<text x="1240" y="577" text-anchor="middle" font-size="16" fill="#5c7d9d">Shelter · Company · Service</text>
+</g>
+<g>
+<rect x="60" y="675" width="300" height="170" rx="20" fill="#e0eadc" stroke="#67814e" stroke-width="3"/>
+<text x="210" y="720" text-anchor="middle" font-size="25" font-family="Noto Sans Arabic, Arial, sans-serif" fill="#344c2a" direction="rtl" unicode-bidi="plaintext">وقف اور مالی نظم</text>
+<text x="210" y="764" text-anchor="middle" font-size="18" fill="#526d42">Endowment · Funding</text>
+<text x="210" y="798" text-anchor="middle" font-size="16" fill="#6b835a">Assets · Salaries · Maintenance</text>
+</g>
+<g>
+<rect x="400" y="675" width="300" height="170" rx="20" fill="#f3e0df" stroke="#a56d67" stroke-width="3"/>
+<text x="550" y="720" text-anchor="middle" font-size="25" font-family="Noto Sans Arabic, Arial, sans-serif" fill="#6a3e3b" direction="rtl" unicode-bidi="plaintext">رصدگاہ</text>
+<text x="550" y="764" text-anchor="middle" font-size="18" fill="#89524e">Research teams</text>
+<text x="550" y="798" text-anchor="middle" font-size="16" fill="#9c6a64">Observation · Instruments · Data</text>
+</g>
+<g>
+<rect x="740" y="675" width="300" height="170" rx="20" fill="#e8e4d8" stroke="#897a50" stroke-width="3"/>
+<text x="890" y="720" text-anchor="middle" font-size="25" font-family="Noto Sans Arabic, Arial, sans-serif" fill="#514729" direction="rtl" unicode-bidi="plaintext">بیمارستان</text>
+<text x="890" y="764" text-anchor="middle" font-size="18" fill="#6d613b">Health and care</text>
+<text x="890" y="798" text-anchor="middle" font-size="16" fill="#82744d">Patients · Physicians · Medicines</text>
+</g>
+<g>
+<rect x="1080" y="675" width="275" height="170" rx="20" fill="#e5e2ee" stroke="#716a92" stroke-width="3"/>
+<text x="1217" y="720" text-anchor="middle" font-size="25" font-family="Noto Sans Arabic, Arial, sans-serif" fill="#3e3a59" direction="rtl" unicode-bidi="plaintext">استاد و شاگرد</text>
+<text x="1217" y="764" text-anchor="middle" font-size="18" fill="#59547c">Mentorship and practice</text>
+<text x="1217" y="798" text-anchor="middle" font-size="16" fill="#706b91">Teaching · Apprenticeship</text>
+</g>
+<rect x="140" y="880" width="1120" height="58" rx="16" fill="#f3e4d5" stroke="#af8a5e" stroke-width="2"/>
+<text x="700" y="916" text-anchor="middle" font-size="21" font-family="Noto Sans Arabic, Arial, sans-serif" fill="#674b2e" direction="rtl" unicode-bidi="plaintext">اداروں کے کام الگ تھے؛ روابط، مالی نظام اور مقامی حالات کے مطابق بدلتے رہے۔</text>
+</svg>

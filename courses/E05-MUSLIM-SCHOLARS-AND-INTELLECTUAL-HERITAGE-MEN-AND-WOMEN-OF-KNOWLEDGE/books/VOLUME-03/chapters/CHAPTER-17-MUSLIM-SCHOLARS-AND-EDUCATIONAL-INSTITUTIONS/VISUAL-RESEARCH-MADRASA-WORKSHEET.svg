@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1000" role="img" aria-labelledby="title desc">
+<title id="title">معاصر تحقیقی مدرسے کا منصوبہ جاتی خاکہ</title>
+<desc id="desc">ایک منصوبہ جاتی worksheet جس میں سات ستون ہیں: مشن و طلبہ، نصاب و تحقیق، اساتذہ و عملہ، کتب خانہ و ٹیکنالوجی، وقف و مالیات، governance و جواب دہی، اور طلبہ کی فلاح و safeguarding۔ نیچے ایک منظوری سے پہلے جانچ کا سلسلہ ہے۔</desc>
+<rect width="1400" height="1000" rx="28" fill="#f7f5ef"/>
+<text x="700" y="72" text-anchor="middle" font-size="38" font-family="Noto Sans Arabic, Arial, sans-serif" fill="#203243" direction="rtl" unicode-bidi="plaintext">معاصر تحقیقی مدرسے کا منصوبہ جاتی خاکہ</text>
+<text x="700" y="116" text-anchor="middle" font-size="20" font-family="Arial, sans-serif" fill="#5b6b76">Design worksheet · Adapt historical principles to current law and needs</text>
+<rect x="390" y="150" width="620" height="95" rx="20" fill="#e5e9ec" stroke="#53697b" stroke-width="3"/>
+<text x="700" y="190" text-anchor="middle" font-size="28" font-family="Noto Sans Arabic, Arial, sans-serif" fill="#263d50" direction="rtl" unicode-bidi="plaintext">مشن اور عوامی مقصد</text>
+<text x="700" y="221" text-anchor="middle" font-size="18" fill="#4f6475">Who learns? What knowledge? Which public purpose?</text>
+<g fill="none" stroke="#8a9aa5" stroke-width="4">
+<path d="M700 245 V285 H190 V325"/><path d="M700 285 H530 V325"/><path d="M700 285 H870 V325"/><path d="M700 285 H1210 V325"/>
+</g>
+<g>
+<rect x="40" y="325" width="300" height="190" rx="18" fill="#dce9e8" stroke="#426d70" stroke-width="3"/>
+<text x="190" y="370" text-anchor="middle" font-size="24" font-family="Noto Sans Arabic, Arial, sans-serif" fill="#173b3c" direction="rtl" unicode-bidi="plaintext">نصاب اور تحقیق</text>
+<text x="190" y="410" text-anchor="middle" font-size="17" fill="#315b5c">Learning outcomes</text>
+<text x="190" y="442" text-anchor="middle" font-size="17" fill="#315b5c">Mentoring and peer review</text>
+<text x="190" y="474" text-anchor="middle" font-size="17" fill="#315b5c">Source checking and assessment</text>
+</g>
+<g>
+<rect x="380" y="325" width="300" height="190" rx="18" fill="#e9e1f0" stroke="#70568a" stroke-width="3"/>
+<text x="530" y="370" text-anchor="middle" font-size="24" font-family="Noto Sans Arabic, Arial, sans-serif" fill="#35294b" direction="rtl" unicode-bidi="plaintext">اساتذہ اور عملہ</text>
+<text x="530" y="410" text-anchor="middle" font-size="17" fill="#514267">Qualified teachers</text>
+<text x="530" y="442" text-anchor="middle" font-size="17" fill="#514267">Librarian and research staff</text>
+<text x="530" y="474" text-anchor="middle" font-size="17" fill="#514267">Fair hiring and development</text>
+</g>
+<g>
+<rect x="720" y="325" width="300" height="190" rx="18" fill="#f2e6d5" stroke="#a47a42" stroke-width="3"/>
+<text x="870" y="370" text-anchor="middle" font-size="24" font-family="Noto Sans Arabic, Arial, sans-serif" fill="#62431f" direction="rtl" unicode-bidi="plaintext">کتب خانہ اور ٹیکنالوجی</text>
+<text x="870" y="410" text-anchor="middle" font-size="17" fill="#75542d">Print and digital collections</text>
+<text x="870" y="442" text-anchor="middle" font-size="17" fill="#75542d">Metadata and copyright</text>
+<text x="870" y="474" text-anchor="middle" font-size="17" fill="#75542d">Backups and preservation</text>
+</g>
+<g>
+<rect x="1060" y="325" width="300" height="190" rx="18" fill="#e1e8f3" stroke="#52759a" stroke-width="3"/>
+<text x="1210" y="370" text-anchor="middle" font-size="24" font-family="Noto Sans Arabic, Arial, sans-serif" fill="#294966" direction="rtl" unicode-bidi="plaintext">وقف اور مالیات</text>
+<text x="1210" y="410" text-anchor="middle" font-size="17" fill="#456788">Sustainable funding</text>
+<text x="1210" y="442" text-anchor="middle" font-size="17" fill="#456788">Annual budget and reserve</text>
+<text x="1210" y="474" text-anchor="middle" font-size="17" fill="#456788">Financial audit</text>
+</g>
+<g fill="none" stroke="#8a9aa5" stroke-width="4">
+<path d="M190 515 V575 H360 V615"/><path d="M530 515 V575 H530 V615"/><path d="M870 515 V575 H870 V615"/><path d="M1210 515 V575 H1040 V615"/>
+</g>
+<g>
+<rect x="190" y="615" width="340" height="175" rx="18" fill="#e0eadc" stroke="#67814e" stroke-width="3"/>
+<text x="360" y="660" text-anchor="middle" font-size="24" font-family="Noto Sans Arabic, Arial, sans-serif" fill="#344c2a" direction="rtl" unicode-bidi="plaintext">Governance اور جواب دہی</text>
+<text x="360" y="702" text-anchor="middle" font-size="17" fill="#526d42">Board · Policies · Succession</text>
+<text x="360" y="735" text-anchor="middle" font-size="17" fill="#526d42">Conflict of interest · Complaints</text>
+<text x="360" y="766" text-anchor="middle" font-size="16" fill="#6b835a">Public reporting</text>
+</g>
+<g>
+<rect x="700" y="615" width="340" height="175" rx="18" fill="#f3e0df" stroke="#a56d67" stroke-width="3"/>
+<text x="870" y="660" text-anchor="middle" font-size="24" font-family="Noto Sans Arabic, Arial, sans-serif" fill="#6a3e3b" direction="rtl" unicode-bidi="plaintext">طلبہ کی فلاح اور حفاظت</text>
+<text x="870" y="702" text-anchor="middle" font-size="17" fill="#89524e">Health · Housing · Access</text>
+<text x="870" y="735" text-anchor="middle" font-size="17" fill="#89524e">Safeguarding · Privacy</text>
+<text x="870" y="766" text-anchor="middle" font-size="16" fill="#9c6a64">Independent grievance route</text>
+</g>
+<rect x="250" y="830" width="900" height="95" rx="20" fill="#fff" stroke="#7f8e98" stroke-width="2"/>
+<text x="700" y="870" text-anchor="middle" font-size="25" font-family="Noto Sans Arabic, Arial, sans-serif" fill="#263d50" direction="rtl" unicode-bidi="plaintext">عمل سے پہلے جانچ</text>
+<text x="700" y="902" text-anchor="middle" font-size="18" fill="#4f6475">Pilot → Evaluate → Revise → Audit → Continue</text>
+<text x="700" y="968" text-anchor="middle" font-size="16" fill="#735b43" font-family="Noto Sans Arabic, Arial, sans-serif" direction="rtl" unicode-bidi="plaintext">تاریخی اصولوں کو آج کے قانون، حقوق اور مقامی ضروریات کے مطابق ڈھالیں۔</text>
+</svg>
