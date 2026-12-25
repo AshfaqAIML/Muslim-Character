@@ -30,6 +30,7 @@
 - **Official catalogue:** https://ncf.ncert.gov.in/ncf-fs-2022
 - **Age:** Foundational Stage ages 3–8. The framework separately describes ages 0–3 as primarily home-based; formal institutional Foundational Stage begins at age 3.
 - **Relevant sections:** Chapter 3, especially 3.1 Principles (printed pp. 73–75) and 3.2 language education and literacy (printed pp. 76–80); Chapter 4 on pedagogy and play; Section 4.4 on learning through play, conversation, stories, toys, music, art and craft.
+- **Additional distinction verified from the official PDF text:** Section 3.1 discusses oral multilingual exposure and home-language support; Section 3.2 distinguishes this from initial reading/writing instruction, recommending that foundational literacy concepts be introduced first through one language, ideally the home language where possible, with additional scripts introduced over time. The chapter must not conflate oral multilingual experience with simultaneous formal literacy instruction in multiple scripts. Official extracted passages: https://www.education.gov.in/sites/upload_files/mhrd/files/NCF_for_Foundational_Stage_20_October_2022.pdf (printed pp. 73–80; PDF text available, screenshot verification still pending).
 - **Relevant content extracted:** home/familiar language is described as an optimal primary medium in the Foundational Stage; home languages should be welcomed and not shamed; multilingual oral exposure and use of home language as a bridge to other languages are discussed. The framework describes play, listening and conversation as key in ages 3–8.
 - **Use in chapter:** Indian policy/framework context for the 3–6 portion of B06, particularly familiar language, oral multilingual learning and play-based pedagogy.
 - **Limits:** NCF-FS covers ages 3–8, not the full birth–6 age range. Do not apply its formal institutional recommendations to infants under three as though they were a school policy. State curriculum and implementation contexts may vary. This framework is not a clinical language assessment.
@@ -144,6 +145,7 @@
 | C6 | Avoid deficit framing and value children's languages and cultural experiences | B06-S01, B06-S03, B06-S07 | Disability/language inclusion and local-context review |
 | C7 | Do not promise a universal executive-function or intelligence advantage from multilingualism | B06-S07, B06-S06 | Evidence-methods review |
 | C8 | Activities should be adapted for communication, disability and family resources | B06-S02, B06-S04, B06-S07 | Disability-inclusion and curriculum review |
+| C9 | Oral multilingual exposure and initial literacy instruction are related but distinct; the NCF-FS describes multiple oral languages while recommending an initial single-language foundation for literacy concepts, ideally the familiar/home language where possible. | B06-S01, B06-S03 | Verify exact pages and wording from full PDF images; multilingual education specialist review |
 
 ## Source comparison and limitations
 
