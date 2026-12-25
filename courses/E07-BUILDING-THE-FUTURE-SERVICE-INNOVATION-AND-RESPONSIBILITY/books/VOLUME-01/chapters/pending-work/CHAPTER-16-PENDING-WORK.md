@@ -19,7 +19,7 @@
 - [ ] Proofread Urdu terminology and any future Arabic material.
 
 ## Visual and publication work
-- [ ] Render both SVGs at native size and inspect text wrapping, Urdu shaping, clipping and contrast.
+- [x] Parse both SVGs as XML; render at native size with Inkscape; inspect Urdu shaping, text wrapping, clipping and contrast. Static native-size check completed; responsive browser, print and assistive-technology checks remain open.
 - [ ] Test SVGs in target browsers and print/PDF export; complete accessibility review.
 - [ ] Produce learner and instructor DOCX/PDF editions using the approved document pipeline.
 - [ ] Integrate and verify learning-platform content, links and assessment.
