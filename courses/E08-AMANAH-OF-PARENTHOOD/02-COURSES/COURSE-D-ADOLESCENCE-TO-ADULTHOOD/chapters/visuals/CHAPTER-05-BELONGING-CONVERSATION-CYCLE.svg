@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1120" viewBox="0 0 1600 1120" role="img" aria-labelledby="title desc">
+<title id="title">Belonging conversation cycle during disagreement</title>
+<desc id="desc">Five stages: affirm belonging, listen in the young person's own words, distinguish question disagreement experience and safety concern, explain family principles respectfully, and agree a next step with the young person.</desc>
+<defs><style>
+.bg{fill:#f5f8fc}.ink{fill:#18324b}.muted{fill:#526b80}.card{fill:#fff;stroke:#d2dee8;stroke-width:2}
+.step{fill:#194f70}.num{font:700 28px sans-serif;fill:#fff}.en{font:700 25px sans-serif;fill:#18324b}
+.ur{font:600 31px 'Noto Naskh Arabic','Noto Sans Arabic','DejaVu Sans',sans-serif;fill:#18324b}
+.small{font:19px sans-serif;fill:#526b80}.smallur{font:24px 'Noto Naskh Arabic','Noto Sans Arabic','DejaVu Sans',sans-serif;fill:#526b80}
+.footer{fill:#e7eff6;stroke:#c8d7e3;stroke-width:2}
+</style></defs>
+<rect class="bg" width="1600" height="1120"/>
+<text x="800" y="62" class="ink" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="39">BELONGING DURING DISAGREEMENT</text>
+<text x="800" y="112" class="ur" text-anchor="middle" font-size="38">اختلاف میں تعلق قائم رکھنے کی گفتگو</text>
+<text x="800" y="150" class="small" text-anchor="middle">Relationship is maintained; agreement is discussed, not demanded.</text>
+<rect class="card" x="145" y="190" width="1310" height="126" rx="22"/><circle class="step" cx="225" cy="253" r="38"/><text class="num" x="225" y="263" text-anchor="middle">1</text><text class="en" x="292" y="233">Affirm belonging</text><text class="small" x="292" y="272">Disagreement does not cancel dignity or family connection.</text><text class="ur" x="1405" y="288" text-anchor="end">تعلق کی یقین دہانی کریں</text>
+<rect class="card" x="145" y="343" width="1310" height="126" rx="22"/><circle class="step" cx="225" cy="406" r="38"/><text class="num" x="225" y="416" text-anchor="middle">2</text><text class="en" x="292" y="386">Listen in their own words</text><text class="small" x="292" y="425">Ask what the question or experience means to them.</text><text class="ur" x="1405" y="441" text-anchor="end">نوجوان کی بات اس کے الفاظ میں سنیں</text>
+<rect class="card" x="145" y="496" width="1310" height="126" rx="22"/><circle class="step" cx="225" cy="559" r="38"/><text class="num" x="225" y="569" text-anchor="middle">3</text><text class="en" x="292" y="539">Separate the domain</text><text class="small" x="292" y="578">Question • disagreement • lived experience • safety concern</text><text class="ur" x="1405" y="594" text-anchor="end">سوال، اختلاف اور حفاظت الگ پہچانیں</text>
+<rect class="card" x="145" y="649" width="1310" height="126" rx="22"/><circle class="step" cx="225" cy="712" r="38"/><text class="num" x="225" y="722" text-anchor="middle">4</text><text class="en" x="292" y="692">Explain principles respectfully</text><text class="small" x="292" y="731">Share what you believe; admit what you do not know.</text><text class="ur" x="1405" y="747" text-anchor="end">اپنے اصول احترام سے واضح کریں</text>
+<rect class="card" x="145" y="802" width="1310" height="126" rx="22"/><circle class="step" cx="225" cy="865" r="38"/><text class="num" x="225" y="875" text-anchor="middle">5</text><text class="en" x="292" y="845">Agree on a next step</text><text class="small" x="292" y="884">Qualified guidance, safe mentor, conversation or safeguarding route.</text><text class="ur" x="1405" y="900" text-anchor="end">اگلا قدم مل کر طے کریں</text>
+<rect class="footer" x="145" y="980" width="1310" height="112" rx="20"/>
+<text x="800" y="1023" class="en" text-anchor="middle" font-size="23">Respect the young person • keep boundaries • refer when needed</text>
+<text x="800" y="1068" class="smallur" text-anchor="middle">نوجوان کا احترام • واضح حدود • ضرورت کے مطابق مستند رہنمائی</text>
+</svg>
