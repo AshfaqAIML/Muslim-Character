@@ -1,55 +1,51 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1120" viewBox="0 0 1600 1120" role="img" aria-labelledby="title desc">
-  <title id="title">مختلف نشوونمائی ضروریات کو سمجھنے کا سیاقی نقشہ</title>
-  <desc id="desc">نوجوان مرکز میں ہے۔ اس کے گرد چھ باہم متعلق پہلو ہیں: طاقتیں اور دلچسپیاں، سیکھنے اور اظہار کا طریقہ، جسمانی اور حسی ماحول، جذباتی اور سماجی سیاق، کام اور توقعات، اور نوجوان کی اپنی ترجیحات۔ نیچے اصول درج ہے کہ مشاہدہ، سوال اور مناسب سہولت کو ایک ساتھ دیکھا جائے۔</desc>
-  <defs>
-    <style>
-      .bg{fill:#fbfaf6}.ink{fill:#1d2a23}.muted{fill:#55614f}.green{fill:#205c46}
-      .line{stroke:#9aab9e;stroke-width:3;fill:none}.node{fill:#fff;stroke:#8da696;stroke-width:2.5}
-      .core{fill:#1f3a30;stroke:#b08a3e;stroke-width:4}
-      .heading{font:700 38px 'Noto Nastaliq Urdu','Noto Naskh Arabic',serif;fill:#1d2a23}
-      .sub{font:22px Arial,sans-serif;fill:#55614f}
-      .urdu{font:600 27px 'Noto Nastaliq Urdu','Noto Naskh Arabic',serif;fill:#1d2a23}
-      .eng{font:18px Arial,sans-serif;fill:#55614f}
-      .coretext{font:700 37px 'Noto Nastaliq Urdu','Noto Naskh Arabic',serif;fill:#fff}
-      .coreeng{font:22px Arial,sans-serif;fill:#e8eee9}
-      .footer{font:600 25px 'Noto Nastaliq Urdu','Noto Naskh Arabic',serif;fill:#1f3a30}
-    </style>
-  </defs>
-  <rect class="bg" width="1600" height="1120"/>
-  <text x="800" y="82" text-anchor="middle" class="heading" direction="rtl">نوجوان کو اس کے پورے سیاق میں سمجھیں</text>
-  <text x="800" y="124" text-anchor="middle" class="sub">A developmental-context map — an educational framework, not a diagnostic tool</text>
-
-  <path class="line" d="M800 510 L800 300 M800 510 L1180 390 M800 510 L1180 680 M800 510 L800 820 M800 510 L420 680 M800 510 L420 390"/>
-
-  <rect class="node" x="570" y="190" width="460" height="128" rx="22"/>
-  <text class="urdu" x="800" y="245" text-anchor="middle" direction="rtl">طاقتیں اور دلچسپیاں</text>
-  <text class="eng" x="800" y="283" text-anchor="middle">Strengths &amp; interests</text>
-
-  <rect class="node" x="1035" y="300" width="430" height="150" rx="22"/>
-  <text class="urdu" x="1250" y="360" text-anchor="middle" direction="rtl">سیکھنے اور اظہار کا طریقہ</text>
-  <text class="eng" x="1250" y="400" text-anchor="middle">Learning &amp; communication</text>
-
-  <rect class="node" x="1035" y="620" width="430" height="150" rx="22"/>
-  <text class="urdu" x="1250" y="680" text-anchor="middle" direction="rtl">جسمانی اور حسی ماحول</text>
-  <text class="eng" x="1250" y="720" text-anchor="middle">Physical &amp; sensory environment</text>
-
-  <rect class="node" x="570" y="790" width="460" height="128" rx="22"/>
-  <text class="urdu" x="800" y="845" text-anchor="middle" direction="rtl">جذباتی اور سماجی سیاق</text>
-  <text class="eng" x="800" y="883" text-anchor="middle">Emotional &amp; social context</text>
-
-  <rect class="node" x="135" y="620" width="430" height="150" rx="22"/>
-  <text class="urdu" x="350" y="680" text-anchor="middle" direction="rtl">کام اور توقعات</text>
-  <text class="eng" x="350" y="720" text-anchor="middle">Tasks &amp; expectations</text>
-
-  <rect class="node" x="135" y="300" width="430" height="150" rx="22"/>
-  <text class="urdu" x="350" y="360" text-anchor="middle" direction="rtl">نوجوان کی اپنی ترجیحات</text>
-  <text class="eng" x="350" y="400" text-anchor="middle">Young person's preferences</text>
-
-  <circle class="core" cx="800" cy="510" r="142"/>
-  <text class="coretext" x="800" y="495" text-anchor="middle" direction="rtl">نوجوان</text>
-  <text class="coreeng" x="800" y="540" text-anchor="middle">The young person</text>
-  <text class="coreeng" x="800" y="575" text-anchor="middle">Voice · dignity · agency</text>
-
-  <rect x="280" y="975" width="1040" height="92" rx="18" fill="#e9efe7" stroke="#c9dbd1" stroke-width="2"/>
-  <text class="footer" x="800" y="1033" text-anchor="middle" direction="rtl">مشاہدہ کریں • بات سنیں • سیاق سمجھیں • سہولت طے کریں • جائزہ لیں</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1120" viewBox="0 0 1600 1120">
+<defs>
+ <style>
+  .bg{fill:#f5f7fa}.title{font-family:'Noto Nastaliq Urdu','Noto Naskh Arabic',sans-serif;font-size:47px;font-weight:700;fill:#17263c}
+  .sub{font-family:'Noto Sans',sans-serif;font-size:23px;fill:#526176}.head{font-family:'Noto Sans',sans-serif;font-size:25px;font-weight:700;fill:#20334d}
+  .urdu{font-family:'Noto Nastaliq Urdu','Noto Naskh Arabic',sans-serif;font-size:29px;fill:#20334d}
+  .body{font-family:'Noto Nastaliq Urdu','Noto Naskh Arabic',sans-serif;font-size:23px;fill:#44546a}
+  .small{font-family:'Noto Sans',sans-serif;font-size:18px;fill:#59697e}.card{fill:#fff;stroke:#d5dde7;stroke-width:2}
+  .center{fill:#1e3b5e}.line{stroke:#8797aa;stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round}
+  .light{fill:#eaf0f6}
+ </style>
+</defs>
+<rect class="bg" width="1600" height="1120"/>
+<text class="title" x="800" y="78" text-anchor="middle" direction="rtl">نوجوان کی نشوونما کو سیاق کے ساتھ سمجھیں</text>
+<text class="sub" x="800" y="120" text-anchor="middle">DEVELOPMENTAL CONTEXT MAP · E08-D01</text>
+<rect class="center" x="535" y="430" width="530" height="230" rx="28"/>
+<text x="800" y="495" text-anchor="middle" font-family="Noto Nastaliq Urdu,Noto Naskh Arabic,sans-serif" font-size="40" font-weight="700" fill="#fff" direction="rtl">نوجوان کی اپنی آواز</text>
+<text x="800" y="548" text-anchor="middle" font-family="Noto Sans,sans-serif" font-size="23" fill="#e7eef6">ASK · LISTEN · DO NOT ASSUME</text>
+<text x="800" y="602" text-anchor="middle" font-family="Noto Nastaliq Urdu,Noto Naskh Arabic,sans-serif" font-size="23" fill="#fff" direction="rtl">ترجیح، ضرورت، طاقت اور تجربہ</text>
+<path class="line" d="M535 475 L420 350 M800 430 V310 M1065 475 L1180 350 M535 600 L420 760 M800 660 V815 M1065 600 L1180 760"/>
+<rect class="card" x="70" y="180" width="470" height="220" rx="22"/>
+<text class="head" x="305" y="228" text-anchor="middle">STRENGTHS &amp; INTERESTS</text>
+<text class="urdu" x="305" y="284" text-anchor="middle" direction="rtl">طاقتیں اور دلچسپیاں</text>
+<text class="body" x="305" y="332" text-anchor="middle" direction="rtl">کون سا کام، موضوع یا سرگرمی بہتر لگتی ہے؟</text>
+<text class="small" x="305" y="372" text-anchor="middle">Notice capability, not only difficulty.</text>
+<rect class="card" x="565" y="170" width="470" height="180" rx="22"/>
+<text class="head" x="800" y="205" text-anchor="middle">COMMUNICATION</text>
+<text class="urdu" x="800" y="284" text-anchor="middle" direction="rtl">گفتگو اور اظہار</text>
+<text class="body" x="800" y="328" text-anchor="middle" direction="rtl">بات، تحریر، وقت، معاون ذریعہ</text>
+<rect class="card" x="1060" y="180" width="470" height="220" rx="22"/>
+<text class="head" x="1295" y="228" text-anchor="middle">ENVIRONMENT &amp; ACCESS</text>
+<text class="urdu" x="1295" y="284" text-anchor="middle" direction="rtl">ماحول اور رسائی</text>
+<text class="body" x="1295" y="332" text-anchor="middle" direction="rtl">شور، روشنی، جگہ، آلات اور سہولت</text>
+<text class="small" x="1295" y="372" text-anchor="middle">Ask what makes participation easier.</text>
+<rect class="card" x="70" y="720" width="470" height="220" rx="22"/>
+<text class="head" x="305" y="768" text-anchor="middle">TASK &amp; EXPECTATIONS</text>
+<text class="urdu" x="305" y="824" text-anchor="middle" direction="rtl">کام اور توقعات</text>
+<text class="body" x="305" y="872" text-anchor="middle" direction="rtl">ہدایات، وقت، مراحل اور وسائل واضح ہیں؟</text>
+<text class="small" x="305" y="912" text-anchor="middle">Make the task understandable and fair.</text>
+<rect class="card" x="565" y="790" width="470" height="180" rx="22"/>
+<text class="head" x="800" y="824" text-anchor="middle">HEALTH &amp; LIFE CONTEXT</text>
+<text class="urdu" x="800" y="901" text-anchor="middle" direction="rtl">صحت اور زندگی کے حالات</text>
+<text class="body" x="800" y="946" text-anchor="middle" direction="rtl">نیند، دباؤ، تعلقات، گھر اور اسکول</text>
+<rect class="card" x="1060" y="720" width="470" height="220" rx="22"/>
+<text class="head" x="1295" y="768" text-anchor="middle">PREFERENCE &amp; AUTONOMY</text>
+<text class="urdu" x="1295" y="824" text-anchor="middle" direction="rtl">ترجیح اور خودمختاری</text>
+<text class="body" x="1295" y="872" text-anchor="middle" direction="rtl">کون سی مدد قبول ہے؟ کیا بات نجی رہے؟</text>
+<text class="small" x="1295" y="912" text-anchor="middle">Include the young person's choice.</text>
+<rect class="light" x="250" y="1000" width="1100" height="70" rx="16"/>
+<text class="urdu" x="800" y="1047" text-anchor="middle" direction="rtl">یہ تعلیمی نقشہ ہے، تشخیصی آلہ یا اسکورنگ پیمانہ نہیں۔</text>
 </svg>
