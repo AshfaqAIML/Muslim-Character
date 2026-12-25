@@ -23,11 +23,17 @@
 | Gender/family sociology | Appraise full-text studies, samples, measurements and limits | PENDING |
 | Community coverage | Add more than one contemporary setting only where reliable, attributable evidence exists | PENDING |
 | Urdu/English editing | Check technical terminology, Hebrew/Aramaic transliteration and RTL text | PENDING |
-| SVG quality | Parse, render at authored size and visually inspect both images; inspect font fallback, clipping and overlap | PENDING |
+| SVG quality | Parse, render at authored size and visually inspect both images; inspect font fallback, clipping and overlap | COMPLETE — internal render/inspection 25 Dec 2026; external review pending |
 | Accessibility | Independent contrast, alt-description and visual accessibility review | PENDING |
 | Owner/source gate | Formal E-OUTLINE decision and acceptance of chapter-specific source plan | PENDING |
 | Platform and exports | Platform integration and DOCX/PDF exports after content review and authorisation | NOT STARTED |
 | Publication | Independent review and release decision | NOT AUTHORISED |
+
+## Internal visual QA update — 25 December 2026
+
+Both E06 SVG assets were parsed and rendered with Inkscape at their authored 1600 × 1100 dimensions. The rendered previews were visually inspected for Urdu text layout, font fallback, clipping, overlap and connector collisions. No visible clipping, text overlap or connector collision was found. The two diagrams remain embedded in the learner manuscript with alt text and captions.
+
+This completes **internal render/visual inspection only**. Independent Urdu/RTL language review, screen-reader/text-alternative checking, contrast and accessibility review remain open. No scholarly or publication approval is implied.
 
 ## Non-claims
 
