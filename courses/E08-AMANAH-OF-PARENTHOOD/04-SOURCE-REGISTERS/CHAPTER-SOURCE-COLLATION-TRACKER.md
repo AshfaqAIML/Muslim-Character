@@ -27,7 +27,7 @@ PENDING → LOCATED → COLLATED → APPRAISED → REVIEWED → ACCEPTED-FOR-CHA
 | A01 | Family-systems readiness | Family systems; unpaid-care/time-use; disability-inclusive support; social determinants; social work. | LOCATED — preliminary A01 register created; specialist appraisal pending |
 | A02 | Reproductive-health information literacy | WHO; Indian MoHFW/NHM; clinical guidance; peer-reviewed reproductive-health and health-communication research. | LOCATED — preliminary A02 dossier created; clinical/evidence/privacy review pending |
 | A03 | Antenatal information navigation | WHO antenatal guidance; Indian national/local maternal guidance; midwifery standards; shared-decision and health-literacy research. | LOCATED — preliminary A03 dossier created; obstetric/midwifery, public-health, health-literacy, accessibility and Urdu review pending |
-| A04 | Maternal nutrition claims | WHO/Indian nutrition guidance; systematic reviews; food-security; misinformation and commercial-conflict research. | PENDING |
+| A04 | Maternal nutrition claims | WHO/Indian nutrition guidance; systematic reviews; food-security; misinformation and commercial-conflict research. | LOCATED — preliminary A04 dossier created; nutrition, obstetric, evidence and accessibility review pending |
 | A05 | Perinatal mental-health literacy | WHO; Indian mental-health/maternal pathways; perinatal research; social-work literature; verified local referral contacts. | PENDING |
 | A06 | Father engagement and shared care | Perinatal father-engagement research; unpaid care; family-support resources; inclusive family-structure research. | PENDING |
 | A07 | Respectful maternity care | WHO intrapartum/respectful-care guidance; Indian maternity quality/patient-rights sources; consent/access research; current law if cited. | PENDING |
@@ -109,3 +109,8 @@ A02 has a preliminary chapter-specific dossier at `02-COURSES/COURSE-A-PRECONCEP
 ### A03 status note — 25 December 2026
 
 A03 has a preliminary chapter-specific dossier at `02-COURSES/COURSE-A-PRECONCEPTION-AND-PREGNANCY/chapters/source-registers/CHAPTER-03-SOURCE-REGISTER.md`. The dossier distinguishes TEXT-COLLATED from LOCATED-ONLINE sources, records date/geography/population limitations and notes that the WHO AFRO PDF could not be page-inspected in this review session. No source is VERIFIED-FOR-SCOPE; obstetric/midwifery, public-health, health-literacy, safeguarding/privacy, accessibility and Urdu decisions remain open. No Jammu district service directory or current contact details are claimed.
+
+
+### A04 status note — 25 December 2026
+
+A04 has a preliminary chapter-specific dossier at `02-COURSES/COURSE-A-PRECONCEPTION-AND-PREGNANCY/chapters/source-registers/CHAPTER-04-SOURCE-REGISTER.md`. The dossier separates TEXT-COLLATED sources from LOCATED-ONLINE sources, records population and geography limitations, and leaves all specialist appraisal open. The ICMR–NIN PDF extraction provided selected text but the web screenshot service returned an internal error, so page-image review of the source itself remains open. Mission POSHAN 2.0 pages were located but direct page access was unavailable; current local facility availability is not asserted. No source is VERIFIED-FOR-SCOPE; registered dietitian/public-health nutrition, obstetric, evidence-methods, accessibility/cultural and Urdu review remain pending.
