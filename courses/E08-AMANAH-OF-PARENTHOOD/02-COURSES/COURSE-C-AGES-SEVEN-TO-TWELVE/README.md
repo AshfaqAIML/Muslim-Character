@@ -28,7 +28,7 @@ See the [E08 cross-course overlap audit](../../09-PROGRESS-TRACKING/OVERLAP-AUDI
 | Chapter | Revised title | Distinct E08 contribution |
 |---|---|---|
 | 01 | Strengths-Based Observation: Individual Learning Needs and Support Decisions | Separate observations from assumptions and prepare respectful educational consultation briefs; v0.2 adds a worked case, support-trial form and 40-point assessment. |
-| 02 | Difficult Questions and Moral Dialogue: A Parent Facilitation Laboratory | Practise honest, source-aware responses without re-teaching core beliefs or manners. |
+| 02 | Difficult Questions and Moral Dialogue: A Parent Facilitation Laboratory | Practise honest, source-aware responses without re-teaching core beliefs or manners; v0.2 adds three fictional dialogue cases, accessible communication adaptations and a safeguarding pivot. |
 | 03 | Parent–School Partnership: Learning Support, Communication and Follow-Through | Prepare meetings, agree support actions and review school-family follow-through. |
 | 04 | Family Routine Improvement: Boundaries, Repair and Consistent Follow-Through | Apply non-humiliating guidance through practical routine design and repair. |
 | 05 | Responding to Peer Harm: Parent–School Coordination and Child Inclusion | Support a child, document relevant facts and coordinate with school/safeguarding adults. |
