@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1120" viewBox="0 0 1600 1120" role="img" aria-labelledby="title desc">
+  <title id="title">B04 Responsive Interaction Cycle</title>
+  <desc id="desc">Six-step cycle: notice, pause, interpret cautiously, respond accessibly, observe again, and adapt. A child may pause, refuse or change the activity at any stage.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="14" markerHeight="14" refX="10" refY="7" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L14,7 L0,14 z" fill="#315b78"/>
+    </marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="5"/>
+      <feOffset dx="0" dy="4" result="offsetblur"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.12"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1600" height="1120" fill="#f3f6fa"/>
+  <text x="800" y="82" text-anchor="middle" font-family="Lato, sans-serif" font-size="42" font-weight="700" fill="#16324a">RESPONSIVE INTERACTION CYCLE</text>
+  <text x="800" y="135" text-anchor="middle" font-family="Noto Nastaliq Urdu, Noto Naskh Arabic, sans-serif" font-size="34" fill="#315b78" direction="rtl">جواب دہ تعامل کا عملی چکر</text>
+  <text x="800" y="180" text-anchor="middle" font-family="Lato, sans-serif" font-size="23" fill="#465a6b">Notice • pause • respond • observe again • adapt</text>
+
+  <g fill="none" stroke="#315b78" stroke-width="8" stroke-linecap="round" marker-end="url(#arrow)">
+    <path d="M495 350 H565"/>
+    <path d="M1025 350 H1095"/>
+    <path d="M1325 470 V555"/>
+    <path d="M1095 705 H1025"/>
+    <path d="M565 705 H495"/>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="55" y="230" width="440" height="240" rx="28" fill="#e2edf5" stroke="#8eafc5" stroke-width="3"/>
+    <rect x="580" y="230" width="440" height="240" rx="28" fill="#e8f0e9" stroke="#9ab9a1" stroke-width="3"/>
+    <rect x="1105" y="230" width="440" height="240" rx="28" fill="#f5eddf" stroke="#c8b18b" stroke-width="3"/>
+    <rect x="1105" y="585" width="440" height="240" rx="28" fill="#f5eddf" stroke="#c8b18b" stroke-width="3"/>
+    <rect x="580" y="585" width="440" height="240" rx="28" fill="#e8f0e9" stroke="#9ab9a1" stroke-width="3"/>
+    <rect x="55" y="585" width="440" height="240" rx="28" fill="#e2edf5" stroke="#8eafc5" stroke-width="3"/>
+  </g>
+
+  <g font-family="Lato, sans-serif" font-size="25" font-weight="700" fill="#16324a" text-anchor="middle">
+    <text x="275" y="292">01 · NOTICE</text>
+    <text x="800" y="292">02 · PAUSE</text>
+    <text x="1325" y="292">03 · INTERPRET CAREFULLY</text>
+    <text x="1325" y="647">04 · RESPOND</text>
+    <text x="800" y="647">05 · OBSERVE AGAIN</text>
+    <text x="275" y="647">06 · ADAPT</text>
+  </g>
+  <g font-family="Noto Nastaliq Urdu, Noto Naskh Arabic, sans-serif" font-size="31" fill="#234b64" text-anchor="middle" direction="rtl">
+    <text x="275" y="345">بچے کی دلچسپی دیکھیں</text>
+    <text x="800" y="345">جواب کے لیے وقفہ دیں</text>
+    <text x="1325" y="345">مطلب فرض نہ کریں</text>
+    <text x="1325" y="700">قابلِ رسائی جواب دیں</text>
+    <text x="800" y="700">دوبارہ مشاہدہ کریں</text>
+    <text x="275" y="700">ضرورت کے مطابق بدلیں</text>
+  </g>
+  <g font-family="Lato, sans-serif" font-size="20" fill="#40576a" text-anchor="middle">
+    <text x="275" y="395">Notice interest and observable cues.</text>
+    <text x="800" y="395">Allow time; avoid repeated prompts.</text>
+    <text x="1325" y="395">Keep more than one explanation open.</text>
+    <text x="1325" y="750">Offer a choice in an accessible way.</text>
+    <text x="800" y="750">What happened after the response?</text>
+    <text x="275" y="750">Change, pause or stop the activity.</text>
+  </g>
+  <g font-family="Noto Naskh Arabic, sans-serif" font-size="22" fill="#40576a" text-anchor="middle" direction="rtl">
+    <text x="275" y="430">مشاہدہ، فیصلہ نہیں</text>
+    <text x="800" y="430">خاموشی بھی وقت مانگ سکتی ہے</text>
+    <text x="1325" y="430">ایک اشارہ تشخیص نہیں</text>
+    <text x="1325" y="785">ابلاغ کے مختلف طریقے قبول کریں</text>
+    <text x="800" y="785">بچے کے جواب کو اہمیت دیں</text>
+    <text x="275" y="785">بچے کی پسند اور رسائی مقدم</text>
+  </g>
+
+  <rect x="120" y="900" width="1360" height="145" rx="24" fill="#16324a"/>
+  <text x="800" y="955" text-anchor="middle" font-family="Lato, sans-serif" font-size="27" font-weight="700" fill="#ffffff">THE CHILD MAY PAUSE, REFUSE OR CHANGE THE ACTIVITY</text>
+  <text x="800" y="1008" text-anchor="middle" font-family="Noto Nastaliq Urdu, Noto Naskh Arabic, sans-serif" font-size="34" fill="#ffffff" direction="rtl">بچہ رک سکتا ہے، انکار کر سکتا ہے یا سرگرمی بدل سکتا ہے</text>
+</svg>
