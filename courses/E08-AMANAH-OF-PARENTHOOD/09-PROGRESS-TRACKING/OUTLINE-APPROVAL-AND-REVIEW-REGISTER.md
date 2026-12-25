@@ -40,7 +40,7 @@ For each decision, record the decision-maker, role/authority, date, outline vers
 | A02 | Reproductive-Health Information Literacy: Fertility, Uncertainty and Compassionate Referral | DRAFT-AUTHORIZED (owner direction, 25 Dec 2026; draft only) | Reproductive-health clinician; health-literacy educator; Islamic ethics; Urdu |
 | A03 | Antenatal Information Navigation: Appointments, Questions and Referral Boundaries | DRAFT-AUTHORIZED (owner direction, 25 Dec 2026; draft only) | Obstetric/midwifery professional; health-literacy educator; safeguarding; accessibility; Urdu |
 | A04 | Maternal Nutrition Claims: Evidence, Access and Individualised Advice | DRAFT-AUTHORIZED (owner direction, 25 Dec 2026; draft only) | Registered dietitian/public-health nutritionist; obstetric professional; evidence reviewer; accessibility/cultural reviewer; Urdu |
-| A05 | Perinatal Mental-Health Literacy: Dignity, Agency and Supportive Response | PENDING | Perinatal mental-health professional; safeguarding; Islamic ethics; Urdu |
+| A05 | Perinatal Mental-Health Literacy: Dignity, Agency and Supportive Response | DRAFT-AUTHORIZED (owner direction, 25 Dec 2026; draft only) | Perinatal psychiatrist/clinical psychologist; maternal-health clinician; social worker/community mental-health practitioner; safeguarding/privacy; accessibility; Urdu; qualified scholar only if specific religious-text/fiqh content is added |
 | A06 | Father Engagement in the Perinatal Period: A Measurable Shared-Care Plan | PENDING | Family-systems/parenting educator; maternal-health professional; Islamic ethics; Urdu |
 | A07 | Respectful Maternity Care: Consent, Communication and Flexible Birth Preferences | PENDING | Obstetric/midwifery professional; patient-rights/ethics specialist; safeguarding; Urdu |
 | A08 | Postpartum Family Systems: Recovery Support, Care Rotas and Adaptive Planning | PENDING | Postpartum/maternal-health professional; family-systems educator; perinatal mental-health professional; Urdu |
@@ -168,3 +168,8 @@ The curriculum owner directed continuation to A03 after A02. This authorises pre
 ## A04 limited working-draft direction — 25 December 2026
 
 The curriculum owner directed continuation to A04 after A03. This authorises preparation of the A04 v0.1 learner manuscript, instructor key, preliminary source dossier and two SVG working assets only. It is not formal outline approval, source-plan acceptance, reviewer appointment, clinical or scholarly sign-off, or publication permission. Specialist reviewers remain unassigned; all sources remain subject to exact-claim review; no source is VERIFIED-FOR-SCOPE. The ICMR–NIN PDF screenshot attempt was unavailable in this review session, and the chapter register records that limitation.
+
+
+## A05 limited working-draft direction — 25 December 2026
+
+The curriculum owner directed continuation to A05 after A04. This authorises preparation of the A05 v0.1 learner manuscript, instructor answer key, preliminary source dossier and two SVG working assets only. It is not formal outline approval, source-plan acceptance, reviewer appointment, clinical or scholarly sign-off, or publication permission. Required specialists remain unassigned. Sources A05-S05 and A05-S11 still require page-image review, and no source is VERIFIED-FOR-SCOPE.
