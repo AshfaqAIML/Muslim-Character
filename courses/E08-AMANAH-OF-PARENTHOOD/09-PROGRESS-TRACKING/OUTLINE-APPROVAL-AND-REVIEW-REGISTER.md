@@ -73,7 +73,7 @@ For each decision, record the decision-maker, role/authority, date, outline vers
 | C05 | Responding to Peer Harm: Parent–School Coordination and Child Inclusion | DRAFT-AUTHORIZED (owner direction, 25 Dec 2026; C05 working draft only) | School safeguarding lead; child-protection specialist; educational psychologist or child counsellor; disability-inclusion reviewer; legal reviewer only if local duties/statutory procedure are stated; Urdu |
 | C06 | Family Health Routines: Food Literacy, Movement, Rest and Body Respect | DRAFT-AUTHORIZED (owner direction, 25 Dec 2026; C06 working draft only) | Paediatric/public-health professional; registered dietitian/public-health nutritionist; physical/adapted-activity specialist; body-respect/disability-inclusion reviewer; evidence-methods reviewer; Urdu |
 | C07 | Family Media Agreements: Privacy, Platform Literacy and Growing Autonomy | DRAFT-AUTHORIZED (owner direction, 25 Dec 2026; C07 working draft only) | Child online-safety specialist; digital/media-literacy educator; privacy/data-protection specialist; child-development/family educator; safeguarding; legal reviewer if statutory claims are stated; Urdu |
-| C08 | Fair Household Contribution: Skill-Building Without Parentification | PENDING | Child-development/family-systems specialist; safeguarding; Islamic ethics; Urdu |
+| C08 | Fair Household Contribution: Skill-Building Without Parentification | DRAFT-AUTHORIZED (owner direction, 25 Dec 2026; C08 working draft only) | Child-development/family-systems specialist; safeguarding; Islamic ethics; Urdu |
 
 ## Course D — Adolescence to Adulthood
 
@@ -299,3 +299,12 @@ The Course D [Chapter Development and Teaching Standard](../02-COURSES/COURSE-D-
 D08 scope remains limited to adolescent digital autonomy, privacy, AI-generated and manipulated content, source verification, consent, proportionate parental oversight and family agreements. It must not repeat C05's foundational digital-risk lesson or D05's broad digital-ethics content. No spyware, covert surveillance, forensic investigation, legal advice or guarantee of harm prevention is authorised. Current legal/platform claims require dated primary sources and qualified review.
 
 This direction does not approve the Course D outline, accept a source plan, appoint named reviewers, certify sources, waive specialist/Urdu/accessibility review or authorise platform integration or publication. D09–D10 remain PENDING.
+
+
+## C08 limited working-draft direction — 25 December 2026
+
+The curriculum owner directed continuation to C08 through the instruction “nxt” following C07. This records a limited C08 v0.1 working-package exception only: Urdu-first learner manuscript, instructor answer key, preliminary source register and two separate SVG working assets.
+
+The chapter's scope remains the fairness and implementation audit defined in C-OUTLINE v1.1: task distribution, ability and accessibility, safety, meaningful child voice, gender equity, adult accountability, schooling/rest/play and recognition of possible parentification or exploitation. It must not repeat the responsibility ladder, general habit/character teaching, financial-provision lessons or gender-based chore charts. It must not convert supervised age-appropriate participation into an expectation that a child replaces an adult, parents siblings, provides family income or manages adult emotions, finances or conflict.
+
+This direction does not approve C-OUTLINE v1.1 or the wider Course C architecture; accept the source plan; appoint reviewers; provide legal, clinical, safeguarding or scholarly sign-off; authorise DOCX/PDF production, platform integration or publication. The required child-development/family-systems, safeguarding, Islamic-ethics and Urdu reviewers remain unassigned. Any India child-labour-law material is an issue-spotting note only and requires qualified legal review; no task-specific legal determination is made. All sources remain subject to exact-claim verification and no source is VERIFIED-FOR-SCOPE.
