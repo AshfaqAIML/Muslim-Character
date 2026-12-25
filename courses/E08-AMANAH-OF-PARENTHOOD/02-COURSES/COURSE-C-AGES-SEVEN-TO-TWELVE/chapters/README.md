@@ -15,7 +15,7 @@
 | C04 | Family Routine Improvement: Boundaries, Repair and Consistent Follow-Through | v0.2 expanded teaching package committed | DRAFT-AUTHORIZED only; review pending |
 | C05 | Responding to Peer Harm: Parent–School Coordination and Child Inclusion | v0.2 expanded teaching package committed | DRAFT-AUTHORIZED only; review pending |
 | C06 | Family Health Routines: Food Literacy, Movement, Rest and Body Respect | v0.2 expanded teaching package committed | DRAFT-AUTHORIZED only; review pending |
-| C07 | Family Media Agreements: Privacy, Platform Literacy and Growing Autonomy | v0.1 package committed | DRAFT-AUTHORIZED only; review pending |
+| C07 | Family Media Agreements: Privacy, Platform Literacy and Growing Autonomy | v0.2 expanded teaching package committed | DRAFT-AUTHORIZED only; review pending |
 | C08 | Fair Household Contribution: Skill-Building Without Parentification | v0.1 package committed | DRAFT-AUTHORIZED only; review pending |
 
 ## C01 package
@@ -140,3 +140,8 @@ The existing C05 package has been expanded in place. The learner manuscript adds
 ## C06 v0.2 expansion
 
 The existing C06 package has been expanded in place. The learner manuscript adds a six-dimension family health-environment audit, a low-resource family example, respectful meal-time scripts, an inclusive activity access check, a realistic rest-planning section, a complete health-claim appraisal example, professional-consultation boundaries and a fillable family plan. The instructor key adds a 120-minute teaching plan, facilitator safeguards, case calibration, rubric notes, critical errors and a transfer assignment. The source register adds the official ICMR-NIN Dietary Guidelines for Indians-2024, clarifies WHO disability-inclusive activity guidance, refreshes UNICEF body-respect guidance and records the CDC sleep page date. The NIN PDF page-image screenshot check failed and is explicitly held open; text extraction is not visual verification. Existing two SVGs remain unchanged and their prior internal render/inspection is the recorded QA; no fresh render is claimed. Clinical, public-health nutrition, adapted-activity, disability-inclusion, Urdu/accessibility and publication reviews remain pending.
+
+
+## C07 v0.2 expansion
+
+The existing C07 package has been expanded in place. The Urdu-first learner manuscript adds a six-dimension family media environment audit, impact-based screen-use review, age/accessibility-sensitive autonomy framework, shared-device and low-resource adaptations, safe incident-response protocol, complete family agreement, worked health/media claim appraisal and a family planning worksheet. The instructor key adds a 120-minute teaching plan, three case calibrations (shared game/device, sharenting and coercive online contact), facilitator safeguards, 40-point rubric, critical-fail conditions and transfer assignment. The source register adds UNICEF sharenting and negative-experience support pages, the WHO 5–17 sedentary-behaviour recommendation, official India Code DPDP Act text, official DPDP Rules Gazette locator and the dated PIB confirmation of the NCPCR consultation draft. Existing C07 SVGs are retained unchanged; only their prior internal render/inspection is recorded, with no fresh render claimed. The NCPCR later pages and the 2026 Removal of Difficulties Order PDF remain visual/legal verification limitations. No source is VERIFIED-FOR-SCOPE. Specialist review, DOCX/PDF, formal outline approval and publication remain pending.
