@@ -2,7 +2,7 @@
 
 **Course:** E — Jewish Chinuch: A Comparative Study  
 **Outline:** E-OUTLINE v1.1  
-**Working packages:** E01–E05 v0.2; E06–E08 v0.1 limited teaching-unit packages  
+**Working packages:** E01–E06 v0.2; E07–E08 v0.1 limited teaching-unit packages  
 **Formal outline approvals:** 0/8  
 **Publication approvals:** 0
 
@@ -15,7 +15,7 @@
 | E03 | Pregnancy and Birth in Selected Jewish Sources and Communities | DRAFT-AUTHORIZED v0.2; Course C teaching-unit structure applied; independent review pending |
 | E04 | Home, Ritual and Early Childhood Learning in Selected Jewish Contexts | DRAFT-AUTHORIZED v0.2; expanded Course C-style teaching-unit package; independent source, Jewish-studies, community-context, Urdu and accessibility review pending |
 | E05 | Chinuch and Gradual Religious Learning: Textual Meaning and Interpretive Diversity | DRAFT-AUTHORIZED v0.2; teaching-unit expansion complete; source collation and specialist review pending |
-| E06 | Parental Education, Gender and Family Roles: Texts, Interpretations and Lived Context | DRAFT-AUTHORIZED v0.1; primary-text and specialist review pending |
+| E06 | Parental Education, Gender and Family Roles: Texts, Interpretations and Lived Context | DRAFT-AUTHORIZED v0.2; source, rabbinic, historical, gender/family, language and accessibility review pending |
 | E07 | A Bounded Comparison: Selected Jewish Chinuch and Islamic Tarbiyah | DRAFT-AUTHORIZED v0.1; comparative-method and specialist review pending |
 | E08 | Fact-Checking Jewish Parenting Claims and Communicating Findings Responsibly | DRAFT-AUTHORIZED v0.1; source, research-method and specialist review pending |
 
@@ -125,3 +125,10 @@ E04 has been expanded from its initial v0.1 full teaching-unit draft to v0.2. Th
 The instructor guide now provides an eight-outcome evidence map, a 110-minute teaching sequence, answer guidance for three source examples and three fictional cases, twelve self-assessment answers, optional CASJE activity guidance, a criterion-level 40-point analytic rubric and critical-error reassessment rules. The source register includes a 25 December metadata check for the official CASJE records and University of Haifa article record. All eight external sources remain LOCATED-ONLINE; no source is VERIFIED-FOR-SCOPE.
 
 Both existing E04 SVGs remain embedded and unchanged. Their previous 1600 × 1100 Inkscape render and internal visual inspection record is retained; no fresh v0.2 render is claimed. Independent Hebrew/Aramaic, Jewish-studies, early-childhood, community-context, research-methods, Urdu/English and accessibility review remain outstanding. E-OUTLINE v1.1 remains formally unapproved and publication remains on HOLD.
+
+
+## E06 v0.2 teaching-unit expansion — 25 December 2026
+
+E06 has been expanded in place from v0.1 to v0.2 under its existing limited DRAFT-AUTHORIZED direction. The learner manuscript adds a claim-type framework separating text, halakhic interpretation, institutional education, lived practice and empirical outcomes; a bounded Rambam worked reading; a Bais Yaakov historical case using YIVO and Naomi Seidman sources; a methods-aware reading of the Horwitz et al. U.S. longitudinal study and the Israeli household-duties survey; three fictional case calibrations; a reusable Parent-Role Claim Audit; a two-source dossier; self-assessment and a transfer assignment. The instructor guide adds a 120-minute session structure, three case calibrations, expanded outcome/evidence checks and critical-error remediation while retaining its 40-point rubric.
+
+The source register corrects the *Kiddushin* 29b locator to 29b:9, corrects the Ilan Fuchs publisher metadata, replaces the earlier inaccurate Bais Yaakov chapter locator with Naomi Seidman's 2019 book chapter, refreshes the Horwitz et al./Israeli survey/Fishman records and adds the YIVO Encyclopedia historical entry for Sarah Schenirer. All external sources remain LOCATED-ONLINE; none is VERIFIED-FOR-SCOPE. Existing SVGs remain embedded and unchanged; their prior internal render/inspection is retained, with no fresh render claimed. Primary-text/translation, rabbinic/halakhic, historical, gender/family-sociology, community-context, Urdu/English, accessibility, formal outline, DOCX/PDF, platform and publication gates remain open.
