@@ -34,7 +34,8 @@
 4. SUMAN and JSSK are programme-level routes. Do not promise an individual a benefit without confirming local eligibility, service availability and process.
 5. Tele-MANAS is a general tele-mental-health pathway. It must not be represented as a dedicated perinatal clinic or an emergency service.
 6. Required reviewers remain unassigned: maternal-health clinician/registered midwife, perinatal mental-health professional, community health/social-work reviewer, safeguarding/privacy reviewer and Urdu-language editor.
-7. WHO's 2025 compendium states that validated mental-health screening must be paired with systems for confirmation, diagnosis, intervention and follow-up. This chapter therefore teaches a learner-facing support conversation and service-navigation role only; it does not teach screening administration or interpretation.\n8. Any specific religious, fiqh or legal entitlement claim added later will need a separately identified qualified scholarly/legal reviewer; no such ruling is issued in this chapter.
+7. WHO's 2025 compendium states that validated mental-health screening must be paired with systems for confirmation, diagnosis, intervention and follow-up. This chapter therefore teaches a learner-facing support conversation and service-navigation role only; it does not teach screening administration or interpretation.
+8. Any specific religious, fiqh or legal entitlement claim added later will need a separately identified qualified scholarly/legal reviewer; no such ruling is issued in this chapter.
 
 ## Required next research actions
 
