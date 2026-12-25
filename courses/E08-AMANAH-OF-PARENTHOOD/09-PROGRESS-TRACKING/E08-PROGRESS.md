@@ -16,7 +16,7 @@
 | Specialist pathway READMEs | 3 | 3 | Draft |
 | Source-register categories | 7 | 7 | Research leads only; verification pending |
 | Assessment/worksheet templates | 5 | 5 | Draft |
-| Visual standards | 1 | 1 | Draft; A01–A08, B01–B08, C01–C08, D01–D10 and E01–E08 each have two separate SVG sources; A08, B03, B07, B08, C01, C04, C06, C07, C08, D01, D02, D03, D04, D05, D06, D07, D09, D10 and E04, E07 rendered at 1600 × 1120 or chapter-specific dimensions and visually inspected; external review pending |
+| Visual standards | 1 | 1 | Draft; A01–A08, B01–B08, C01–C08, D01–D10 and E01–E08 each have two separate SVG sources; A08, B03, B07, B08, C01, C04, C06, C07, C08, D01, D02, D03, D04, D05, D06, D07, D09, D10 and E04, E07, E08 rendered at 1600 × 1120 or chapter-specific dimensions and visually inspected; external review pending |
 | Instructor resource framework | 1 | 1 | Draft; A01–A08, B01–B08, C01–C08, D01–D10 and E01–E08 instructor answer keys created, review pending |
 | Scholarly review framework | 2 | 2 | Framework and reviewer matrix present; appointments pending |
 | Progress / decision records | 4 | 6 | Includes approval and reviewer-assignment registers |
@@ -326,3 +326,6 @@ The curriculum owner directed continuation to E07 with “nxt” after E06. E07 
 ## Course E final chapter — E08 limited working package — 25 December 2026
 
 The curriculum owner directed continuation to E08 with “nxt” after E07. E08 is recorded as DRAFT-AUTHORIZED for a limited v0.1 teaching-unit package. The learner manuscript (~6,000 words), separate instructor answer key (110-minute lesson and 40-point rubric), preliminary source register (ten external locators plus internal prerequisites), pending-work record, package README and two original SVGs are present. The chapter audits the required claim about prenatal mathematics and fetal intelligence, distinguishing community practice, prevalence and scientific efficacy. A bounded search did not locate a reliable source verifying it as general Jewish practice; prenatal auditory/language-learning studies do not substantiate mathematics exercises as a way to raise general IQ. Selected Chabad-hosted customs are kept community-specific; ordinary pregnancy emotions are not blamed. All external sources remain LOCATED-ONLINE; none is VERIFIED-FOR-SCOPE. Jewish-studies, maternal-health/developmental, research-methods, media-literacy, language, and external accessibility review remain open. Both diagrams were rendered at 1600 × 1100 with Inkscape and inspected; no visible clipping or overlap was found. E08 completes the eight limited Course E working packages, not formal outline approval or publication.
+
+
+- 25 December 2026 — E08 visual QA: both E08 diagrams were rendered at 1600 × 1100 with Inkscape and visually inspected. No visible clipping or overlap was found. Text remains legible in local renders; external Urdu/RTL and accessibility review remains open.
