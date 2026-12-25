@@ -65,3 +65,17 @@
 - [ ] Lock the exact editions and standards used in the published chapter.
 
 **Do not mark the chapter approved or publication-ready until all required reviews and production checks have been completed and independently evidenced.**
+
+ 
+## First-pass review record — 25 December 2026
+
+- [x] Compare the learner manuscript with the controlling Chapter 07 outline and record first-pass structural/editorial findings.
+- [x] Check the D05 and D06 boundaries and the hand-off from Chapters 05 and 06.
+- [x] Confirm that both SVG paths embedded in the learner Markdown exist in the repository.
+- [x] Record findings in [Chapter 07 Review and QA](../reviews/CHAPTER-07-REVIEW-AND-QA.md).
+- [ ] Verify all religious and modern technical sources; all source-register entries remain UNVERIFIED.
+- [ ] Complete qualified Hanafi/Ahl-e-Sunnat, AI ethics, cybersecurity, privacy/legal, accessibility/lived-experience, educational, safeguarding and Urdu review.
+- [ ] Perform SVG XML validation, native-size rendering and visual inspection; then browser/mobile, print and accessibility QA.
+- [ ] Produce and inspect separate learner/instructor DOCX/PDF editions; complete LMS/CMS integration and independent publication approval.
+
+**The first-pass review is not a fatwa, security audit, legal review, accessibility approval or publication clearance.**
