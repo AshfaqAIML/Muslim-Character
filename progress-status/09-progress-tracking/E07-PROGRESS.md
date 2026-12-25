@@ -322,3 +322,16 @@ This is a first-pass editorial record only. Approved manuscripts remain 0/16. D-
 - **Next coordinated review in syllabus order:** Chapter 08 — Poverty Reduction and Social Welfare.
 
 This is a first-pass editorial record only. Approved manuscripts remain 0/16. D-03 and D-04 remain OPEN.
+
+
+## Chapter 08 coordinated review — 25 December 2026
+
+- **Chapter 08 — Poverty Reduction and Social Welfare:** First-pass outline/package review recorded at [CHAPTER-08-REVIEW-AND-QA.md](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/reviews/CHAPTER-08-REVIEW-AND-QA.md).
+- All three official topics, nine subtopics, both key questions and the programme-study application are substantially covered.
+- Zakat, waqf, grants, donations, loans and commercial income remain distinct; no specific use or product is declared permissible. Chapter 05, Chapter 06, D07 and A08 Chapter 10 boundaries are explicit.
+- All source-register entries remain UNVERIFIED. Qualified Hanafi/Ahl-e-Sunnat, Hadith, finance/waqf, legal, development, humanitarian, educational, safeguarding and Urdu review remain open.
+- Both SVG assets exist and are linked in the learner manuscript. XML validation, native rendering, visual inspection, browser/print and accessibility QA were not performed in this pass.
+- DOCX/PDF production, LMS/CMS integration and independent publication approval remain open. Approved manuscripts remain 0/16; D-03 and D-04 remain OPEN.
+- **Next coordinated review in syllabus order:** Chapter 09 — Environmental Responsibility.
+
+This is a first-pass editorial record only; Chapter 08 remains unapproved.
