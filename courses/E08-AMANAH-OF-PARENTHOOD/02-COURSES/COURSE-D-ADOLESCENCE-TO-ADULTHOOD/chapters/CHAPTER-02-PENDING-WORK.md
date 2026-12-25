@@ -37,8 +37,8 @@
 
 ## Production and publication
 
-- [ ] Render both SVGs at 1600 × 1120 and inspect text, layout, contrast and clipping.
-- [ ] Confirm SVGs are embedded in learner Markdown.
+- [x] Render both SVGs at 1600 × 1120 and inspect text, layout, contrast and clipping (internal production QA passed; external accessibility/Urdu review remains open).
+- [x] Confirm SVGs are embedded in learner Markdown.
 - [ ] Generate DOCX/PDF review copies if required by the editorial release.
 - [ ] Render DOCX and PDF independently and inspect every page.
 - [ ] Complete citation-by-citation reconciliation.
