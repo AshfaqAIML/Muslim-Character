@@ -16,7 +16,7 @@
 | Specialist pathway READMEs | 3 | 3 | Draft |
 | Source-register categories | 7 | 7 | Research leads only; verification pending |
 | Assessment/worksheet templates | 5 | 5 | Draft |
-| Visual standards | 1 | 1 | Draft; A01–A08, B01–B07, C01–C08 and D01–D08 each have two separate SVG sources; A08, B03, B07, B08, C04, C06, C07, C08, D01, D02, D03, D04, D05, D06 and D07 rendered at 1600 × 1120 or chapter-specific dimensions and visually inspected; external review pending |
+| Visual standards | 1 | 1 | Draft; A01–A08, B01–B07, C01–C08 and D01–D08 each have two separate SVG sources; A08, B03, B07, B08, C01, C04, C06, C07, C08, D01, D02, D03, D04, D05, D06 and D07 rendered at 1600 × 1120 or chapter-specific dimensions and visually inspected; external review pending |
 | Instructor resource framework | 1 | 1 | Draft; A01–A08, B01–B07, C01–C08 and D01–D08 instructor answer keys created, review pending |
 | Scholarly review framework | 2 | 2 | Framework and reviewer matrix present; appointments pending |
 | Progress / decision records | 4 | 6 | Includes approval and reviewer-assignment registers |
@@ -27,7 +27,7 @@
 |---|---:|---:|---:|---:|---:|
 | A — Preconception and Pregnancy | 8 | 8 | 0 | 8 (A01–A08 v0.1) | 0 |
 | B — Birth to Six | 8 | 8 | 0 | 8 (B01–B08 v0.1) | 0 |
-| C — Ages Seven to Twelve | 8 | 8 | 0 | 8 (C01–C08 v0.1) | 0 |
+| C — Ages Seven to Twelve | 8 | 8 | 0 | 8 (C01 v0.2; C02–C08 v0.1) | 0 |
 | D — Adolescence to Adulthood | 10 | 10 | 0 | 6 (D03–D08; D07 v0.2, D08 v0.1; D01–D02 artifacts PENDING) | 0 |
 | E — Jewish Chinuch Comparative Study | 8 | 8 | 0 | 3 (E01–E03 v0.2) | 0 |
 | **Total** | **42** | **42** | **0** | **33 DRAFT-AUTHORIZED chapter directions; D01–D02 artifacts remain PENDING** | **0** |
@@ -245,3 +245,8 @@ B08's two SVG source assets are present and linked from the learner manuscript. 
 ## E02 v0.2 teaching-unit retrofit — 25 December 2026
 
 Following the curriculum owner's instruction to continue bringing the existing Course E chapters into alignment with the Course C teaching-unit standard, E02 was expanded from v0.1 to v0.2. The same limited DRAFT-AUTHORIZED scope remains: learner chapter, separate instructor guide, preliminary chapter-specific source register, pending-work record and two existing SVG assets. The learner package now includes a central principle, outcome/evidence map, source-genealogy/source-network method, worked audit, three applied cases, two learner activities, reusable dossier, glossary and transfer assignment. The instructor guide includes a 120-minute lesson, optional applied workshop and 40-point analytic rubric. The source register maps ten external sources to bounded claims, contexts, methods and limitations. No source is VERIFIED-FOR-SCOPE; primary-text collation, full research appraisal, Jewish-studies/community-context, comparative-method, Urdu and accessibility review remain open. This is not formal outline approval, source-plan acceptance, reviewer appointment or publication permission.
+
+
+## C01 v0.2 teaching-unit expansion — 25 December 2026
+
+C01's existing v0.1 learner package and instructor key were expanded to v0.2 without creating duplicate chapter files. The revision retains the Urdu-first strengths-based observation framework and adds a worked school-age case, task/context evidence matrix, support-trial record, school consultation brief, explicit role boundaries, distinctions among law/policy/curriculum/design sources, a 120-minute teaching plan, a 40-point analytic rubric, instructor checklist and transfer assignment. The preliminary source register adds NCERT's NCF-SE 2023 as a located excerpt only; full page-image collation and specialist verification remain pending. The two existing SVGs were not altered; earlier index notes record their rendering/visual inspection. No new visual QA, external accessibility approval, source verification, named reviewer appointment, outline approval, platform integration, DOCX/PDF export or publication approval is claimed.
