@@ -146,3 +146,12 @@ The curriculum owner directed the limited E03 working package. The Urdu-first le
 ### E03 v0.2 pedagogical retrofit — 25 December 2026
 
 Course E Chapter 03 was expanded to the Course C learner/instructor design standard. The learner manuscript now includes an introduction, central principle, observable outcomes, course placement and scope, eight structured teaching parts, worked examples, a contextual practice dossier method, applied case laboratory, two learner activities, reusable dossier/claim-audit forms, self-assessment, private reflection option, glossary and summary. The separate instructor guide includes a 110-minute delivery sequence, outcome-to-evidence map, worked model, teaching errors, discussion prompts and 40-point rubric. The source register now maps 15 external source/locator entries to claims and limitations. Two SVG assets remain embedded. No source is VERIFIED-FOR-SCOPE; the selected Hebrew/Aramaic collation, historical-source verification, full-text research appraisal, Jewish-studies/rabbinic, community-context, research-methods, Urdu and accessibility reviews remain open. E01 and E02 still require pedagogical retrofit; E04–E08 are required to follow the new standard.
+
+
+## D08 — Adolescent Digital Autonomy: Privacy, AI Content and Family Agreements
+
+- **Working source dossier:** [D08 source register](../02-COURSES/COURSE-D-ADOLESCENCE-TO-ADULTHOOD/chapters/source-registers/CHAPTER-08-SOURCE-REGISTER.md)
+- **Current state:** LOCATED — 8 preliminary source/locator entries identified; exact Gazette collation, claim-level review and specialist appraisal pending.
+- **Primary domains:** India DPDP Act 2023 and phased commencement notification; DPDP Rules 2025 and staggered commencement; UNICEF AI-and-children guidance; UNICEF India responsible-AI guidance; National Cyber Crime Reporting Portal; NCPCR December 2026 public-consultation draft; UNICEF parent-facing AI literacy guidance.
+- **Cautions:** DPDP Section 9 and other phased provisions must not be described as in force before their appointed commencement; NCPCR consultation recommendations are not final binding rules; 1930 must not be presented as a universal online-harm helpline.
+- **Verification:** No source VERIFIED-FOR-SCOPE. Current legal status, portal workflow, safeguarding pathways, Urdu/accessibility and specialist review remain open.
