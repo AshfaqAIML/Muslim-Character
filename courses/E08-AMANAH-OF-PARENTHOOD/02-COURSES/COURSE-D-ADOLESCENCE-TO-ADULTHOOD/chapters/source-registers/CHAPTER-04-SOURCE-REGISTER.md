@@ -42,7 +42,7 @@
 | 112 is India's national ERSS emergency channel. | D04-S09 | Immediate emergency response only; no counselling claim. |
 | J&K has official tertiary psychiatry service listings at GMC Srinagar; GMC Jammu is a listed government medical college contact. | D04-S10; D04-S11 | Keep the geographic distinction exact; check services and timings before travel. |
 | Tele-MANAS provides a free, confidential, 24×7 phone support/referral route; a dated national snapshot reports its cell network across all States/UTs. | D04-S05; D04-S06; D04-S12 | Dated national service description only. It is not a promise of face-to-face appointment, specific language, confidentiality outcome or clinical result. |
-| 112 is the nationwide integrated emergency-response channel, distinct from mental-health counselling. | D04-S09; D04-S13 | Immediate emergency response/dispatch only. Do not describe 112 as a counselling service. |
+| 112 is the nationwide integrated emergency-response channel, distinct from mental-health counselling. | D04-S09 | Immediate emergency response/dispatch only. Do not describe 112 as a counselling service. |
 
 ## Evidence and interpretation notes
 
