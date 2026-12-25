@@ -28,7 +28,7 @@ Both key questions are addressed: what environmental trusteeship means, and how 
 ## Boundaries and cross-course links
 
 - The chapter presents khilafah, amanah and mizan as concepts for ethical reflection, not as a complete tafsir, fatwa or single automatic policy rule.
-- D06 owns advanced contemporary environmental ethics and applied-fiqh analysis; E07 owns the forward-looking service application, community action and preliminary build-project screen. D06 remains architecture/outline-level here and is not cited as an approved chapter source.
+- D06 owns advanced contemporary environmental ethics and applied-fiqh analysis; E07 owns the forward-looking service application, community action and preliminary build-project screen. D06 has 15 initial working chapter packages, but none is approved; this package does not treat a D06 draft as a verified scholarly source.
 - Climate science, local environmental evidence, environmental ethics, law and fiqh are kept distinct.
 - The chapter does not quote Qur'an, Hadith, a published translation or a scholar verbatim. All religious references are research locators and remain UNVERIFIED.
 - No global scientific finding is presented as a site-specific local prediction.
