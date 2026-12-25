@@ -32,3 +32,37 @@ Evidence is interpreted cautiously: study populations, age ranges, methods and c
 | C08-S14 | Dariotis et al. (2023), same review as C08-S05, specifically sections 4.1, 4.2, 4.8 and Conclusions. | Peer-reviewed synthesis; selected sections text-inspected 25 Dec 2026. | Supports distinction between emotional and instrumental dimensions, role boundaries, variability, protective supports and limitations of causal inference. | Not an independent source from S05; separate locator to prevent overgeneralisation. Review should inspect exact measures and cultural findings. |
 | C08-S15 | UNICEF, *Convention on the Rights of the Child — text*, Article 12 lines as hosted on official page; Articles 31–32. https://www.unicef.org/child-rights-convention/convention-text | Official treaty text locator; live source opened 25 Dec 2026. | Exact wording locators for child voice, rest/play and economic exploitation protections. | Text is international treaty wording; national legal implementation and enforceability questions require legal review. Duplicate locator for claim-level mapping to learner chapter. |
 
+## Claim-to-source map
+
+| Learner claim / concept | Source IDs | Boundary retained |
+|---|---|---|
+| Modest, supported participation may offer skill/competence opportunities. | S04, S05, S07, S08 | No universal amount, chore ladder or causal guarantee. |
+| Intensive or poorly allocated work can affect schooling, rest and wellbeing. | S01, S03, S04, S08 | Do not equate every family task with child labour; examine intensity and context. |
+| Children should be heard and have rest/play protections. | S01, S02, S15 | Treaty text is not an individual legal opinion. |
+| Parentification concerns adult-level practical/emotional role transfer. | S05, S06 | Non-diagnostic concept; S06 is abstract-only until full retrieval. |
+| Emotional parentification may carry a different risk profile from instrumental household tasks. | S05 | Findings are heterogeneous; most quantitative studies cross-sectional. |
+| Gender and household workload must be audited. | S03, S04, S08 | Country/sample differences limit transfer; do not generalise a fixed pattern to all homes. |
+| India family-enterprise work may raise separate statutory questions. | S09, S10, S11, S12 | Legal review required; S12 is a secondary locator; no task-level legal opinion. |
+| Adult household service is an Islamic role-model anchor. | S13 | No child-specific ruling or obligation inferred. |
+
+## Retrieval and verification log
+
+- 25 Dec 2026 — UNICEF Convention text opened and exact Article 12, 31 and 32 wording located. Article 12 supports age/maturity-sensitive child voice; Article 31 supports rest/leisure/play; Article 32 addresses hazardous, education-interfering or developmentally harmful work.
+- 25 Dec 2026 — Dariotis et al. (2023) opened. Abstract identifies 95 included studies. The review's results and limitations sections were inspected: it distinguishes emotional and instrumental dimensions, reports heterogeneous outcomes, and identifies cross-sectional/non-probability sampling as a limitation. Do not make causal claims.
+- 25 Dec 2026 — White et al. (2019) PubMed record opened. Bibliographic details and abstract locator checked; 9,971-child US longitudinal cohort association. Full text not accessed.
+- 25 Dec 2026 — UNICEF SEA-PLM report (2022) opened. Scope confirmed as six Southeast Asian countries using SEA-PLM 2019; it is not India-specific.
+- 25 Dec 2026 — ILO household-services/child-labour report located through publication search result. Landing page inaccessible; record remains abstract-level.
+- 25 Dec 2026 — Ministry of Labour and Employment Gazette G.S.R. 543(E), 2 Jun 2017, opened and Rule 2B text extracted. Screenshot attempts at pageno 9 and 10 failed. Do not state that visual PDF verification succeeded.
+- 25 Dec 2026 — Lok Sabha Unstarred Question 2658, answer 9 Mar 2026, opened. It is a current official summary, not a complete legal opinion.
+- 25 Dec 2026 — Sahih al-Bukhari 5363 opened; Arabic matn, English translation, collection and book/hadith locator checked. Recognised printed edition, Urdu translation and qualified religious review remain pending.
+- 25 Dec 2026 — 2026 systematic review by Keny & Banerjee located via abstract/search result; publisher page returned an access error. No detailed statistics or full-text claims are used.
+
+## Required reviews and unresolved work
+
+1. **Child-development/family-systems:** review age-sensitive framing, task load, emotional versus instrumental parentification and risk-marker language.
+2. **Safeguarding:** review sibling-care boundaries, adult accountability, disclosure language and referral statements for India/Jammu and Kashmir context.
+3. **Islamic ethics / qualified Sunni Hanafi-Ahl-e-Sunnat scholar:** verify the hadith translation/context and confirm no implied fiqh obligation is introduced.
+4. **India labour-law reviewer:** verify current consolidated Act/Rules, Section 3 and Rule 2B text, subsequent amendments, local applicability and whether any legal statement should be retained. Do not mark the law locator VERIFIED-FOR-SCOPE until Gazette/page-image and legal review are complete.
+5. **Urdu editor and accessibility reviewer:** review idiom, Nastaliq readability, terminology consistency and visual accessibility.
+6. **Source verification:** check exact edition, page/paragraph and current version for every retained claim. No source currently has `VERIFIED-FOR-SCOPE` status.
+7. **Production:** DOCX/PDF review exports, external SVG/accessibility review, platform integration and publication approval have not been completed or authorised.
