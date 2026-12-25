@@ -4,7 +4,7 @@
 **Proposed size:** 8 chapters · approximately 18 guided hours (planning estimate).  
 **Outline revision:** E-OUTLINE v1.1.  
 **Status:** revised outline draft; curriculum-owner, Jewish-studies, Islamic-scholarly and comparative-method approval pending.  
-**Manuscript status:** E01–E07 v0.2; E08 v0.1 limited teaching-unit package. All remain DRAFT-AUTHORIZED working drafts only, with specialist review and publication hold active.
+**Manuscript status:** E01–E08 v0.2 limited teaching-unit packages. All remain DRAFT-AUTHORIZED working drafts only, with specialist review and publication hold active.
 
 ## Purpose
 
@@ -162,3 +162,12 @@ The source register corrects the *Kiddushin* 29b:9 locator, Ilan Fuchs's publish
 E07 has been expanded in place to v0.2 under the existing limited DRAFT-AUTHORIZED direction. The learner chapter now includes three source-reading cards, expanded fictional case work, an evidence-asymmetry activity, a revised comparison worksheet, eight learning outcomes and twelve self-assessment questions. The instructor guide is aligned to a 120-minute lesson, eight-outcome evidence map, three worked model readings, case calibration and answer guidance.
 
 The ten external entries in the preliminary source register remain LOCATED-ONLINE only. Public locator/metadata checks corrected the Sefaria Kiddushin segments and refreshed Deuteronomy translation, Qur'an/tafsir, Hadith and terminology-paper notes; full collation and specialist interpretation remain outstanding. Both existing visuals remain embedded and unchanged, with prior internal render/inspection retained and no fresh render claimed. This is not outline approval, source-plan acceptance, scholarly approval, reviewer appointment, platform integration or publication permission.
+
+
+## E08 v0.2 teaching-unit expansion — 25 December 2026
+
+E08, the final Course E chapter, has been expanded in place from v0.1 to v0.2 within its existing limited DRAFT-AUTHORIZED direction. Its learner manuscript now has eight observable outcomes, three source-reading cards, three fictional case calibrations, a third verdict-revision activity, an expanded Claim Audit Sheet and twelve self-assessment items. The separate instructor guide provides a 120-minute sequence, an eight-outcome evidence map, three source-reading calibrations, three case guides and answer guidance for all twelve self-assessment items.
+
+A 25 December 2026 public metadata check refreshed the visible page details for Chabad.org and Anash.org and confirmed the PubMed record for Ganga et al. (published October 2026; article date 22 August 2026; 25 articles). This is not full-text appraisal, exact primary-text collation or specialist review. All ten external E08 source locators remain LOCATED-ONLINE; none is VERIFIED-FOR-SCOPE.
+
+The two existing E08 SVGs remain embedded and unchanged. Their earlier internal 1600 × 1100 render/inspection record is retained; no fresh render or DOCX/PDF export inspection is claimed. Jewish-studies/rabbinic, maternal-health/developmental, research-methods/statistics, media-literacy, Urdu/English and independent accessibility review remain pending. E-OUTLINE v1.1 is still formally unapproved, the source plan is not accepted, reviewers remain unappointed and publication remains on HOLD.
