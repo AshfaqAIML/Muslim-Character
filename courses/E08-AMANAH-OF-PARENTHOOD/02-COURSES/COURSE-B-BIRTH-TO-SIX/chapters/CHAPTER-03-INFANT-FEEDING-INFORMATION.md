@@ -58,6 +58,8 @@ WHO کی 4 اگست 2026 کی updated fact sheet شیر خوار بچوں اور
 
 ### Claim appraisal کے چھ سوال
 
+![Infant-feeding claim appraisal diagram](visuals/CHAPTER-03-INFANT-FEEDING-CLAIM-APPRAISAL.svg)
+
 | جانچ کا سوال | کیا معلوم کرنا ہے؟ |
 |---|---|
 | کس نے کہا؟ | WHO، سرکاری محکمہ، paediatric association، peer-reviewed تحقیق، clinician، influencer یا کمپنی؟ |
@@ -125,6 +127,8 @@ WHO/UNICEF کی 2018 Baby-friendly Hospital Initiative (BFHI) میں responsive 
 **Non-coercive support کا مطلب بے پرواہی نہیں۔** بچے کی صحت، hydration، growth یا feeding کے بارے میں کوئی تشویش ہو تو خاندان کو خود تشخیص کرنے کی بجائے فوری طور پر مناسب clinician سے رابطہ کرنے میں مدد دینی چاہیے۔ اس باب میں علامات کی فہرست یا تشخیصی حدیں شامل نہیں کی گئیں؛ یہ paediatric professional کے دائرے میں ہیں۔
 
 ## خاندان عملی طور پر کیسے مدد دے سکتا ہے؟
+
+![Non-coercive family support map](visuals/CHAPTER-03-NON-COERCIVE-FAMILY-SUPPORT.svg)
 
 خاندان کی مدد کا مقصد feeding parent کے لیے ماحول اور وقت آسان بنانا ہے، نہ کہ اسے حکم دینا یا ہر feeding decision کی نگرانی کرنا۔
 
