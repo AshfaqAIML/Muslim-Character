@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1120" viewBox="0 0 1600 1120" role="img" aria-labelledby="title desc">
+<title id="title">Adolescent distress: referral and urgent safety pathway</title>
+<desc id="desc">A non-diagnostic pathway separating routine supportive conversation and referral, timely professional assessment when distress persists or affects daily life, and an emergency route for immediate danger using 112 or nearest hospital emergency. Tele-MANAS 14416 is additional mental health support, not emergency dispatch.</desc>
+<defs><style>
+.bg{fill:#f5f8fc}.ink{fill:#18324b}.muted{fill:#536b80}.box{fill:#fff;stroke:#d2dee8;stroke-width:2}
+.head{font:700 25px sans-serif;fill:#fff}.body{font:21px sans-serif;fill:#18324b}
+.ur{font:600 30px 'Noto Naskh Arabic','Noto Sans Arabic','DejaVu Sans',sans-serif;fill:#18324b}
+.urw{font:600 29px 'Noto Naskh Arabic','Noto Sans Arabic','DejaVu Sans',sans-serif;fill:#fff}
+.small{font:18px sans-serif;fill:#536b80}.smallur{font:22px 'Noto Naskh Arabic','Noto Sans Arabic','DejaVu Sans',sans-serif;fill:#536b80}
+.arrow{stroke:#809bb1;stroke-width:5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.footer{fill:#e8f0f6;stroke:#c5d5e2;stroke-width:2}
+</style><marker id="arr" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M0,0 L10,6 L0,12" fill="#809bb1"/></marker></defs>
+<rect class="bg" width="1600" height="1120"/>
+<text x="800" y="58" text-anchor="middle" class="ink" font-family="sans-serif" font-weight="700" font-size="39">REFERRAL &amp; URGENT SAFETY PATHWAY</text>
+<text x="800" y="108" text-anchor="middle" class="ur" font-size="38">مدد تک رسائی اور فوری حفاظت کا راستہ</text>
+<rect x="420" y="150" width="760" height="125" rx="22" fill="#183f61"/>
+<text x="800" y="198" text-anchor="middle" class="head" font-size="26">A young person expresses distress</text>
+<text x="800" y="242" text-anchor="middle" class="urw">نوجوان ذہنی یا جذباتی پریشانی بیان کرتا ہے</text>
+<path class="arrow" d="M800 275 V325 H270 V370 M800 325 V370 M800 325 H1330 V370"/>
+<rect class="box" x="55" y="370" width="430" height="420" rx="22"/>
+<rect x="55" y="370" width="430" height="76" rx="22" fill="#386a4e"/>
+<text x="270" y="418" text-anchor="middle" class="head">1. SUPPORT &amp; ROUTINE HELP</text>
+<text x="270" y="490" text-anchor="middle" class="ur">معاون گفتگو اور معمول کی مدد</text>
+<text x="95" y="548" class="body">• Listen and ask what is wanted</text>
+<text x="95" y="590" class="body">• Agree on a suitable next step</text>
+<text x="95" y="632" class="body">• School / primary care / AFHC</text>
+<text x="95" y="674" class="body">• Follow up with respect</text>
+<text x="270" y="742" text-anchor="middle" class="smallur">ذہنی صحت ماہر / دستیاب service</text>
+<rect class="box" x="585" y="370" width="430" height="420" rx="22"/>
+<rect x="585" y="370" width="430" height="76" rx="22" fill="#825b31"/>
+<text x="800" y="418" text-anchor="middle" class="head">2. TIMELY PROFESSIONAL REVIEW</text>
+<text x="800" y="490" text-anchor="middle" class="ur">جلد پیشہ ورانہ جائزہ</text>
+<text x="625" y="548" class="body">• Distress persists or worsens</text>
+<text x="625" y="590" class="body">• Daily life / school is affected</text>
+<text x="625" y="632" class="body">• Request assessment by a qualified</text>
+<text x="645" y="666" class="body">mental-health professional</text>
+<text x="800" y="742" text-anchor="middle" class="smallur">clinician / DMHP / Tele-MANAS</text>
+<rect class="box" x="1115" y="370" width="430" height="420" rx="22"/>
+<rect x="1115" y="370" width="430" height="76" rx="22" fill="#9a3f3f"/>
+<text x="1330" y="418" text-anchor="middle" class="head">3. IMMEDIATE DANGER</text>
+<text x="1330" y="490" text-anchor="middle" class="ur">فوری حفاظتی خطرہ</text>
+<text x="1155" y="548" class="body">• Do not leave the young person alone</text>
+<text x="1155" y="590" class="body">• Call 112 / nearest hospital emergency</text>
+<text x="1155" y="632" class="body">• Follow trained local safeguarding</text>
+<text x="1175" y="666" class="body">and emergency instructions</text>
+<text x="1330" y="742" text-anchor="middle" class="smallur">معمول کی appointment کا انتظار نہیں</text>
+<rect class="footer" x="115" y="840" width="1370" height="220" rx="22"/>
+<text x="800" y="888" text-anchor="middle" class="ink" font-family="sans-serif" font-weight="700" font-size="27">NATIONAL MENTAL-HEALTH SUPPORT — INDIA</text>
+<text x="800" y="934" text-anchor="middle" class="ur" font-size="32">قومی ذہنی صحت کی معاونت</text>
+<text x="800" y="984" text-anchor="middle" class="body" font-size="23">Tele-MANAS: 14416 or 1-800-891-4416 • 24×7 support / referral guidance</text>
+<text x="800" y="1025" text-anchor="middle" class="small" text-anchor="middle">Tele-MANAS supplements mental-health support; it is not emergency dispatch and does not replace 112.</text>
+</svg>
