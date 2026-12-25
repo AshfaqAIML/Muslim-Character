@@ -7,11 +7,11 @@
 **Controlling outline:** E-OUTLINE v1.1  
 **Package version:** 0.1 — pre-production research and approval dossier  
 **Prepared:** 25 December 2026  
-**Decision state:** E01 outline remains PENDING in the owner register  
-**Manuscript state:** NOT AUTHORISED  
+**Decision state:** DRAFT-AUTHORIZED for E01 v0.1 working package only; formal outline approval remains pending  
+**Manuscript state:** v0.1 limited working draft now present; independent review pending  
 **Publication state:** HOLD
 
-> **اہم وضاحت:** یہ دستاویز طالب علم کے لیے مکمل تدریسی باب نہیں ہے۔ یہ صرف تحقیق، ماخذی نقشہ، دائرۂ کار اور منظوری کے لیے تیار کردہ ابتدائی پیکیج ہے۔ موجودہ ریکارڈ میں E01 کو DRAFT-AUTHORIZED نہیں کیا گیا۔ اس لیے learner manuscript، instructor answer key اور chapter visuals کی تیاری ابھی شروع نہیں کی جا رہی۔
+> **اہم وضاحت:** یہ دستاویز طالب علم کے لیے مکمل تدریسی باب نہیں ہے۔ یہ صرف تحقیق، ماخذی نقشہ، دائرۂ کار اور منظوری کے لیے تیار کردہ ابتدائی پیکیج ہے۔ بعد کے curriculum-owner direction کے بعد E01 کو صرف v0.1 working package کے لیے DRAFT-AUTHORIZED کیا گیا ہے۔ یہ pre-production dossier اس محدود package سے الگ تحقیقی/منظوری ریکارڈ ہے؛ formal outline approval، source-plan acceptance، specialist review اور publication approval اب بھی باقی ہیں۔
 
 ## 1. فیصلہ اور کام کی حد
 
@@ -226,3 +226,10 @@ E01 میں اسلامی tarbiyah کی مکمل تعلیم شامل نہیں ہو
 ## Locator correction — 25 December 2026
 
 The specific baraita on parental obligations, including teaching Torah and a trade, is located in the current Sefaria presentation at Babylonian Talmud, Kiddushin 29a:10. A previous E01 edit incorrectly changed the locator to 29b:1; this has now been corrected. Full-text collation and Jewish textual/rabbinic review remain outstanding.
+
+
+## E01 limited working package update — 25 December 2026
+
+The curriculum owner subsequently directed the start and continuation of E01. A limited v0.1 learner manuscript, instructor answer key, preliminary source register and two SVG assets have now been added under `chapters/`. This pre-production dossier remains the research/approval record; its earlier statement that no working manuscript was authorised is superseded by the later owner direction.
+
+E01 remains DRAFT-AUTHORIZED only. The formal outline is not approved; the source plan is not accepted; specialist appointments and review decisions remain open; no source is VERIFIED-FOR-SCOPE; and publication remains on hold.
