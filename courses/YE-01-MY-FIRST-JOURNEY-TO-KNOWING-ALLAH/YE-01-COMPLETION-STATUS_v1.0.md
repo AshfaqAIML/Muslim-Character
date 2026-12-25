@@ -3,7 +3,7 @@
 **Book:** میرا پہلا سفر: اللہ تعالیٰ کی معرفت  
 **Course:** A01 — Knowing Allah  
 **Pathway:** Young Explorers · Ages 7–10  
-**Updated:** 17 December 2026  
+**Updated:** 25 December 2026  
 **Status:** Chapters 1–12 have first editorial drafts and separate answer keys. A first whole-book consistency pass has been recorded and selected issues corrected; full proofread, source-format restoration, translation collation, age-suitability review and qualified scholarly review remain outstanding.
 
 ## Central pending-work tracker
@@ -23,6 +23,7 @@ The active A01 / YE-01 tasks are maintained in the repository-level [PENDING-WOR
 - The original Word heading styles for source Chapters 1 and 2 were inspected directly, and their section outlines were recorded.
 - Editorial Batch 01 documented source structure and reference locations for Chapters 1–2.
 - Chapters 1 and 2 have now been rewritten as age-appropriate, Urdu-first editorial drafts, with clearer progression and reduced overlap.
+- Chapter 1 has received a v0.2 editorial refinement: worship is distinguished from other good deeds, the boundary with Chapter 2 is explicit, the Hadith account is labelled as a child-friendly summary, reflection is optional/private, the gratitude task allows differing learner circumstances, and two non-depictive 1600 × 1100 SVG diagrams are embedded. Its separate answer key now covers all five activities and the practical task. Printed-source, language, educational, Aqeedah/Hadith, safeguarding and independent accessibility review remain pending.
 - Chapter 3 has now been rewritten as an Urdu-first child-level editorial draft on Tawhid, with a separate answer key. The draft distinguishes worship from ordinary human help and respect; its Qur'anic and Hadith quotations still require printed-edition collation and qualified review.
 - Chapter 4 has now been rewritten as an Urdu-first child-level editorial draft on Allah's ownership, care, provision, gratitude and trust, with a separate answer key. It identifies the food-manners report as the same narration cited in Bukhari 5376 and Muslim 2022a. Printed-source collation and qualified review remain pending.
 - Chapter 5 has now been rewritten as an Urdu-first child-level editorial draft introducing nine selected Qur'anic Names and their lessons, with a separate answer key. It distinguishes Allah's perfect Attributes from created qualities and does not present the nine examples as an exhaustive list. Printed-source collation and qualified review remain pending.
@@ -46,6 +47,7 @@ The active A01 / YE-01 tasks are maintained in the repository-level [PENDING-WOR
 | Source heading recovery | Chapters 1–2 mapped | Map and restore the remaining source chapters' Word heading hierarchy |
 | Markdown structural restoration | Not complete | Current source archive files remain page-extracted transcriptions; restore semantic headings, dialogue, lists, Arabic quotations and tables from the DOCX |
 | Chapters 1–10 editorial rewrites | Drafted | Urdu copy-edit, compare all quoted translation text with Kanz-ul-Iman, and qualified Aqeedah/Hadith review |
+| Chapter 1 v0.2 refinement | Drafted | Learner manuscript, separate key and two SVGs aligned; internal SVG render/inspection complete; independent and scholarly review pending |
 | Chapter 3 editing | Drafted | Urdu-first rewrite and answer key added; editorial, educational and scholarly review pending |
 | Chapter 4 editing | Drafted | Urdu-first rewrite and answer key added; editorial, educational and scholarly review pending |
 | Chapter 5 editing | Drafted | Nine selected Names introduced; answer key added; theological and educational review pending |
