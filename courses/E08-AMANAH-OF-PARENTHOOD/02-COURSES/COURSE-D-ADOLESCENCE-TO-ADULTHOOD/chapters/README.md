@@ -2,7 +2,7 @@
 
 **Course:** E08 — Amanah of Parenthood / Course D — Adolescence to Adulthood  
 **Outline:** D-OUTLINE v1.1  
-**Status:** D01–D07 manuscript package artifacts present; D03–D07 are DRAFT-AUTHORIZED working drafts; current owner-decision register shows D01–D02 as PENDING. All specialist, source, language and publication reviews remain open.
+**Status:** D01–D08 package artifacts present; D03–D08 are DRAFT-AUTHORIZED working drafts; current owner-decision register shows D01–D02 as PENDING. D07 has been pedagogically expanded to v0.2; D08 is v0.1. Specialist, source, language and publication reviews remain open.
 
 | Chapter | Learner manuscript | Instructor key | Source register | Visuals | Status |
 |---|---|---|---|---|---|
@@ -13,7 +13,8 @@
 | D05 | [Sustaining Belonging: Parent Support for Identity, Faith and Mentorship](CHAPTER-05-SUSTAINING-BELONGING-PARENT-SUPPORT-FOR-IDENTITY-FAITH-AND-MENTORSHIP.md) | [Instructor answer key](answer-keys/CHAPTER-05-INSTRUCTOR-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-05-SOURCE-REGISTER.md) · [Pending-work record](CHAPTER-05-PENDING-WORK.md) | [Belonging conversation cycle](visuals/CHAPTER-05-BELONGING-CONVERSATION-CYCLE.svg) · [Safe mentor selection](visuals/CHAPTER-05-SAFE-MENTOR-SELECTION.svg) | DRAFT-AUTHORIZED v0.1; both SVGs rendered at 1600 × 1120 and visually inspected; scholarly, mentoring, safeguarding, legal, Urdu/accessibility and publication review pending |
 | D06 | [Relationship and Safeguarding Concerns: Parent Response, Consent and Referral](CHAPTER-06-RELATIONSHIP-AND-SAFEGUARDING-CONCERNS-PARENT-RESPONSE-CONSENT-AND-REFERRAL.md) | [Instructor answer key](answer-keys/CHAPTER-06-INSTRUCTOR-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-06-SOURCE-REGISTER.md) · [Pending-work record](CHAPTER-06-PENDING-WORK.md) | [Safe disclosure response](visuals/CHAPTER-06-SAFE-DISCLOSURE-RESPONSE.svg) · [Safeguarding referral route](visuals/CHAPTER-06-SAFEGUARDING-REFERRAL-ROUTE.svg) | DRAFT-AUTHORIZED v0.1; both SVGs rendered at 1600 × 1120 and visually inspected after label/header corrections; child-protection, legal, adolescent-health, privacy, Urdu/accessibility and publication review pending |
 | D07 | [Education and Work Transitions: Strengths-Based Family Decision Support](CHAPTER-07-EDUCATION-AND-WORK-TRANSITIONS-STRENGTHS-BASED-FAMILY-DECISION-SUPPORT.md) | [Instructor answer key](answer-keys/CHAPTER-07-INSTRUCTOR-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-07-SOURCE-REGISTER.md) · [Pending-work record](CHAPTER-07-PENDING-WORK.md) | [Verify before enrolment](visuals/CHAPTER-07-VERIFY-BEFORE-ENROLMENT.svg) · [Family decision matrix](visuals/CHAPTER-07-FAMILY-DECISION-MATRIX.svg) | DRAFT-AUTHORIZED v0.1; both SVGs rendered at 1600 × 1120 and visually inspected after Urdu label correction; education/vocational, labour-market, disability-inclusion, Urdu/accessibility and publication review pending |
-| D08–D10 | Not started | Not started | Not started | Not started | Remain pending owner decisions and source-plan gates |
+| D08 | [Adolescent Digital Autonomy: Privacy, AI Content and Family Agreements](CHAPTER-08-ADOLESCENT-DIGITAL-AUTONOMY-PRIVACY-AI-CONTENT-AND-FAMILY-AGREEMENTS.md) | [Instructor answer key](answer-keys/CHAPTER-08-INSTRUCTOR-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-08-SOURCE-REGISTER.md) · [Pending work](CHAPTER-08-PENDING-WORK.md) · [Package README](CHAPTER-08-README.md) | [AI content verification flow](visuals/CHAPTER-08-AI-CONTENT-VERIFICATION-FLOW.svg) · [Digital autonomy agreement](visuals/CHAPTER-08-ADOLESCENT-DIGITAL-AUTONOMY-AGREEMENT.svg) | DRAFT-AUTHORIZED v0.1; SVG render/inspection and specialist/legal/Urdu review pending |
+| D09–D10 | Not started | Not started | Not started | Not started | Remain pending owner decisions and source-plan gates |
 
 ## D02 control notes
 
@@ -82,3 +83,11 @@ The current owner-decision register records D03–D07 as DRAFT-AUTHORIZED; D01 a
 - DEPwD reasonable-accommodation summary and J&K University of Kashmir/University of Jammu career-support references are used with scope limits; specific access/service eligibility requires local confirmation.
 - Both D07 SVGs were parsed, rendered at 1600 × 1120 and visually inspected. The decision matrix's Urdu row labels were centred and reduced after an initial overlap with the first option column. External Urdu/accessibility approval remains pending.
 - No D07 source is VERIFIED-FOR-SCOPE; specialist appointments, current local guidance, DOCX/PDF, platform and publication work remain open.
+
+
+## Course D teaching-unit alignment
+
+- [Chapter Development and Teaching Standard](../CHAPTER-DEVELOPMENT-STANDARD.md) adopts the Course C teaching-unit architecture while retaining Course D's adolescent/adult scope.
+- D07 learner manuscript and instructor guide are expanded to v0.2 with additional structured teaching, worked reasoning, practical activities, a reusable evidence dossier, self-assessment, a timed 110-minute instructor sequence and a 40-point rubric. Its original two SVGs remain embedded and previously passed internal render QA.
+- D08 is a new v0.1 Urdu-first working package with an instructor guide, preliminary source register, pending-work record and two original SVG sources. D08 SVG rendering/visual inspection remains pending and is not claimed complete.
+- D03–D06 remain v0.1 packages and require a pedagogical retrofit before Course D can be described as uniformly aligned with the Course C standard.
