@@ -28,6 +28,7 @@ Both key questions are addressed: what environmental trusteeship means, and how 
 ## Boundaries and cross-course links
 
 - The chapter presents khilafah, amanah and mizan as concepts for ethical reflection, not as a complete tafsir, fatwa or single automatic policy rule.
+- D06 owns advanced contemporary environmental ethics and applied-fiqh analysis; E07 owns the forward-looking service application, community action and preliminary build-project screen. D06 remains architecture/outline-level here and is not cited as an approved chapter source.
 - Climate science, local environmental evidence, environmental ethics, law and fiqh are kept distinct.
 - The chapter does not quote Qur'an, Hadith, a published translation or a scholar verbatim. All religious references are research locators and remain UNVERIFIED.
 - No global scientific finding is presented as a site-specific local prediction.
@@ -47,3 +48,8 @@ Both original SVGs are stored in the dedicated visuals folder and embedded in th
 Qualified Sunni Hanafi/Ahl-e-Sunnat review of religious concepts and any future quotations; environmental-science and local ecology review; site-specific engineering and safety review where applicable; legal/regulatory review for actual projects; educational review; safeguarding/privacy review; Urdu/Arabic proofreading; SVG XML validation and RTL browser/print rendering; accessibility inspection; separate learner and instructor DOCX/PDF production and page QA; LMS/CMS integration; independent editorial and publication approval.
 
 **No DOCX/PDF production, browser/print visual QA, formal accessibility conformance, site approval or LMS/CMS integration is claimed. No manuscript is approved.**
+
+
+## First-pass coordinated review — 25 December 2026
+
+The controlling outline, learner manuscript, instructor key, source register, package README, pending checklist, D06 course architecture and both SVG source files received a first-pass structural/editorial review. All three official topics, nine subtopics, both key questions and the environmental-screen application are substantially covered. The learner manuscript now states the D06/E07 boundary explicitly. The review also identifies the need for clear stop-and-escalate triggers in the environmental screen and claim-level source mapping for scientific statements. All source-register entries remain UNVERIFIED. Both SVG files exist and are embedded through relative Markdown links, but XML validation, native rendering, visual inspection, browser/print and accessibility QA were not performed. Scientific, local ecology, legal, technical, religious, educational, safeguarding, Urdu, DOCX/PDF, LMS/CMS and publication gates remain open. The chapter is NOT APPROVED. See [First-pass Review and QA](reviews/CHAPTER-09-REVIEW-AND-QA.md).
