@@ -2,7 +2,7 @@
 
 **Course:** E — Jewish Chinuch: A Comparative Study  
 **Outline:** E-OUTLINE v1.1  
-**Working packages:** E01–E07 v0.2; E08 v0.1 limited teaching-unit package  
+**Working packages:** E01–E08 v0.2 limited teaching-unit packages  
 **Formal outline approvals:** 0/8  
 **Publication approvals:** 0
 
@@ -17,7 +17,7 @@
 | E05 | Chinuch and Gradual Religious Learning: Textual Meaning and Interpretive Diversity | DRAFT-AUTHORIZED v0.2; teaching-unit expansion complete; source collation and specialist review pending |
 | E06 | Parental Education, Gender and Family Roles: Texts, Interpretations and Lived Context | DRAFT-AUTHORIZED v0.2; source, rabbinic, historical, gender/family, language and accessibility review pending |
 | E07 | A Bounded Comparison: Selected Jewish Chinuch and Islamic Tarbiyah | DRAFT-AUTHORIZED v0.2; expanded teaching unit; Jewish, Islamic, comparative-method, language and accessibility review pending |
-| E08 | Fact-Checking Jewish Parenting Claims and Communicating Findings Responsibly | DRAFT-AUTHORIZED v0.1; source, research-method and specialist review pending |
+| E08 | Fact-Checking Jewish Parenting Claims and Communicating Findings Responsibly | DRAFT-AUTHORIZED v0.2; expanded teaching unit; source, research-method, specialist, language and accessibility review pending |
 
 ## E01 working package
 
@@ -49,7 +49,7 @@ Both E03 SVGs were rendered at 1600 × 1100 with Inkscape and visually inspected
 
 ## Course E chapter development standard
 
-All E chapters follow [CHAPTER-DEVELOPMENT-STANDARD.md](../CHAPTER-DEVELOPMENT-STANDARD.md), modelled on Course C learner/instructor architecture. E01–E07 are v0.2 expanded teaching units. E08 remains a v0.1 limited teaching unit; the consolidated audit records E05's completed depth retrofit, E04/E05 visual embeds, E05/E06 internal render QA and the remaining E08 visual embeds.
+All E chapters follow [CHAPTER-DEVELOPMENT-STANDARD.md](../CHAPTER-DEVELOPMENT-STANDARD.md), modelled on Course C learner/instructor architecture. E01–E08 are v0.2 expanded teaching units; the consolidated audit records E05's completed depth retrofit, E04/E05 visual embeds, E05/E06 internal render QA and the remaining E08 visual embeds.
 
 ## Production rules
 
@@ -63,7 +63,7 @@ All E chapters follow [CHAPTER-DEVELOPMENT-STANDARD.md](../CHAPTER-DEVELOPMENT-S
 
 ## Current review state
 
-E01–E07 are DRAFT-AUTHORIZED v0.2; E08 is DRAFT-AUTHORIZED v0.1. All eight are limited working packages only; none has formal outline, scholarly or publication approval. The owner register records 8/8 limited draft directions, 0/8 formal outline approvals and 0 publication approvals. No chapter source is VERIFIED-FOR-SCOPE; named specialist appointments, accepted source plans, primary-text/translation collation, research appraisal, Urdu/English review, independent accessibility review, platform integration and publication approval remain open.
+E01–E08 are DRAFT-AUTHORIZED v0.2. All eight are limited working packages only; none has formal outline, scholarly or publication approval. The owner register records 8/8 limited draft directions, 0/8 formal outline approvals and 0 publication approvals. No chapter source is VERIFIED-FOR-SCOPE; named specialist appointments, accepted source plans, primary-text/translation collation, research appraisal, Urdu/English review, independent accessibility review, platform integration and publication approval remain open.
 
 The [Course E consolidated package audit](../../../09-PROGRESS-TRACKING/COURSE-E-CONSOLIDATED-AUDIT-2026-12-25.md) records the cross-chapter findings. Post-audit remediation (25 December 2026): E04, E05 and E08 now have both indexed SVGs embedded in their learner manuscripts with relative paths, descriptive alt text and Urdu captions. E05 has been expanded to approximately 5,078 words. Both E05 and E06 diagrams have passed internal render/inspection, and E08's two SVGs were previously rendered and inspected. All eight chapters now have 2/2 learner-file visual embeds. Independent Urdu/RTL and accessibility review remains pending; no fresh DOCX/PDF render is claimed for the E08 embed update.
 
@@ -139,3 +139,10 @@ The source register corrects the *Kiddushin* 29b locator to 29b:9, corrects the 
 E07 has been expanded in place from v0.1 to v0.2 within the existing limited DRAFT-AUTHORIZED direction. The learner manuscript adds three source-reading cards, two additional fictional comparison cases, a third activity on evidence asymmetry, an expanded comparison worksheet, eight aligned learning outcomes and a twelve-item self-assessment. The instructor guide now provides a 120-minute lesson, eight-outcome evidence map, three model readings, three case calibrations and answer guidance for the self-assessment.
 
 The source register's ten external locators remain LOCATED-ONLINE. The 25 December metadata refresh corrects the Sefaria navigation segments for Kiddushin 29b:8–9 and records current public translation/tafsir/Hadith page metadata; it does not constitute full primary-text collation or scholarly review. The two existing SVGs remain embedded and unchanged; prior 1600 × 1100 internal render/inspection is retained, and no fresh render is claimed. Independent Jewish-studies/rabbinic, qualified Sunni Hanafi/Ahl-e-Sunnat, tafsir/Hadith, comparative-method, Arabic/Hebrew/Urdu and accessibility reviews remain pending. E-OUTLINE v1.1 remains formally unapproved and publication remains on HOLD.
+
+
+## E08 v0.2 teaching-unit expansion — 25 December 2026
+
+E08 has been expanded from v0.1 to v0.2 within the same limited DRAFT-AUTHORIZED direction. The learner chapter includes eight outcomes, three source-reading cards, three fictional case calibrations, three activities, an expanded Claim Audit Sheet and twelve self-assessment items. The instructor guide provides a 120-minute lesson, eight-outcome evidence map, model source readings, case guides and answer guidance. All ten external source entries remain LOCATED-ONLINE; no source is VERIFIED-FOR-SCOPE.
+
+The two existing SVGs remain embedded and unchanged; the prior internal 1600 × 1100 render/inspection record is retained without claiming a fresh render. Independent Jewish-studies/rabbinic, maternal-health/developmental, research-methods, media-literacy, Urdu/English and accessibility reviews remain pending. E-OUTLINE v1.1 remains formally unapproved and publication remains on HOLD.
