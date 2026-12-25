@@ -1,8 +1,8 @@
 # Course A — Chapter Production Index
 
 **Course:** E08 — Amanah of Parenthood / Course A — Preconception and Pregnancy  
-**Chapter frontier:** A01  
-**Status:** one owner-directed working draft created; specialist approvals pending.
+**Chapter frontier:** A02  
+**Status:** two owner-directed working drafts created; specialist approvals pending.
 
 | Chapter | Learner manuscript | Instructor key | Source register | Visuals | Status |
 |---|---|---|---|---|---|
@@ -10,8 +10,8 @@
 
 ## Local editorial exports
 
-DOCX and PDF convenience editions were generated and visually inspected as 14-page A4 review exports in the working session. They are not committed to this directory; obtain the separate files from the current conversation attachments. The Markdown remains the GitHub source of truth. Chapter visuals are maintained as separate SVG assets and embedded in the learner manuscript.
+A01's DOCX and PDF convenience editions were generated and visually inspected as 14-page A4 review exports. A02's DOCX and PDF convenience editions were generated as 19-page A4 review exports; the DOCX accessibility audit reported zero findings and both document versions were visually inspected. None of these DOCX/PDF exports are committed to this directory; use the separate conversation download links. Markdown remains the GitHub source of truth. Chapter SVG source files are maintained separately; the corresponding figures are embedded in each learner manuscript.
 
 ## Review and publication
 
-Owner directions to prepare A01 and A02 are not formal programme approvals, reviewer appointments or scholarly sign-offs. Do not label the chapter “approved”, “verified” or “published” until the approval register and reviewer decision records are complete. The chapter is not for publication or unsupervised clinical/religious advice.
+Owner directions to prepare A01 and A02 are limited drafting authorisations, not formal programme approvals, reviewer appointments or scholarly sign-offs. Do not label either chapter “approved”, “verified” or “published” until the approval register and relevant reviewer decision records are complete. Neither chapter is approved for publication or unsupervised clinical/religious advice.
