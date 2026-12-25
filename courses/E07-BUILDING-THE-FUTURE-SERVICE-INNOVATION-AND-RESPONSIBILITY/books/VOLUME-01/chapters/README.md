@@ -189,7 +189,7 @@
 - [Pending-work checklist](pending-work/CHAPTER-12-PENDING-WORK.md)
 - [Controlling chapter outline](../chapter-outlines/CHAPTER-12-OUTLINE.md)
 
-**Chapter status:** Initial Urdu-first editorial draft; religious, mentoring, safeguarding, educational, language, visual, accessibility and publication reviews remain open.
+**Chapter status:** First-pass outline/package review recorded 25 December 2026; manuscript remains unapproved. A sourced contemporary youth-led case is still required. All source locators remain UNVERIFIED. Youth-development, safeguarding, qualified religious, educational, language, browser/RTL, accessibility, DOCX/PDF and LMS/CMS gates remain open. See [Chapter 12 Review and QA](reviews/CHAPTER-12-REVIEW-AND-QA.md).
 
 ## Chapter 13 — Collaboration Across Communities
 
