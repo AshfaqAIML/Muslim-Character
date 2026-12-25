@@ -235,3 +235,20 @@ Source collation; qualified religious/Hadith review; historical and technical ev
 ## Updated course-level position — 25 December 2026
 
 E07 now has 15/16 initial Urdu-first learner packages, 15/16 separate instructor answer keys, 15/16 preliminary source registers and 30 standalone SVG source assets. All source-register entries remain UNVERIFIED; approved manuscripts remain 0/16. Learner/instructor DOCX/PDF editions have not been produced. Native-size static SVG render checks are recorded for Chapters 12–14; Chapter 15 visual QA is pending. Responsive browser/print/assistive QA and learning-platform integration remain open for all 15 draft packages. Chapter 16 is next. D-03 and D-04 remain OPEN.
+
+
+## Updated course-level position — 25 December 2026 (Chapter 16 package)
+
+E07 now has **16/16 initial Urdu-first learner packages**, **16/16 separate instructor answer keys**, **16/16 preliminary source registers** and **32 standalone SVG source assets**. Chapter 16 is the final chapter in the official E07 sequence; no further E07 chapter is queued. Approved manuscripts remain **0/16**. All source-register entries remain UNVERIFIED. Learner and instructor DOCX/PDF editions have not been produced. Native-size static SVG render checks are recorded for Chapters 12–14; Chapter 15 and Chapter 16 native-size visual QA are pending. Responsive browser, print and assistive-technology QA remain open. LMS/CMS integration remains open. D-03 volume allocation and D-04 Part grouping remain OPEN.
+
+### Chapter 16 package record
+
+- **Status:** Initial Urdu-first editorial working package; no religious, educational, mentoring, safeguarding or publication approval.
+- **Learner manuscript:** [Chapter 16](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/CHAPTER-16-THE-RESPONSIBILITIES-OF-THE-NEXT-MUSLIM-GENERATION.md)
+- **Package README:** [Chapter 16 package](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/CHAPTER-16-README.md)
+- **Instructor answer key:** [Separate answer key](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/answer-keys/CHAPTER-16-ANSWER-KEY.md)
+- **Source register:** [Preliminary source register](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/source-registers/CHAPTER-16-SOURCE-REGISTER.md)
+- **Visuals:** [Graduate charge poster](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/visuals/CHAPTER-16-GRADUATE-CHARGE-POSTER.svg) · [Builder covenant certificate](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/visuals/CHAPTER-16-BUILDER-COVENANT-CERTIFICATE.svg)
+- **Pending work:** [Review and production checklist](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/pending-work/CHAPTER-16-PENDING-WORK.md)
+- **Read-back:** Pending final repository read-back. SVG parsing, native-size rendering and visual inspection are pending; the two visual files are source assets only at this stage.
+- **Review:** All source leads remain UNVERIFIED. No religious quotation, legal/educational certification, safeguarding approval or publication approval is claimed.
