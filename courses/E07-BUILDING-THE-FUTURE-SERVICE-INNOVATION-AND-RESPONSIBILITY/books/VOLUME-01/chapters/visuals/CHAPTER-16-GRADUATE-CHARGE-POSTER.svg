@@ -12,15 +12,12 @@
 <g font-family="Arial, Noto Sans Arabic, sans-serif" text-anchor="middle" fill="#183b32">
 <text x="240" y="235" font-size="24" font-weight="bold">A · FOUNDATIONS</text><text x="240" y="276" font-size="22" direction="rtl">ایمان اور بنیادی فہم</text><text x="240" y="310" font-size="17">Belief · learning · purpose</text>
 <text x="600" y="235" font-size="24" font-weight="bold">B · CHARACTER</text><text x="600" y="276" font-size="22" direction="rtl">کردار اور تعلقات</text><text x="600" y="310" font-size="17">Integrity · conduct · trust</text>
-<text x="960" y="235" font-size="24" font-weight="bold">C · FAMILY & SOCIETY</text><text x="960" y="276" font-size="22" direction="rtl">خاندان اور معاشرہ</text><text x="960" y="310" font-size="17">Rights · care · responsibility</text>
-<text x="420" y="440" font-size="24" font-weight="bold">D · CIVILISATION</text><text x="420" y="481" font-size="22" direction="rtl">تہذیب اور ادارے</text><text x="420" y="515" font-size="17">History · knowledge · institutions</text>
-<text x="780" y="440" font-size="24" font-weight="bold">E · BUILDING THE FUTURE</text><text x="780" y="481" font-size="22" direction="rtl">مستقبل کی ذمہ دار تعمیر</text><text x="780" y="515" font-size="17">Research · leadership · service</text>
+<text x="960" y="235" font-size="22" font-weight="bold">C · FAMILY &amp; SOCIETY</text><text x="960" y="276" font-size="22" direction="rtl">خاندان اور معاشرہ</text><text x="960" y="310" font-size="17">Rights · care · responsibility</text>
+<text x="420" y="440" font-size="23" font-weight="bold">D · CIVILISATION</text><text x="420" y="481" font-size="22" direction="rtl">تہذیب اور ادارے</text><text x="420" y="515" font-size="17">History · knowledge · institutions</text>
+<text x="780" y="432" font-size="18" font-weight="bold">E · BUILDING THE FUTURE</text><text x="780" y="481" font-size="22" direction="rtl">مستقبل کی ذمہ دار تعمیر</text><text x="780" y="515" font-size="17">Research · leadership · service</text>
 </g>
 <g stroke="#9b7a3b" stroke-width="4" fill="none"><path d="M240 340 L420 395 M600 340 L600 395 M960 340 L780 395"/><path d="M420 545 L600 610 L780 545"/></g>
 <rect x="170" y="610" width="860" height="110" rx="20" fill="#183b32"/>
-<g font-family="Arial, Noto Sans Arabic, sans-serif" text-anchor="middle" fill="#fff">
-<text x="600" y="650" font-size="27" font-weight="bold">KNOWLEDGE → ACTION → SERVICE</text>
-<text x="600" y="690" font-size="25" direction="rtl">علم  ←  عمل  ←  خدمت</text>
-</g>
+<g font-family="Arial, Noto Sans Arabic, sans-serif" text-anchor="middle" fill="#fff"><text x="600" y="650" font-size="27" font-weight="bold">KNOWLEDGE → ACTION → SERVICE</text><text x="600" y="690" font-size="25" direction="rtl">علم، عمل، خدمت</text></g>
 <text x="600" y="755" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#59665f">A learning framework — not a certificate of personal or religious status.</text>
 </svg>
