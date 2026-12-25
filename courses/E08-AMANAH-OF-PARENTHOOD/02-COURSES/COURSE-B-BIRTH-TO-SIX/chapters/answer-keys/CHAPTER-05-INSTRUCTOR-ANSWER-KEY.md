@@ -52,6 +52,16 @@ A sleep-duration recommendation concerns the amount of sleep within a time perio
 
 Some sources recommend a distinct infant surface and room-sharing; some also provide jurisdiction-specific harm-reduction material for cases of bed-sharing. A learner should identify what each source says and where it applies. The course must not combine passages from different jurisdictions into a new clinical instruction. Families need current, locally appropriate guidance from the child's qualified paediatric team.
 
+### An India-specific source discrepancy: two IAP parent guides
+
+The current IAP *Guidelines for Parents* index lists both the newborn-preparation guide and the normal-sleep guide. Both belong to the 2020–2021 IAP Action Plan context; a current index entry is not evidence that the underlying guidance was newly reviewed or harmonised in 2026.
+
+- The newborn-preparation guide (B05-S11), Q4, supports back positioning and a firm mattress without loose bedding, toys or pillows, but then says a separate cot is unnecessary when the mother is comfortable and recommends the mother–baby pair share the same bed. Its relevant PDF page image could not be inspected; this detail is based on extracted text.
+- The normal-sleep guide (B05-S12), Q4, says room-share but do not bed-share for the first 6–12 months and describes a separate cot/sleep space, firm surface and removal of soft items. Its Q4 page image was inspected.
+- The live IAP index (B05-S13) currently lists both documents. It does not establish which contradictory sentence, if either, has since been formally updated.
+
+**Teaching instruction:** Present this as an unresolved documentary discrepancy, not as proof that all IAP advice is inconsistent and not as a choice for learners to adjudicate. Do not silently select the answer that best matches another source. Do not teach the bed-sharing statement as a universal recommendation. Refer individual sleep-arrangement questions to an Indian paediatrician/neonatologist and request safe-sleep specialist reconciliation before publication.
+
 ### Crying and caregiver fatigue
 
 NHS describes crying as common and notes that the amount and timing vary. It identifies that crying can be exhausting for caregivers. CDC explains that crying can be difficult for caregivers and that shaking can cause abusive head trauma; support and breaks are prevention strategies. [B05-S07] [B05-S08]
@@ -133,6 +143,9 @@ Do not invent a replacement product or unsafe makeshift arrangement. Help the fa
 - **CDC abusive head trauma:** updated 16 May 2024; supports the clear anti-shaking safety message and caregiver help-seeking. US services/statistics must not be copied as Indian services/statistics. [B05-S08]
 - **Bilgin et al. 2026:** systematic review; pooled educational interventions associated with lower parental stress/anxiety; heterogeneous outcomes and risk-of-bias concerns; no parent safety outcome data and limited economic evidence. [B05-S09]
 - **WHO 2019 movement guideline:** sleep-duration source for children under five, not an infant sleep-space/surface guideline. [B05-S10]
+- **IAP newborn-preparation parent guide (B05-S11):** Action Plan 2020–2021 document; its Q4 includes a same-bed recommendation following basic safe-surface points. The source's relevant page image was not available, so identify the wording as extracted-text only.
+- **IAP normal-sleep parent guide (B05-S12):** Action Plan 2020–2021 document; Q4 says room-share without bed-sharing for 6–12 months and describes a separate cot. The relevant page image was inspected.
+- **IAP live Guidelines for Parents index (B05-S13):** it currently lists both guides but does not prove they have been updated or reconciled. The discrepancy must remain open pending specialist review.
 
 ## Safeguarding, privacy and dignity
 
@@ -175,7 +188,7 @@ Do not invent a replacement product or unsafe makeshift arrangement. Help the fa
 
 - [ ] Live outline and owner decision checked.
 - [ ] Exact source versions and claim-to-source alignment rechecked.
-- [ ] Full NHM PDF page images reviewed when accessible.
+- [ ] Full NHM PDF page images reviewed when accessible.\n- [ ] IAP safe-sleep discrepancy (B05-S11/S12) reconciled by a qualified Indian paediatric/safe-sleep reviewer.
 - [ ] Detailed AAP policy text checked directly or claims limited to the AAP summary page.
 - [ ] Required reviewers appointed by the owner; no names assumed.
 - [ ] Paediatric and safe-sleep review completed.
