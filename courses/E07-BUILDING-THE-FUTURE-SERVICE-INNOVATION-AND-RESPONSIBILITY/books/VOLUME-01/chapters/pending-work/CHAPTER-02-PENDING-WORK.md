@@ -66,3 +66,18 @@
 - [ ] Check PDF-to-DOCX page-image consistency and accessibility.
 - [ ] Integrate the chapter in the learning platform and verify all assets and links.
 - [ ] Obtain independent publication-gate approval; a code agent must not self-approve religious content.
+
+
+## First-pass review record — 25 December 2026
+
+- [x] Read the controlling Chapter 02 outline and compare all three topics, both key questions and practical application.
+- [x] Review learner manuscript, instructor key, preliminary source register and package README.
+- [x] Identify and add explicit D08 neighbour-rights and E04 humanitarian-history cross-references to the learner manuscript; final course naming remains subject to the Master Curriculum Catalogue.
+- [x] Confirm the two Markdown image references match the existing SVG filenames and inspect SVG source metadata/title/description.
+- [x] Record findings in [Chapter 02 Review and QA](../reviews/CHAPTER-02-REVIEW-AND-QA.md).
+- [ ] XML parser validation and native-size rendering/visual inspection of both SVGs — not completed in this pass.
+- [ ] Responsive/mobile, print, contrast, Urdu shaping/RTL and assistive-technology QA.
+- [ ] Confirm course-level assessment weighting against the Master Curriculum Catalogue.
+- [ ] Complete source collation, specialist reviews, DOCX/PDF production, platform integration and independent publication approval.
+
+**Review disposition:** initial editorial draft only; no source, scholarly, visual, educational, safeguarding or publication gate is closed.
