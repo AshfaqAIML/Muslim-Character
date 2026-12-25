@@ -95,3 +95,14 @@ Before final publication:
 The v0.2 learner edit retains the same Qur'anic and Hadith reference leads for Chapter 01: Al-Fatihah 1:2, Ash-Shura 42:11 (excerpt), Al-Ikhlas 112:1–4, Az-Zumar 39:53 (excerpt), Sahih Muslim 2754 and Sahih al-Bukhari 5999. The two Hadith collection references are treated as parallel reports of the same narrated incident, not as two events. The learner's Hadith passage is explicitly a child-friendly summary, not a word-for-word translation.
 
 Public online locators were re-opened on 25 December 2026 to check that the relevant passage references are reachable. This is locator checking only. The selected printed Mushaf, the selected Kanz-ul-Iman edition and the Hadith Arabic matn, edition-specific numbering, variants, narrator and grading still require source collation and qualified review. No reference is advanced to VERIFIED; no Aqeedah, tafsir or Hadith scholarly approval is claimed.
+
+
+## Chapter 02 v0.2 reference-scope note — 25 December 2026
+
+The v0.2 learner edit retains these Chapter 02 Qur'anic locator leads: Al-A'raf 7:54; Al-Baqarah 2:22 (used for both the earth/sky and rain/fruit passages); Yunus 10:5; An-Nahl 16:78; Al-Hadid 57:3; and Aal 'Imran 3:190. These are online locator and passage-context checks, not printed Mushaf collation. The learner's Urdu renderings are labelled **بچوں کے لیے آسان مفہوم** and are not represented as Kanz-ul-Iman or any other translator's verbatim wording.
+
+The animal-care account remains located as **Sunan Abi Dawud 2549** on the Sunnah.com numbering system. The page identifies the in-book locator as Book 15, Hadith 73 and shows an older English numbering reference of Book 14, Hadith 2543. Its grading note is qualified/limited; it is not treated in this course register as an unqualified certification of the complete report. The learner manuscript uses an easy summary, not a verbatim translation. The Arabic matn, all routes/variants, printed edition, numbering convention, grading authority and suitability of the child-level summary require qualified Hadith review.
+
+**Sahih al-Bukhari 4569** is retained as the locator for the report from Ibn Abbas concerning the Prophet ﷺ looking towards the sky and reciting the passage from Aal 'Imran 3:190. The consulted online record identifies it as Book 65, Hadith 91; its deprecated English numbering is Volume 6, Book 60, Hadith 93. The edition selected for the final book must be stated consistently.
+
+No Chapter 02 reference is advanced to **VERIFIED**. The selected printed Mushaf, Kanz-ul-Iman edition, Hadith printed editions and qualified tafsir/Aqeedah/Hadith review remain outstanding. Online locators do not replace those checks.
