@@ -105,7 +105,7 @@ Following comparison with Course C's complete teaching units, the Course D [Chap
 
 D08 has been created as a v0.1 Urdu-first working package with an instructor guide, preliminary source dossier, pending-work record and two original SVGs. The chapter focuses on AI-content verification, adolescent privacy, consent, proportionate oversight and a family agreement. It does not repeat C05's foundational digital-risk lesson or D05's broad digital ethics.
 
-D08 SVG source files are committed, but Inkscape rendering and visual inspection are still pending; no internal visual QA is claimed for them yet. D05 and D06 have now completed v0.2 pedagogical retrofits. D01–D10 are now v0.2 teaching-unit packages and must continue to follow the Course D teaching standard. D-OUTLINE v1.1 remains formally unapproved; no source is VERIFIED-FOR-SCOPE and no named reviewer or publication approval is implied.
+D08 SVG source files have since been rendered and visually inspected; their internal visual QA is recorded in the D08 chapter index. D05 and D06 have completed v0.2 pedagogical retrofits. D01–D10 are now v0.2 teaching-unit packages and must continue to follow the Course D teaching standard. D-OUTLINE v1.1 remains formally unapproved; no source is VERIFIED-FOR-SCOPE and no named reviewer or publication approval is implied.
 
 
 ## D09 teaching-unit package — 25 December 2026
