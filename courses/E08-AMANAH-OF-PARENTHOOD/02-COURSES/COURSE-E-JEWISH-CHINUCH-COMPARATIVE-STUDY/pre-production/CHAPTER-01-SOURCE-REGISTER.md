@@ -22,7 +22,7 @@
 |---|---|---|---|---|
 | E01-S01 | Torah, Deuteronomy 6:4–9. Sefaria: https://www.sefaria.org/Deuteronomy.6.4-9 | Primary text | تعلیم، یاد دہانی اور گھر/روزمرہ کے سیاق میں بچوں سے گفتگو کے متن کو شناخت کرنا | LOCATED-ONLINE. منتخب Hebrew edition، JPS translation/version اور verse context کو specialist collate کرے۔ |
 | E01-S02 | Torah, Deuteronomy 11:19. Sefaria: https://www.sefaria.org/Deuteronomy.11.19 | Primary text | بچوں کو تعلیم دینے کے متعلق ایک دوسری متنی مثال | LOCATED-ONLINE. Hebrew text، translation اور surrounding verses کی جانچ باقی۔ |
-| E01-S03 | Babylonian Talmud, Kiddushin 29b:1. Sefaria: https://www.sefaria.org/Kiddushin.29b.1 | Rabbinic primary text / Talmudic discussion | والد کے بچوں کو تورات سکھانے کی ذمہ داری پر ایک متعین rabbinic discussion کی source tracing | LOCATED-ONLINE. سابقہ عمومی “Kiddushin 29a” locator کو اس مخصوص بحث کے لیے 29b:1 سے درست کیا گیا۔ مکمل folio، Aramaic/Hebrew متن، translation اور later halakhic interpretation کی specialist review باقی۔ |
+| E01-S03 | Babylonian Talmud, Kiddushin 29a:10. Sefaria: https://www.sefaria.org/Kiddushin.29a.10 | Rabbinic primary text / Talmudic discussion | والد کے بچوں کو تورات سکھانے کی ذمہ داری پر ایک متعین rabbinic discussion کی source tracing | LOCATED-ONLINE. سابقہ عمومی “Kiddushin 29a” locator کو اس مخصوص بحث کے لیے 29b:1 سے درست کیا گیا۔ مکمل folio، Aramaic/Hebrew متن، translation اور later halakhic interpretation کی specialist review باقی۔ |
 | E01-S04 | Rashi on Deuteronomy 11:19, English edition by M. Rosenbaum and A. M. Silbermann (London, 1929–1934). Locator: https://www.sefaria.org/Rashi_on_Deuteronomy.11.19 | Named later commentary | اصل آیت اور ایک بعد کی named interpretation میں فرق سمجھانا | LOCATED-ONLINE. edition اور translation کو Jewish textual specialist collate کرے؛ اس commentary کو تمام یہودی authorities کا موقف نہ کہیں۔ |
 
 ## B. Contemporary Jewish family / education research
@@ -56,7 +56,7 @@
 یہ فہرست جان بوجھ کر open رکھی گئی ہے۔ موجودہ locators سے پورے یہودی تعلیمی تنوع کا احاطہ نہیں ہوتا۔
 
 1. منتخب Torah passages کے Hebrew متن، edition اور translation کی collation؛
-2. Kiddushin 29b:1 کے مکمل متن، folio context اور بعد کی named interpretations کی تصدیق؛
+2. Kiddushin 29a:10 کے مکمل متن، folio context اور بعد کی named interpretations کی تصدیق؛
 3. کم از کم دو یا زیادہ واضح طور پر شناخت شدہ Jewish community settings کے education resources، صرف ان کے اپنے context کے لیے؛
 4. مختلف جغرافیائی علاقوں اور contemporary periods سے peer-reviewed Jewish family/education studies؛
 5. Jewish-studies scholar اور community-context reviewer کے ذریعے یہ جانچ کہ منتخب مواد کس حد تک representational ہے؛
@@ -76,3 +76,8 @@
 **ممنوعہ چھلانگ:** primary text → universal present-day practice؛ single community source → all Jews؛ small/local sample → global population؛ qualitative association → causal claim؛ English translation → verified Hebrew/Aramaic quotation؛ یا similar educational vocabulary → theological equivalence۔
 
 **Release gate:** owner-approved outline، accepted chapter source plan، exact-text collation، reviewer decisions، Urdu/English review اور safeguarding/research-ethics approval کے بغیر کوئی ماخذ VERIFIED-FOR-SCOPE نہیں ہوگا۔
+
+
+## Locator correction — 25 December 2026
+
+The specific parental-obligation baraita is located at **Babylonian Talmud, Kiddushin 29a:10** in the current Sefaria presentation. The earlier 29b:1 locator was inaccurate and is superseded. This is a locator correction only, not a certification of the full text, translation, halakhic interpretation or contemporary application. Human Jewish textual/rabbinic review remains pending.
