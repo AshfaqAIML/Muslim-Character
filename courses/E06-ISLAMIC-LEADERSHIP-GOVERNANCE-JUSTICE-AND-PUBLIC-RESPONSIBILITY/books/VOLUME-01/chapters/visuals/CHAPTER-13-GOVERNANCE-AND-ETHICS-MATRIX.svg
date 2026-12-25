@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">ادارہ جاتی حکمرانی اور اخلاقی ذمہ داری</title>
+<desc id="desc">مرکزی ادارہ جاتی مقصد کے گرد چھ ستون: امانت، عدل، شوریٰ، قانونی تعمیل، اعلیٰ معیار اور جواب دہی۔ ہر ستون کے ساتھ عملی ثبوت کی مثال دی گئی ہے۔</desc>
+<rect width="1200" height="760" rx="24" fill="#f7f5ef"/>
+<text x="600" y="62" text-anchor="middle" font-size="34" font-family="Noto Naskh Arabic, serif" fill="#172b3a">ادارہ جاتی حکمرانی اور اخلاقی ذمہ داری</text>
+<rect x="390" y="112" width="420" height="110" rx="20" fill="#172b3a"/>
+<text x="600" y="158" text-anchor="middle" font-size="30" font-family="Noto Naskh Arabic, serif" fill="#ffffff">ادارے کا مقصد</text>
+<text x="600" y="190" text-anchor="middle" font-size="18" font-family="sans-serif" fill="#dce7ec">Mission · people · public value</text>
+<g font-family="Noto Naskh Arabic, serif" text-anchor="middle">
+<g><rect x="50" y="300" width="330" height="145" rx="18" fill="#e4eee9" stroke="#497c68" stroke-width="3"/><text x="215" y="350" font-size="28" fill="#172b3a">امانت</text><text x="215" y="390" font-size="18" fill="#34495e">اختیار اور اثاثوں کا ریکارڈ</text></g>
+<g><rect x="435" y="300" width="330" height="145" rx="18" fill="#e8edf5" stroke="#536d91" stroke-width="3"/><text x="600" y="350" font-size="28" fill="#172b3a">عدل</text><text x="600" y="390" font-size="18" fill="#34495e">منصفانہ معیار اور اپیل</text></g>
+<g><rect x="820" y="300" width="330" height="145" rx="18" fill="#f4eadb" stroke="#a4773c" stroke-width="3"/><text x="985" y="350" font-size="28" fill="#172b3a">شوریٰ</text><text x="985" y="390" font-size="18" fill="#34495e">اجلاس اور مشاورت کا ریکارڈ</text></g>
+<g><rect x="50" y="510" width="330" height="145" rx="18" fill="#f4eadb" stroke="#a4773c" stroke-width="3"/><text x="215" y="560" font-size="28" fill="#172b3a">تعمیل</text><text x="215" y="600" font-size="18" fill="#34495e">قانون اور ضابطے</text></g>
+<g><rect x="435" y="510" width="330" height="145" rx="18" fill="#e4eee9" stroke="#497c68" stroke-width="3"/><text x="600" y="560" font-size="28" fill="#172b3a">اعلیٰ معیار</text><text x="600" y="600" font-size="18" fill="#34495e">حفاظت اور بہتری کے اشاریے</text></g>
+<g><rect x="820" y="510" width="330" height="145" rx="18" fill="#e8edf5" stroke="#536d91" stroke-width="3"/><text x="985" y="560" font-size="28" fill="#172b3a">جواب دہی</text><text x="985" y="600" font-size="18" fill="#34495e">شکایت، آڈٹ، اصلاح</text></g>
+</g>
+<g stroke="#52616b" stroke-width="4" fill="none"><path d="M600 222 V270 M215 270 H985 M215 270 V290 M600 270 V290 M985 270 V290 M215 445 V500 M600 445 V500 M985 445 V500"/></g>
+<text x="600" y="710" text-anchor="middle" font-size="17" font-family="sans-serif" fill="#52616b">Values become credible through policies, responsibilities and evidence.</text>
+</svg>

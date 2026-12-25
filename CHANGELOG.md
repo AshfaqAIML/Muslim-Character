@@ -1423,3 +1423,14 @@ This is a planning release. No textbook manuscripts are marked complete or schol
 - Updated Chapter 12 outline status, chapter index, E06 course README, central progress dashboard and changelog.
 - E06 first-draft repository count after Chapter 12: **11/16 learner manuscripts, 11/16 instructor keys, 11/16 preliminary source registers and 22 SVG working assets; 0 approved manuscripts.** Chapter 01 remains excluded until its prior package is integrated and read back.
 - Qualified Sunni Hanafi/Ahl-e-Sunnat, hadith, tafsir, women’s history, waqf, political historiography, contemporary scholarly-spectrum, legal-scope, educational, Urdu/Arabic, safeguarding and accessibility review remain open. DOCX/PDF and CMS integration are not claimed.
+
+
+## 25 December 2026 — E06 Chapter 13 initial Urdu-first working package
+
+- Added **Leadership in Modern Institutions — جدید اداروں میں قیادت** as the next E06 chapter package in syllabus order.
+- Added the learner manuscript, separate instructor answer key, preliminary source register, two original SVG working assets, package README and chapter-specific pending-work checklist.
+- Covered mosque committees, school boards, NGOs, businesses, public institutions and professions; translating Islamic ethics into policies and controls; compliance plus excellence; institutional life-cycle; governance; succession and a practical institution-builder plan.
+- Distinguished modern institutional structures from classical institutions and avoided jurisdiction-specific legal conclusions or fatwas. No Qur'anic or Hadith wording is quoted; all source leads remain UNVERIFIED.
+- Updated the Chapter 13 outline status, Volume I chapter index, E06 course README, progress dashboard and changelog.
+- E06 repository first-draft count after Chapter 13: **12/16 learner manuscripts, 12/16 instructor keys, 12/16 preliminary source registers and 24 SVG working assets; 0 approved manuscripts.** Chapter 01 remains excluded until its earlier package is integrated and read back.
+- Qualified Sunni Hanafi/Ahl-e-Sunnat, Islamic governance, modern institutional/legal, educational, Urdu/Arabic, safeguarding, privacy, SVG rendering/accessibility and publication review remain open. D-03 and D-04 remain curriculum-owner decisions. DOCX/PDF and CMS integration are not claimed.

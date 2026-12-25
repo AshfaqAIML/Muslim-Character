@@ -21,7 +21,7 @@
 | 10 | Financial Accountability and Public Resources | Initial seven-file Urdu-first working package committed | [Learner manuscript](CHAPTER-10-FINANCIAL-ACCOUNTABILITY-AND-PUBLIC-RESOURCES.md) | [Answer key](answer-keys/CHAPTER-10-ANSWER-KEY.md) |
 | 11 | Rights, Protection and Human Dignity | Initial seven-file Urdu-first working package committed | [Learner manuscript](CHAPTER-11-RIGHTS-PROTECTION-AND-HUMAN-DIGNITY.md) | [Answer key](answer-keys/CHAPTER-11-ANSWER-KEY.md) |
 | 12 | Women and Leadership in Islamic History | Initial seven-file Urdu-first working package committed | [Learner manuscript](CHAPTER-12-WOMEN-AND-LEADERSHIP-IN-ISLAMIC-HISTORY.md) | [Answer key](answer-keys/CHAPTER-12-ANSWER-KEY.md) |
-| 13 | Leadership in Modern Institutions | Outline only | — | — |
+| 13 | Leadership in Modern Institutions | Initial seven-file Urdu-first working package committed | [Learner manuscript](CHAPTER-13-LEADERSHIP-IN-MODERN-INSTITUTIONS.md) | [Answer key](answer-keys/CHAPTER-13-ANSWER-KEY.md) |
 | 14 | Community Leadership and Service | Outline only | — | — |
 | 15 | The Ethics of Authority | Outline only | — | — |
 | 16 | Building Responsible Future Leaders | Outline only | — | — |
@@ -318,3 +318,17 @@ Chapter 12 covers women's documented scholarship, teaching, waqf and business le
 The chapter cross-refers to Chapters 03–05 and 11 for justice, shura, accountability and rights; it connects with C06 for women's lives and contributions while retaining E06's governance focus. Historical occurrence, juristic permissibility and modern constitutional law are kept as distinct questions.
 
 All Qur'anic, Hadith, classical, historical and modern academic leads remain UNVERIFIED. Bukhari 4425, the Hudaybiyyah/Umm Salamah report, A'ishah's selected scholarly reports, women waqf records and biographies of Fatima al-Fihri, Zubaydah, Shajar al-Durr and Razia Sultan require exact source collation and specialist review. Both SVGs are embedded in the learner manuscript. Visual rendering/accessibility, Urdu/Arabic, educational, scholarly and legal-scope reviews remain open. DOCX/PDF and CMS integration are not performed.
+
+
+## Chapter 13 deliverables
+
+- Learner manuscript: CHAPTER-13-LEADERSHIP-IN-MODERN-INSTITUTIONS.md
+- Instructor answer key: answer-keys/CHAPTER-13-ANSWER-KEY.md
+- Preliminary source register: source-registers/CHAPTER-13-SOURCE-REGISTER.md
+- Visuals: visuals/CHAPTER-13-INSTITUTION-BUILDER-ROADMAP.svg and visuals/CHAPTER-13-GOVERNANCE-AND-ETHICS-MATRIX.svg
+- Package README: CHAPTER-13-README.md
+- Pending-work checklist: pending-work/CHAPTER-13-PENDING-WORK.md
+
+## Chapter 13 scope controls
+
+Chapter 13 follows the controlling outline: modern institutional settings; the integration of Islamic ethics into modern structures; compliance plus excellence; and the institution-builder's path. It distinguishes mosque committees, school boards, NGOs, businesses, public institutions and professions. It does not equate modern organisations with classical institutions or issue jurisdiction-specific legal advice or fatwas. All source leads remain UNVERIFIED. Both SVGs are embedded in the learner manuscript; actual rendering and accessibility QA remain open.

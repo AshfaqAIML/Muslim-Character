@@ -2,7 +2,7 @@
 
 **School E — Islamic Civilisation, Leadership and the Future** · Permanent course ID E06
 
-This is the E06 course architecture and manuscript workspace. The course has 16 controlling chapter outlines. **Chapters 02–12 now have initial Urdu-first working packages**; the other chapters remain at their documented planning stages. No manuscript has been approved or published.
+This is the E06 course architecture and manuscript workspace. The course has 16 controlling chapter outlines. **Chapters 02–13 now have initial Urdu-first working packages**; the other chapters remain at their documented planning stages. No manuscript has been approved or published.
 
 ## Documents
 
@@ -18,7 +18,7 @@ This is the E06 course architecture and manuscript workspace. The course has 16 
 - Planned volumes: 1 · Planned chapters: 16
 - Target age: 17+ · Prerequisites: A03, B01, D01 and E01
 - Language: Urdu-first; Arabic source text only after verification; limited English support
-- Current first-draft repository count: 11/16 learner manuscripts; 11/16 instructor keys; 11/16 preliminary source registers; 22 SVG working assets; 0 approved manuscripts
+- Current first-draft repository count: 12/16 learner manuscripts; 12/16 instructor keys; 12/16 preliminary source registers; 24 SVG working assets; 0 approved manuscripts
 - Chapter 02 package: learner manuscript, separate answer key, preliminary source register, two SVG working assets, README and pending-work checklist
 - Chapter 03 package: learner manuscript, separate answer key, preliminary source register, two SVG working assets, README and pending-work checklist
 - Chapter 04 package: learner manuscript, separate answer key, preliminary source register, two SVG working assets embedded in the learner manuscript, README and pending-work checklist
@@ -165,3 +165,14 @@ See [E06-PROGRESS.md](../../progress-status/09-progress-tracking/E06-PROGRESS.md
 - C06 is cross-referenced for women's lives and contributions; E06 retains governance and public-responsibility scope.
 - All source entries remain UNVERIFIED. Urdu/Arabic, educational, safeguarding, SVG rendering/accessibility and publication review remain open.
 - DOCX/PDF and website/CMS integration have not been performed.
+
+
+## Chapter 13 review state
+
+- The chapter distinguishes modern institutional types, governance from management, legal compliance from excellence, and ethical principles from the controls that operationalise them.
+- Mosque committees, school boards, NGOs, businesses, public institutions and professions are treated as different settings; local legal structures are not universalised.
+- The institution-builder pathway includes need identification, consultation, legal/administrative formation, initial service, stabilisation, responsible growth and succession/renewal.
+- No Qur'anic or Hadith wording is quoted. All Qur'anic, Hadith, classical and modern research leads remain UNVERIFIED pending printed-source collation and specialist review.
+- Qualified Sunni Hanafi/Ahl-e-Sunnat, Islamic governance, modern institutional/legal, educational, Urdu/Arabic, safeguarding, privacy and publication reviews remain open.
+- Two SVGs are embedded in the learner manuscript; native render, RTL, mobile, print and assistive-technology QA remain open.
+- DOCX/PDF and website/CMS integration have not been performed. D-03 and D-04 remain curriculum-owner decisions.

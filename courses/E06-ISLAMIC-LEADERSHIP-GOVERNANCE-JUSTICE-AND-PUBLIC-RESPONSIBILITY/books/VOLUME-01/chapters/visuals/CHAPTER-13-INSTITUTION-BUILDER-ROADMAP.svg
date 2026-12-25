@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+<title id="title">ادارہ سازی کا مرحلہ وار راستہ</title>
+<desc id="desc">سات مربوط مراحل: ضرورت کی شناخت، مشاورت، قانونی و انتظامی تشکیل، ابتدائی خدمت، استحکام، ذمہ دارانہ توسیع، اور جانشینی و تجدید۔</desc>
+<rect width="1200" height="720" rx="24" fill="#f7f5ef"/>
+<text x="600" y="62" text-anchor="middle" font-size="34" font-family="Noto Naskh Arabic, serif" fill="#172b3a">ادارہ سازی کا مرحلہ وار راستہ</text>
+<text x="600" y="98" text-anchor="middle" font-size="18" font-family="sans-serif" fill="#52616b">A learning framework — not a mandatory legal sequence</text>
+<g font-family="Noto Naskh Arabic, serif" text-anchor="middle" fill="#172b3a">
+<g><rect x="70" y="155" width="280" height="130" rx="18" fill="#e4eee9" stroke="#497c68" stroke-width="3"/><text x="210" y="205" font-size="26">ضرورت کی شناخت</text><text x="210" y="242" font-size="17">مسئلہ اور مقصد</text></g>
+<g><rect x="460" y="155" width="280" height="130" rx="18" fill="#e8edf5" stroke="#536d91" stroke-width="3"/><text x="600" y="205" font-size="26">مشاورت</text><text x="600" y="242" font-size="17">متاثرہ افراد کی آواز</text></g>
+<g><rect x="850" y="155" width="280" height="130" rx="18" fill="#f4eadb" stroke="#a4773c" stroke-width="3"/><text x="990" y="205" font-size="26">تشکیل</text><text x="990" y="242" font-size="17">قانون، اختیار، پالیسی</text></g>
+<g><rect x="850" y="410" width="280" height="130" rx="18" fill="#e4eee9" stroke="#497c68" stroke-width="3"/><text x="990" y="460" font-size="26">ابتدائی خدمت</text><text x="990" y="497" font-size="17">محدود پیمانہ، جانچ</text></g>
+<g><rect x="460" y="410" width="280" height="130" rx="18" fill="#e8edf5" stroke="#536d91" stroke-width="3"/><text x="600" y="460" font-size="26">استحکام</text><text x="600" y="497" font-size="17">معیار اور جواب دہی</text></g>
+<g><rect x="70" y="410" width="280" height="130" rx="18" fill="#f4eadb" stroke="#a4773c" stroke-width="3"/><text x="210" y="460" font-size="26">توسیع</text><text x="210" y="497" font-size="17">صلاحیت کے مطابق</text></g>
+</g>
+<path d="M350 220 H450 M740 220 H840 M990 285 V400 M850 475 H750 M460 475 H360" stroke="#34495e" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M438 210 L455 220 L438 230 M828 210 L845 220 L828 230 M980 390 L990 407 L1000 390 M760 465 L743 475 L760 485 M370 465 L353 475 L370 485" stroke="#34495e" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="360" y="590" width="480" height="74" rx="16" fill="#172b3a"/>
+<text x="600" y="620" text-anchor="middle" font-size="25" font-family="Noto Naskh Arabic, serif" fill="#ffffff">جانشینی، تجدید اور تسلسل</text>
+<text x="600" y="646" text-anchor="middle" font-size="16" font-family="sans-serif" fill="#dce7ec">Continuity beyond the founder</text>
+</svg>
