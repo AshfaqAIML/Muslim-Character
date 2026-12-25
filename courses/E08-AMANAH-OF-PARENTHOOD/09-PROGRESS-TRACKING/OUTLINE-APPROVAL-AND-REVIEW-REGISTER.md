@@ -81,7 +81,7 @@ For each decision, record the decision-maker, role/authority, date, outline vers
 
 | Chapter | Proposed subject | Owner decision | Specialist roles required before manuscript |
 |---|---|---|---|
-| D01 | Supporting Developmental Variation: Parent Communication and Autonomy | PENDING | Adolescent-development specialist; education specialist; safeguarding; Urdu |
+| D01 | Supporting Developmental Variation: Parent Communication and Autonomy | DRAFT-AUTHORIZED (owner direction, 25 Dec 2026; D01 working draft only) | Adolescent-development specialist; educational/clinical psychologist; disability-inclusion and education specialist; family educator; safeguarding; Urdu/accessibility; qualified Islamic-ethics scholar for any retained Qur'anic interpretation |
 | D02 | Biological Puberty, Fiqh Bulūgh and Civil Status: A Parent-Communication Boundary Lab | PENDING | Qualified Hanafi mufti/scholar; adolescent-health professional; jurisdiction-specific legal reviewer; Urdu/Arabic |
 | D03 | Reproductive-Health Conversations: Privacy, Dignity and Professional Referral | DRAFT-AUTHORIZED (owner direction, 25 Dec 2026; draft only) | Adolescent-health professional; safeguarding; privacy; qualified Hanafi scholar for religious boundary; Urdu |
 | D04 | Adolescent Distress: Supportive Conversation and Referral Navigation | DRAFT-AUTHORIZED (owner direction, 25 Dec 2026; draft only) | Child/adolescent psychiatrist or clinical psychologist; adolescent-medicine clinician; safeguarding; social worker/service navigator; privacy; Urdu |
@@ -338,3 +338,10 @@ The Course D [Chapter Development and Teaching Standard](../02-COURSES/COURSE-D-
 This direction does not approve legal capacity, guardianship, banking, credit, investment or family-law advice. Disability-related support and limited guardianship must be described only within exact statutory/source boundaries and referred for qualified legal review. The chapter is not investment advice or a recommendation to open accounts, borrow, invest or transact.
 
 No named reviewer is appointed; source-plan acceptance, source certification, specialist review, Urdu/accessibility review, platform integration and publication approval remain pending. D10 remains PENDING.
+
+
+## D01 limited working-draft direction — 25 December 2026
+
+Following completion of Course C Chapter 08, the curriculum owner directed continuation with “nxt”. This records a limited D01 v0.1 working-package exception only: retrofit the existing learner manuscript, instructor answer key, preliminary source register and two chapter-specific SVG assets to the Course D Chapter Development and Teaching Standard. The existing D01 artefacts are not treated as approved merely because they predate this entry.
+
+This direction does not approve D-OUTLINE v1.1 or the wider Course D architecture; accept the source plan; appoint reviewers; certify any source; provide clinical, educational, safeguarding, legal or religious sign-off; authorise DOCX/PDF exports, platform integration or publication. Required adolescent-development, educational/clinical psychology, disability-inclusion/education, family education, safeguarding, Urdu/accessibility and (for Qur'anic interpretation) qualified Islamic-ethics review remain unassigned. The chapter must remain non-diagnostic and must not repeat general adolescent-development or puberty instruction owned by C03/C05. No source is VERIFIED-FOR-SCOPE.
