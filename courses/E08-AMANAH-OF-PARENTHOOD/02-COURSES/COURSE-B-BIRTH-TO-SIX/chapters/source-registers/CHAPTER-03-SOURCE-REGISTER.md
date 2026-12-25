@@ -53,3 +53,14 @@
 - Check the current consolidated IMS Act, Rules and any later notifications with a qualified legal reviewer; do not infer an individual legal violation from a social post.
 - Recheck whether any updated WHO document supersedes the 2009 health-professional tool before using its scope in instructor materials.
 - Complete Urdu, privacy, safeguarding and accessibility review.
+
+
+## Research addendum — 25 December 2026
+
+| ID | Exact source and issuing body | Date / version | Type / jurisdiction | Intended use in B03 | Verification state and limits |
+|---|---|---|---|---|---|
+| B03-S12 | World Health Organization, *Marketing of breast-milk substitutes: national implementation of the International Code, status report 2026*. https://www.who.int/publications/i/item/9789240122758 | 14 May 2026; 74 pages | WHO global status report; 194 Member States | Current global context for policy literacy about Code implementation, labelling, promotion, health-system safeguards, monitoring and enforcement. It strengthens the chapter's point that marketing claims must be distinguished from independent health guidance. | Official WHO publication page consulted. This is global analysis, not an India-specific compliance opinion and not evidence that a named product or post violates law. Country-specific findings require exact report-page reconciliation and legal/regulatory review. |
+
+**Claim map update:** Commercial promotion and digital marketing are recognised infant-feeding public-health policy concerns [B03-S07, B03-S10, B03-S12]. The 2026 WHO report is used only for global context. It must not be turned into a specific claim about an Indian business, influencer, product or legal violation.
+
+**Research log update:** 25 December 2026 — located and collated WHO's 2026 Code implementation status report. No source status changed to VERIFIED-FOR-SCOPE; specialist and legal/regulatory review remain open.
