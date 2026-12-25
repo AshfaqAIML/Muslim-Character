@@ -232,7 +232,7 @@ Bava Kamma 80a میں shevua ha-ben اور yeshu’a ha-ben کا ذکر آتا �
 
 ## Hollekreisch — medieval Ashkenazi setting
 
-Deracheha medieval Ashkenazi context میں Hollekreisch کا ذکر کرتی ہے۔ Maharam Mintz 19 کے حوالے سے secular/روزمرہ نام کے استعمال کی explanation زیرِ بحث آتی ہے۔ مضمون Rav Yosef Juspa Ha-Levi کی Worms community description بھی پیش کرتا ہے، جس میں ولادت کے بعد عورتوں کی gathering، خاندان اور پڑوسیوں کی شرکت، اور بچی کا نام پکارنے کی روایت کا ذکر ہے۔ [E03-S10]
+Deracheha medieval Ashkenazi context میں Hollekreisch کا ذکر کرتی ہے۔ Maharam Mintz 19 کے حوالے سے secular/روزمرہ نام کے استعمال کی explanation زیرِ بحث آتی ہے۔ مضمون Rav Yosef Juspa Ha-Levi کی Worms community description بھی پیش کرتا ہے، جس میں ولادت کے بعد عورتوں کی gathering، خاندان اور پڑوسیوں کی شرکت، اور بچی کا نام پکارنے کی روایت کا ذکر ہے۔ [E03-S08; E03-S10]
 
 یہ مثال ایک اہم اجتماعی پہلو دکھاتی ہے: birth ritual صرف بچے کا نام رکھنے کا عمل نہیں ہو سکتا؛ اس میں ماں، خواتین رشتہ داروں، پڑوسیوں اور community support کی شرکت بھی شامل ہو سکتی ہے۔ مگر اس تاریخی Worms source کو ہر Ashkenazi خاندان یا آج کے تمام Ashkenazi معاشرے پر لاگو نہ کریں۔
 
@@ -242,7 +242,7 @@ Deracheha بعض Iraqi Jewish communities میں بچی کی پیدائش کے �
 
 ## Zeved ha-bat — بعض Sephardi communities
 
-Deracheha کے مطابق zeved ha-bat بعض Sephardi communities میں معروف رہی ہے اور اس کی ایک historical liturgical reference Siddur Me’ah Berachot (1687)، صفحات 181–182 میں درج ہے۔ مضمون اس تقریب میں biblical verses، دعاؤں اور بچی کے نام کے اعلان کا ذکر کرتا ہے۔ وہ یہ بھی بیان کرتا ہے کہ بعض contemporary families اضافی اشعار، دعائیں یا divrei Torah شامل کرتی ہیں۔ [E03-S10]
+Deracheha کے مطابق zeved ha-bat بعض Sephardi communities میں معروف رہی ہے اور اس کی ایک historical liturgical reference Siddur Me’ah Berachot (1687)، صفحات 181–182 میں درج ہے۔ مضمون اس تقریب میں biblical verses، دعاؤں اور بچی کے نام کے اعلان کا ذکر کرتا ہے۔ وہ یہ بھی بیان کرتا ہے کہ بعض contemporary families اضافی اشعار، دعائیں یا divrei Torah شامل کرتی ہیں۔ [E03-S09; E03-S10]
 
 یہاں احتیاط یہ ہے کہ “Sephardi” ایک وسیع تاریخی و ثقافتی شناخت ہے۔ مختلف علاقوں، زبانوں اور خاندانوں کی رسوم بدل سکتی ہیں۔ اس لیے درست جملہ یہ ہے کہ “Deracheha کے مطابق بعض Sephardi communities میں zeved ha-bat documented ہے”، نہ کہ “ہر Sephardi خاندان یہ رسم کرتا ہے۔”
 
