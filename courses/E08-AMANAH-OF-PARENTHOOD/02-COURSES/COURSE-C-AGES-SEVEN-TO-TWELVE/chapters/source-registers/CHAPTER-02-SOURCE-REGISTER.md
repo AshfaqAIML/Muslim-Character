@@ -84,3 +84,37 @@ No reviewer names, appointments or approvals are recorded.
 - SVGs: rendered at 1600 × 1100 with Inkscape and visually inspected for Nastaliq shaping, contrast, spacing and clipping; specialist and external accessibility review pending.
 - Course C outline: revised draft; formal approval pending.
 - Publication: NOT APPROVED.
+
+
+---
+
+## v0.2 research additions — communication, child voice and moral dialogue
+
+**Research check:** 25 December 2026. The following online sources were located and checked for the bounded claims listed. This update does not appoint reviewers or mark any source VERIFIED-FOR-SCOPE.
+
+| ID | Source | Bounded use | Status / limitation |
+|---|---|---|---|
+| C02-S08 | UNICEF Parenting, “How to talk to your kids about mental health,” https://www.unicef.org/parenting/mental-health/how-to-talk-to-kids-mental-health | Listen more than speaking; adult reaction matters; ask whether the child wants listening or advice. | LOCATED-ONLINE / TEXT-COLLATED for general conversation guidance. It is not a treatment protocol and the page is framed around mental-health conversations. |
+| C02-S09 | UNICEF Parenting, “How to support your child through a negative online experience,” https://www.unicef.org/parenting/child-care/supporting-child-negative-online-experience | Stay calm, listen without jumping to conclusions, reassure the child and avoid responses that may discourage future help-seeking. | LOCATED-ONLINE / TEXT-COLLATED for a digital-harm context only; not a complete safeguarding procedure. |
+| C02-S10 | UNICEF, “The Art of Parenting — Training Guide,” https://www.unicef.org/lac/media/27656/file/The%20Art%20of%20Parenting.pdf | Ask whether the child wants advice, listening or help solving a problem; let the child complete a point; reflect what was heard. | LOCATED-ONLINE; PDF text extract checked. Full page-image collation and regional adaptation review remain open. |
+| C02-S11 | UNICEF, “Talking with your children” (Eastern and Southern Africa resource), https://www.unicef.org/esa/media/14051/file/Talking%20with%20your%20children%20A5%20final%20%28web-ready%29.pdf | Honest and continuing conversations about sensitive topics; use trusted adults/resources where a caregiver needs support. | LOCATED-ONLINE; context-specific regional resource. Not treated as India-specific law or policy. |
+| C02-S12 | UNICEF, “How to communicate effectively with your young child,” https://www.unicef.org/parenting/child-care/9-tips-for-better-communication | Active and reflective listening; clear, respectful, developmentally accessible language. | Already listed as C02-S01; reaffirmed in current research. No duplicate claim added. |
+| C02-S13 | United Nations Committee on the Rights of the Child, General Comment No. 12 (2009), CRC/C/GC/12 | Child participation requires space to express views and due consideration according to age and maturity. | Already listed as C02-S05; retained as a rights interpretation, not a parenting script or transfer of adult responsibility. |
+
+### Updated claim boundaries
+
+- “Listen before explaining” is supported as a practical communication recommendation by UNICEF parenting resources; it is not a universal clinical law.
+- “Ask whether the child wants listening, advice or problem-solving” is a useful option, not a requirement that the child must choose or that the adult must always defer.
+- Child voice and participation do not mean the child bears responsibility for adult decisions, safeguarding or specialist assessment.
+- A parent may acknowledge feelings without endorsing an unverified factual account.
+- A disclosure of harm must not be handled as a moral debate, role-play or investigation by an unqualified parent/teacher.
+- The sources are international public guidance and are not substitutes for current Indian/Jammu and Kashmir safeguarding procedures, professional advice or qualified Hanafi/Ahl-e-Sunnat scholarship.
+
+### Research limitations and open work
+
+1. Full-text methodological appraisal of the moral-dialogue studies listed in v0.1 remains open; their abstracts do not establish causal effects or universal age-specific rules.
+2. No new theological ruling, tafsir summary, Hadith grading or legal conclusion is introduced in v0.2.
+3. The regional UNICEF resources are not treated as jurisdiction-specific Indian guidance.
+4. A safeguarding specialist must review the disclosure boundary and map it to the institution's current local procedure before publication.
+5. A qualified Sunni Hanafi/Ahl-e-Sunnat scholar must review all Qur'anic/Hadith wording, translation, context and religious implications.
+6. No source is VERIFIED-FOR-SCOPE. Reviewer appointments remain unassigned.
