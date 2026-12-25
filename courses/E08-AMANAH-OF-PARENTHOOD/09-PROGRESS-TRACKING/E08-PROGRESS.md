@@ -2,7 +2,7 @@
 
 **Last updated:** 25 December 2026  
 **Branch:** main  
-**State:** architecture created; C03/C04/C05 overlap desk audit complete; Courses A–E outline v1.1 revisions drafted (42/42); limited working-draft authorization is recorded for A01, A02, A03, A04, A05, A06, A07, A08, B01, B02, B03, B04, B05, B06, B07, B08, C01, C02, C03, C04, C05, C06, C07, C08, D01, D02, D03, D04, D05, D06, D07, D08, D09, D10, E01, E02, E03, E04, E05, E06, E07, E08 only; D02–D04 have limited v0.2 DRAFT-AUTHORIZED teaching-unit packages; no formal outline approvals or named reviewer appointments recorded.  
+**State:** architecture created; C03/C04/C05 overlap desk audit complete; Courses A–E outline v1.1 revisions drafted (42/42); limited working-draft authorization is recorded for A01, A02, A03, A04, A05, A06, A07, A08, B01, B02, B03, B04, B05, B06, B07, B08, C01, C02, C03, C04, C05, C06, C07, C08, D01, D02, D03, D04, D05, D06, D07, D08, D09, D10, E01, E02, E03, E04, E05, E06, E07, E08 only; D02–D04 and D08 have completed v0.2 DRAFT-AUTHORIZED teaching-unit expansions; D01–D08 are v0.2 Course D packages and D09–D10 remain v0.1; no formal outline approvals or named reviewer appointments recorded.  
 **Permanent catalogue status:** pending owner approval.
 
 ## Architecture inventory
@@ -28,7 +28,7 @@
 | A — Preconception and Pregnancy | 8 | 8 | 0 | 8 (A01–A08 v0.1) | 0 |
 | B — Birth to Six | 8 | 8 | 0 | 8 (B01–B08 v0.1) | 0 |
 | C — Ages Seven to Twelve | 8 | 8 | 0 | 8 (C01–C06 v0.2; C07–C08 v0.1) | 0 |
-| D — Adolescence to Adulthood | 10 | 10 | 0 | 10 (D01–D04 and D07 v0.2; D05–D06 and D08–D10 v0.1) | 0 |
+| D — Adolescence to Adulthood | 10 | 10 | 0 | 10 (D01–D08 v0.2; D09–D10 v0.1) | 0 |
 | E — Jewish Chinuch Comparative Study | 8 | 8 | 0 | 8 (E01–E03 and E05 v0.2; E04 and E06–E08 v0.1) | 0 |
 | **Total** | **42** | **42** | **0** | **42 DRAFT-AUTHORIZED chapter directions** | **0** |
 
@@ -340,3 +340,12 @@ The curriculum owner directed continuation to E08 with “nxt” after E07. E08 
 - 25 December 2026 — E06 internal SVG render QA completed: both existing diagrams were rendered at 1600 × 1100 with Inkscape and visually inspected; no visible clipping, text overlap or connector collision was found. E06 remains DRAFT-AUTHORIZED v0.1; independent Urdu/RTL, screen-reader and accessibility review remain open.
 
 - 25 December 2026 — E08 visual embedding harmonisation completed. Both previously rendered SVGs were embedded into the learner manuscript at the claim-decomposition/source-provenance lesson and the required-case verdict table. Relative paths, descriptive Urdu alt text and captions were added, and both references were read back from main. The SVG render/inspection record predates this embed update; no new DOCX/PDF export render or full-page inspection is claimed. All eight Course E learner manuscripts now contain 2/2 indexed SVGs. Independent Urdu/RTL and accessibility review remains pending.
+
+
+## Course D Chapter 08 teaching-unit upgrade — 25 December 2026
+
+D08 has been expanded in place from v0.1 to v0.2 under the Course D Chapter Development and Teaching Standard. The Urdu-first learner manuscript now includes a platform/AI claim audit sequence, AI companion boundaries, provenance/C2PA limitations, three additional fictional cases, a reusable Platform/AI Claim Audit Card and a Family Review Record. The instructor key provides a 110-minute session plan, detailed case answers, two timed practical activities, a model parent–teen dialogue, reporting-route distinctions and an eight-criterion 40-point rubric.
+
+The source register now contains ten preliminary references. The DPDP Act/Rules wording is tied to the official dated commencement notifications; Section 9 is scheduled in the 18-month commencement group from 13 November 2025 (13 May 2027), not yet reached on 25 December 2026. NCPCR's December 2026 social-media/gaming publication is a public-consultation draft, with comments invited through 20 January 2027; it is not reported as final binding law. The cybercrime guidance distinguishes 1930 financial cyber fraud from emergency response and other online harms.
+
+D08's two SVG sources remain present and embedded, but internal Inkscape render/visual inspection is still pending. No fresh SVG render QA is claimed. No source is VERIFIED-FOR-SCOPE; named AI/media-literacy, privacy/legal, child-safeguarding, adolescent-development, education, Urdu/RTL and accessibility reviews remain unassigned. D-OUTLINE v1.1 remains formally unapproved; DOCX/PDF, platform integration and publication remain pending.
