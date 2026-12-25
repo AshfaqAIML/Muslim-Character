@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100">
+<defs><style>
+.bg{fill:#f7f8fa}.title{font-family:'Noto Nastaliq Urdu','Noto Sans Arabic',sans-serif;font-size:48px;font-weight:700;fill:#162235}.sub{font-family:'Noto Sans',sans-serif;font-size:24px;fill:#455468}
+.head{font-family:'Noto Sans',sans-serif;font-size:28px;font-weight:700;fill:#17253b}.urdu{font-family:'Noto Nastaliq Urdu','Noto Sans Arabic',sans-serif;font-size:30px;fill:#17253b}.body{font-family:'Noto Nastaliq Urdu','Noto Sans Arabic',sans-serif;font-size:24px;fill:#35445a}.small{font-family:'Noto Sans',sans-serif;font-size:20px;fill:#516176}
+.card{fill:#fff;stroke:#d6dde6;stroke-width:2}.adult{fill:#e7edf5;stroke:#58718e;stroke-width:2}.child{fill:#fff;stroke:#9aaabc;stroke-width:2}.warning{fill:#fff4e5;stroke:#c58a35;stroke-width:2}.line{stroke:#71849b;stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round}
+</style></defs>
+<rect class="bg" width="1600" height="1100"/>
+<text class="title" x="800" y="90" text-anchor="middle" direction="rtl">بچے کی شرکت اور بالغ کی ذمہ داری کی حد</text>
+<text class="sub" x="800" y="135" text-anchor="middle">CHILD CONTRIBUTION ≠ ADULT ROLE TRANSFER · C08</text>
+<!-- adult ownership -->
+<rect class="adult" x="110" y="190" width="630" height="315" rx="24"/>
+<text class="head" x="425" y="245" text-anchor="middle">ADULT RESPONSIBILITY</text>
+<text class="urdu" x="425" y="310" text-anchor="middle" direction="rtl">بالغوں کے پاس رہنے والی ذمہ داریاں</text>
+<text class="body" x="425" y="365" text-anchor="middle" direction="rtl">حفاظت، علاج، مالی فیصلے، گھر کا انتظام</text>
+<text class="body" x="425" y="408" text-anchor="middle" direction="rtl">والدین کے اختلافات اور جذباتی سہارا</text>
+<text class="body" x="425" y="451" text-anchor="middle" direction="rtl">بنیادی نگہداشت اور آخری جواب دہی</text>
+<!-- child participation -->
+<rect class="child" x="860" y="190" width="630" height="315" rx="24"/>
+<text class="head" x="1175" y="245" text-anchor="middle">CHILD'S SUPPORTED PART</text>
+<text class="urdu" x="1175" y="310" text-anchor="middle" direction="rtl">بچے کی مناسب اور مدد یافتہ شرکت</text>
+<text class="body" x="1175" y="365" text-anchor="middle" direction="rtl">اپنی چیزوں کی دیکھ بھال، چھوٹا محفوظ کام</text>
+<text class="body" x="1175" y="408" text-anchor="middle" direction="rtl">سیکھنا، انتخاب بتانا، مدد مانگنا</text>
+<text class="body" x="1175" y="451" text-anchor="middle" direction="rtl">صلاحیت اور حالات کے مطابق عارضی تعاون</text>
+<!-- divider -->
+<path class="line" d="M740 345 H860"/><path class="line" d="M800 315 V375"/>
+<rect class="warning" x="250" y="570" width="1100" height="205" rx="24"/>
+<text class="head" x="800" y="620" text-anchor="middle">RED FLAGS: ROLE REVERSAL / PARENTIFICATION</text>
+<text class="urdu" x="800" y="676" text-anchor="middle" direction="rtl">جب بچہ بالغ کا متبادل بننے لگے</text>
+<text class="body" x="800" y="724" text-anchor="middle" direction="rtl">بنیادی نگہداشت · خاندان کی آمدنی · والدین کا ثالث · بالغ کا رازدار</text>
+<!-- bottom response -->
+<path class="line" d="M800 775 V830"/>
+<rect x="170" y="830" width="1260" height="155" rx="24" fill="#203b5e"/>
+<text x="800" y="885" text-anchor="middle" font-family="Noto Nastaliq Urdu,Noto Sans Arabic,sans-serif" font-size="36" font-weight="700" fill="#fff" direction="rtl">بوجھ بالغوں کو واپس دیں، بچے کی رائے سنیں، مناسب مدد حاصل کریں</text>
+<text x="800" y="938" text-anchor="middle" font-family="Noto Sans,sans-serif" font-size="23" fill="#e8eef6">Protect learning, rest, play, safety and the child's own development.</text>
+<text class="small" x="800" y="1040" text-anchor="middle">Illustrative boundary map · parentification is a non-diagnostic framework in this chapter</text>
+</svg>
