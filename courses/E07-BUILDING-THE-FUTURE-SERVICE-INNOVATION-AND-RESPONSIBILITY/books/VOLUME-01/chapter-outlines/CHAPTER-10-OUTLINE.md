@@ -102,3 +102,7 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 - This outline is a structural proposal; the manuscript writer may refine subtopic wording but must preserve the chapter's purpose, objectives and boundaries, or document the change.
 - Cross-references to other chapters in this course and to other courses must be preserved (see the course architecture's overlap register).
 - Urdu is the primary manuscript language; Arabic for revealed texts; English supplementary (Master Project Charter language policy).
+
+## First-pass review record — 25 December 2026
+
+The initial package was compared with this controlling outline. All three topics, nine subtopics, both key questions and the institution-diagnosis practical application are substantially represented. The learner manuscript now states the cross-course boundaries: E05 owns historical/civilisational institution study, E06 owns deeper leadership and governance, and E07 focuses on practical institutional continuity and responsible volunteering. The review is recorded at [CHAPTER-10-REVIEW-AND-QA.md](../chapters/reviews/CHAPTER-10-REVIEW-AND-QA.md). All source-register entries remain UNVERIFIED; religious, waqf/fiqh, legal, financial, governance, volunteer/employment, safeguarding, educational, Urdu, visual, accessibility, production and publication gates remain open. This review does not approve the chapter.
