@@ -2,8 +2,7 @@
 
 **Manuscript:** v0.2
 **Owner decision:** DRAFT-AUTHORIZED (25 December 2026; D02 working package only)
-**Status:** Working draft; not approved for delivery or publication  
-**Status:** Owner-directed working draft; not approved for publication
+**Status:** Working draft; not approved for delivery or publication
 
 ## Religious source work
 
