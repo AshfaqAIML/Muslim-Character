@@ -1,8 +1,8 @@
 # Course A — Chapter Production Index
 
 **Course:** E08 — Amanah of Parenthood / Course A — Preconception and Pregnancy  
-**Chapter frontier:** A05  
-**Status:** five owner-directed working drafts created; specialist approvals pending.
+**Chapter frontier:** A06  
+**Status:** six owner-directed working drafts created; specialist approvals pending.
 
 | Chapter | Learner manuscript | Instructor key | Source register | Visuals | Status |
 |---|---|---|---|---|---|
@@ -11,6 +11,7 @@
 | A03 | [Antenatal Information Navigation](CHAPTER-03-ANTENATAL-INFORMATION-NAVIGATION.md) | [Instructor answer key](answer-keys/CHAPTER-03-INSTRUCTOR-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-03-SOURCE-REGISTER.md) | [Source navigation map](visuals/CHAPTER-03-ANTENATAL-SOURCE-NAVIGATION.svg) · [Appointment support pathway](visuals/CHAPTER-03-APPOINTMENT-SUPPORT-PATHWAY.svg) | Working draft v0.1; all human review gates open |
 | A04 | [Maternal Nutrition Claims](CHAPTER-04-MATERNAL-NUTRITION-CLAIMS.md) | [Instructor answer key](answer-keys/CHAPTER-04-INSTRUCTOR-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-04-SOURCE-REGISTER.md) | [Nutrition claim audit](visuals/CHAPTER-04-NUTRITION-CLAIM-AUDIT.svg) · [Food access and referral map](visuals/CHAPTER-04-ACCESS-AND-REFERRAL-MAP.svg) | Working draft v0.1; all human review gates open |
 | A05 | [Perinatal Mental-Health Literacy](CHAPTER-05-PERINATAL-MENTAL-HEALTH-LITERACY.md) | [Instructor answer key](answer-keys/CHAPTER-05-INSTRUCTOR-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-05-SOURCE-REGISTER.md) | [Supportive response map](visuals/CHAPTER-05-SUPPORTIVE-RESPONSE-MAP.svg) · [Referral and safety pathway](visuals/CHAPTER-05-REFERRAL-AND-SAFETY-PATHWAY.svg) | Working draft v0.1; all human review gates open |
+| A06 | [Father Engagement and Shared-Care Plan](CHAPTER-06-FATHER-ENGAGEMENT-SHARED-CARE-PLAN.md) | [Instructor answer key](answer-keys/CHAPTER-06-INSTRUCTOR-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-06-SOURCE-REGISTER.md) | [Shared-care plan cycle](visuals/CHAPTER-06-SHARED-CARE-PLAN-CYCLE.svg) · [Weekly responsibility map](visuals/CHAPTER-06-WEEKLY-RESPONSIBILITY-MAP.svg) | Working draft v0.1; all human review gates open |
 
 ## Local editorial exports
 
@@ -18,4 +19,7 @@ A01's DOCX and PDF convenience editions were generated and visually inspected as
 
 ## Review and publication
 
-Owner directions to prepare A01, A02, A03, A04 and A05 are limited drafting authorisations, not formal programme approvals, reviewer appointments or scholarly sign-offs. Do not label any of these chapters “approved”, “verified” or “published” until the approval register and relevant reviewer decision records are complete. None is approved for publication or unsupervised clinical/religious advice.
+Owner directions to prepare A01, A02, A03, A04, A05 and A06 are limited drafting authorisations, not formal programme approvals, reviewer appointments or scholarly sign-offs. Do not label any of these chapters “approved”, “verified” or “published” until the approval register and relevant reviewer decision records are complete. None is approved for publication or unsupervised clinical/religious advice.
+
+
+A06's Markdown learner manuscript, instructor key, preliminary source dossier and two SVG source files were added as v0.1 working drafts. DOCX/PDF review exports have not yet been generated; source verification, specialist review, SVG rendering/accessibility review and publication approval remain open.
