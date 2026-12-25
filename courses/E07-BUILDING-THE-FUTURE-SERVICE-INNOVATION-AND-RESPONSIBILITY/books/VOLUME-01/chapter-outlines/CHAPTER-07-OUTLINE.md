@@ -106,3 +106,8 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 - This outline is a structural proposal; the manuscript writer may refine subtopic wording but must preserve the chapter's purpose, objectives and boundaries, or document the change.
 - Cross-references to other chapters in this course and to other courses must be preserved (see the course architecture's overlap register).
 - Urdu is the primary manuscript language; Arabic for revealed texts; English supplementary (Master Project Charter language policy).
+
+
+## Editorial review status — 25 December 2026
+
+A first-pass structural/editorial review has been recorded at [Chapter 07 Review and QA](../chapters/reviews/CHAPTER-07-REVIEW-AND-QA.md). All three official topics and the practical application are substantially represented in the initial learner draft. This review does not change the outline's unapproved status or close any source, specialist, technical, educational, safeguarding, visual, accessibility or publication gate.
