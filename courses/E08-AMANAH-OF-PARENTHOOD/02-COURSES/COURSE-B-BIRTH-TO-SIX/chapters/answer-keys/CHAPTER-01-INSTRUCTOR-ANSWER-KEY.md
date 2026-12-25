@@ -78,7 +78,7 @@ Use the urgent contact route provided by the treating facility or relevant local
 
 - Ask learners to bring only fictional or fully de-identified cases. Do not solicit personal birth records, infant photographs or family health histories.
 - Keep examples jurisdiction-sensitive. WHO recommendations are global guidance; NHM SSBSK is an Indian programme framework. Neither should be treated as a local district service directory.
-- The SSBSK 2026 PDF extraction contains inconsistencies in certain visit-schedule tables. Until the original page images and official implementation clarifications are reconciled, do not teach a numerical schedule from that PDF.
+- The NHM SSBSK programme webpage describes an integrated birth-to-three-year continuum and gives aggregate visit totals across that full period; those totals are not a newborn-only schedule. The 2026 PDF extraction also contains inconsistencies in some detailed visit-schedule tables. Until the original page images and official implementation clarifications are reconciled, do not teach a day-by-day schedule from that PDF or infer local implementation.
 - Do not imply that the family must independently detect illness. The appropriate emphasis is to know the named care contact, follow professional instructions and seek help when concerned.
 - Urdu reviewers should check that the translated terms distinguish “ہدایات”، “عمومی رہنمائی”، “طبی فیصلہ” and “ذمہ داری کی منتقلی” clearly.
 
