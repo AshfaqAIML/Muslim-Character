@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1120" viewBox="0 0 1600 1120" role="img" aria-labelledby="title desc">
+<title id="title">Adaptive postpartum plan: review and referral boundaries</title>
+<desc id="desc">Three response routes when everyday needs change, a health or safety concern arises, or a privacy boundary is crossed. The plan returns to a consent-based review.</desc>
+<defs>
+  <linearGradient id="header" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#17345d"/><stop offset="1" stop-color="#2d6680"/></linearGradient>
+  <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="5" stdDeviation="9" flood-color="#17345d" flood-opacity=".10"/></filter>
+  <style>
+    .en{font-family:'Inter','Arial',sans-serif;fill:#20334d}
+    .ur{font-family:'Noto Nastaliq Urdu','Noto Sans Arabic',sans-serif;fill:#20334d}
+    .muted{fill:#5d6e82}
+    .white{fill:#ffffff}
+    .small{font-size:22px}
+    .medium{font-size:26px}
+    .heading{font-size:31px;font-weight:700}
+    .card{fill:#ffffff;stroke:#dce5ee;stroke-width:2}
+    .line{stroke:#a8b8c9;stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round}
+  </style>
+</defs>
+<rect width="1600" height="1120" fill="#f4f7fb"/>
+<rect x="0" y="0" width="1600" height="138" fill="url(#header)"/>
+<text x="80" y="62" class="en white" font-size="39" font-weight="700">ADAPTIVE PLAN &amp; CARE BOUNDARIES</text>
+<text x="80" y="111" class="ur white" font-size="29" text-anchor="start" direction="rtl">بدلتے حالات اور نگہداشت کی حدود</text>
+<text x="1510" y="77" class="en white" font-size="19" text-anchor="end">E08 · COURSE A · CHAPTER 08</text>
+
+<rect x="280" y="174" width="1040" height="118" rx="24" fill="#e7f0f7" stroke="#c9dbe9" stroke-width="2"/>
+<text x="800" y="222" class="en" font-size="29" font-weight="700" text-anchor="middle">HAS A NEED, CIRCUMSTANCE OR CONCERN CHANGED?</text>
+<text x="800" y="269" class="ur" font-size="34" font-weight="700" text-anchor="middle" direction="rtl">کیا ضرورت، حالات یا کوئی تشویش بدل گئی ہے؟</text>
+
+<path d="M800 292 V330 M280 330 H1320 M280 330 V370 M800 330 V370 M1320 330 V370" class="line"/>
+<g filter="url(#shadow)">
+  <rect class="card" x="70" y="370" width="470" height="390" rx="24"/>
+  <rect x="70" y="370" width="470" height="15" rx="7" fill="#55856f"/>
+  <text x="305" y="430" class="en heading" text-anchor="middle">EVERYDAY NEEDS CHANGE</text>
+  <text x="305" y="479" class="ur" font-size="30" text-anchor="middle" direction="rtl">روزمرہ ضرورت بدل گئی</text>
+  <circle cx="130" cy="545" r="8" fill="#55856f"/>
+  <text x="160" y="553" class="en medium">Ask what is now welcome.</text>
+  <text x="490" y="594" class="ur" font-size="25" text-anchor="end" direction="rtl">پوچھیں کہ اب کون سی مدد مفید ہے</text>
+  <circle cx="130" cy="640" r="8" fill="#55856f"/>
+  <text x="160" y="648" class="en medium">Reassign tasks and backup.</text>
+  <text x="490" y="691" class="ur" font-size="25" text-anchor="end" direction="rtl">کام اور متبادل دوبارہ طے کریں</text>
+  <rect x="110" y="710" width="390" height="1" fill="#dce5ee"/>
+
+  <rect class="card" x="565" y="370" width="470" height="390" rx="24"/>
+  <rect x="565" y="370" width="470" height="15" rx="7" fill="#b05a55"/>
+  <text x="800" y="430" class="en heading" text-anchor="middle">HEALTH OR SAFETY CONCERN</text>
+  <text x="800" y="479" class="ur" font-size="29" text-anchor="middle" direction="rtl">صحت یا حفاظت کی تشویش</text>
+  <circle cx="625" cy="545" r="8" fill="#b05a55"/>
+  <text x="655" y="553" class="en medium">Do not diagnose or treat.</text>
+  <text x="985" y="594" class="ur" font-size="25" text-anchor="end" direction="rtl">تشخیص یا علاج خود نہ کریں</text>
+  <circle cx="625" cy="640" r="8" fill="#b05a55"/>
+  <text x="655" y="648" class="en medium">Contact qualified care promptly.</text>
+  <text x="985" y="691" class="ur" font-size="24" text-anchor="end" direction="rtl">متعلقہ ماہر یا ہنگامی خدمت سے رابطہ کریں</text>
+  <rect x="605" y="710" width="390" height="1" fill="#dce5ee"/>
+
+  <rect class="card" x="1060" y="370" width="470" height="390" rx="24"/>
+  <rect x="1060" y="370" width="470" height="15" rx="7" fill="#806aa5"/>
+  <text x="1295" y="430" class="en heading" text-anchor="middle">PRIVACY OR FAMILY CONFLICT</text>
+  <text x="1295" y="479" class="ur" font-size="29" text-anchor="middle" direction="rtl">رازداری یا خاندانی اختلاف</text>
+  <circle cx="1120" cy="545" r="8" fill="#806aa5"/>
+  <text x="1150" y="553" class="en medium">Restore stated boundaries.</text>
+  <text x="1480" y="594" class="ur" font-size="25" text-anchor="end" direction="rtl">بیان کردہ حدود بحال کریں</text>
+  <circle cx="1120" cy="640" r="8" fill="#806aa5"/>
+  <text x="1150" y="648" class="en medium">Check privately and safely.</text>
+  <text x="1480" y="691" class="ur" font-size="24" text-anchor="end" direction="rtl">نجی اور محفوظ گفتگو کریں</text>
+  <rect x="1100" y="710" width="390" height="1" fill="#dce5ee"/>
+</g>
+
+<path d="M305 760 V805 H800 M800 760 V805 M1295 760 V805 H800 V835" class="line"/>
+<rect x="330" y="835" width="940" height="132" rx="24" fill="#dcece7" stroke="#bad4c9" stroke-width="2"/>
+<text x="800" y="883" class="en" font-size="29" font-weight="700" text-anchor="middle">REVIEW WITH CONSENT: KEEP · CHANGE · STOP · HAND OFF</text>
+<text x="800" y="937" class="ur" font-size="32" font-weight="700" text-anchor="middle" direction="rtl">رضامندی سے جائزہ: جاری رکھیں، بدلیں، روکیں یا ذمہ داری منتقل کریں</text>
+
+<rect x="80" y="1000" width="1440" height="82" rx="19" fill="#17345d"/>
+<text x="800" y="1035" class="en white" font-size="23" font-weight="700" text-anchor="middle">FAMILY SUPPORT COMPLEMENTS PROFESSIONAL CARE — IT DOES NOT REPLACE IT.</text>
+<text x="800" y="1072" class="ur white" font-size="27" text-anchor="middle" direction="rtl">خاندانی مدد پیشہ ورانہ نگہداشت کا ساتھ دیتی ہے، اس کی جگہ نہیں لیتی</text>
+</svg>
