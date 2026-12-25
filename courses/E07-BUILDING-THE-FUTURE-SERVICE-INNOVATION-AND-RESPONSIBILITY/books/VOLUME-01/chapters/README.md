@@ -242,3 +242,17 @@
 **Chapter status:** Initial Urdu-first editorial working draft. All source-register entries remain UNVERIFIED; scholarly, educational, safeguarding, language, visual, accessibility and publication reviews remain open. Both SVGs are embedded in the learner manuscript; both passed XML parsing, native-size Inkscape rendering and visual inspection. Responsive browser, print and accessibility QA remain open.
 
 The official chapter numbers and titles remain controlled by the Master Curriculum Catalogue v1.0. The three-Part grouping and Volume I allocation remain the D-04 and D-03 proposals respectively; this index does not approve either.
+
+## Chapter 10 — Community Institutions and Voluntary Service
+
+- [Chapter package README](CHAPTER-10-README.md)
+- [Learner manuscript](CHAPTER-10-COMMUNITY-INSTITUTIONS-AND-VOLUNTARY-SERVICE.md)
+- [Instructor answer key](answer-keys/CHAPTER-10-ANSWER-KEY.md)
+- [Preliminary source register](source-registers/CHAPTER-10-SOURCE-REGISTER.md)
+- [Institution life-cycle SVG](visuals/CHAPTER-10-INSTITUTION-LIFE-CYCLE.svg)
+- [Institution diagnosis sheet SVG](visuals/CHAPTER-10-INSTITUTION-DIAGNOSIS-SHEET.svg)
+- [Pending-work checklist](pending-work/CHAPTER-10-PENDING-WORK.md)
+- [Controlling chapter outline](../chapter-outlines/CHAPTER-10-OUTLINE.md)
+- [First-pass review and QA record](reviews/CHAPTER-10-REVIEW-AND-QA.md)
+
+**Chapter status:** First-pass outline/package review recorded 25 December 2026; manuscript remains unapproved. The E05/E06/E07 scope boundary is explicit. All religious and modern source entries remain UNVERIFIED. Waqf/fiqh, local legal, governance, financial, volunteer/employment, safeguarding, educational, Urdu, SVG XML/render, accessibility, DOCX/PDF, LMS/CMS and publication gates remain open.
