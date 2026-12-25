@@ -80,3 +80,23 @@ Never infer contemporary practice from an ancient text without evidence connecti
 The specific baraita concerning parental obligations, including teaching Torah and a trade, is located in the current Sefaria presentation at **Babylonian Talmud, Kiddushin 29a:10**. An earlier E01 edit incorrectly changed the locator to 29b:1; this has now been corrected. Full-text collation, selected edition, translation and rabbinic interpretation remain subject to specialist review. Those matters remain subject to full-text collation and qualified Jewish-studies/rabbinic review.
 
 See the [E01 preliminary source register](../../02-COURSES/COURSE-E-JEWISH-CHINUCH-COMPARATIVE-STUDY/pre-production/CHAPTER-01-SOURCE-REGISTER.md). No source in that register is VERIFIED-FOR-SCOPE.
+
+
+## E02 — Textual layers and community diversity: additional research locators
+
+| Source | Proposed use | Context warning and verification needed |
+|---|---|---|
+| Deuteronomy 6:7 — https://www.sefaria.org/Deuteronomy.6.7 | Primary text on teaching children and everyday/home context | Verify Hebrew edition, translation and surrounding literary context; not proof of one universal modern practice. |
+| Mishnah, Pirkei Avot 5:21 — https://www.sefaria.org/Pirkei_Avot.5.21 | Textual example of age-linked study stages | Do not present as a universal modern curriculum; examine literary and chronological context. |
+| Posen Library, “Lifelong Torah Learning” — https://www.posenlibrary.com/entry/lifelong-torah-learning-0 | Contextual note on m. Avot 5:21 | Secondary explanation, not primary text or definitive dating ruling. |
+| Rashi on Deuteronomy 6:7:2 — https://www.sefaria.org/Rashi_on_Deuteronomy.6.7.2 | Named commentary interpreting “children” to include disciples in this context | Keep Rashi’s interpretation distinct from biblical wording and other rabbinic views. |
+| Maimonides, Mishneh Torah, Torah Study 1:1–3 — https://www.sefaria.org/Mishneh_Torah%2C_Torah_Study.1 | Medieval legal codification on teaching children and arranging instruction | Select and verify an edition/translation; historically situated legal wording must not be presented as a complete account of contemporary practice. |
+| Shulchan Arukh, Yoreh De’ah 245:1–7 — https://www.sefaria.org/Shulchan_Arukh%2C_Yoreh_De%27ah.245.1 | Later legal code on instruction of children and students | Verify exact se’if and authority/context; do not assume identical acceptance across communities. |
+| ReformJudaism.org, “Consecration” — https://reformjudaism.org/jewish-holidays/shmini-atzeret-and-simchat-torah/consecration | Named Reform movement presentation of family/community education and synagogue religious school | Reform community resource only; not all Reform families or all Jews. |
+| Davis & Alexander (2025), Journal of Religious Education 73, 207–230 — https://doi.org/10.1007/s40839-025-00261-8 | Qualitative study of 20 selected educators from four countries and specific school settings | Snowball sample of selected educators; not representative of all Jewish schools or family practice. |
+| Fuchs (2023), Religions 14(11), 1425 — https://doi.org/10.3390/rel14111425 | Specific Haredi educational cases in Israel and Monsey | Context-specific; not all Orthodox or all Jewish education. |
+| Pew Research Center, “Jewish Americans in 2020” — https://www.pewresearch.org/religious-landscape-study/2021/05/11/jewish-americans-in-2020/ | U.S. Jewish adult identity/stream data for contextualising variation | U.S. survey only; not global Jewish demographics and not a direct measure of children’s educational practice. |
+
+### E02 scope note — 25 December 2026
+
+The E02 learner package and source register use these as preliminary locators only. Exact Hebrew/Aramaic edition collation, full research appraisal and human Jewish-studies/community-context review remain pending. The sources must not be combined into a single universal educational model or a strict linear chain. No source is VERIFIED-FOR-SCOPE.
