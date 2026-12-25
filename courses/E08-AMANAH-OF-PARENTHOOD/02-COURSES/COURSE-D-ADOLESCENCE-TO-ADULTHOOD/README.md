@@ -5,7 +5,7 @@
 **Proposed size:** 10 chapters · approximately 28 guided hours (planning estimate only).  
 **Outline revision:** D-OUTLINE v1.1.  
 **Status:** revised outline draft; curriculum-owner and specialist approval pending.  
-**Manuscript status:** D01–D03 v0.1 owner-directed working drafts created; Chapters 04–10 not started.
+**Manuscript status:** D01–D04 package artifacts present; current owner register shows D03–D04 DRAFT-AUTHORIZED and D01–D02 PENDING; Chapters 05–10 not started.
 
 ## Purpose
 
@@ -42,7 +42,8 @@ See the [E08 cross-course overlap audit](../../09-PROGRESS-TRACKING/OVERLAP-AUDI
 |---|---|---|
 | 01 | [Learner manuscript](chapters/CHAPTER-01-SUPPORTING-DEVELOPMENTAL-VARIATION.md) · [Instructor key](chapters/answer-keys/CHAPTER-01-INSTRUCTOR-ANSWER-KEY.md) · [Source register](chapters/source-registers/CHAPTER-01-SOURCE-REGISTER.md) · [Two SVGs](chapters/visuals/) | v0.1 owner-directed working draft; internal SVG render QA complete; specialist, source, external accessibility/Urdu and publication reviews pending |
 | 02–03 | D02–D03 limited working packages; see status table below | v0.1 drafts; review gates remain open |
-| 04–10 | No learner packages | Not started; remain on hold |
+| 04 | D04 limited working package; see status table below | v0.1 DRAFT-AUTHORIZED; clinical, safeguarding, service and editorial review pending |
+| 05–10 | No learner packages | Not started; remain pending owner decisions |
 
 The D01 working-draft direction is not formal approval of D-OUTLINE v1.1. It does not appoint reviewers, verify the sources, or authorise platform publication.
 
@@ -53,11 +54,14 @@ The D01 working-draft direction is not formal approval of D-OUTLINE v1.1. It doe
 | 01 | [Learner manuscript](chapters/CHAPTER-01-SUPPORTING-DEVELOPMENTAL-VARIATION.md) · [Instructor key](chapters/answer-keys/CHAPTER-01-INSTRUCTOR-ANSWER-KEY.md) · [Source register](chapters/source-registers/CHAPTER-01-SOURCE-REGISTER.md) | v0.1 working draft; internal SVG render QA complete; external review pending |
 | 02 | [Learner manuscript](chapters/CHAPTER-02-BIOLOGICAL-PUBERTY-FIQH-BULUGH-AND-CIVIL-STATUS.md) · [Instructor key](chapters/answer-keys/CHAPTER-02-INSTRUCTOR-ANSWER-KEY.md) · [Source register](chapters/source-registers/CHAPTER-02-SOURCE-REGISTER.md) · [Pending work](chapters/CHAPTER-02-PENDING-WORK.md) | v0.1 working draft; both SVGs rendered at 1600 × 1120 and visually inspected; legal, fiqh, external accessibility/Urdu and specialist review pending |
 | 03 | [Learner manuscript](chapters/CHAPTER-03-REPRODUCTIVE-HEALTH-CONVERSATIONS-PRIVACY-DIGNITY-AND-REFERRAL.md) · [Instructor key](chapters/answer-keys/CHAPTER-03-INSTRUCTOR-ANSWER-KEY.md) · [Source register](chapters/source-registers/CHAPTER-03-SOURCE-REGISTER.md) · [Pending work](chapters/CHAPTER-03-PENDING-WORK.md) · [Two SVGs](chapters/visuals/) | v0.1 working draft; both SVGs rendered at 1600 × 1120 and visually inspected after corrections; policy/source, clinical, safeguarding, privacy, Urdu/accessibility and publication review pending |
-| 04–10 | No learner packages | Not started; remain on hold |
+| 04 | [Learner manuscript](chapters/CHAPTER-04-ADOLESCENT-DISTRESS-SUPPORTIVE-CONVERSATION-AND-REFERRAL-NAVIGATION.md) · [Instructor key](chapters/answer-keys/CHAPTER-04-INSTRUCTOR-ANSWER-KEY.md) · [Source register](chapters/source-registers/CHAPTER-04-SOURCE-REGISTER.md) · [Pending work](chapters/CHAPTER-04-PENDING-WORK.md) · [Two SVGs](chapters/visuals/) | v0.1 DRAFT-AUTHORIZED; both SVGs rendered at 1600 × 1120 and inspected; clinical, safeguarding, local-service, Urdu/accessibility and publication review pending |
+| 05–10 | No learner packages | Not started; remain pending owner decisions |
 
 D02 preserves the existing C05-04 UNVERIFIED status for Hanafi age/sign questions; it contains no threshold, personal calculation or individual ruling. Its legal illustration is limited to a dated Jammu and Kashmir adaptation/case context and requires official-copy and legal review.
 
 D03 is a parent communication and referral laboratory, not a menstrual-hygiene manual or clinical lesson. It keeps family privacy, clinical confidentiality and safeguarding/legal escalation distinct; provides no diagnosis, treatment, medication advice, cycle calculation, new fiqh ruling or legal advice. WHO 2021/2023 and NHM/RKSK guidance were text-collated for limited claims; the full NHM Menstrual Hygiene Policy PDF, current local service verification and all specialist reviews remain outstanding. Both D03 SVGs were rendered at 1600 × 1120 and visually inspected after label and connector corrections. No source is VERIFIED-FOR-SCOPE.
+
+D04 is a non-diagnostic parent-support and service-navigation lab, not therapy or clinical assessment. It separates supportive conversation, timely professional review and immediate emergency response. Tele-MANAS 14416 is mental-health support/referral guidance, while 112 is the national emergency response channel. WHO adolescent mental-health guidance, the WHO/UNICEF caregiver-support facilitator guide published 17 November 2026, DGHS/NHM programme information and J&K government service locators were collated for limited claims. Local clinic availability and contact details require confirmation before use. Both D04 SVGs were rendered at 1600 × 1120 and visually inspected. No source is VERIFIED-FOR-SCOPE.
 
 ## Outcomes
 
@@ -75,4 +79,4 @@ Required review includes qualified Sunni Hanafi/Ahl-e-Sunnat scholarship, adoles
 
 ## Production gate
 
-D-OUTLINE v1.1 remains formally unapproved. D01, D02 and D03 are limited owner-directed working packages only. D02 source verification, official court-copy collation, named reviewer appointments, external accessibility/Urdu review, DOCX/PDF exports, platform integration and publication approval remain pending. Both D02 SVGs passed internal production render QA; this is not external accessibility approval. D03's policy PDF collation, current local-service check, clinical/safeguarding/privacy/Hanafi and Urdu reviews remain pending; Chapters 04–10 remain on hold. The working drafts do not authorise clinical/legal advice, unsupervised religious instruction or public release.
+D-OUTLINE v1.1 remains formally unapproved. D03 and D04 are limited owner-directed working packages only; D01 and D02 artifacts remain present while their current owner-decision rows are PENDING. D02 source verification, official court-copy collation, named reviewer appointments, external accessibility/Urdu review, DOCX/PDF exports, platform integration and publication approval remain pending. Both D02 SVGs passed internal production render QA; this is not external accessibility approval. D03's policy PDF collation, current local-service check, clinical/safeguarding/privacy/Hanafi and Urdu reviews remain pending. D04's full WHO guide collation, Tele-MANAS live details, district referral verification, clinical/safeguarding/privacy/Urdu review and DOCX/PDF work remain pending; Chapters 05–10 remain pending owner decisions. The working drafts do not authorise clinical/legal advice, unsupervised religious instruction or public release.
