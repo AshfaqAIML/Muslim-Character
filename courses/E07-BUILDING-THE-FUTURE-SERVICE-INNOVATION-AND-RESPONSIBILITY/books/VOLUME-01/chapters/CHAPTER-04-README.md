@@ -39,3 +39,8 @@ The controlling questions are addressed: why education is a renewal engine and h
 Source collation; qualified Hanafi/Ahl-e-Sunnat and Hadith review; education research review; educational pilot; safeguarding/privacy review; Urdu proofreading; SVG/XML and browser rendering; accessibility inspection; DOCX/PDF production and QA; learning-platform integration; editorial and publication approval.
 
 **No DOCX/PDF, rendered SVG QA or LMS/CMS integration is claimed. No manuscript is approved.**
+
+
+## Coordinated review
+
+- [Chapter 04 review and QA record](reviews/CHAPTER-04-REVIEW-AND-QA.md) — first-pass outline, manuscript, instructor package, source-register and SVG source review; rendering and specialist gates remain open.
