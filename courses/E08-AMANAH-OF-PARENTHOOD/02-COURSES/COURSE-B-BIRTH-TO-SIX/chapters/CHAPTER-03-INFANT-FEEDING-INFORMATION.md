@@ -48,6 +48,8 @@ WHO اور UNICEF کی عمومی رہنمائی شیرخوار اور کم عم
 
 ## 2. دعوے کی جانچ کے سات سوال
 
+![Infant-feeding claim appraisal diagram](visuals/CHAPTER-03-INFANT-FEEDING-CLAIM-APPRAISAL.svg)
+
 کوئی ویڈیو، پیغام، اشتہار، پمفلٹ یا مشورہ ملنے پر یہ سوال پوچھیں:
 
 1. **کس نے جاری کیا؟** WHO، UNICEF، MoHFW، ICMR-NIN، تسلیم شدہ professional body، اہل clinician یا نامعلوم اکاؤنٹ؟
@@ -132,6 +134,8 @@ WHO کی 2023 guidance breast-milk substitutes کی digital marketing پر تو�
 کسی برانڈ کی تشہیر، نام یا قیمت کو اس کورس کے تعلیمی مواد میں بلا ضرورت شامل نہ کریں۔
 
 ## 7. Feeding support کا عملی اور غیر جبری طریقہ
+
+![Non-coercive family support map](visuals/CHAPTER-03-NON-COERCIVE-FAMILY-SUPPORT.svg)
 
 خاندان کسی feeding parent کی مدد اس طرح کر سکتا ہے کہ ان کی agency برقرار رہے:
 
