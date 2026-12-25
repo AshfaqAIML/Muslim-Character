@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1120" viewBox="0 0 1600 1120">
+<defs>
+  <style>
+    .bg{fill:#f7f8fb}.ink{fill:#18212f}.muted{fill:#526174}.card{fill:#fff;stroke:#cbd5e1;stroke-width:2}.blue{fill:#e8eef8;stroke:#a9bad3;stroke-width:2}.gold{fill:#fff3df;stroke:#d6b477;stroke-width:2}.green{fill:#e8f3ed;stroke:#a5c5b2;stroke-width:2}
+    .urdu{font-family:'Noto Nastaliq Urdu','Noto Naskh Arabic',serif;fill:#18212f;text-anchor:middle;direction:rtl;unicode-bidi:plaintext}
+    .en{font-family:Arial,sans-serif;fill:#526174;text-anchor:middle}
+    .title{font-size:42px;font-weight:700}.sub{font-size:24px}.head{font-size:29px;font-weight:700}.body{font-size:24px}.small{font-size:21px}
+    .line{stroke:#718096;stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round}
+  </style>
+  <marker id="arrow" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#718096"/></marker>
+</defs>
+<rect class="bg" width="1600" height="1120"/>
+<text class="urdu title" x="800" y="76">نومولود سے متعلق معلومات کی جانچ</text>
+<text class="en sub" x="800" y="116">SOURCE APPRAISAL — SIX QUESTIONS BEFORE YOU RELY ON INFORMATION</text>
+
+<rect class="blue" x="430" y="165" width="740" height="100" rx="22"/>
+<text class="urdu head" x="800" y="208">کوئی ہدایت، ویڈیو، پیغام یا دستاویز موصول ہوئی؟</text>
+<text class="urdu body" x="800" y="246">پہلے ماخذ اور اس کا دائرۂ کار معلوم کریں۔</text>
+<path class="line" d="M800 266 V310" marker-end="url(#arrow)"/>
+
+<g>
+<rect class="card" x="110" y="330" width="430" height="145" rx="20"/>
+<text class="urdu head" x="325" y="382">۱۔ جاری کنندہ کون ہے؟</text>
+<text class="urdu body" x="325" y="427">ادارہ، معالج یا نامعلوم اکاؤنٹ؟</text>
+<rect class="card" x="585" y="330" width="430" height="145" rx="20"/>
+<text class="urdu head" x="800" y="382">۲۔ تاریخ اور نسخہ کیا ہے؟</text>
+<text class="urdu body" x="800" y="427">تازہ، پرانا یا غیر واضح؟</text>
+<rect class="card" x="1060" y="330" width="430" height="145" rx="20"/>
+<text class="urdu head" x="1275" y="382">۳۔ کس کے لیے ہے؟</text>
+<text class="urdu body" x="1275" y="427">کون سی عمر یا آبادی؟</text>
+<path class="line" d="M800 310 V320 M325 320 V329 M800 320 V329 M1275 320 V329"/>
+</g>
+<g>
+<rect class="card" x="110" y="525" width="430" height="145" rx="20"/>
+<text class="urdu head" x="325" y="577">۴۔ کس جگہ کے لیے ہے؟</text>
+<text class="urdu body" x="325" y="622">عالمی، قومی یا مقامی؟</text>
+<rect class="card" x="585" y="525" width="430" height="145" rx="20"/>
+<text class="urdu head" x="800" y="577">۵۔ اس کی حد کیا ہے؟</text>
+<text class="urdu body" x="800" y="622">عمومی رہنمائی یا انفرادی حکم؟</text>
+<rect class="card" x="1060" y="525" width="430" height="145" rx="20"/>
+<text class="urdu head" x="1275" y="577">۶۔ اگلا قدم کیا ہے؟</text>
+<text class="urdu body" x="1275" y="622">محفوظ کریں، پوچھیں یا رابطہ کریں؟</text>
+<path class="line" d="M325 476 V515 M800 476 V515 M1275 476 V515"/>
+</g>
+
+<path class="line" d="M800 670 V720" marker-end="url(#arrow)"/>
+<rect class="green" x="110" y="740" width="650" height="155" rx="22"/>
+<text class="urdu head" x="435" y="795">ماخذ واضح اور بات اپنے دائرے میں؟</text>
+<text class="urdu body" x="435" y="842">حوالہ، تاریخ اور حد کے ساتھ محفوظ کریں۔</text>
+<rect class="gold" x="840" y="740" width="650" height="155" rx="22"/>
+<text class="urdu head" x="1165" y="795">بات نامکمل، متضاد یا طبی نوعیت کی؟</text>
+<text class="urdu body" x="1165" y="842">اندازہ نہ لگائیں؛ متعلقہ care team سے پوچھیں۔</text>
+<path class="line" d="M800 720 H435 V730" marker-end="url(#arrow)"/>
+<path class="line" d="M800 720 H1165 V730" marker-end="url(#arrow)"/>
+
+<rect x="110" y="940" width="1380" height="90" rx="18" fill="#243b63"/>
+<text class="urdu head" x="800" y="996" fill="#ffffff" style="fill:#ffffff">خاندانی رواج، عمومی ویب مشورہ اور طبی ہدایت ایک چیز نہیں۔</text>
+<text class="en small" x="800" y="1075">A reliable source can still be out of scope for an individual newborn.</text>
+</svg>
