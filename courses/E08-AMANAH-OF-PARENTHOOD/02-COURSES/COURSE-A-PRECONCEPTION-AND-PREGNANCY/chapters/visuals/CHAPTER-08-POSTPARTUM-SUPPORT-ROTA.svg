@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1120" viewBox="0 0 1600 1120" role="img" aria-labelledby="title desc">
+<title id="title">Postpartum support rota: a person-led planning model</title>
+<desc id="desc">Four steps for creating a postpartum support rota, followed by the required fields: task, owner, backup, and consent boundary with review.</desc>
+<defs>
+  <linearGradient id="header" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#17345d"/><stop offset="1" stop-color="#2d6680"/></linearGradient>
+  <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="5" stdDeviation="9" flood-color="#17345d" flood-opacity=".10"/></filter>
+  <style>
+    .en{font-family:'Inter','Arial',sans-serif;fill:#20334d}
+    .ur{font-family:'Noto Nastaliq Urdu','Noto Sans Arabic',sans-serif;fill:#20334d}
+    .muted{fill:#5d6e82}
+    .white{fill:#ffffff}
+    .small{font-size:22px}
+    .medium{font-size:27px}
+    .heading{font-size:34px;font-weight:700}
+    .card{fill:#ffffff;stroke:#dce5ee;stroke-width:2}
+    .line{stroke:#cfdae6;stroke-width:3;fill:none}
+  </style>
+</defs>
+<rect width="1600" height="1120" fill="#f4f7fb"/>
+<rect x="0" y="0" width="1600" height="138" fill="url(#header)"/>
+<text x="80" y="62" class="en white" font-size="39" font-weight="700">POSTPARTUM SUPPORT ROTA</text>
+<text x="80" y="111" class="ur white" font-size="29" text-anchor="start" direction="rtl">بعد از ولادت معاونتی منصوبہ</text>
+<text x="1510" y="77" class="en white" font-size="19" text-anchor="end">E08 · COURSE A · CHAPTER 08</text>
+
+<rect x="80" y="170" width="1440" height="128" rx="24" fill="#e7f0f7" stroke="#c9dbe9" stroke-width="2"/>
+<text x="800" y="218" class="en" font-size="24" font-weight="700" text-anchor="middle" fill="#214b66">THE PLAN STARTS WITH THE MOTHER'S STATED NEEDS</text>
+<text x="800" y="270" class="ur" font-size="34" font-weight="700" text-anchor="middle" direction="rtl">منصوبہ ماں کی اپنی ترجیحات اور رضامندی سے شروع ہو</text>
+
+<g filter="url(#shadow)">
+  <rect class="card" x="80" y="340" width="330" height="240" rx="22"/>
+  <rect x="80" y="340" width="330" height="14" rx="7" fill="#2d7890"/>
+  <circle cx="125" cy="405" r="27" fill="#2d7890"/><text x="125" y="414" class="en white" font-size="25" font-weight="700" text-anchor="middle">1</text>
+  <text x="170" y="415" class="en heading">ASK</text>
+  <text x="245" y="474" class="ur" font-size="28" text-anchor="middle" direction="rtl">اجازت سے پوچھیں</text>
+  <text x="245" y="523" class="en muted small" text-anchor="middle">Ask what help is welcome</text>
+  <text x="245" y="553" class="en muted small" text-anchor="middle">and what should stay private.</text>
+
+  <rect class="card" x="450" y="340" width="330" height="240" rx="22"/>
+  <rect x="450" y="340" width="330" height="14" rx="7" fill="#55856f"/>
+  <circle cx="495" cy="405" r="27" fill="#55856f"/><text x="495" y="414" class="en white" font-size="25" font-weight="700" text-anchor="middle">2</text>
+  <text x="540" y="415" class="en heading">SELECT</text>
+  <text x="615" y="474" class="ur" font-size="28" text-anchor="middle" direction="rtl">ضروری کام منتخب کریں</text>
+  <text x="615" y="523" class="en muted small" text-anchor="middle">Choose only useful, agreed</text>
+  <text x="615" y="553" class="en muted small" text-anchor="middle">tasks for this household.</text>
+
+  <rect class="card" x="820" y="340" width="330" height="240" rx="22"/>
+  <rect x="820" y="340" width="330" height="14" rx="7" fill="#a77b3d"/>
+  <circle cx="865" cy="405" r="27" fill="#a77b3d"/><text x="865" y="414" class="en white" font-size="25" font-weight="700" text-anchor="middle">3</text>
+  <text x="910" y="415" class="en heading">ALLOCATE</text>
+  <text x="985" y="474" class="ur" font-size="28" text-anchor="middle" direction="rtl">ذمہ دار اور متبادل طے کریں</text>
+  <text x="985" y="523" class="en muted small" text-anchor="middle">Give each task an owner</text>
+  <text x="985" y="553" class="en muted small" text-anchor="middle">and a realistic backup.</text>
+
+  <rect class="card" x="1190" y="340" width="330" height="240" rx="22"/>
+  <rect x="1190" y="340" width="330" height="14" rx="7" fill="#806aa5"/>
+  <circle cx="1235" cy="405" r="27" fill="#806aa5"/><text x="1235" y="414" class="en white" font-size="25" font-weight="700" text-anchor="middle">4</text>
+  <text x="1280" y="415" class="en heading">REVIEW</text>
+  <text x="1355" y="474" class="ur" font-size="28" text-anchor="middle" direction="rtl">ضرورت کے مطابق بدلیں</text>
+  <text x="1355" y="523" class="en muted small" text-anchor="middle">Check with consent;</text>
+  <text x="1355" y="553" class="en muted small" text-anchor="middle">revise when circumstances change.</text>
+</g>
+
+<path d="M410 460 H450 M780 460 H820 M1150 460 H1190" class="line"/>
+
+<text x="80" y="650" class="en" font-size="30" font-weight="700">A USEFUL ROTA MAKES FOUR THINGS VISIBLE</text>
+<text x="1520" y="650" class="ur" font-size="29" text-anchor="end" direction="rtl">واضح rota میں چار باتیں درج ہوں</text>
+
+<g filter="url(#shadow)">
+  <rect class="card" x="80" y="690" width="330" height="180" rx="20"/>
+  <text x="245" y="750" class="en heading" text-anchor="middle">TASK</text>
+  <text x="245" y="810" class="ur" font-size="30" text-anchor="middle" direction="rtl">کون سا کام؟</text>
+
+  <rect class="card" x="450" y="690" width="330" height="180" rx="20"/>
+  <text x="615" y="750" class="en heading" text-anchor="middle">OWNER</text>
+  <text x="615" y="810" class="ur" font-size="30" text-anchor="middle" direction="rtl">ذمہ دار کون؟</text>
+
+  <rect class="card" x="820" y="690" width="330" height="180" rx="20"/>
+  <text x="985" y="750" class="en heading" text-anchor="middle">BACKUP</text>
+  <text x="985" y="810" class="ur" font-size="30" text-anchor="middle" direction="rtl">متبادل کون؟</text>
+
+  <rect class="card" x="1190" y="690" width="330" height="180" rx="20"/>
+  <text x="1355" y="750" class="en heading" text-anchor="middle">BOUNDARY + REVIEW</text>
+  <text x="1355" y="810" class="ur" font-size="28" text-anchor="middle" direction="rtl">حد اور نظرِ ثانی</text>
+</g>
+
+<rect x="80" y="920" width="1440" height="118" rx="22" fill="#17345d"/>
+<text x="800" y="970" class="en white" font-size="26" font-weight="700" text-anchor="middle">TASK OWNERSHIP IS RESPONSIBILITY — NOT AUTHORITY OVER THE MOTHER.</text>
+<text x="800" y="1017" class="ur white" font-size="31" font-weight="700" text-anchor="middle" direction="rtl">کام کی ذمہ داری، ماں کے فیصلے کا اختیار نہیں</text>
+</svg>
