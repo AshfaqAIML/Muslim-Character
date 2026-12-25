@@ -7,6 +7,7 @@
 | Chapter | Learner manuscript | Instructor key | Source register | Visuals | Status |
 |---|---|---|---|---|---|
 | A01 | [Family-Systems Readiness](CHAPTER-01-FAMILY-SYSTEMS-READINESS.md) | [Instructor answer key](answer-keys/CHAPTER-01-INSTRUCTOR-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-01-SOURCE-REGISTER.md) | [Family-systems map](visuals/CHAPTER-01-FAMILY-SYSTEMS-MAP.svg) · [Care-work map](visuals/CHAPTER-01-CARE-WORK-MAP.svg) | Working draft v0.1; all human review gates open |
+| A02 | [Reproductive-Health Information Literacy](CHAPTER-02-REPRODUCTIVE-HEALTH-INFORMATION-LITERACY.md) | [Instructor answer key](answer-keys/CHAPTER-02-INSTRUCTOR-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-02-SOURCE-REGISTER.md) | [Source appraisal map](visuals/CHAPTER-02-SOURCE-APPRAISAL-MAP.svg) · [Compassionate referral map](visuals/CHAPTER-02-COMPASSIONATE-REFERRAL-MAP.svg) | Working draft v0.1; all human review gates open |
 
 ## Local editorial exports
 
