@@ -99,7 +99,7 @@ For each decision, record the decision-maker, role/authority, date, outline vers
 | Chapter | Proposed subject | Owner decision | Specialist roles required before manuscript |
 |---|---|---|---|
 | E01 | Researching Jewish Family Education: Text, Interpretation, Practice and Evidence | DRAFT-AUTHORIZED (owner direction, 25 Dec 2026; v0.1 working package only) | Jewish-studies/textual method specialist; comparative-religion educator; Islamic comparative-method reviewer; research-methods specialist; Urdu/English |
-| E02 | Jewish Texts and Community Diversity in Family Education | PENDING | Jewish textual/rabbinic studies specialist; community-context reviewer; comparative-method reviewer; Urdu |
+| E02 | Jewish Texts and Community Diversity in Family Education | DRAFT-AUTHORIZED (owner direction, 25 Dec 2026; v0.1 working package only) | Jewish textual/rabbinic studies specialist; Jewish community-context reviewer; comparative-method reviewer; Urdu/English |
 | E03 | Pregnancy and Birth in Selected Jewish Sources and Communities | PENDING | Jewish-studies/rabbinic specialist; maternal-health professional; community-context reviewer; Urdu |
 | E04 | Home, Ritual and Early Childhood Learning in Selected Jewish Contexts | PENDING | Jewish-studies specialist; early-childhood educator; community-context reviewer; Urdu |
 | E05 | Chinuch and Gradual Religious Learning: Textual Meaning and Interpretive Diversity | PENDING | Jewish textual/rabbinic specialist; comparative-religion method reviewer; Urdu |
@@ -247,3 +247,10 @@ This is **DRAFT-AUTHORIZED**, not formal outline approval. E-OUTLINE v1.1 remain
 ## C06 limited working-draft direction — 25 December 2026
 
 The curriculum owner directed continuation to Course C Chapter 06 through the instruction “nxt” following the completed C05 working package. This authorises preparation of the C06 v0.1 Urdu-first learner manuscript, instructor answer key, preliminary source register and two separate SVG working assets only. It does not approve C-OUTLINE v1.1, accept the source plan, appoint reviewers, provide clinical sign-off or permit platform integration or publication. The chapter must remain a family health-literacy and environment-design laboratory: it must not prescribe a diet, calorie or weight target, exercise regimen, supplement, sleep treatment or clinical intervention. Population-level guidance must retain its age, date, setting and evidence limits. Required paediatric/public-health, registered dietitian/public-health nutrition, physical/adapted-activity, body-respect/disability-inclusion, evidence-methods and Urdu reviewers remain unappointed. No source is VERIFIED-FOR-SCOPE.
+
+
+## E02 limited working-draft direction — 25 December 2026
+
+After E01, the curriculum owner directed the next syllabus chapter with “nxt”. This authorises an E02 v0.1 Urdu-first learner manuscript, separate instructor answer key, preliminary chapter-specific source register and two SVG working assets only.
+
+This is **DRAFT-AUTHORIZED**, not formal outline approval. E-OUTLINE v1.1 remains unapproved; the source plan is not accepted; no specialist reviewer is appointed by this direction; no source is VERIFIED-FOR-SCOPE; and no scholarly, religious, community-context, language, accessibility or publication approval is implied. Required Jewish textual/rabbinic, community-context, comparative-method and Urdu/English reviewers remain unassigned. E03–E08 remain PENDING.
