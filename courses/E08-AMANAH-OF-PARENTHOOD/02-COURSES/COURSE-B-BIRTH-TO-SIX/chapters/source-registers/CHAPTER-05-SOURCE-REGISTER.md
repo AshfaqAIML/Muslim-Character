@@ -143,6 +143,45 @@
 - **Limits:** it is not an SIDS/SUID risk-reduction or sleep-environment protocol. Sleep duration ranges are not an instruction to force a particular infant schedule.
 - **Status:** official record and summary page text-collated; use limited to conceptual distinction.
 
+
+### B05-S11 — IAP Parent Guide: How Do I Prepare for Arrival of My Newborn Baby?
+
+- **Issuer:** Indian Academy of Pediatrics (IAP), IAP Parent Guideline Committee.
+- **Title:** *How Do I Prepare for Arrival of My Newborn Baby?* — Guidelines for Parents, Chapter 49.
+- **Publication context:** Under the IAP Action Plan 2020–2021; PDF imprint dated 11 September 2021; 11 pages.
+- **Type:** Indian professional-association parent education guide.
+- **Official location:** https://iapindia.org/pdf/1409-Ch-049-How-Do-I-Prepare-for-Arrival-of-My-Newborn-Baby.pdf
+- **Official index:** IAP *Guidelines for Parents* currently lists this document under “Newborn Infants”: https://iapindia.org/guidelines-for-parents/ (accessed 25 December 2026).
+- **Relevant scope:** Q4 (printed page 6 / PDF page 6) says the baby should sleep on the back on a firm, non-fluffy mattress, with a snug sheet and without toys, pillows or blankets. It then says that when the mother is comfortable, a separate cot/crib/bassinet is unnecessary and that sharing the same bed is better for warmth, breastfeeding and bonding.
+- **Use in chapter:** demonstrate that one official IAP parent guide contains both familiar safe-surface elements and a bed-sharing recommendation that differs from another IAP parent guide and from AAP 2022's separate-surface recommendation.
+- **Limits:** the guide is a 2020–2021 Action Plan publication, not a current stand-alone national safe-sleep policy. Its Q4 page-image screenshot attempt returned an internal error; its text was extracted from the official IAP PDF. Do not reproduce its bed-sharing statement as a universal safe-sleep instruction or assume it represents current unified IAP policy.
+- **Status:** official PDF and current IAP index entry inspected; Q4 text available but screenshot failed; Indian paediatric/safe-sleep reconciliation required.
+
+### B05-S12 — IAP Parent Guide: Guidelines for Normal Sleep and Physical Activity
+
+- **Issuer:** Indian Academy of Pediatrics (IAP), IAP Parent Guideline Committee.
+- **Title:** *Guidelines for Normal Sleep and Physical Activity* — Guidelines for Parents.
+- **Publication context:** Under the IAP Action Plan 2020–2021; 11-page parent guide; currently listed on IAP's official *Guidelines for Parents* page.
+- **Type:** Indian professional-association parent education guide.
+- **Official location:** https://iapindia.org/pdf/Guidelines-for-Normal-Sleep-and-Physical-Activity.pdf
+- **Official index:** https://iapindia.org/guidelines-for-parents/ (accessed 25 December 2026).
+- **Relevant scope:** Q4, printed page 6 / PDF page 6, says babies should be placed on their backs; room-sharing but not bed-sharing with parents or siblings for the first 6–12 months; a separate cot/sleep space with a firm surface and fitted sheet; and no soft pillows or stuffed toys. It also says to keep the baby's head and face uncovered and discourage smoking.
+- **Use in chapter:** a second IAP parent-facing source that differs from B05-S11 on bed-sharing; its recommendations align more closely with the AAP separate-surface comparison.
+- **Limits:** parent-education document, not a dated 2026 policy update; the 2020–2021 Action Plan context remains visible. The PDF contains additional sleep-duration and behavioural sleep material, including sleep-settling methods, which this chapter does not teach or endorse. A screenshot of Q4 page 6 (PDF page index 5) was successfully inspected. No interpretation beyond the displayed safe-sleep passage is made.
+- **Status:** official IAP PDF, relevant extracted text and Q4 page image inspected; specialist review and reconciliation with B05-S11 remain pending.
+
+### B05-S13 — IAP official Guidelines for Parents index
+
+- **Issuer:** Indian Academy of Pediatrics.
+- **Title:** *Guidelines for Parents*.
+- **Type:** living index page; India.
+- **Location:** https://iapindia.org/guidelines-for-parents/
+- **Accessed:** 25 December 2026.
+- **Relevant scope:** the live page lists both “Guideline for How Do I Prepare for Arrival of My Newborn Baby?” (Newborn Infants) and “Guidelines for Normal Sleep and Physical Activity” (How to Take Care of My Child).
+- **Use in chapter:** confirm that both IAP documents remain accessible on the current IAP parent-guideline index.
+- **Limits:** a current index listing does not, by itself, revise, harmonise or reaffirm every statement in a document originally produced under the 2020–2021 Action Plan.
+- **Status:** current official page opened and entries inspected; it is used only to establish continued listing, not policy currency.
+
 ## Claim-to-source map
 
 | Claim ID | Claim area | Preliminary source(s) | Remaining check |
@@ -154,7 +193,7 @@
 | C5 | Crying varies and can exhaust caregivers | B05-S03, B05-S07, B05-S08 | Clinical/safeguarding review |
 | C6 | Caregiver education may reduce parental stress/anxiety | B05-S09 | Full-text methods and risk-of-bias review |
 | C7 | Sleep-duration guidance is distinct from safe-sleep environment | B05-S10 | Confirm no learner conflates the two |
-| C8 | Avoid jurisdiction-specific contact/eligibility transfer | B05-S06, B05-S07, B05-S08 | Local directory verification only if added in later edition |
+| C8 | Avoid jurisdiction-specific contact/eligibility transfer | B05-S06, B05-S07, B05-S08 | Local directory verification only if added in later edition |\n| C9 | Two IAP parent-facing publications from its 2020–2021 action plan contain different sleep-arrangement statements: one endorses mother–baby bed-sharing; the other says room-sharing but not bed-sharing and specifies a separate cot. | B05-S11, B05-S12, B05-S13 | IAP safe-sleep specialist / paediatric reviewer must reconcile before this is taught as a current unified IAP position |
 
 ## Comparison notes
 
@@ -166,13 +205,13 @@
 | AAP | US / professional association | Back sleeping, own space, firm/flat surface, remove soft items | Indian law or local service availability |
 | Lullaby Trust | UK / specialist charity | UK safer-sleep summary and product cautions | India's temperature, housing or legal requirements |
 | NHS | UK / health system | Safer-sleep advice and UK public service boundaries | Indian emergency numbers, eligibility or local pathways |
-| CDC | US / public health | Anti-shaking and caregiver-support prevention message | Indian hotline/contact details |
+| CDC | US / public health | Anti-shaking and caregiver-support prevention message | Indian hotline/contact details |\n| IAP Newborn guide 2020–21 | India / parent guide | Back position, firm mattress and a conflicting same-bed recommendation | Cannot be treated as a unified or updated IAP sleep policy |\n| IAP Normal Sleep guide 2020–21 | India / parent guide | Back position, room-sharing without bed-sharing, separate cot and clear space | Its date/context must be stated; does not resolve the separate IAP newborn-guide contradiction |
 | Bilgin et al. | International evidence / systematic review | Educational support and parent stress/anxiety findings | Guaranteed intervention effects or infant medication/supplement recommendations |
 | WHO 2019 | Global / guideline | Sleep duration is its own topic | Safe surface/position/SUID prevention protocol |
 
 ## Review requirements
 
-- **Paediatrician/neonatologist:** review all infant safety statements, age/population conditions and referral boundaries.
+- **Paediatrician/neonatologist:** review all infant safety statements, age/population conditions and referral boundaries. Specifically reconcile the two IAP 2020–2021 parent guides before any current India-specific sleep-arrangement wording is approved.
 - **Safe-sleep specialist:** reconcile current NHM content with global policy sources without inventing an Indian protocol or unsafe hybrid.
 - **Child-safeguarding specialist:** assess anti-shaking, overwhelmed caregiver response, safety planning and disclosure handling.
 - **Family-systems/social-work reviewer:** test realism of caregiver handover, gender-equity, work constraints and household resource examples.
@@ -181,12 +220,12 @@
 
 ## Outstanding verification checklist
 
-- [ ] Re-attempt NHM SSBSK 2026 PDF page-image inspection when screenshot access is available.
+- [ ] Re-attempt NHM SSBSK 2026 PDF page-image inspection when screenshot access is available.\n- [ ] Re-attempt IAP B05-S11 Q4 page-image inspection; retain its extracted-text-only status until then.
 - [ ] Re-attempt 2018 NHM booklet page-image inspection; retain its historical/appraisal-only boundary.
 - [ ] Directly inspect the detailed AAP 2022 policy statement and technical report; current claims remain limited to the AAP summary-page text until then.
 - [ ] Read and appraise the complete Bilgin et al. 2026 article, especially search strategy, risk-of-bias methods, subgroup/generalisation and outcomes.
 - [ ] Recheck the current UNICEF, NHS and Lullaby Trust page dates and exact versions before publication.
-- [ ] Have an Indian paediatric/safe-sleep reviewer confirm which international recommendations may be used as supplementary context for Indian families.
+- [ ] Have an Indian paediatric/safe-sleep reviewer reconcile IAP B05-S11 and B05-S12, and confirm which international recommendations may be used as supplementary context for Indian families.
 - [ ] Confirm any local Jammu and Kashmir/India service pathway only if the learner edition adds one.
 - [ ] Complete paediatric, safe-sleep, safeguarding, social-work/family-systems, evidence-methods and Urdu reviews.
 - [ ] Reconcile each learner-manuscript sentence with the final approved source register.
