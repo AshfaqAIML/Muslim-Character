@@ -1,110 +1,183 @@
-# Chapter 02 — Instructor Answer Key and Teaching Notes
+# E02 — Instructor Answer Key and Teaching Guide
 
 ## خاندانی تعلیم میں یہودی متون اور جماعتی تنوع
 
 **Course:** E — Jewish Chinuch: A Comparative Study  
-**Chapter:** E02  
-**Manuscript:** v0.1 — limited working draft  
-**Suggested guided time:** 180 minutes  
-**Status:** Instructor draft; Jewish-studies, community-context, comparative-method and Urdu review pending
+**Chapter:** E02 · 02 of 08  
+**Learner manuscript:** v0.2  
+**Instructor guide:** v0.2  
+**Level:** Advanced adult learning  
+**Suggested duration:** 120-minute core lesson; optional 60-minute dossier workshop  
+**Status:** DRAFT-AUTHORIZED working package; independent review pending  
+**Publication:** NOT APPROVED
 
-> یہ instructor key source literacy اور comparative method کی تدریس کے لیے ہے۔ اسے Jewish religious law، تمام یہودی جماعتوں کی نمائندہ تشریح یا scholarly approval نہ سمجھا جائے۔
+> یہ guide تدریسی منصوبہ اور assessment instrument ہے، مذہبی فتویٰ یا تمام Jewish communities کی نمائندہ تشریح نہیں۔ Hebrew/Aramaic texts، legal codes، translations اور denominational statements پر qualified review ابھی باقی ہے۔
 
-## 1. تدریسی مقصد
+## 1. تدریسی مقصد اور مرکزی اصول
 
-E02 کا مقصد یہ نہیں کہ طالب علم یہودیت کی عمومی تاریخ یا تمام Jewish denominations کی encyclopaedia یاد کرے۔ اس باب میں طالب علم ایک family-education concept کو مختلف ماخذی سطحوں میں شناخت کرتا ہے اور ہر ماخذ کو اس کے اپنے مقام، تاریخ، authority، audience اور دائرۂ اطلاق کے ساتھ بیان کرنا سیکھتا ہے۔
+E02 طالب علم کو Jewish history کی مکمل survey یا denominations کی encyclopedia یاد نہیں کراتا۔ اس کا مقصد یہ سکھانا ہے کہ family-education سے متعلق claim مختلف source layers میں کیسے ظاہر ہوتا ہے، source nodes کے درمیان کون سا تعلق document ہوا ہے، community diversity کو کس طرح درست categories میں رکھا جاتا ہے، اور contemporary evidence کی حد کہاں ختم ہوتی ہے۔
 
-مرکزی تدریسی جملہ: **ماخذی سطحیں ایک دوسرے سے تعلق رکھ سکتی ہیں، مگر ایک دوسرے کا بدل نہیں؛ اور کوئی ایک community model تمام یہودی خاندانوں کا universal نمونہ نہیں۔**
+**مرکزی اصول:** source layers ایک دوسرے سے تعلق رکھ سکتی ہیں، لیکن ایک دوسرے کا بدل نہیں؛ اور انہیں ایک ساتھ رکھنے سے لازماً ایک linear یا universal chain نہیں بنتی۔ ہر source کا genre، date، authority، community، audience، population اور method الگ درج ہونا چاہیے۔
 
-## 2. مجوزہ تدریسی ترتیب
+## 2. طالب علم کا پس منظر اور prerequisites
 
-| وقت | سرگرمی | استاد کا مقصد |
-|---|---|---|
-| 0–20 منٹ | ایک دعویٰ: “یہودی تعلیم کا ایک ہی طریقہ ہے” | طالب علم سے hidden assumptions شناخت کروائیں۔ |
-| 20–45 منٹ | Torah/Tanakh، Mishnah، Talmud، Midrash | متنی categories میں فرق۔ |
-| 45–75 منٹ | Deuteronomy 6:7 → Rashi → Rambam/Shulchan Arukh | selected source genealogy؛ direct chain فرض نہ کرنا۔ |
-| 75–100 منٹ | Halakhah، responsa، minhag، community guidance | normative اور descriptive source میں فرق۔ |
-| 100–130 منٹ | Reform، Haredi اور liberal Jewish school examples | community labels اور context کو محدود رکھنا۔ |
-| 130–160 منٹ | source genealogy worksheet | evidence، missing links اور bounded conclusion۔ |
-| 160–180 منٹ | خود جانچ اور exit ticket | universal claim کو source-specific statement میں تبدیل کرنا۔ |
+طالب علم E01 کے source-classification اور claim-bounding طریقے سے واقف ہو۔ D08 کے Chapter 01 (study of religion)، Chapter 02 (approaching other faiths responsibly) اور Chapter 04 (Judaism: history and foundational traditions) کو prerequisite سمجھیں۔
 
-## 3. کلیدی وضاحتیں اور متوقع جوابات
+E02 کا مخصوص کام یہ ہے کہ E01 کے عمومی source-tracing method کو Jewish textual layers، later commentary، legal codification، community self-description اور selected research studies پر لاگو کیا جائے۔ D08 کی عمومی تاریخ کو دوبارہ نہ پڑھائیں۔ E03 میں pregnancy/birth موضوعات الگ آئیں گے؛ یہاں انہیں تفصیل سے نہ کھولیں۔
 
-### متنی سطحیں
+## 3. 120 منٹ کا تدریسی منصوبہ
 
-- **Torah/Tanakh:** primary scriptural text؛ Deuteronomy 6:7 اس باب کی family-education example ہے۔
-- **Mishnah:** rabbinic text collection؛ Pirkei Avot 5:21 عمر اور مطالعے کے مراحل کی ایک ادبی/تعلیمی ترتیب پیش کرتا ہے۔ اسے universal curriculum calendar نہ کہیں۔
-- **Gemara/Talmud:** Mishnah پر بحث و توضیح؛ مختلف اقوال اور استدلال کو ایک ہی code نہ سمجھیں۔
-- **Midrash/commentary:** named interpretation یا textual exposition؛ Rashi on Deuteronomy 6:7 اس کی مثال ہے۔
-- **Halakhic codification:** Rambam اور Shulchan Arukh جیسے legal works کسی normative framework کو مرتب کرتے ہیں؛ contemporary acceptance/application ہر community میں یکساں فرض نہیں کیا جا سکتا۔
-- **Responsa:** named authority کے سوال/جواب؛ ہر جواب کا سیاق الگ درج ہونا چاہیے۔
-- **Minhag/community guidance/lived practice:** specific locality، institution یا group کا عمل؛ universal law نہیں۔
+| وقت | مرحلہ | استاد کا کام | طالب علم کا ثبوت |
+|---|---|---|---|
+| 0–10 | Diagnostic claim | “ایک Jewish text تمام families کا school model ثابت کرتا ہے” لکھیں؛ assumptions الگ کروائیں | دو الگ subclaims |
+| 10–25 | Source layers | Torah/Tanakh، Mishnah، Talmud، Midrash، commentary، codes اور responsa میں فرق | source classification |
+| 25–45 | Text-to-commentary example | Deuteronomy 6:7 اور Rashi کو exact locators کے ساتھ پڑھیں | ایک documented interpretive link |
+| 45–60 | Legal texts | Rambam اور Shulchan Arukh کے sections کو الگ legal works کے طور پر شناخت کروائیں | authority/date/section note |
+| 60–75 | Community context | Reform resource، stream، heritage، geography اور institution کے فرق کی وضاحت | context matrix |
+| 75–90 | Research units | Davis & Alexander، Fuchs اور Pew کی populations اور units of analysis کا تقابل | sample-method-limit table |
+| 90–110 | Applied case laboratory | Case B یا C پر source-network audit کروائیں | bounded conclusion |
+| 110–120 | Exit assessment | direct link اور independent source node کی مثال لکھوائیں | exit ticket |
 
-### Source genealogy کی درست تعبیر
+**اختیاری 60 منٹ کا workshop:** source-node classification activity، community-context matrix اور مکمل source genealogy dossier تیار کرائیں۔ ہر group اپنے missing links اور review needs بھی پیش کرے۔
 
-طالب علم کو Deuteronomy 6:7، Rashi، Rambam، Shulchan Arukh، ReformJudaism.org اور contemporary studies کے روابط دکھانے چاہییں، مگر یہ نہ کہنا چاہیے کہ سب براہِ راست ایک دوسرے سے نکلتے ہیں۔ یہ منتخب nodes ہیں جن میں کچھ متنی/تفسیری تعلق رکھتے ہیں اور کچھ الگ contemporary institutional یا research examples ہیں۔
+## 4. Learning outcomes اور evidence map
 
-### Community diversity
+| Outcome | قابلِ جانچ کام | Evidence | قبولیت کا معیار |
+|---|---|---|---|
+| Textual layers classify کرنا | چھ متنی/قانونی categories میں source رکھنا | classification table | source genre اور locator درست |
+| Documented relation دکھانا | کم از کم تین nodes کے درمیان links label کرنا | source network | direct citation اور assumed chain الگ |
+| Community resource پڑھنا | issuing body، date، audience، purpose درج کرنا | community-source record | self-description ≠ population survey |
+| Identity categories الگ کرنا | stream، movement، heritage، location، institution شناخت کرنا | context matrix | labels کو interchangeable نہ کہنا |
+| Research appraisal | sample، unit، method، geography اور period درج کرنا | appraisal table | universal prevalence نہ اخذ کرنا |
+| Bounded conclusion | 100–150 الفاظ کا محتاط نتیجہ | dossier conclusion | evidence gap اور review need واضح |
 
-- Orthodox ایک وسیع label ہے؛ اس کے اندر Haredi، Modern Orthodox، Hasidic، Litvish اور دیگر contexts میں بھی فرق ہے۔
-- ReformJudaism.org کی Consecration resource Reform movement کے portal کی self-description ہے؛ یہ تمام Reform families کا survey نہیں۔
-- Davis & Alexander کا 2025 مطالعہ 20 selected educators کی qualitative study ہے؛ population-representative survey نہیں۔
-- Fuchs (2023) مخصوص Haredi educational settings اور Israel/Monsey contexts پر ہے؛ تمام Orthodox یا Jewish families پر لاگو نہیں۔
-- Pew (2020 survey; report 2021) امریکی آبادی کے بارے میں ہے؛ عالمی Jewish population یا education practice کا universal estimate نہیں۔
+## 5. بنیادی وضاحتیں اور متوقع جوابات
 
-## 4. خود جانچ کے مجوزہ جوابات
+### A. متنی و قانونی سطحیں
 
-1. **Torah، Mishnah اور Talmud:** Torah یہودی صحائف کے مرکزی متنی حصے کا نام ہے؛ Mishnah rabbinic text collection ہے؛ Talmud، Mishnah اور Gemara کی بحث/توضیح سے تشکیل پاتا ہے۔
-2. **Rashi commentary:** Rashi ایک named commentator ہیں؛ ان کی تعبیر اصل Deuteronomy wording سے الگ بعد کی interpretive layer ہے۔
-3. **Pirkei Avot 5:21:** یہ ایک مخصوص Mishnah passage ہے جسے بعض توضیحات ایک بعد کے literary addition کے طور پر بھی دیکھتی ہیں؛ اس سے ہر contemporary family یا institution کا timetable ثابت نہیں ہوتا۔
-4. **Legal codes:** یہ normative/legal texts ہیں، مگر جدید community policy یا lived practice کے لیے متعلقہ community evidence الگ چاہیے۔
-5. **Reform source:** یہ Reform Judaism کے official portal کی educational resource ہے؛ صرف اسی movement/institutional context کے ساتھ بیان ہونی چاہیے۔
-6. **Pew survey:** امریکی بالغ افراد اور مخصوص 2019–2020 data collection کا survey؛ دوسرے ممالک یا تمام یہودیوں پر generalise نہیں کیا جا سکتا۔
-7. **Haredi study:** محدود Haredi contexts، مخصوص مقامات اور institutions؛ تمام Orthodox یا Jewish families کا representative sample نہیں۔
-8. **Missing link:** source genealogy evidence relations دکھاتی ہے؛ جو relation documented نہیں اسے فرض کرنے کے بجائے gap نشان زد کریں۔
+- **Torah/Tanakh:** primary scriptural text؛ Deuteronomy 6:7 کو exact passage اور surrounding context میں پڑھیں۔
+- **Mishnah:** rabbinic text collection؛ Pirkei Avot 5:21 میں عمر اور مطالعے کے مراحل کی ادبی/تعلیمی فہرست ہے۔ اسے ہر موجودہ بچے کا universal timetable نہ کہیں۔
+- **Gemara/Talmud:** Mishnah پر discussion اور explanation؛ اختلافات اور سوالات کو ایک single statement میں نہ سمیٹیں۔
+- **Midrash/commentary:** named interpretation کو primary text سے الگ رکھیں۔ Rashi on Deuteronomy 6:7:2 اسی فرق کی مثال ہے۔
+- **Halakhic codification:** Rambam اور Shulchan Arukh مخصوص legal works ہیں؛ ہر community کی contemporary practice یا school policy ان سے خودکار طور پر ثابت نہیں۔
+- **Responsa/minhag:** named authority اور مخصوص سوال/جماعت کا context درج ہونا چاہیے؛ ایک responsum تمام Jews کی universal policy نہیں۔
 
-## 5. Formative assessment rubric
+### B. Source genealogy بمقابلہ source network
 
-| معیار | نمبر | مکمل کارکردگی |
-|---|---:|---|
-| متنی category کی شناخت | 20 | primary text، Mishnah/Talmud، commentary اور code الگ کیے۔ |
-| source genealogy | 20 | ہر node کا exact source، author/authority اور relation درج کیا؛ direct link فرض نہیں کیا۔ |
-| community context | 20 | denomination/stream، مقام، تاریخ اور institution کی نسبت واضح کی۔ |
-| research appraisal | 15 | sample، method، geography اور limitations درج کیں۔ |
-| claim boundaries | 15 | کوئی universalisation یا stereotype نہیں؛ نتیجہ source کے scope تک محدود۔ |
-| citation and uncertainty | 10 | exact locators، missing evidence اور pending review واضح۔ |
-| **کل** | **100** | |
+طالب علم کو Deuteronomy 6:7 اور Rashi on Deuteronomy 6:7:2 کے درمیان ایک واضح commentary relationship دکھانا چاہیے۔ Rambam اور Shulchan Arukh کو ان کے اپنے legal works اور sections کے ساتھ شامل کیا جا سکتا ہے، مگر یہ فرض نہ کریں کہ ہر ایک کی wording براہِ راست اسی آیت سے اخذ ہوئی ہے۔ ReformJudaism.org کی Consecration resource ایک contemporary Reform portal statement ہے، ancient text کی next link نہیں۔ Davis & Alexander، Fuchs اور Pew modern research/survey sources ہیں؛ ان کا کردار اپنے sample یا population کو describe کرنا ہے۔
 
-یہ formative rubric ہے؛ E08 کے institutional assessment weightings کی منظوری باقی ہے۔
+### C. Community and identity categories
 
-## 6. عام غلط فہمیاں جن کی اصلاح ضروری ہے
+- Orthodox ایک وسیع label ہے؛ Haredi، Modern Orthodox، Hasidic، Litvish اور Chabad contexts میں اندرونی تنوع ہے۔
+- Reform، Conservative/Masorti اور Reconstructionist جیسے stream labels ہر ملک میں ایک جیسے institutional meaning نہیں رکھتے۔
+- Ashkenazi، Sephardi، Mizrahi اور Ethiopian Jewish تاریخی/ثقافتی heritage labels ہیں؛ denomination نہیں۔
+- ملک، diaspora location، language، school, synagogue اور family affiliation الگ contextual variables ہیں۔
+- کوئی فہرست مکمل نہیں اور کوئی individual صرف label سے مکمل طور پر بیان نہیں ہوتا۔
 
-- “تمام یہودی Shulchan Arukh کو ایک ہی انداز میں follow کرتے ہیں۔”
-- “ایک Biblical passage آج تمام Jewish schools کا نصاب بتاتا ہے۔”
-- “Orthodox ایک یکساں جماعت ہے۔”
-- “Ashkenazi/Sephardi denomination کے نام ہیں۔”
-- “ایک Reform website تمام Reform families کی نمائندگی کرتی ہے۔”
-- “Pew کا امریکی sample دنیا کے یہودیوں کا نمائندہ ہے۔”
-- “ایک qualitative sample سے population percentages اخذ ہو سکتے ہیں۔”
-- “ایک source chain ہمیشہ linear اور uncontested ہوتی ہے۔”
+### D. Contemporary community and research sources
 
-## 7. استاد کے لیے احتیاط
+**ReformJudaism.org, “Consecration”:** ایک named Reform movement portal کی educational resource۔ یہ ادارے کی own presentation دکھا سکتی ہے، تمام Reform families کے actual enrolment یا عمل کی شرح نہیں۔
 
-- طلبہ سے ان کی ذاتی مذہبی شناخت یا خاندانی عمل ظاہر کرنے کا مطالبہ نہ کریں۔
-- Jewish learner یا interviewee کو تمام یہودیوں کا spokesperson نہ بنائیں۔
-- کسی community کی practice کو superiority/inferiority کی بحث میں تبدیل نہ کریں۔
-- کسی generic description کو halakhic ruling نہ کہیں۔
-- کسی text یا historic code سے modern child-development/medical advice اخذ نہ کریں۔
-- اگر کوئی translation، page number یا interpretive claim غیر مصدقہ ہو تو اسے واضح طور پر pending کہیں۔
+**Davis & Alexander (2025):** 20 selected educators، چار ممالک اور snowball sampling پر مبنی phenomenological study؛ institutional/educator experiences کے بارے میں qualitative insight، population-representative survey نہیں۔
 
-## 8. Completion checklist
+**Fuchs (2023):** اسرائیل اور Monsey کے مخصوص Haredi educational settings پر case-focused مطالعہ؛ تمام Orthodox یا Jewish schools کا census نہیں۔
 
-- [ ] Jewish textual/rabbinic specialist نے primary source locators اور commentary boundaries دیکھی ہیں۔
-- [ ] Community-context reviewer نے denomination اور institutional examples کی representation دیکھی ہے۔
-- [ ] Comparative-method reviewer نے D08 overlap اور fair-representation checks کیے ہیں۔
-- [ ] Urdu/English editor نے terminology، spelling اور RTL layout دیکھی ہے۔
-- [ ] Source register میں ہر claim کا exact source اور limitation موجود ہے۔
-- [ ] SVGs کے labels، accessibility، RTL اور print/mobile usability دیکھی گئی ہے۔
-- [ ] Owner-register draft authorization اور formal outline approval الگ رکھی گئی ہیں۔
+**Pew “Jewish Americans in 2020” (report 2021):** U.S. adults who identify as Jewish کی survey؛ identity/stream context کے لیے مفید، مگر school-level child education یا global Jewish population کے لیے نہیں۔
 
-**حتمی حیثیت:** Instructor answer key v0.1؛ تمام human review اور publication gates باقی۔
+## 6. Worked model — source-network reasoning
+
+**Claim:** “Deuteronomy 6:7، Rashi، Rambam، Shulchan Arukh اور contemporary Reform schools سب ثابت کرتے ہیں کہ ہر Jewish child ایک ہی تعلیم حاصل کرتا ہے۔”
+
+**Model response:**
+
+“یہ جملہ مختلف source types کو ایک universal claim میں ضم کرتا ہے۔ Deuteronomy 6:7 ایک primary text ہے؛ Rashi on that verse ایک named commentary ہے۔ دونوں کے درمیان interpretive link دکھایا جا سکتا ہے۔ Rambam اور Shulchan Arukh الگ later legal works ہیں اور انہیں اپنے exact legal sections اور historical context میں پڑھنا چاہیے۔ ReformJudaism.org کی Consecration resource ایک contemporary Reform portal statement ہے، جبکہ Davis & Alexander اور Fuchs محدود institutional/educator settings کا جائزہ لیتے ہیں۔ Pew امریکی بالغ respondents کی survey ہے، بچوں کے school enrolment کا census نہیں۔ ان میں سے کوئی source تمام Jewish children کے ایک ہی curriculum کا ثبوت نہیں۔”
+
+**قبولیت کے لیے ضروری عناصر:** source genres کی درست درجہ بندی، ایک documented link کی نشاندہی، غیر ثابت شدہ links کو فرض نہ کرنا، اور universal claim کی تردید۔
+
+## 7. Applied case lab — model answer guide
+
+### Case A: text-to-practice leap
+
+متوقع نتیجہ: Deuteronomy 6:7 ایک textual teaching motif فراہم کرتی ہے؛ یہ present-day universal household curriculum کا survey نہیں۔ Student must separate text claim from practice claim.
+
+### Case B: institution-to-population leap
+
+متوقع نتیجہ: Consecration resource Reform portal کی institutional self-description ہے۔ یہ تمام Reform congregations یا family participation کی prevalence نہیں بتاتی۔ Student must name issuing body and source genre.
+
+### Case C: incompatible samples
+
+متوقع نتیجہ: Davis & Alexander کی unit educators ہیں؛ Fuchs کے selected Haredi educational settings ہیں؛ Pew کی unit U.S. adult survey respondents ہیں۔ Geography، periods، methods اور questions مختلف ہیں۔ انہیں ایک combined representative sample نہ سمجھیں؛ “non-comparable for prevalence” کہنا درست ہو سکتا ہے۔
+
+## 8. 40-point analytic rubric
+
+| معیار | 0–2 بنیادی | 3–5 ترقی پذیر | 6–7 مضبوط | 8 مکمل | کل |
+|---|---|---|---|---|---:|
+| Source classification | غلط/غائب | کچھ درست | زیادہ تر درست | categories اور rationale درست | 8 |
+| Relationship mapping | فرضی linear chain | کچھ links label | direct/independent links زیادہ تر درست | ہر link evidence-based اور gaps نمایاں | 8 |
+| Community context | context غائب | جزوی labels | place/time/institution زیادہ تر درج | stream، heritage، place، audience الگ | 8 |
+| Research appraisal | sample/method غائب | کچھ elements | units اور limitations درست | claims method/sample کے مطابق bounded | 8 |
+| Ethical bounded conclusion | stereotype/overclaim | جزوی احتیاط | balanced conclusion | precise limits، uncertainty اور fair representation | 8 |
+| **کل** |  |  |  |  | **40** |
+
+**Performance guide:** 0–15: foundational reteaching؛ 16–25: guided revision؛ 26–33: acceptable with corrections؛ 34–40: strong source-network reasoning۔ یہ formative guide ہے، approved institutional grading policy نہیں۔
+
+## 9. Common teaching errors اور corrective prompts
+
+- **Error:** Deuteronomy 6:7 کو universal present-day custom کہنا۔  
+  **Prompt:** “یہ متن کیا کہتا ہے، اور موجودہ عمل کے لیے کون سا الگ ثبوت ہے؟”
+- **Error:** Rashi کو اصل Torah text سمجھنا۔  
+  **Prompt:** “کون سا source primary ہے اور کون سا named interpretation؟”
+- **Error:** Rambam/Shulchan Arukh کو modern school handbook کہنا۔  
+  **Prompt:** “کیا یہ legal code ہے، institutional policy ہے یا empirical description؟”
+- **Error:** Ashkenazi کو denomination کہنا۔  
+  **Prompt:** “کیا یہ تاریخی/ثقافتی heritage label ہے یا religious stream؟”
+- **Error:** ایک Reform portal کو تمام Reform families کا survey کہنا۔  
+  **Prompt:** “Issuing body کیا ہے، sample کہاں ہے؟”
+- **Error:** مختلف research units کو ایک population سمجھنا۔  
+  **Prompt:** “Unit of analysis، geography، method اور date ایک جیسے ہیں؟”
+- **Error:** source map کو direct historical chain بنانا۔  
+  **Prompt:** “کون سا link source خود document کرتا ہے؟”
+- **Error:** data نہ ہونے پر blank fields اندازے سے بھرنا۔  
+  **Prompt:** “‘Not reported’ بھی ایک درست research finding ہے۔”
+
+## 10. Discussion prompts
+
+1. Source genealogy کب ایک linear sequence کے بجائے network ہونی چاہیے؟
+2. Legal text اور community self-description کو ایک جیسے evidence کیوں نہیں سمجھنا چاہیے؟
+3. کیا کسی community portal کا اپنی practice بیان کرنا population-level claim کے لیے کافی ہے؟
+4. Cultural heritage اور religious affiliation کو الگ رکھنے سے interpretation کیسے بہتر ہوتی ہے؟
+5. کب دو studies کو ایک ساتھ پڑھنا مفید ہوتا ہے، اور کب وہ prevalence کے سوال پر non-comparable ہوتی ہیں؟
+
+## 11. Critical errors — جواب قبول کرنے سے پہلے درست کریں
+
+کسی response کو درست نہ مانیں اگر وہ:
+1. ایک biblical passage سے تمام current Jewish families کے عمل کا دعویٰ کرے؛
+2. commentary کو اصل متن کہے؛
+3. legal codification کو خودکار universal modern policy سمجھ لے؛
+4. Reform resource کو تمام Jewish communities کا بیان کہے؛
+5. Ashkenazi/Sephardi labels کو denominations کے ساتھ خلط ملط کرے؛
+6. educator interviews سے family-level prevalence اخذ کرے؛
+7. U.S.-only survey کو global estimate کہے؛
+8. undocumented source links کو یقینی تاریخی chain کے طور پر دکھائے۔
+
+## 12. Safeguarding and instructor boundaries
+
+- کسی learner سے اپنی مذہبی شناخت، family practice یا private history بیان کرنے کا تقاضا نہ کریں۔
+- کسی Jewish learner یا interviewee کو community spokesperson نہ بنائیں۔
+- حقیقی بچوں یا خاندانوں کا interview اس lesson کی شرط نہیں؛ public sources اور fictional cases کافی ہیں۔
+- مذہبی superiority/inferiority کی بحث کے بجائے source-specific question پر واپس آئیں۔
+- halakhic ruling، institutional policy یا legal applicability خود سے جاری نہ کریں۔
+- ہر disputed translation یا source relationship کو “review required” نشان زد کریں۔
+
+## 13. Review and completion checklist
+
+- [ ] Jewish textual/rabbinic specialist نے Deuteronomy، Pirkei Avot، Rashi، Rambam اور Shulchan Arukh locators دیکھے۔
+- [ ] Jewish-studies historian نے Pirkei Avot 5:21 کی literary/chronological framing دیکھی۔
+- [ ] Community-context reviewer نے Reform اور Haredi examples کی boundaries دیکھی۔
+- [ ] Comparative-method reviewer نے D08 overlap اور fair representation دیکھی۔
+- [ ] Research-methods reviewer نے Davis/Alexander، Fuchs اور Pew کے claims اور units دیکھے۔
+- [ ] Urdu/English editor نے terminology، transliteration اور RTL consistency دیکھی۔
+- [ ] دونوں موجودہ SVGs کی visual/accessibility review ہوئی۔
+- [ ] reviewer names، competence، date، exact version اور decisions درج کیے گئے۔
+
+**حتمی حیثیت:** E02 instructor guide v0.2؛ DRAFT-AUTHORIZED working package only. Independent review and publication approval remain pending.

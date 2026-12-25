@@ -99,7 +99,7 @@ For each decision, record the decision-maker, role/authority, date, outline vers
 | Chapter | Proposed subject | Owner decision | Specialist roles required before manuscript |
 |---|---|---|---|
 | E01 | Researching Jewish Family Education: Text, Interpretation, Practice and Evidence | DRAFT-AUTHORIZED (owner direction, 25 Dec 2026; same limited working package pedagogically expanded to v0.2) | Jewish-studies/textual method specialist; comparative-religion educator; Islamic comparative-method reviewer; research-methods specialist; Urdu/English |
-| E02 | Jewish Texts and Community Diversity in Family Education | DRAFT-AUTHORIZED (owner direction, 25 Dec 2026; v0.1 working package only) | Jewish textual/rabbinic studies specialist; Jewish community-context reviewer; comparative-method reviewer; Urdu/English |
+| E02 | Jewish Texts and Community Diversity in Family Education | DRAFT-AUTHORIZED (owner direction, 25 Dec 2026; same limited working package pedagogically expanded to v0.2) | Jewish textual/rabbinic studies specialist; Jewish community-context reviewer; comparative-method reviewer; Urdu/English |
 | E03 | Pregnancy and Birth in Selected Jewish Sources and Communities | DRAFT-AUTHORIZED (owner direction, 25 Dec 2026; v0.2 pedagogical expansion of the same limited working package) | Jewish-studies/rabbinic specialist; maternal-health professional if clinical claims are introduced; community-context reviewer; research-methods reviewer; Urdu |
 | E04 | Home, Ritual and Early Childhood Learning in Selected Jewish Contexts | PENDING | Jewish-studies specialist; early-childhood educator; community-context reviewer; Urdu |
 | E05 | Chinuch and Gradual Religious Learning: Textual Meaning and Interpretive Diversity | PENDING | Jewish textual/rabbinic specialist; comparative-religion method reviewer; Urdu |
@@ -287,7 +287,7 @@ This is **DRAFT-AUTHORIZED**, not formal outline approval. E-OUTLINE v1.1 remain
 
 ## E03 v0.2 teaching-unit alignment direction — 25 December 2026
 
-The curriculum owner requested that Course E learner content be generated to the instructional depth and architecture used in Course C. E03 was therefore expanded from its initial v0.1 draft to a v0.2 teaching unit using the Course E Chapter Development Standard. The same limited DRAFT-AUTHORIZED scope remains: learner chapter, separate instructor guide, preliminary source dossier, pending-work record and two SVG working assets. This expansion is not formal outline approval, source-plan acceptance, reviewer appointment, source certification, scholarly/clinical approval or publication permission. E01 and E02 remain v0.1 working drafts requiring pedagogical retrofit. E04–E08 must use the standard from their first full drafts.
+The curriculum owner requested that Course E learner content be generated to the instructional depth and architecture used in Course C. E03 was therefore expanded from its initial v0.1 draft to a v0.2 teaching unit using the Course E Chapter Development Standard. The same limited DRAFT-AUTHORIZED scope remains: learner chapter, separate instructor guide, preliminary source dossier, pending-work record and two SVG working assets. This expansion is not formal outline approval, source-plan acceptance, reviewer appointment, source certification, scholarly/clinical approval or publication permission. E01–E03 are now v0.2 expanded teaching units. E04–E08 must use the standard from their first full drafts.
 
 
 ## D08 owner direction — 25 December 2026
@@ -322,3 +322,8 @@ The curriculum owner directed continuation to Course B Chapter 08 through the in
 This direction does **not** approve B-OUTLINE v1.1, accept the source plan, appoint reviewers, provide clinical or safeguarding sign-off, authorise platform integration or permit publication. B08 is a health-literacy and service-navigation chapter: it must distinguish observation, ongoing monitoring, screening and professional assessment; state that screening is not diagnosis; avoid parent-led diagnostic checklists or treatment advice; and avoid asserting that an RBSK/DEIC or other service is active in every district. Current J&K implementation, eligibility, staffing and referral details require official local verification. No source is VERIFIED-FOR-SCOPE.
 
 Paediatric/developmental, safeguarding, health-literacy, Urdu, disability/accessibility and India/State/UT programme review remain unassigned. Formal outline approval, source-plan acceptance, DOCX/PDF exports, platform integration and publication approval remain pending.
+
+
+## E02 v0.2 teaching-unit expansion — 25 December 2026
+
+The curriculum owner directed continuation to E02 with the instruction “nxt” following the E01 retrofit. The existing E02 DRAFT-AUTHORIZED package has now been pedagogically expanded from v0.1 to v0.2: learner manuscript, separate instructor guide, chapter-specific source register, pending-work record and two existing SVG assets. This is an expansion of the same limited authorization, not a new outline approval or publication permission. The source plan remains unaccepted; no reviewer is appointed; no source is VERIFIED-FOR-SCOPE. Specialist collation, Jewish textual/community-context, comparative-method, research-methods, Urdu and accessibility reviews remain pending.

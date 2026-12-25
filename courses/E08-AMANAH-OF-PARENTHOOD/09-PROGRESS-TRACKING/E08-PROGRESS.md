@@ -29,10 +29,10 @@
 | B — Birth to Six | 8 | 8 | 0 | 8 (B01–B08 v0.1) | 0 |
 | C — Ages Seven to Twelve | 8 | 8 | 0 | 8 (C01–C08 v0.1) | 0 |
 | D — Adolescence to Adulthood | 10 | 10 | 0 | 6 (D03–D08; D07 v0.2, D08 v0.1; D01–D02 artifacts PENDING) | 0 |
-| E — Jewish Chinuch Comparative Study | 8 | 8 | 0 | 3 (E01 v0.2; E02 v0.1; E03 v0.2) | 0 |
+| E — Jewish Chinuch Comparative Study | 8 | 8 | 0 | 3 (E01–E03 v0.2) | 0 |
 | **Total** | **42** | **42** | **0** | **33 DRAFT-AUTHORIZED chapter directions; D01–D02 artifacts remain PENDING** | **0** |
 
-A revised outline draft is not formal approval. The live owner register records 33 chapters as DRAFT-AUTHORIZED (A01, A02, A03, A04, A05, A06, A07, A08, B01, B02, B03, B04, B05, B06, B07, B08, C01, C02, C03, C04, C05, C06, C07, C08, D03, D04, D05, D06, D07, D08, E01, E02, E03). These decisions allow limited v0.1 working packages only; none is formal outline approval. There are 9 pending chapter-level owner decisions (D01–D02, D09–D10, E04–E08); none of the 42 outlines is formally APPROVED. Existing D01–D02 learner/instructor artifacts remain present but their owner-decision rows are PENDING.
+A revised outline draft is not formal approval. The live owner register records 33 chapters as DRAFT-AUTHORIZED (A01, A02, A03, A04, A05, A06, A07, A08, B01, B02, B03, B04, B05, B06, B07, B08, C01, C02, C03, C04, C05, C06, C07, C08, D03, D04, D05, D06, D07, D08, E01, E02, E03). These decisions allow limited working packages only; the recorded pedagogical expansions do not constitute formal outline approval. There are 9 pending chapter-level owner decisions (D01–D02, D09–D10, E04–E08); none of the 42 outlines is formally APPROVED. Existing D01–D02 learner/instructor artifacts remain present but their owner-decision rows are PENDING.
 
 ## Review and approval state
 
@@ -212,7 +212,7 @@ The package distinguishes a Chabad-hosted pregnancy/birth guidance page, a named
 
 After comparing the live Course C learner chapters, instructor keys, source registers and visual indexes with Course E, the owner requested that Course E follow the Course C teaching-unit architecture. A course-specific [Chapter Development Standard](../02-COURSES/COURSE-E-JEWISH-CHINUCH-COMPARATIVE-STUDY/CHAPTER-DEVELOPMENT-STANDARD.md) has been added.
 
-E03 is expanded to v0.2 with an introduction, central principle, observable outcomes, prerequisites and boundaries, eight structured teaching parts, worked source examples, applied case laboratory, two activities, reusable dossier and claim-audit forms, self-assessment, glossary, summary, separate instructor guide, timed teaching sequence and 40-point rubric. Its source dossier is expanded to 15 source/locator entries with claim boundaries and review gaps. This is pedagogical expansion only: no source is VERIFIED-FOR-SCOPE, no reviewer is appointed, no outline is formally approved and publication remains on hold. E01 and E03 are now v0.2 expanded teaching units; E02 remains v0.1 and requires retrofit. E04–E08 must follow the standard from the first full draft.
+E03 is expanded to v0.2 with an introduction, central principle, observable outcomes, prerequisites and boundaries, eight structured teaching parts, worked source examples, applied case laboratory, two activities, reusable dossier and claim-audit forms, self-assessment, glossary, summary, separate instructor guide, timed teaching sequence and 40-point rubric. Its source dossier is expanded to 15 source/locator entries with claim boundaries and review gaps. This is pedagogical expansion only: no source is VERIFIED-FOR-SCOPE, no reviewer is appointed, no outline is formally approved and publication remains on hold. E01–E03 are now v0.2 expanded teaching units. E04–E08 must follow the standard from their first full drafts.
 
 
 ## Course D pedagogical alignment update — 25 December 2026
@@ -240,3 +240,8 @@ The research dossier includes UNCRC Articles 12, 31 and 32; peer-reviewed parent
 
 
 B08's two SVG source assets are present and linked from the learner manuscript. The source content is prepared, but local rendering and visual inspection have not yet been recorded; no visual QA completion is claimed. Exact J&K district services and current RBSK/DEIC operational details remain unverified. No source is VERIFIED-FOR-SCOPE; independent Urdu/accessibility and clinical/developmental review remain pending.
+
+
+## E02 v0.2 teaching-unit retrofit — 25 December 2026
+
+Following the curriculum owner's instruction to continue bringing the existing Course E chapters into alignment with the Course C teaching-unit standard, E02 was expanded from v0.1 to v0.2. The same limited DRAFT-AUTHORIZED scope remains: learner chapter, separate instructor guide, preliminary chapter-specific source register, pending-work record and two existing SVG assets. The learner package now includes a central principle, outcome/evidence map, source-genealogy/source-network method, worked audit, three applied cases, two learner activities, reusable dossier, glossary and transfer assignment. The instructor guide includes a 120-minute lesson, optional applied workshop and 40-point analytic rubric. The source register maps ten external sources to bounded claims, contexts, methods and limitations. No source is VERIFIED-FOR-SCOPE; primary-text collation, full research appraisal, Jewish-studies/community-context, comparative-method, Urdu and accessibility review remain open. This is not formal outline approval, source-plan acceptance, reviewer appointment or publication permission.

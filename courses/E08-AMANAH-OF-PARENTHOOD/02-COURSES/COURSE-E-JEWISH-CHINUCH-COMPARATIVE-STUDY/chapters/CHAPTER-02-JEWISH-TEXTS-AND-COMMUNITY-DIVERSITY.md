@@ -6,9 +6,9 @@
 **Programme:** E08 — Amanah of Parenthood  
 **Chapter:** E02 · 02 of 08  
 **Outline:** E-OUTLINE v1.1  
-**Manuscript:** v0.1 — limited working draft  
+**Manuscript:** v0.2 — pedagogically expanded working draft  
 **Level:** Advanced adult learning  
-**Suggested guided time:** 3 hours  
+**Suggested guided time:** 3 hours (120-minute core lesson and 60-minute applied dossier workshop)  
 **Language:** Urdu primary; English technical terms are supplementary  
 **Status:** DRAFT-AUTHORIZED — Jewish-studies, community-context, comparative-method, language and editorial review pending  
 **Publication:** NOT APPROVED
@@ -27,6 +27,12 @@
 
 اہم اصول یہ ہے کہ **متون سے تعبیرات تک، تعبیرات سے اداروں تک اور اداروں سے خاندانوں کے روزمرہ عمل تک تعلق ہمیشہ سیدھی لکیر کی صورت میں نہیں ہوتا۔** بعض رشتے واضح ہوتے ہیں، بعض متنازع یا مختلف ہوتے ہیں، اور بعض مقامات پر ہمارے پاس موجود شواہد ناکافی ہوتے ہیں۔ محقق کو اسی پیچیدگی کو دیانت داری سے دکھانا چاہیے۔
 
+## اس باب کا بنیادی اصول
+
+اس باب کا بنیادی اصول یہ ہے کہ **یہودی خاندانی تعلیم سے متعلق کوئی تصور ایک ہی ماخذ، ایک ہی authority یا ایک ہی ادارے سے مکمل طور پر سمجھا نہیں جا سکتا؛ لیکن متنوع ماخذوں کو ایک ساتھ رکھنے کا مطلب یہ بھی نہیں کہ وہ سب ایک سیدھی، غیر متنازع یا یکساں source chain بناتے ہیں۔** محقق کو ہر node کی نوعیت، تاریخ، authority، community، audience اور method واضح کرنا چاہیے؛ پھر صرف وہی تعلق دکھانا چاہیے جو sources خود document کرتے ہیں۔
+
+Source genealogy کا مقصد ایک پہلے سے طے شدہ کہانی ثابت کرنا نہیں، بلکہ اصل متن، named interpretation، legal codification، community self-description اور empirical evidence کے درمیان documented links، اختلافات اور gaps کو ظاہر کرنا ہے۔
+
 ## اس باب کے تعلیمی نتائج
 
 باب مکمل کرنے کے بعد سیکھنے والا:
@@ -37,6 +43,17 @@
 4. مذہبی stream/denomination، Hasidic یا دیگر تحریک، ثقافتی و تاریخی heritage، مقام اور خاندان کی ذاتی وابستگی کو ایک دوسرے سے الگ رکھ سکے گا۔
 5. contemporary community source اور research study کو صرف اسی ادارے، sample، جگہ اور وقت کے لیے استعمال کر سکے گا جس کے بارے میں وہ معلومات فراہم کرتے ہیں۔
 6. کسی ایک کتاب، عالم، synagogue، school یا خاندان کو تمام یہودیوں کی نمائندگی دینے سے بچے گا۔
+
+### نتائج اور قابلِ جانچ ثبوت
+
+| تعلیمی نتیجہ | طالب علم کا قابلِ جانچ کام | کامیابی کا ثبوت |
+|---|---|---|
+| متنی سطحوں میں فرق | متعین اقتباسات کو primary text، Mishnah/Talmud، commentary یا code میں classify کرنا | درست genre اور exact locator |
+| Source genealogy بنانا | کم از کم تین nodes اور ان کے documented relationships دکھانا | direct link اور independent example میں فرق |
+| Community source پڑھنا | issuing body، audience، date اور purpose درج کرنا | self-description کو population survey نہ کہنا |
+| Diversity کی وضاحت | stream، heritage، movement، location اور institution الگ کرنا | overlapping categories کو ایک نہ سمجھنا |
+| Research کا جائزہ | sample، unit of analysis، method اور geography کا تقابل | unsupported representativeness سے گریز |
+| Bounded conclusion | source network سے محتاط نتیجہ لکھنا | ایک واضح evidence gap اور حد شامل ہو |
 
 ## مطالعے سے پہلے: سابقہ باب اور D08 کی حد
 
@@ -243,7 +260,212 @@ Community guidance ایک قیمتی source ہو سکتی ہے کیونکہ وہ
 - contemporary practice پر بات کرتے وقت date، location، sample اور source type درج کریں۔
 - ایسا comparative نتیجہ نہ دیں جو ایک tradition کی اپنی اصطلاحات اور اختلافات کو مٹا دے۔
 
-## 9. خود جانچ
+## 9. Source genealogy اور source network میں فرق
+
+Source genealogy بناتے وقت یہ فرض نہیں کرنا چاہیے کہ ہر نیا ماخذ پچھلے ماخذ سے براہِ راست نکلا ہے۔ بعض جگہ واقعی متنی تعلق موجود ہو سکتا ہے؛ بعض جگہ بعد کا مصنف کسی پہلے متن کی شرح کرتا ہے؛ بعض legal codes ایک وسیع تر قانونی روایت کو مرتب کرتے ہیں؛ اور بعض contemporary ادارے اپنے تعلیمی مقصد کو اپنی زبان میں بیان کرتے ہیں۔ جدید research کسی قدیم متن کی اگلی کڑی نہیں ہوتی؛ وہ ایک الگ سوال پوچھ سکتی ہے: آج کے مخصوص اداروں یا خاندانوں میں کیا ہو رہا ہے؟
+
+اس لیے source genealogy کو اکثر **source network** یا **نقشۂ شواہد** کے طور پر بنانا زیادہ دیانت دار ہے۔ ہر دو ماخذوں کے درمیان تعلق کی نوعیت الگ لکھیں:
+
+| تعلق کی قسم | مطلب | لکھنے کا محتاط طریقہ |
+|---|---|---|
+| براہِ راست متنی حوالہ | بعد کا متن پہلے متن کو quote یا cite کرتا ہے | “مصنف یہاں Deuteronomy 6:7 کا حوالہ دیتا ہے…” |
+| Commentary / interpretation | نامزد مفسر پہلے متن کی مخصوص تعبیر کرتا ہے | “Rashi اس عبارت کو اس طرح سمجھتے ہیں…” |
+| قانونی تدوین | ایک code قانونی روایت اور متعدد سابقہ مواد کو منظم کرتا ہے | “یہ code اپنے قانونی سیاق میں یہ دفعات مرتب کرتا ہے…” |
+| ادارہ جاتی self-description | ادارہ اپنی تعلیم یا سرگرمی بیان کرتا ہے | “اس Reform portal کی resource یہ تعلیمی صورت پیش کرتی ہے…” |
+| empirical observation | مطالعہ کسی محدود sample یا setting کا جائزہ لیتا ہے | “اس study کے منتخب شرکاء/اداروں میں یہ موضوع سامنے آیا…” |
+| population context | survey کسی متعین آبادی اور تعریف کے مطابق جواب جمع کرتا ہے | “اس امریکی survey میں متعین بالغ sample نے یہ شناختی جوابات دیے…” |
+
+### ایک احتیاطی مثال
+
+Deuteronomy 6:7 اور Rashi on Deuteronomy 6:7:2 کے درمیان ایک واضح interpretive تعلق دکھایا جا سکتا ہے، کیونکہ Rashi اسی آیت کی توضیح کرتے ہیں۔ اس کے مقابلے میں Rambam کی *Mishneh Torah* اور *Shulchan Arukh* کو محض اس آیت کی سیدھی نقل یا ایک دوسرے سے لازمی طور پر اخذ شدہ کڑی قرار نہیں دینا چاہیے۔ ان دونوں کو ان کے اپنے legal works، sections، ادوار اور authorities کے ساتھ پڑھیں۔ ReformJudaism.org کی Consecration resource ایک جدید Reform educational presentation ہے؛ اسے قدیم متن کی لازمی اگلی کڑی نہ کہیں۔ Davis & Alexander، Fuchs اور Pew کے مطالعے اس سے بھی الگ جدید research یا survey sources ہیں۔ ان کا کردار contemporary contexts دکھانا ہے، مذہبی قانون بنانا نہیں۔
+
+## 10. Worked source-genealogy audit
+
+ذیل کی مثال میں “بچوں تک تعلیم پہنچانا” موضوع ہے۔ مقصد ہر source کو اس کے درست کام پر رکھنا ہے۔
+
+### Node A — Deuteronomy 6:7
+
+- **نوعیت:** primary biblical text۔
+- **سوال:** آیت میں بچوں کو سکھانے اور روزمرہ حالات میں ہدایات کا ذکر کس طرح آیا ہے؟
+- **جائز نتیجہ:** اس آیت میں خاندانی/روزمرہ تعلیم سے متعلق متنی زبان موجود ہے۔
+- **حد:** یہ آیت خود موجودہ تمام یہودی خاندانوں کے school choices یا یکساں تدریسی معمول کا سروے نہیں۔
+
+### Node B — Rashi on Deuteronomy 6:7:2
+
+- **نوعیت:** named medieval commentary۔
+- **سوال:** Rashi اس آیت کے “children” کے لفظ کو کس طرح سمجھتے ہیں؟
+- **جائز نتیجہ:** اس مخصوص commentary میں لفظ کے مفہوم کو disciples تک بھی جوڑنے کی تعبیر پیش کی گئی ہے۔
+- **حد:** اسے اصل biblical wording یا تمام rabbinic authorities کا متفقہ قول نہ کہیں۔
+
+### Node C — Rambam اور Shulchan Arukh
+
+- **نوعیت:** بعد کی legal codification۔
+- **سوال:** ان works کے مخصوص حصوں میں بچوں اور شاگردوں کی تعلیم، والدین اور استاد کی ذمہ داریوں کے بارے میں کیا قانونی formulation ملتی ہے؟
+- **جائز نتیجہ:** دونوں legal works میں متعین sections موجود ہیں جنہیں تاریخی و قانونی سیاق میں پڑھا جا سکتا ہے۔
+- **حد:** selected translation اور sections کی collation کے بغیر لفظی دعوے نہ کریں؛ ان سے ہر جدید school کی پالیسی یا تمام یہودی گھرانوں کا عمل اخذ نہ کریں۔
+
+### Node D — ReformJudaism.org, “Consecration”
+
+- **نوعیت:** contemporary Reform movement educational resource۔
+- **سوال:** یہ portal family/community partnership اور synagogue religious-school learning کو کس طرح بیان کرتا ہے؟
+- **جائز نتیجہ:** یہ مخصوص Reform portal اپنی educational resource میں ایک معاصر institutional presentation فراہم کرتا ہے۔
+- **حد:** اس سے ہر Reform congregation یا ہر Reform family کے عمل کی شرح معلوم نہیں ہوتی؛ یہ تمام Jewish streams کا نمائندہ source بھی نہیں۔
+
+### Node E — Davis & Alexander (2025)، Fuchs (2023) اور Pew (2021 report)
+
+- **نوعیت:** دو context-specific studies اور ایک U.S.-only population survey۔
+- **سوال:** منتخب educators، مخصوص Haredi educational settings، یا امریکی بالغ یہودی sample کے بارے میں کیا معلومات دستیاب ہیں؟
+- **جائز نتیجہ:** یہ sources اپنے بیان کردہ sample، setting، geography، date اور method تک contemporary diversity کے کچھ پہلو دکھاتے ہیں۔
+- **حد:** یہ ایک دوسرے کے متبادل نہیں۔ کسی educator interview سے family prevalence نہیں نکلتی؛ Haredi case study سے تمام Orthodox communities کی تصویر نہیں بنتی؛ اور U.S. adult identity survey سے بچوں کے تعلیمی عمل یا عالمی Jewish population کا نتیجہ نہیں نکلتا۔
+
+**Audit کا خلاصہ:** ان پانچ nodes کو ایک مربوط تحقیقی dossier میں رکھا جا سکتا ہے، مگر انہیں ایک سیدھی تاریخی زنجیر نہیں کہا جا سکتا۔ صرف Node A اور Node B کے درمیان متعین commentary link واضح ہے۔ باقی links کے لیے الگ نوعیت کے تعلق اور الگ ثبوت درکار ہیں۔
+
+## 11. Applied case laboratory: source، community اور claim کا امتحان
+
+نیچے کے cases فرضی تدریسی مثالیں ہیں۔ کسی حقیقی فرد، خاندان، اسکول یا جماعت کے بارے میں قیاس نہیں کیا جا رہا۔
+
+### Case A — “ایک متن سے ہر خاندان کا معمول ثابت ہے”
+
+**دعویٰ:** “Deuteronomy 6:7 بچوں کو گھر میں سکھانے کا ذکر کرتی ہے؛ اس لیے تمام یہودی خاندان لازماً گھر میں ایک ہی religious curriculum چلاتے ہیں۔”
+
+**مرحلہ وار تجزیہ:**
+1. پہلا حصہ primary-text claim ہے؛ Deuteronomy 6:7 کو اس کے literary context کے ساتھ پڑھیں۔
+2. دوسرا حصہ present-day behaviour اور universal coverage کا دعویٰ ہے؛ اس کے لیے الگ contemporary evidence لازم ہے۔
+3. “گھر میں تعلیم” اور “ایک formal curriculum” دو الگ چیزیں ہیں۔
+4. ہر family کی زبان، ادارہ جاتی رسائی، مقام اور مذہبی وابستگی مختلف ہو سکتی ہے۔
+
+**نمونہ محتاط نتیجہ:** “Deuteronomy 6:7 میں بچوں کو تعلیم دینے اور روزمرہ زندگی میں ہدایات کا ذکر ہے۔ یہ ایک متنی مثال ہے؛ اس سے تمام موجودہ یہودی خاندانوں کے یکساں گھریلو نصاب یا عمل کا ثبوت نہیں ملتا۔”
+
+### Case B — “ایک سرکاری ویب صفحہ پوری community کی نمائندگی کرتا ہے”
+
+**دعویٰ:** “ReformJudaism.org کی Consecration resource سے ثابت ہے کہ تمام Reform خاندان اپنے بچوں کو synagogue religious school بھیجتے ہیں۔”
+
+**مرحلہ وار تجزیہ:**
+1. issuing body اور source genre درج کریں: یہ Reform movement portal کی educational resource ہے۔
+2. page کیا بیان کرتا ہے؟ اس کی self-description اور تجویز کردہ/عام تعلیمی صورت کو اسی wording میں پڑھیں۔
+3. page کے پاس family-level survey ہے یا نہیں؟ اگر نہیں تو enrolment یا adoption rate اخذ نہ کریں۔
+4. کسی ایک portal یا congregation کے بیان کو تمام Reform families پر لاگو نہ کریں۔
+
+**نمونہ محتاط نتیجہ:** “یہ resource Reform movement کے ایک portal پر family/community partnership اور synagogue religious-school learning کی ایک معاصر presentation دیتی ہے۔ یہ تمام Reform families کے actual enrolment یا practice کا survey نہیں۔”
+
+### Case C — “مختلف samples کو ایک دوسرے کے برابر سمجھنا”
+
+**دعویٰ:** “Davis & Alexander، Fuchs اور Pew تینوں ثابت کرتے ہیں کہ ہر ملک میں Jewish schools ایک ہی طرح چلتے ہیں۔”
+
+**مرحلہ وار تجزیہ:**
+1. Davis & Alexander (2025) کے 20 selected educators، snowball recruitment اور مختلف liberal school/study-abroad settings کو الگ درج کریں۔
+2. Fuchs (2023) کے اسرائیل اور Monsey کے Haredi educational settings کو الگ case سمجھیں۔
+3. Pew (2021 report) امریکی بالغ respondents کی identity/stream survey ہے؛ یہ school-level ethnography یا بچوں کے enrolment کا مطالعہ نہیں۔
+4. samples، questions، units of analysis اور methods مختلف ہیں؛ انہیں ایک ہی outcome measure نہیں سمجھا جا سکتا۔
+5. جہاں studies کے درمیان براہِ راست موازنہ ممکن نہ ہو، وہاں non-comparability لکھیں۔
+
+**نمونہ محتاط نتیجہ:** “یہ تین sources مختلف معاصر سوالات اور populations کا جائزہ لیتے ہیں۔ وہ یہ دکھا سکتے ہیں کہ Jewish educational اور identity contexts متنوع ہیں، مگر ان سے عالمی سطح پر یکساں school practice یا اس کی شرح اخذ نہیں کی جا سکتی۔”
+
+## 11.1 Learner activity — Source-node classification
+
+درج ذیل source nodes کو چھ خانوں میں classify کریں: primary text، named interpretation، legal codification، community guidance، empirical research، population survey۔
+
+| Source node | درست category | کس سوال کا جواب دے سکتا ہے؟ | کیا ثابت نہیں کرتا؟ |
+|---|---|---|---|
+| Deuteronomy 6:7 | | | |
+| Rashi on Deuteronomy 6:7:2 | | | |
+| Rambam, Hilchot Talmud Torah 1:1–3 | | | |
+| ReformJudaism.org, Consecration | | | |
+| Davis & Alexander (2025) | | | |
+| Pew, Jewish Americans in 2020 | | | |
+
+**Deliverable:** ہر row کے ساتھ ایک جملہ لکھیں کہ source کو اس category میں کیوں رکھا گیا۔
+
+## 11.2 Learner activity — Community-context matrix
+
+ایک ہی جملہ “یہودی بچوں کی تعلیم” مختلف سوالوں کو چھپا سکتا ہے۔ نیچے کے fields کو موجودہ chapter کے sources سے پُر کریں۔ خالی جگہ میں فرضی تفصیل نہ بنائیں؛ “معلوم نہیں / اس source میں موجود نہیں” لکھیں۔
+
+| Source | مذہبی/ادارہ جاتی نسبت | جگہ/آبادی | تاریخ | unit of analysis | نتیجے کی حد |
+|---|---|---|---|---|---|
+| ReformJudaism.org Consecration | Reform movement portal | ادارہ جاتی resource؛ family audience | page date recheck pending | educational guidance page | تمام Reform families کا survey نہیں |
+| Davis & Alexander | selected liberal Jewish education contexts | امریکہ، اسرائیل، آسٹریلیا، کینیڈا | interviews 2021–2022; published 2025 | 20 selected educators | تمام schools/families کی نمائندگی نہیں |
+| Fuchs | Haredi settings | اسرائیل اور Monsey, New York | published 2023 | specific educational cases | تمام Orthodox یا تمام Jews نہیں |
+| Pew | U.S. Jewish adults | امریکہ؛ 4,718 adults per source register | data 2019–2020; report 2021 | adult survey respondents | عالمی آبادی یا children’s school practice نہیں |
+
+**Deliverable:** matrix کے بعد 100–150 الفاظ میں لکھیں کہ ان چار sources کو کس محدود سوال میں ساتھ پڑھا جا سکتا ہے اور کس سوال کا جواب یہ نہیں دیتے۔
+
+## 12. Reusable learner tool — Source genealogy dossier
+
+اس worksheet کو کسی بھی family-education concept کے لیے دوبارہ استعمال کیا جا سکتا ہے۔ کم از کم تین source nodes منتخب کریں؛ اگر کسی level کے لیے source نہیں ملتا تو اسے فرض کرنے کے بجائے gap لکھیں۔
+
+| Field | اندراج |
+|---|---|
+| محدود تحقیقی سوال | |
+| مرکزی concept یا claim | |
+| Primary text: exact passage / edition / translation | |
+| Named commentary: author / exact locator | |
+| Legal work or responsum: authority / section / jurisdiction or community | |
+| Community guidance: issuing body / date / intended audience | |
+| Empirical research: sample / method / place / year | |
+| Population survey: target population / definitions / data dates | |
+| ہر دو nodes کے درمیان تعلق کی نوعیت | |
+| کون سی کڑی براہِ راست documented ہے؟ | |
+| کون سی کڑی صرف مفروضہ یا غیر ثابت ہے؟ | |
+| source کا permissible claim | |
+| source کی limitation | |
+| contradictory or alternative account | |
+| missing evidence / reviewer needed | |
+| bounded conclusion | |
+
+### نتیجہ لکھنے کے لیے sentence frame
+
+“[نامزد source]، [مخصوص تاریخ/ادارے/آبادی/متن] کے بارے میں [محدود نکتہ] دکھاتا ہے۔ یہ [غیر ثابت شدہ وسیع دعویٰ] ثابت نہیں کرتا، کیونکہ [sample/authority/context/genre کی وجہ]۔ اس سوال پر اگلا ضروری ثبوت [مطلوبہ source یا review] ہوگا۔”
+
+## 13. خود جانچ
+
+1. Torah، Mishnah اور Talmud میں بنیادی فرق کیا ہے؟
+2. Rashi کی Deuteronomy 6:7 پر commentary کو اصل biblical text سے الگ کیوں رکھنا چاہیے؟
+3. Pirkei Avot 5:21 کو ہر موجودہ Jewish child کے لیے ایک لازمی universal timetable کیوں نہیں کہنا چاہیے؟
+4. Rambam اور Shulchan Arukh کی legal codification کسی جدید community کی school policy کو خودبخود کیوں ثابت نہیں کرتی؟
+5. ReformJudaism.org کی Consecration resource کو کس context کے ساتھ بیان کرنا ضروری ہے؟
+6. Pew کی 2020 survey کے نتائج کو تمام عالمی یہودی آبادی پر لاگو کرنے کی کیا حد ہے؟
+7. Haredi educational institutions کے ایک مطالعے سے تمام Orthodox یا تمام Jewish families کے بارے میں نتیجہ کیوں نہیں نکالا جا سکتا؟
+8. ایک source genealogy میں کون سی کڑی موجود نہ ہو تو اسے واضح طور پر gap کیوں لکھنا چاہیے؟
+9. Node A اور Node B کے درمیان source relation کس وجہ سے نسبتاً واضح ہے، جبکہ دیگر contemporary sources اس زنجیر کی اگلی لازمی کڑی نہیں؟
+10. دو research studies کے samples یا units of analysis مختلف ہوں تو براہِ راست comparison سے پہلے کون سے سوال پوچھنے چاہییں؟
+
+## 14. مختصر glossary
+
+| اصطلاح | آسان وضاحت |
+|---|---|
+| Tanakh | یہودی صحائف کا مجموعہ؛ Torah، Nevi’im اور Ketuvim اس کی بڑی divisions ہیں۔ |
+| Torah | سیاق کے لحاظ سے پانچ کتابوں یا وسیع تر تعلیم کے لیے استعمال ہونے والی اصطلاح؛ حوالہ واضح ہونا چاہیے۔ |
+| Mishnah | ربانی روایت کا مرتب متنی مجموعہ۔ |
+| Gemara | Mishnah پر ربانی گفتگو، سوالات اور توضیحات کا ذخیرہ۔ |
+| Talmud | Mishnah اور Gemara پر مشتمل وسیع rabbinic corpus؛ Babylonian اور Jerusalem traditions الگ ہیں۔ |
+| Midrash | متون کی ربانی تعبیر و توضیح کی مختلف روایات۔ |
+| Commentary | کسی نامزد مصنف کی متن پر تشریح۔ |
+| Halakhah | یہودی مذہبی/قانونی روایت میں قانون، عمل اور ان کے استدلال کے مباحث۔ |
+| Minhag | کسی مخصوص جماعت یا علاقے کا رواج۔ |
+| Responsa | متعین سوالات پر نامزد rabbinic authority کے تحریری جوابات۔ |
+| Codification | مختلف قانونی مواد کو ایک منظم code میں مرتب کرنا۔ |
+| Denomination / stream | جدید مذہبی یا ادارہ جاتی وابستگی کا ایک label؛ ہر جگہ یکساں یا exhaustive نہیں۔ |
+| Heritage | تاریخی، ثقافتی، لسانی یا خاندانی نسبت؛ denomination کے برابر نہیں۔ |
+| Unit of analysis | تحقیق میں اصل مطالعہ کی جانے والی اکائی، مثلاً فرد، خاندان، استاد، ادارہ یا survey respondent۔ |
+| Snowball sampling | شرکاء کے ذریعے مزید شرکاء تک پہنچنے کا non-probability طریقہ۔ |
+| Phenomenological study | لوگوں کے lived experiences اور ان کے معنی سمجھنے پر مرکوز qualitative research۔ |
+| Self-description | کسی ادارے کا اپنے مقصد، شناخت یا عمل کے بارے میں اپنا بیان۔ |
+| Representativeness | sample کس حد تک متعین population کی درست نمائندگی کرتا ہے، اس کا سوال۔ |
+| Non-comparability | جب مختلف sources کے سوال، population یا method اتنے مختلف ہوں کہ انہیں براہِ راست برابر رکھنا درست نہ ہو۔ |
+| Source genealogy | ماخذوں کے درمیان documented تاریخی، متنی یا interpretive روابط کی تحقیق۔ |
+
+## 15. انتقالی تحقیقی کام
+
+ایک فرضی family-education claim منتخب کریں۔ اسے:
+1. محدود تحقیقی سوال میں بدلیں؛
+2. کم از کم چار مختلف source categories کی ضرورت لکھیں؛
+3. دو sources کے درمیان ایک documented اور ایک undocumented relationship واضح کریں؛
+4. ایک community-context matrix بنائیں؛
+5. 100–150 الفاظ کا bounded conclusion لکھیں جس میں ایک evidence gap اور ایک specialist review need بھی ہو۔
+
+یہ کام public sources اور fictional examples سے مکمل کیا جا سکتا ہے۔ حقیقی خاندان، بچوں یا کسی Jewish learner کے نجی تجربات جمع کرنا لازم یا مطلوب نہیں۔
+
+
 
 1. Torah، Mishnah اور Talmud میں بنیادی فرق کیا ہے؟
 2. Rashi کی Deuteronomy 6:7 پر commentary کو اصل biblical text سے الگ کیوں رکھنا چاہیے؟
@@ -254,13 +476,13 @@ Community guidance ایک قیمتی source ہو سکتی ہے کیونکہ وہ
 7. Haredi educational institutions کے ایک مطالعے سے تمام Orthodox یا تمام Jewish families کے بارے میں نتیجہ کیوں نہیں نکالا جا سکتا؟
 8. ایک source genealogy میں کون سی کڑی موجود نہ ہو تو اسے واضح طور پر gap کیوں لکھنا چاہیے؟
 
-## خلاصۂ باب
+## 16. خلاصۂ باب
 
 خاندانی تعلیم سے متعلق یہودی متون اور عملی صورتوں کا مطالعہ ایک ہی کتاب یا ایک ہی جماعت تک محدود نہیں۔ Torah/Tanakh، Mishnah، Gemara/Talmud، Midrash، named commentaries، halakhic codification، responsa، minhag، community guidance اور contemporary research الگ الگ ماخذی سطحیں ہیں۔ ان کے باہمی تعلقات کا مطالعہ کیا جا سکتا ہے، مگر انہیں ایک سیدھی اور ہر جگہ یکساں chain نہیں سمجھنا چاہیے۔
 
 اسی طرح مذہبی streams، Hasidic اور دیگر تحریکیں، cultural/ethnic heritage، diaspora settings، خاندان اور تعلیمی ادارے ایک دوسرے سے تعلق رکھتے ہیں مگر ایک ہی شناختی category نہیں۔ اچھا محقق ہر ماخذ کا زمانہ، authority، community، مقام، audience اور ثبوت کی حد واضح کرتا ہے۔ ایک متن ایک پوری آبادی کا موجودہ عمل نہیں بتاتا؛ ایک community resource تمام یہودیوں کی نمائندگی نہیں کرتا؛ اور ایک research sample عالمی نتیجہ نہیں دیتا۔
 
-## حوالہ جاتی شناخت
+## 17. حوالہ جاتی شناخت
 
 - E02-S01: Deuteronomy 6:7 — Sefaria primary-text locator.
 - E02-S02: Pirkei Avot 5:21 — Sefaria Mishnah locator.
@@ -275,7 +497,7 @@ Community guidance ایک قیمتی source ہو سکتی ہے کیونکہ وہ
 
 تفصیلی bibliographic records، URLs، scope limits اور review requirements کے لیے [Chapter 02 Source Register](source-registers/CHAPTER-02-SOURCE-REGISTER.md) دیکھیں۔ کوئی ماخذ VERIFIED-FOR-SCOPE نہیں۔
 
-## بصری معاونت — Visual learning aids
+## 18. بصری معاونت — Visual learning aids
 
 ![Layered source map](visuals/CHAPTER-02-LAYERED-SOURCE-MAP.svg)
 
