@@ -81,11 +81,13 @@ No source in this register is marked VERIFIED-FOR-SCOPE. No external specialist 
 
 No reviewer names, appointments or approvals are recorded.
 
+**Visual production check:** 25 December 2026 — both SVG assets were rendered and visually inspected. This is an internal production render check only; it is not specialist or external accessibility approval.
+
 ## Approval status
 
 - C01 learner manuscript: DRAFT.
 - Instructor answer key: DRAFT.
-- SVGs: initial assets; rendering and accessibility review pending.
+- SVGs: rendered at 1600 × 1100 with Inkscape and visually inspected for script shaping, contrast, label placement and clipping; external accessibility reviewer approval pending.
 - Source register: preliminary; source-by-source specialist verification pending.
 - Course C outline: revised draft; formal approval pending.
 - Publication: NOT APPROVED.
