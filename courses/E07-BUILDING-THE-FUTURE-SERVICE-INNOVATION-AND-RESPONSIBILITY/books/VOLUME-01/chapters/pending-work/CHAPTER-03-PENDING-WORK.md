@@ -68,3 +68,18 @@
 - [ ] Integrate the lesson in the learning platform and verify links and media.
 - [ ] Complete independent educational, scholarly, safeguarding, language and editorial review.
 - [ ] Obtain publication approval through the authorised process; a coding agent must not self-approve religious content.
+
+
+## Coordinated review record — 25 December 2026
+
+- [x] Compare the learner manuscript with the controlling Chapter 03 outline, including all three topics, key questions and the E07 build-project application.
+- [x] Review the learner manuscript, separate instructor key, preliminary source register and chapter README.
+- [x] Confirm and record the D02 cross-course link; distinguish E07's applied small-study exercise from D02's broader science and knowledge curriculum.
+- [x] Add the limited, low-risk study execution step and reporting requirement; preserve consent, institutional permission, privacy and safeguarding conditions.
+- [x] Create the [Chapter 03 Review and QA record](../reviews/CHAPTER-03-REVIEW-AND-QA.md).
+- [ ] Validate both SVGs as XML and render/inspect at native size.
+- [ ] Complete mobile/browser/print, Urdu RTL shaping, contrast, clipping and assistive-technology QA.
+- [ ] Complete religious/fiqh, Hadith, history-of-science, research-methods, educational, safeguarding and Urdu reviews.
+- [ ] Confirm assessment weighting, produce and inspect learner/instructor DOCX/PDF, integrate the platform and obtain independent publication approval.
+
+**Disposition:** first-pass editorial review recorded; all source and release gates remain open.
