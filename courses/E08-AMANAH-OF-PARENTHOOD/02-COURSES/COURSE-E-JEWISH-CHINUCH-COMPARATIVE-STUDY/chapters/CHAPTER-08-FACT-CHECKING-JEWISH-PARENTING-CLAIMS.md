@@ -82,6 +82,13 @@ E01 نے source classification، claim tracing اور evidence boundaries متع
 
 تحقیق کا پہلا کام یہ ہے کہ ان الفاظ کو ایک دوسرے کے معنی میں استعمال نہ کیا جائے۔
 
+مندرجہ ذیل آٹھ مرحلوں کا نقشہ اس باب کے پورے fact-checking عمل کو ترتیب دیتا ہے۔ اسے صرف اس وقت مکمل سمجھیں جب ہر مرحلے کے لیے قابلِ واپسی source trail، evidence judgement اور uncertainty درج ہو۔
+
+<figure>
+<img src="visuals/CHAPTER-08-CLAIM-AUDIT-WORKFLOW.svg" alt="آٹھ مرحلوں کا دعویٰ جانچنے کا طریقہ: اصل دعویٰ محفوظ کرنا، اسے چھوٹے سوالوں میں تقسیم کرنا، earliest reliable source تلاش کرنا، source genre اور community واضح کرنا، اصل quote اور ترجمہ جانچنا، practice اور scientific effect الگ جانچنا، status مقرر کرنا، اور احترام کے ساتھ evidence-based correction دینا۔">
+<figcaption>تصویر 1 — دعویٰ جانچنے کا آٹھ مرحلوں والا راستہ۔ ہر مرحلے کی decision trail محفوظ رکھیں تاکہ کوئی دوسرا محقق نتیجے کو دوبارہ جانچ سکے۔</figcaption>
+</figure>
+
 ## حصہ دوم: Source provenance — دعویٰ کہاں سے آیا؟
 
 ایک claim card پر سب سے پہلے اصل دعویٰ، اسے پھیلانے والا صفحہ/اکاؤنٹ، اشاعت یا upload date، اور فراہم کردہ حوالہ درج کریں۔ اگر دعویٰ WhatsApp forward، meme، short video یا بغیر مصنف کے image میں ہے تو اسی کو اصل source نہ سمجھیں۔ وہ صرف وہ جگہ ہے جہاں آپ نے دعویٰ دیکھا۔
@@ -171,6 +178,11 @@ Prenatal learning پر موجود تحقیق میں کچھ مخصوص auditory e
 | یہ عام/عمومی Jewish practice ہے | UNSUPPORTED | prevalence، representative sample یا وسیع community evidence نہیں |
 | یہ عمل fetal intelligence بڑھانے کے لیے مذہبی طور پر کیا جاتا ہے | UNVERIFIED | قابلِ شناخت primary/community source نے یہ مقصد نہیں بتایا |
 | ریاضی حل کرنے سے fetal IQ بڑھتا ہے | NOT ESTABLISHED BY AVAILABLE EVIDENCE | اس intervention/outcome کے لیے مناسب controlled evidence نہیں ملا؛ auditory-learning studies اس کا ثبوت نہیں |
+
+<figure>
+<img src="visuals/CHAPTER-08-FOUR-CLAIMS-FOUR-EVIDENCE-TYPES.svg" alt="ریاضی سے ذہین بچہ والے دعوے کے چار الگ حصے اور ان کے مطلوبہ ثبوت: عمل کے لیے اصل community source، شناخت کے لیے نامزد authority اور community context، عام ہونے کے لیے مناسب sample یا survey، اور IQ بڑھنے کے دعوے کے لیے controlled study اور replicated valid outcome۔">
+<figcaption>تصویر 2 — چار الگ دعوے، چار الگ قسم کے ثبوت۔ ایک community webpage prevalence نہیں بتاتا، اور auditory response عمومی intelligence میں اضافے کا ثبوت نہیں۔</figcaption>
+</figure>
 
 **Corrected wording:** “ریاضی کے سوال حل کرنے کو تمام یہودی حاملہ خواتین کی رسم یا fetal intelligence بڑھانے کے ثابت شدہ طریقے کے طور پر پیش کرنے کے لیے قابلِ اعتماد ماخذ یا سائنسی ثبوت نہیں ملا۔ کچھ Chabad-hosted منابع pregnancy کے دوران Torah study، prayer، charity اور مخصوص customs کا ذکر کرتے ہیں، مگر وہ کمیونٹی سے متعلق مذہبی رہنمائی ہیں، universal Jewish practice یا medical efficacy کا ثبوت نہیں۔”
 
