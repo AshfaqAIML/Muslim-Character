@@ -112,7 +112,7 @@ Historical, date-labelled progress notes are retained as historical sequence rec
 | E04 | ~8,095 whitespace-delimited words (v0.2) | 8 | 2/2 | Prior internal render/inspection retained; SVGs unchanged in v0.2 |
 | E05 | ~5,078 words (v0.2) | 10 | 2/2 | Complete |
 | E06 | ~5,454 words | 11 | 2/2 | Complete |
-| E07 | ~5,443 words | 10 | 2/2 | Complete |
+| E07 | ~6,613 words (v0.2) | 10 | 2/2 | Prior internal render/inspection retained; SVGs unchanged in v0.2 |
 | E08 | ~6,223 words | 10 | 2/2 | Complete |
 
 E05's ten external locators remain LOCATED-ONLINE only. E06's eleven external locators remain LOCATED-ONLINE only. Internal diagram rendering does not confer source, scholarly, language or accessibility approval. All chapters still require independent Urdu/RTL and accessibility review.
@@ -147,3 +147,16 @@ The revised learner manuscript is approximately 8,095 whitespace-delimited words
 The two E04 SVGs remain embedded and unchanged. Their prior 1600 × 1100 Inkscape rendering and internal visual inspection record remains the available QA evidence; no fresh v0.2 render, DOCX/PDF export render or full-page inspection is claimed. Independent Hebrew/Aramaic collation, full-text research appraisal, Jewish-studies, early-childhood, community-context, research-methods, Urdu/English and external accessibility review remain pending.
 
 Governance remains unchanged: E04 is DRAFT-AUTHORIZED for a limited working package only; E-OUTLINE v1.1 remains formally unapproved; no source is VERIFIED-FOR-SCOPE; reviewers remain unappointed; platform integration and publication remain on HOLD. Earlier E04 v0.1 length/status entries above describe the pre-retrofit audit snapshot.
+
+
+## E07 v0.2 teaching-unit expansion and metadata refresh — 25 December 2026
+
+The E07 learner manuscript has been expanded from v0.1 to v0.2 and is approximately 6,613 whitespace-delimited words. The added teaching elements include three source-reading cards, two additional fictional case calibrations, an evidence-asymmetry activity, an expanded claim-to-source worksheet, eight aligned outcomes and twelve self-assessment questions. The instructor answer key now provides a 120-minute lesson sequence, an eight-outcome evidence map, three worked model readings, three case calibrations and answer guidance for all twelve self-assessment items.
+
+The source register remains at ten external locators plus one internal prerequisite record. Its 25 December public metadata refresh corrects the Sefaria navigation segments for Kiddushin 29b:8–9 and records the available Deuteronomy translation, Qur'an/tafsir, Hadith and terminology-literature locator metadata. All ten external sources remain LOCATED-ONLINE; no source is VERIFIED-FOR-SCOPE. Metadata checks do not constitute primary-text collation, full-text research appraisal or qualified Jewish/Islamic scholarly review.
+
+The two existing E07 SVGs remain embedded and unchanged. Their prior 1600 × 1100 Inkscape render/inspection record remains the available internal QA evidence; no fresh render, DOCX/PDF export render or independent accessibility approval is claimed. Independent Urdu/RTL and accessibility review remains pending.
+
+The learner manuscript is slightly above the Course E general 4,500–6,000-word target. This is guidance rather than a quota; editors should trim only genuine repetition without weakening source, genre, authority or community-context distinctions.
+
+Governance remains unchanged: E07 is DRAFT-AUTHORIZED for a limited working package only; E-OUTLINE v1.1 remains formally unapproved; the source plan is unaccepted; reviewers remain unappointed; platform integration and publication remain on HOLD.
