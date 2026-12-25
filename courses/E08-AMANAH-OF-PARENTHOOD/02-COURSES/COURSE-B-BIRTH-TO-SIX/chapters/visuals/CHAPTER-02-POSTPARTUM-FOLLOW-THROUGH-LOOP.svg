@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1120" viewBox="0 0 1600 1120">
+<defs>
+<style>
+.bg{fill:#f7f8fb}.card{fill:#fff;stroke:#cbd5e1;stroke-width:2}.blue{fill:#e9eef7;stroke:#a9bad3;stroke-width:2}.warm{fill:#fff2e8;stroke:#d6a17c;stroke-width:2}
+.urdu{font-family:'Noto Nastaliq Urdu','Noto Naskh Arabic',serif;fill:#18212f;text-anchor:middle;direction:rtl;unicode-bidi:plaintext}
+.en{font-family:Arial,sans-serif;fill:#526174;text-anchor:middle}
+.title{font-size:42px;font-weight:700}.sub{font-size:24px}.head{font-size:30px;font-weight:700}.body{font-size:25px}.small{font-size:21px}
+.line{stroke:#718096;stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round}
+</style>
+<marker id="arr" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#718096"/></marker>
+</defs>
+<rect class="bg" width="1600" height="1120"/>
+<text class="urdu title" x="800" y="78">بعد از ولادت معاونت کا تسلسل</text>
+<text class="en sub" x="800" y="118">THE POSTPARTUM FOLLOW-THROUGH LOOP</text>
+<rect class="blue" x="350" y="155" width="900" height="94" rx="20"/>
+<text class="urdu head" x="800" y="213">خاتون کی موجودہ ترجیح اور رضامندی مرکز میں</text>
+
+<rect class="card" x="100" y="315" width="420" height="185" rx="22"/>
+<circle cx="310" cy="347" r="19" fill="#243b63"/>
+<text x="310" y="354" class="en" fill="#fff" style="fill:#fff;font-size:20px;font-weight:700">1</text>
+<text class="urdu head" x="310" y="405">سنیں</text>
+<text class="urdu body" x="310" y="452">موجودہ بات اور ترجیح</text>
+<text class="urdu body" x="310" y="485">بغیر فیصلہ کیے سمجھیں</text>
+
+<rect class="card" x="590" y="315" width="420" height="185" rx="22"/>
+<circle cx="800" cy="347" r="19" fill="#243b63"/>
+<text x="800" y="354" class="en" fill="#fff" style="fill:#fff;font-size:20px;font-weight:700">2</text>
+<text class="urdu head" x="800" y="405">اجازت لیں</text>
+<text class="urdu body" x="800" y="452">کس فرد یا خدمت کو</text>
+<text class="urdu body" x="800" y="485">شامل کرنا منظور ہے؟</text>
+
+<rect class="card" x="1080" y="315" width="420" height="185" rx="22"/>
+<circle cx="1290" cy="347" r="19" fill="#243b63"/>
+<text x="1290" y="354" class="en" fill="#fff" style="fill:#fff;font-size:20px;font-weight:700">3</text>
+<text class="urdu head" x="1290" y="405">رکاوٹ پہچانیں</text>
+<text class="urdu body" x="1290" y="452">وقت، سفر، خرچ، زبان</text>
+<text class="urdu body" x="1290" y="485">رازداری اور رسائی</text>
+
+<path class="line" d="M530 407 H580" marker-end="url(#arr)"/>
+<path class="line" d="M1020 407 H1070" marker-end="url(#arr)"/>
+
+<rect class="card" x="1080" y="600" width="420" height="185" rx="22"/>
+<circle cx="1290" cy="632" r="19" fill="#536f9a"/>
+<text x="1290" y="639" class="en" fill="#fff" style="fill:#fff;font-size:20px;font-weight:700">4</text>
+<text class="urdu head" x="1290" y="690">خدمت سے جوڑیں</text>
+<text class="urdu body" x="1290" y="737">موجودہ راستہ تصدیق کریں</text>
+<text class="urdu body" x="1290" y="770">وعدہ یا اندازہ نہ لگائیں</text>
+
+<rect class="card" x="590" y="600" width="420" height="185" rx="22"/>
+<circle cx="800" cy="632" r="19" fill="#536f9a"/>
+<text x="800" y="639" class="en" fill="#fff" style="fill:#fff;font-size:20px;font-weight:700">5</text>
+<text class="urdu head" x="800" y="690">ذمہ داری واضح کریں</text>
+<text class="urdu body" x="800" y="737">کون سا انتظامی قدم</text>
+<text class="urdu body" x="800" y="770">کون اور کب کرے گا؟</text>
+
+<rect class="card" x="100" y="600" width="420" height="185" rx="22"/>
+<circle cx="310" cy="632" r="19" fill="#536f9a"/>
+<text x="310" y="639" class="en" fill="#fff" style="fill:#fff;font-size:20px;font-weight:700">6</text>
+<text class="urdu head" x="310" y="690">واپسی کی تصدیق</text>
+<text class="urdu body" x="310" y="737">رابطہ قائم ہوا؟</text>
+<text class="urdu body" x="310" y="770">اگلا قدم واضح ہے؟</text>
+
+<path class="line" d="M1290 510 V590" marker-end="url(#arr)"/>
+<path class="line" d="M1070 692 H1020" marker-end="url(#arr)"/>
+<path class="line" d="M580 692 H530" marker-end="url(#arr)"/>
+
+<rect class="warm" x="120" y="860" width="1360" height="115" rx="20"/>
+<text class="urdu head" x="800" y="915">رابطہ مکمل نہ ہو تو اسے مکمل نہ لکھیں</text>
+<text class="urdu body" x="800" y="955">متبادل راستہ معلوم کریں؛ طبی فیصلہ ہمیشہ اہل صحتی ماہر کے پاس رہے۔</text>
+<text class="en small" x="800" y="1035">Review the plan without taking control away from the woman.</text>
+</svg>
