@@ -14,4 +14,4 @@ DOCX and PDF convenience editions were generated and visually inspected as 14-pa
 
 ## Review and publication
 
-The owner direction to begin A01 is not a formal programme approval, reviewer appointment or scholarly sign-off. Do not label the chapter “approved”, “verified” or “published” until the approval register and reviewer decision records are complete. The chapter is not for publication or unsupervised clinical/religious advice.
+Owner directions to prepare A01 and A02 are not formal programme approvals, reviewer appointments or scholarly sign-offs. Do not label the chapter “approved”, “verified” or “published” until the approval register and reviewer decision records are complete. The chapter is not for publication or unsupervised clinical/religious advice.
