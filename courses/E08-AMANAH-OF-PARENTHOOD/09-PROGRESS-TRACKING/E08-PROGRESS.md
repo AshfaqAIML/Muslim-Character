@@ -2,7 +2,7 @@
 
 **Last updated:** 25 December 2026  
 **Branch:** main  
-**State:** architecture created; C03/C04/C05 overlap desk audit complete; Courses A–E outline v1.1 revisions drafted (42/42); limited working drafts are owner-authorized for A01–A07, B01, C01 and D01 only; no formal outline approvals or named reviewer appointments recorded.  
+**State:** architecture created; C03/C04/C05 overlap desk audit complete; Courses A–E outline v1.1 revisions drafted (42/42); limited working drafts are owner-authorized for A01–A07, B01–B02, C01 and D01 only; no formal outline approvals or named reviewer appointments recorded.  
 **Permanent catalogue status:** pending owner approval.
 
 ## Architecture inventory
@@ -26,13 +26,13 @@
 | Course | Planned | v1.1 entries drafted | Owner-approved | Working manuscript drafts | Approved manuscripts |
 |---|---:|---:|---:|---:|---:|
 | A — Preconception and Pregnancy | 8 | 8 | 0 | 7 (A01–A07 v0.1) | 0 |
-| B — Birth to Six | 8 | 8 | 0 | 1 (B01 v0.1) | 0 |
+| B — Birth to Six | 8 | 8 | 0 | 2 (B01–B02 v0.1) | 0 |
 | C — Ages Seven to Twelve | 8 | 8 | 0 | 1 (C01 v0.1) | 0 |
 | D — Adolescence to Adulthood | 10 | 10 | 0 | 1 (D01 v0.1) | 0 |
 | E — Jewish Chinuch Comparative Study | 8 | 8 | 0 | 0 | 0 |
-| **Total** | **42** | **42** | **0** | **10** | **0** |
+| **Total** | **42** | **42** | **0** | **11** | **0** |
 
-A revised outline draft is not formal approval. A01–A07, B01, C01 and D01 are the only chapters with owner-directed working manuscripts; their formal outline decisions remain DRAFT-AUTHORIZED (not APPROVED). The other 32 chapter-level owner decisions remain PENDING; none of the 42 outlines is formally APPROVED.
+A revised outline draft is not formal approval. A01–A07, B01–B02, C01 and D01 are the only chapters with owner-directed working manuscripts; their formal outline decisions remain DRAFT-AUTHORIZED (not APPROVED). The other 31 chapter-level owner decisions remain PENDING; none of the 42 outlines is formally APPROVED.
 
 ## Review and approval state
 
@@ -42,7 +42,7 @@ A revised outline draft is not formal approval. A01–A07, B01, C01 and D01 are 
 | C03/C04/C05 overlap desk audit | COMPLETE; owner acceptance pending |
 | Course A–E v1.1 outline revisions | DRAFTED; owner approval pending |
 | Programme-level decisions | PENDING |
-| Chapter-level owner decisions | 32 PENDING; 10 DRAFT-AUTHORIZED; 0 APPROVED |
+| Chapter-level owner decisions | 31 PENDING; 11 DRAFT-AUTHORIZED; 0 APPROVED |
 | Named reviewer appointments | UNASSIGNED |
 | Qur'an / tafsir / Hadith / historical source collation | OPEN |
 | Hanafi/Ahl-e-Sunnat scholarly review | OPEN |
@@ -52,7 +52,7 @@ A revised outline draft is not formal approval. A01–A07, B01, C01 and D01 are 
 | Educational assessment review | OPEN |
 | Urdu/Arabic language review | OPEN |
 | Visual/accessibility review | OPEN |
-| A01–A07, B01, C01 and D01 working manuscripts/instructor keys | DRAFT v0.1; review pending |
+| A01–A07, B01–B02, C01 and D01 working manuscripts/instructor keys | DRAFT v0.1; review pending |
 | Platform/CMS integration | NOT STARTED |
 | Publication | NOT STARTED |
 
@@ -69,11 +69,11 @@ A revised outline draft is not formal approval. A01–A07, B01, C01 and D01 are 
 2. Owner reviews each of the 42 proposed outlines and records APPROVED, CHANGES-REQUIRED, HOLD or WITHDRAWN with rationale and date.
 3. Owner appoints qualified reviewers; do not invent or assume names.
 4. After an outline is approved, accept its chapter-specific source plan and complete relevant specialist review before treating the content as approved.
-5. A01–A06, B01, C01 and D01 are limited exceptions directed by the curriculum owner for working-draft preparation only; their required specialist and editorial reviews remain open. Other chapters remain on hold pending their owner decisions and source-plan gates.
+5. A01–A07, B01–B02, C01 and D01 are limited exceptions directed by the curriculum owner for working-draft preparation only; their required specialist and editorial reviews remain open. Other chapters remain on hold pending their owner decisions and source-plan gates.
 
 ## Production rule
 
-A01–A07, B01, C01 and D01 have specific owner directions to prepare limited working manuscripts and instructor keys as working drafts; these do not change their formal outline-approval states or waive any source, specialist, language, safeguarding or production review. A01–A07, B01 and D01 each have two separate SVG source assets; C01's existing learner manuscript and instructor key are present, but its source-register and two-visual package have not been verified in the standard chapter folders. D01's diagrams were rendered locally at 1600 × 1120 with Inkscape and visually inspected; external accessibility/Urdu review remains pending. DOCX/PDF convenience exports have not been generated. Visual approval is pending for all packages. B01's two SVGs were rendered locally at 1600 × 1120 with Inkscape and visually inspected; one marker/text overlap found in the first diagram was corrected and re-rendered. External accessibility and Urdu review remain pending. A02's 19-page DOCX/PDF convenience editions were rendered and visually inspected; its DOCX accessibility audit had zero findings. A03's 16-page DOCX/PDF review exports were independently rendered and visually inspected; its DOCX accessibility audit had zero findings. A04's 18-page DOCX/PDF review exports were independently rendered and visually inspected; its DOCX accessibility audit had zero findings. A05's 18-page DOCX/PDF review exports were previously reported as visually inspected and its DOCX accessibility audit had zero findings. A live audit found and corrected a stray Urdu fragment in the manuscript on 25 December 2026 (commit `3db7adc88603c10a05cf8f416ebbce6745ef2db7`). Existing DOCX/PDF exports predate the correction and must be regenerated and re-inspected; no claim is made that this post-correction rendering has been completed. A later live-source pass strengthened the emergency-context evidence using WHO's 2025 public guidance and the learner urgent-referral paragraph/bibliography plus source-register addendum were updated. The earlier A05 SVG note is superseded by the later A05 visual-QA changelog. For A05, final citation-by-citation reconciliation and post-correction DOCX/PDF regeneration remain open; its SVG render QA is recorded separately. B01's render QA is recorded above. A07's two SVGs were rendered at 1600 × 1120 with Inkscape and visually inspected; the birth-conversation map and flexible-preferences worksheet were adjusted for Nastaliq RTL and footer fit. The worksheet footer was corrected and re-rendered. External accessibility/Urdu reviewer approval remains pending; DOCX/PDF review exports have not been generated. These local exports are not committed to the repository. No chapter with PENDING, HOLD or CHANGES-REQUIRED status may be drafted. The only narrow DRAFT-AUTHORIZED exceptions currently recorded are A01–A07, B01, C01 and D01; draft authorization is not outline approval. APPROVED is permission to advance into source collation and specialist review, not permission to publish. Manuscript, clinical, religious, safeguarding, language, visual, platform and publication approvals remain separate.
+A01–A07, B01–B02, C01 and D01 have specific owner directions to prepare limited working manuscripts and instructor keys as working drafts; these do not change their formal outline-approval states or waive any source, specialist, language, safeguarding or production review. A01–A07, B01–B02 and D01 each have two separate SVG source assets; C01's existing learner manuscript and instructor key are present, but its source-register and two-visual package have not been verified in the standard chapter folders. D01's diagrams were rendered locally at 1600 × 1120 with Inkscape and visually inspected; external accessibility/Urdu review remains pending. DOCX/PDF convenience exports have not been generated. Visual approval is pending for all packages. B01's two SVGs were rendered locally at 1600 × 1120 with Inkscape and visually inspected; one marker/text overlap found in the first diagram was corrected and re-rendered. External accessibility and Urdu review remain pending. A02's 19-page DOCX/PDF convenience editions were rendered and visually inspected; its DOCX accessibility audit had zero findings. A03's 16-page DOCX/PDF review exports were independently rendered and visually inspected; its DOCX accessibility audit had zero findings. A04's 18-page DOCX/PDF review exports were independently rendered and visually inspected; its DOCX accessibility audit had zero findings. A05's 18-page DOCX/PDF review exports were previously reported as visually inspected and its DOCX accessibility audit had zero findings. A live audit found and corrected a stray Urdu fragment in the manuscript on 25 December 2026 (commit `3db7adc88603c10a05cf8f416ebbce6745ef2db7`). Existing DOCX/PDF exports predate the correction and must be regenerated and re-inspected; no claim is made that this post-correction rendering has been completed. A later live-source pass strengthened the emergency-context evidence using WHO's 2025 public guidance and the learner urgent-referral paragraph/bibliography plus source-register addendum were updated. The earlier A05 SVG note is superseded by the later A05 visual-QA changelog. For A05, final citation-by-citation reconciliation and post-correction DOCX/PDF regeneration remain open; its SVG render QA is recorded separately. B01's render QA is recorded above. A07's two SVGs were rendered at 1600 × 1120 with Inkscape and visually inspected; the birth-conversation map and flexible-preferences worksheet were adjusted for Nastaliq RTL and footer fit. The worksheet footer was corrected and re-rendered. External accessibility/Urdu reviewer approval remains pending; DOCX/PDF review exports have not been generated. These local exports are not committed to the repository. No chapter with PENDING, HOLD or CHANGES-REQUIRED status may be drafted. The only narrow DRAFT-AUTHORIZED exceptions currently recorded are A01–A07, B01, C01 and D01; draft authorization is not outline approval. APPROVED is permission to advance into source collation and specialist review, not permission to publish. Manuscript, clinical, religious, safeguarding, language, visual, platform and publication approvals remain separate.
 
 ## Changelog
 
@@ -108,3 +108,6 @@ A01–A07, B01, C01 and D01 have specific owner directions to prepare limited wo
 
 
 - 25 December 2026 — owner directed continuation to A07. A07 v0.1 learner manuscript, instructor answer key, preliminary source dossier and two SVG assets committed to main. WHO 2025 consolidated maternal-health guidance and Indian NHM/LaQshya/SUMAN/CEmONC materials plus UNICEF disability-access guidance were collated. Both SVGs rendered at 1600 × 1120 with Inkscape and visually inspected after a worksheet footer-spacing correction. Formal outline approval, claim-level source verification, specialist appointments, external accessibility review, DOCX/PDF exports, platform integration and publication approval remain pending. No source is VERIFIED-FOR-SCOPE.
+
+
+- 25 December 2026 — owner directed continuation to Course B Chapter 02 after B01. B02 v0.1 Urdu-first learner manuscript, instructor answer key, preliminary source register and two SVG working assets committed to main. WHO 2022 postnatal guidance, NHM SSBSK 2026, SUMAN/JSSK programme information and DGHS Tele-MANAS information were collated for limited service-navigation claims. B02 is DRAFT-AUTHORIZED only; no source is VERIFIED-FOR-SCOPE, no reviewer is appointed, and formal outline approval, clinical/safeguarding/Urdu review, SVG render QA, DOCX/PDF production, platform integration and publication approval remain pending.
