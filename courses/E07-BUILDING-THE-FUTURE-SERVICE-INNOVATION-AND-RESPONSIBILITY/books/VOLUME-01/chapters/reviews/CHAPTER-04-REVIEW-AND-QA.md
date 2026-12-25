@@ -17,7 +17,7 @@ The live controlling outline was read from `chapter-outlines/CHAPTER-04-OUTLINE.
 | Key question — why education is a renewal engine | Education linked to knowledge, agency, ethical judgement, skills and social participation | Covered |
 | Key question — how learners can contribute | Practical, bounded teaching/tutoring commitment and alternatives when real teaching is not appropriate | Covered |
 | Practical application | A teaching/tutoring commitment for the term, with a short commitment plan and fictional example | Covered; implementation safeguards need external review |
-| Cross-course overlap — C03–C05 | Family/child development boundaries are acknowledged; chapter focuses on education and service rather than duplicating those courses | Present as a boundary note |
+| Cross-course overlap — C03–C05 | The original manuscript mentioned family contexts but did not name the courses or define scope explicitly. A follow-up correction now adds a named Urdu-first boundary note for C03, C04 and C05, preserving this chapter's wider education/teaching focus. | Covered after correction |
 
 ## Package and structural checks
 
@@ -77,3 +77,8 @@ Source-level inspection confirms the two SVGs are present and structurally conta
 ## Decision
 
 **Retain Chapter 04 as an initial editorial draft.** The first-pass review found all three outline topics, both key questions and the practical application substantially covered. The package has the expected learner, instructor, source, visual and pending-work components. No source is verified, no visual render QA is claimed, and no scholarly, educational or publication approval is granted.
+
+
+## Editorial correction made after the initial review
+
+A follow-up read-back found that the original manuscript did not contain the explicit C03–C05 boundary note described in the initial review table. The manuscript has now been corrected to name the three courses and distinguish their parenting/family-tarbiyah scope from E07 Chapter 04's wider focus on education, teachers, institutions and teaching service. This correction resolves the cross-course boundary gap; it does not close any specialist review gate.
