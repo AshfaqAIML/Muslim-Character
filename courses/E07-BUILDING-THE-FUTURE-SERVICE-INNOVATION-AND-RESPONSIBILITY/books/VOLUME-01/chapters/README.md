@@ -2,7 +2,7 @@
 ## Building the Muslim Future: Service, Innovation, Knowledge and Human Development
 
 **Volume status:** One planned core volume · 16 official chapters · D-03 volume allocation remains an owner decision.  
-**Production status:** Chapters 01–13 have initial Urdu-first working packages; Chapters 14–16 remain outline-only. **Approved manuscripts: 0.**
+**Production status:** Chapters 01–15 have initial Urdu-first working packages; Chapter 16 remains outline-only. **Approved manuscripts: 0.**
 
 ## Chapter 01 — What Does It Mean to Build the Future?
 
@@ -186,11 +186,23 @@
 
 **Chapter status:** Initial Urdu-first editorial draft; religious source locators remain UNVERIFIED. Finance/accounting, legal/governance, safeguarding, educational, language, visual, accessibility and publication reviews remain open.
 
-## Chapters 15–16 — Outline-only
+## Chapter 15 — Evaluating Social Impact
+
+- [Chapter package README](CHAPTER-15-README.md)
+- [Learner manuscript](CHAPTER-15-EVALUATING-SOCIAL-IMPACT.md)
+- [Instructor answer key](answer-keys/CHAPTER-15-ANSWER-KEY.md)
+- [Preliminary source register](source-registers/CHAPTER-15-SOURCE-REGISTER.md)
+- [Impact results chain SVG](visuals/CHAPTER-15-IMPACT-RESULTS-CHAIN.svg)
+- [Honest report template SVG](visuals/CHAPTER-15-HONEST-REPORT-TEMPLATE.svg)
+- [Pending-work checklist](pending-work/CHAPTER-15-PENDING-WORK.md)
+- [Controlling chapter outline](../chapter-outlines/CHAPTER-15-OUTLINE.md)
+
+**Chapter status:** Initial Urdu-first editorial draft; religious and modern research leads remain UNVERIFIED. Evaluation-methods, safeguarding, legal, educational, language, visual, accessibility and publication reviews remain open.
+
+## Chapter 16 — Outline-only
 
 | Chapter | Official title | Status |
 |---:|---|---|
-| 15 | Evaluating Social Impact | Outline only |
 | 16 | The Responsibilities of the Next Muslim Generation | Outline only |
 
 The official chapter numbers and titles remain controlled by the Master Curriculum Catalogue v1.0. The three-Part grouping and Volume I allocation remain the D-04 and D-03 proposals respectively; this index does not approve either.

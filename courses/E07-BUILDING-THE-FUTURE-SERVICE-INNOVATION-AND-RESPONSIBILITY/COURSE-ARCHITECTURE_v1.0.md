@@ -14,7 +14,7 @@ approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogu
 - **Target age:** 16–30
 - **Prerequisites:** School A foundations, B01, D01, D02 and E06
 - **Primary discipline:** Leadership, social development and applied ethics
-- **Course status:** Initial Urdu-first editorial draft packages for Chapters 01–13; all review gates open; 3 outlines remain
+- **Course status:** Initial Urdu-first editorial draft packages for Chapters 01–15; all review gates open; 1 outline remains
 
 ## Course Description
 
@@ -132,3 +132,8 @@ An initial Urdu-first working package for Collaboration Across Communities is co
 ## Chapter 14 production note — 25 December 2026
 
 An initial Urdu-first working package for Building Sustainable Projects is committed. It follows the official three-topic outline: financial, human and mission sustainability; founder exit, operations documentation and leadership succession; and stress testing, single-point failures and review-board oversight. The learner manuscript includes a practical sustainability plan and founder exit timeline, with two original SVG visuals embedded by relative Markdown references. Religious source locators and modern organisational research leads remain UNVERIFIED. No financial, legal, accounting, Shariah, safeguarding or regulatory approval is claimed. All specialist, educational, language, visual/accessibility, DOCX/PDF and LMS/CMS gates remain open.
+
+
+## Chapter 15 production note — 25 December 2026
+
+An initial Urdu-first package for Evaluating Social Impact is committed. It follows the three-topic outline: honest evaluation (outputs/outcomes, counterfactual humility and honest failure reporting); beneficiary voice (feedback loops, participatory evaluation and complaints); and evaluation/reporting (mid-course review, public transparency and improvement actions). It distinguishes observed change from causal attribution and includes a mid-course evaluation exercise and one-page report. All religious and modern research leads remain UNVERIFIED. No evaluation certification, causal impact claim, legal compliance, safeguarding approval or publication approval is claimed. Specialist, educational, language, visual/accessibility, DOCX/PDF and LMS/CMS gates remain open.

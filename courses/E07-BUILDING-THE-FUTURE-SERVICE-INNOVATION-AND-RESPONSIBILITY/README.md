@@ -2,7 +2,7 @@
 
 **School E — Islamic Civilisation, Leadership and the Future** · Permanent course ID E07
 
-This is the E07 course architecture workspace. Initial Urdu-first editorial draft packages now exist for Chapters 01–14; Chapters 15–16 remain outline-only. These drafts are not scholarly, educational or publication-approved teaching material.
+This is the E07 course architecture workspace. Initial Urdu-first editorial draft packages now exist for Chapters 01–15; Chapter 16 remains outline-only. These drafts are not scholarly, educational or publication-approved teaching material.
 
 ## Documents
 
@@ -17,7 +17,7 @@ This is the E07 course architecture workspace. Initial Urdu-first editorial draf
 - Core textbook: *Building the Muslim Future: Service, Innovation, Knowledge and Human Development*
 - Planned volumes: 1 · Planned chapters: 16
 - Target age: 16–30 · Prerequisites: School A foundations, B01, D01, D02 and E06
-- Status: **Chapters 01–14 drafted for review; 2 outlines remain; no approved manuscripts**
+- Status: **Chapters 01–15 drafted for review; 1 outline remains; no approved manuscripts**
 
 ## How to write a chapter here
 
@@ -71,3 +71,8 @@ This is the E07 course architecture workspace. Initial Urdu-first editorial draf
 ## Chapter 14 package update
 
 - [Chapter 14 — Building Sustainable Projects](books/VOLUME-01/chapters/CHAPTER-14-README.md) — Urdu-first learner manuscript, separate instructor answer key, preliminary source register, two original SVG assets embedded in Markdown and pending-work checklist. Covers financial, human and mission sustainability; founder exit, operations documentation and leadership succession; stress testing, single points of failure and review-board oversight. All religious source leads remain UNVERIFIED; specialist finance, legal, safeguarding, educational, language, visual and publication gates remain open.
+
+
+## Chapter 15 package update
+
+- [Chapter 15 — Evaluating Social Impact](books/VOLUME-01/chapters/CHAPTER-15-README.md) — Urdu-first learner manuscript, separate instructor answer key, preliminary source register, two original SVG assets embedded in Markdown and pending-work checklist. Covers outputs versus outcomes, counterfactual humility and honest failure reporting; feedback loops, participatory evaluation and safe complaints; mid-course evaluation, transparent public reporting and improvement from findings. All source leads remain UNVERIFIED; evaluation-methods, religious, legal, safeguarding, educational, language, visual and publication gates remain open.

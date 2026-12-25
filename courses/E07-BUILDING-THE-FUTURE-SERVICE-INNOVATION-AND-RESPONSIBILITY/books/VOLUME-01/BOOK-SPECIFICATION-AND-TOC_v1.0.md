@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Initial editorial drafts for Chapters 01–14.** The remaining 2 chapters are outline-only. Nothing on this page or in the draft packages has been reviewed or approved by qualified scholars; religious references remain research leads pending verification.
+**Status: Initial editorial drafts for Chapters 01–15.** The remaining 1 chapter is outline-only. Nothing on this page or in the draft packages has been reviewed or approved by qualified scholars; religious references remain research leads pending verification.
 
 ## Book Identity
 
@@ -125,3 +125,8 @@ Initial Urdu-first working packages exist for Chapter 12 — Youth Leadership an
 ## Production note — Chapter 14 (25 December 2026)
 
 Chapter 14 — Building Sustainable Projects — has an initial Urdu-first working package: learner manuscript, separate instructor answer key, preliminary source register, package README, pending-work checklist and two original SVGs embedded in the learner Markdown. It covers financial, human and mission sustainability; founder exit, operations documentation and leadership succession; stress testing, single-point failures and review-board oversight. Religious source locators and contemporary organisational research leads remain UNVERIFIED. No financial, legal, accounting, Shariah, safeguarding or regulatory approval is claimed. Specialist, educational, language, visual/accessibility, DOCX/PDF, LMS/CMS and publication gates remain open. D-03/D-04 remain owner decisions.
+
+
+## Production note — Chapter 15 (25 December 2026)
+
+Chapter 15 — Evaluating Social Impact — has an initial Urdu-first working package: learner manuscript, separate instructor answer key, preliminary source register, package README, pending-work checklist and two original SVGs embedded in the learner Markdown. It covers outputs versus outcomes, counterfactual humility and honest failure reporting; beneficiary feedback loops, participatory evaluation and complaints; mid-course evaluation, transparent public reporting and improvement actions. Religious source locators and modern evaluation research leads remain UNVERIFIED. No causal attribution, evaluation certification, legal, safeguarding or publication approval is claimed. Specialist, educational, language, visual/accessibility, DOCX/PDF and LMS/CMS gates remain open. D-03/D-04 remain owner decisions.
