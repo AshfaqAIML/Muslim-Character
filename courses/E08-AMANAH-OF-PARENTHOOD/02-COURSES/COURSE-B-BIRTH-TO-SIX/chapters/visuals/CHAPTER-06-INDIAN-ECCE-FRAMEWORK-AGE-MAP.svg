@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1120" viewBox="0 0 1600 1120" role="img" aria-labelledby="title desc">
+<title id="title">B06 Indian Early Childhood Framework Age Map</title>
+<desc id="desc">Age range map: Navchetana 2024 for birth to three, Aadharshila 2024 for three to six, and NCF Foundational Stage 2022 for three to eight. Course B covers birth to six, so the relevant NCF range is three to six; ages six to eight are outside this chapter's scope.</desc>
+<rect width="1600" height="1120" fill="#f3f6fa"/>
+<text x="800" y="76" text-anchor="middle" font-family="Lato,sans-serif" font-size="40" font-weight="700" fill="#16324a">INDIAN EARLY CHILDHOOD FRAMEWORKS: AGE MAP</text>
+<text x="800" y="132" text-anchor="middle" font-family="Noto Nastaliq Urdu,Noto Naskh Arabic,sans-serif" font-size="34" fill="#315b78" direction="rtl">بھارت کے ابتدائی بچپن کے فریم ورک: عمر کا نقشہ</text>
+<text x="800" y="180" text-anchor="middle" font-family="Lato,sans-serif" font-size="22" fill="#465a6b">Different frameworks have different age ranges and purposes</text>
+<g stroke="#9aaebd" stroke-width="3" fill="none">
+<path d="M250 285 H1350"/>
+<path d="M250 270 V300 M800 270 V300 M1350 270 V300"/>
+</g>
+<g font-family="Lato,sans-serif" font-size="25" font-weight="700" fill="#16324a" text-anchor="middle">
+<text x="250" y="245">BIRTH</text><text x="800" y="245">AGE 3</text><text x="1350" y="245">AGE 6</text><text x="1480" y="245">8</text>
+</g>
+<rect x="250" y="345" width="550" height="145" rx="22" fill="#e2edf5" stroke="#8eafc5" stroke-width="3"/>
+<text x="525" y="389" text-anchor="middle" font-family="Lato,sans-serif" font-size="28" font-weight="700" fill="#16324a">NAVCHETANA · 2024</text>
+<text x="525" y="433" text-anchor="middle" font-family="Noto Nastaliq Urdu,Noto Naskh Arabic,sans-serif" font-size="31" fill="#234b64" direction="rtl">پیدائش سے تین سال</text>
+<text x="525" y="468" text-anchor="middle" font-family="Lato,sans-serif" font-size="20" fill="#40576a">Early stimulation framework · Birth–3</text>
+
+<rect x="800" y="525" width="550" height="145" rx="22" fill="#e8f0e9" stroke="#9ab9a1" stroke-width="3"/>
+<text x="1075" y="569" text-anchor="middle" font-family="Lato,sans-serif" font-size="28" font-weight="700" fill="#16324a">AADHARSHILA · 2024</text>
+<text x="1075" y="613" text-anchor="middle" font-family="Noto Nastaliq Urdu,Noto Naskh Arabic,sans-serif" font-size="31" fill="#234b64" direction="rtl">تین سے چھ سال</text>
+<text x="1075" y="648" text-anchor="middle" font-family="Lato,sans-serif" font-size="20" fill="#40576a">ECCE curriculum · Ages 3–6</text>
+
+<rect x="800" y="705" width="733" height="145" rx="22" fill="#f5eddf" stroke="#c8b18b" stroke-width="3"/>
+<text x="1166" y="749" text-anchor="middle" font-family="Lato,sans-serif" font-size="28" font-weight="700" fill="#16324a">NCF FOUNDATIONAL STAGE · 2022</text>
+<text x="1166" y="793" text-anchor="middle" font-family="Noto Nastaliq Urdu,Noto Naskh Arabic,sans-serif" font-size="31" fill="#234b64" direction="rtl">تین سے آٹھ سال</text>
+<text x="1166" y="828" text-anchor="middle" font-family="Lato,sans-serif" font-size="20" fill="#40576a">Foundational Stage framework · Ages 3–8</text>
+
+<rect x="800" y="878" width="550" height="86" rx="18" fill="#16324a"/>
+<text x="1075" y="913" text-anchor="middle" font-family="Lato,sans-serif" font-size="22" font-weight="700" fill="#ffffff">COURSE B USES THE 3–6 PART ONLY</text>
+<text x="1075" y="947" text-anchor="middle" font-family="Noto Naskh Arabic,sans-serif" font-size="26" fill="#ffffff" direction="rtl">اس باب میں تین سے چھ سال کا حصہ</text>
+<path d="M800 489 V518" stroke="#315b78" stroke-width="5"/>
+<path d="M790 510 L800 524 L810 510" stroke="#315b78" stroke-width="5" fill="none"/>
+<path d="M1350 850 V870" stroke="#315b78" stroke-width="5"/>
+<path d="M1340 862 L1350 877 L1360 862" stroke="#315b78" stroke-width="5" fill="none"/>
+<text x="800" y="1030" text-anchor="middle" font-family="Lato,sans-serif" font-size="21" fill="#526779">Do not merge frameworks or extend an age range beyond what the document states.</text>
+<text x="800" y="1072" text-anchor="middle" font-family="Noto Naskh Arabic,sans-serif" font-size="27" fill="#526779" direction="rtl">ہر فریم ورک کی عمر اور مقصد الگ ہے</text>
+</svg>
