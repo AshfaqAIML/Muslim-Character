@@ -15,7 +15,7 @@
 Required audit: the claim that Jewish pregnant women solve mathematics problems to increase fetal intelligence. The chapter finds no reliable origin or general Jewish practice source in its bounded search and no evidence in reviewed prenatal auditory-learning studies that mathematics exercises raise general fetal intelligence/IQ. This is an evidence-limited conclusion, not a claim that no individual has ever done mathematics during pregnancy.
 
 ## Boundaries
-Keep Chabad-hosted guidance community-specific; distinguish religious meaning from clinical efficacy; do not blame pregnant women for ordinary emotions. The learner unit now includes eight outcomes, three source-reading cards, three calibrated fictional cases, three activities, an expanded audit sheet and twelve self-assessment items; the instructor guide aligns to a 120-minute sequence. All ten external source entries remain LOCATED-ONLINE only; none is VERIFIED-FOR-SCOPE. Internal SVG render QA is recorded separately from external Urdu/RTL/accessibility review.
+Keep Chabad-hosted guidance community-specific; distinguish religious meaning from clinical efficacy; do not blame pregnant women for ordinary emotions. The learner unit now includes eight outcomes, three source-reading cards, three calibrated fictional cases, three activities, an expanded audit sheet and twelve self-assessment items; the instructor guide aligns to a 120-minute sequence. All eleven external entries (ten claim/evidence sources plus one methodology resource) remain LOCATED-ONLINE only; none is VERIFIED-FOR-SCOPE. Internal SVG render QA is recorded separately from external Urdu/RTL/accessibility review.
 
 
 ## v0.2 teaching-unit update — 25 December 2026
