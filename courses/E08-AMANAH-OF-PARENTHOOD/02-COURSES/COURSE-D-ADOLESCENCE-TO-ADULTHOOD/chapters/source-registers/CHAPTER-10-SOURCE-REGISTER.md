@@ -118,7 +118,7 @@ Research is context-dependent. Studies from the United States, Hong Kong, Tamil 
 - **Relevant principles:** Independence, participation, care, self-fulfilment and dignity.
 - **Permitted use:** A normative reference for including older people's preferences, participation and dignity in family-support conversations.
 - **Limit:** A set of UN principles for policy guidance, not a standalone domestic legal determination, family-law ruling or individual care plan.
-- **Status:** LOCATED; official text located; exact claim-level and specialist review pending.
+- **Status:** LOCATED; official text extract reviewed. The PDF page-image/screenshot attempt was inaccessible in the current review; exact claim-level and specialist review remain pending.
 
 ## Claim-to-source map
 
