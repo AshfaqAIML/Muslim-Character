@@ -5,7 +5,7 @@
 <defs><style>
 .bg{fill:#f7f5ef}.panel{fill:#fff;stroke:#536273;stroke-width:3}.top{fill:#18354b}
 .t{font:700 42px 'Noto Nastaliq Urdu','Noto Naskh Arabic',sans-serif;fill:#fff}
-.h{font:700 31px 'Noto Nastaliq Urdu','Noto Naskh Arabic',sans-serif;fill:#18354b}
+.h{font:700 31px 'Noto Nastaliq Urdu','Noto Naskh Arabic',sans-serif;fill:#18354b}.hw{font:700 31px 'Noto Nastaliq Urdu','Noto Naskh Arabic',sans-serif;fill:#fff}
 .b{font:24px 'Noto Naskh Arabic',sans-serif;fill:#243444}.s{font:19px 'Noto Naskh Arabic',sans-serif;fill:#415264}
 </style></defs>
 <rect class="bg" width="1400" height="1000"/>
@@ -14,21 +14,21 @@
 <text x="700" y="166" text-anchor="middle" font-family="sans-serif" font-size="25" fill="#e5edf2">خدمت  •  علم  •  جدت  •  جواب دہی</text>
 <rect class="panel" x="55" y="260" width="400" height="460" rx="24"/>
 <rect x="55" y="260" width="400" height="95" rx="24" fill="#315d69"/>
-<text class="h" x="255" y="325" text-anchor="middle" direction="rtl" fill="#fff">ذمہ داری</text>
+<text class="hw" x="255" y="325" text-anchor="middle" direction="rtl" fill="#fff">ذمہ داری</text>
 <text class="b" x="255" y="425" text-anchor="middle" direction="rtl">ضرورت کو سمجھیں</text>
 <text class="b" x="255" y="490" text-anchor="middle" direction="rtl">ورثے کو جانچیں</text>
 <text class="b" x="255" y="555" text-anchor="middle" direction="rtl">حقوق اور وسائل محفوظ رکھیں</text>
 <text class="s" x="255" y="655" text-anchor="middle" direction="rtl">امانت، دیانت اور تعاون</text>
 <rect class="panel" x="500" y="260" width="400" height="460" rx="24"/>
 <rect x="500" y="260" width="400" height="95" rx="24" fill="#8b6b3d"/>
-<text class="h" x="700" y="325" text-anchor="middle" direction="rtl" fill="#fff">امید + حقیقت</text>
+<text class="hw" x="700" y="325" text-anchor="middle" direction="rtl" fill="#fff">امید + حقیقت</text>
 <text class="b" x="700" y="425" text-anchor="middle" direction="rtl">مسئلہ واضح کریں</text>
 <text class="b" x="700" y="490" text-anchor="middle" direction="rtl">شواہد اور حدود دیکھیں</text>
 <text class="b" x="700" y="555" text-anchor="middle" direction="rtl">ممکنہ راستے آزمائیں</text>
 <text class="s" x="700" y="655" text-anchor="middle" direction="rtl">نہ مایوسی، نہ بے بنیاد دعویٰ</text>
 <rect class="panel" x="945" y="260" width="400" height="460" rx="24"/>
 <rect x="945" y="260" width="400" height="95" rx="24" fill="#43634c"/>
-<text class="h" x="1145" y="325" text-anchor="middle" direction="rtl" fill="#fff">عملی تعمیر</text>
+<text class="hw" x="1145" y="325" text-anchor="middle" direction="rtl" fill="#fff">عملی تعمیر</text>
 <text class="b" x="1145" y="425" text-anchor="middle" direction="rtl">چھوٹا اور واضح منصوبہ</text>
 <text class="b" x="1145" y="490" text-anchor="middle" direction="rtl">خدمت اور جدت ساتھ</text>
 <text class="b" x="1145" y="555" text-anchor="middle" direction="rtl">نتیجہ اور خطرات جانچیں</text>
