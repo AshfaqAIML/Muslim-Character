@@ -97,4 +97,4 @@ The E08 Academic Standards, outline and scholarly review architecture remain con
 
 ## 8. Retrofit and continuation rule
 
-E01 and E02 are earlier v0.1 working drafts and require a pedagogical retrofit against this standard before Course E is described as uniformly C-standard. E03 is the first expanded teaching-unit retrofit. E04–E08 must be authored to this standard from the first draft. The chapter index and course dashboard must distinguish a topic draft from a full teaching-unit package and must not imply external approval.
+E01, E02 and E03 are v0.2 expanded teaching units. E04 has now completed a v0.2 pedagogical retrofit from its initial full teaching-unit draft; its learner manuscript, instructor guide and source register are aligned to this standard. E05 is also v0.2. E06–E08 remain v0.1 working packages. The chapter index and course dashboard must distinguish a complete teaching-unit working package from source certification, specialist review, external language/accessibility approval and publication approval.
