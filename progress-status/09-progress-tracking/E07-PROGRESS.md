@@ -3,7 +3,7 @@
 
 **Last updated:** 25 December 2026  
 **Canonical repository:** AshfaqAIML/Muslim-Character · branch main  
-**Coordinated review frontier:** Chapter 10 — Community Institutions and Voluntary Service first-pass review completed; Chapter 11 is next  
+**Coordinated review frontier:** Chapter 11 — Research and Evidence-Based Decision-Making first-pass review completed; Chapter 12 is next  
 **Drafting status:** All 16 official chapter packages are present; Chapter 16 is the final chapter in the sequence
 
 ## Production status
@@ -148,7 +148,7 @@
 
 ### Chapter 11 — Research and Evidence-Based Decision-Making
 
-- **Status:** Initial Urdu-first editorial working package; no scholarly, research-ethics, educational or publication approval.
+- **Status:** First-pass outline/package review recorded 25 December 2026; manuscript remains unapproved. No religious, research-ethics, statistical, legal, educational or publication approval is claimed.
 - **Commit:** 57008b8a2282bf6b05b54e20187c47af603c2871
 - **Learner manuscript:** [Chapter 11](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/CHAPTER-11-RESEARCH-AND-EVIDENCE-BASED-DECISION-MAKING.md)
 - **Package README:** [Chapter 11 package](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/CHAPTER-11-README.md)
@@ -156,8 +156,8 @@
 - **Source register:** [Preliminary source register](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/source-registers/CHAPTER-11-SOURCE-REGISTER.md)
 - **Visuals:** [Evidence habit card](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/visuals/CHAPTER-11-EVIDENCE-HABIT-CARD.svg) · [Indicator worksheet](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/visuals/CHAPTER-11-INDICATOR-WORKSHEET.svg)
 - **Pending work:** [Review and publication checklist](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/pending-work/CHAPTER-11-PENDING-WORK.md)
-- **Read-back:** Repository read-back and structural SVG checks are completed; these checks do not constitute browser, print or assistive-technology approval.
-- **Review:** All source-register entries remain UNVERIFIED. No research-ethics approval, attribution claim, statistical certification, legal interpretation or institutional endorsement is claimed. DOCX/PDF, browser/print visual QA, accessibility conformance and LMS/CMS integration remain open.
+- **Read-back:** Learner manuscript, package README, instructor key, source register, pending checklist, both SVGs, controlling outline, volume index and tracker were fetched from main after review updates. Both SVG paths and relative Markdown references are confirmed. XML parser validation, native rendering, visual inspection, browser/print and assistive-technology QA were not performed.
+- **Review:** First-pass outline/package review recorded at [Chapter 11 Review and QA](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/reviews/CHAPTER-11-REVIEW-AND-QA.md). D02/E06/E07 boundaries are explicit. All source-register entries remain UNVERIFIED. No research-ethics approval, attribution claim, statistical certification, legal interpretation or institutional endorsement is claimed. M&E/statistical, research-ethics, safeguarding, privacy/legal, educational, DOCX/PDF, browser/print visual QA, accessibility and LMS/CMS gates remain open.
 
 ### Chapter 12 — Youth Leadership and Mentorship
 
@@ -363,3 +363,17 @@ This is a first-pass editorial record only; Chapter 09 remains unapproved.
 - **Next coordinated review in syllabus order:** Chapter 11 — Research and Evidence-Based Decision-Making.
 
 This is a first-pass editorial record only; Chapter 10 remains unapproved.
+
+
+## Chapter 11 coordinated review — 25 December 2026
+
+- **Chapter 11 — Research and Evidence-Based Decision-Making:** First-pass outline/package review recorded at [CHAPTER-11-REVIEW-AND-QA.md](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/reviews/CHAPTER-11-REVIEW-AND-QA.md).
+- All three official topics, nine subtopics, both key questions and the three-indicator/baseline practical application are substantially covered.
+- The learner manuscript clarifies D02/E06/E07 boundaries: D02 provides the wider scientific-method/knowledge framework; E06 owns deeper leadership, shura and governance; E07 applies proportionate evidence and project M&E. “Shura of knowledge” remains a bounded pedagogical consultation label, not a complete theological definition or a voting rule.
+- The package distinguishes inputs, activities, outputs, outcomes and impacts; indicator, baseline and target; monitoring and evaluation; and observed change from causal attribution. It explicitly warns against fabricating baselines, treating unknown as zero, or treating consent as blanket ethical approval.
+- All source-register entries remain UNVERIFIED. Qualified Sunni Hanafi/Ahl-e-Sunnat, Hadith, M&E/statistical, research-ethics, safeguarding, privacy/legal, educational and Urdu reviews remain open.
+- Both SVG assets exist and their relative paths are confirmed. XML validation, native rendering, visual inspection, browser/print/RTL and assistive-technology QA were not performed in this review.
+- DOCX/PDF production, LMS/CMS integration and independent publication approval remain open. Approved manuscripts remain 0/16; D-03 and D-04 remain OPEN.
+- **Next coordinated review in syllabus order:** Chapter 12 — Youth Leadership and Mentorship.
+
+This is a first-pass editorial record only; Chapter 11 remains unapproved.
