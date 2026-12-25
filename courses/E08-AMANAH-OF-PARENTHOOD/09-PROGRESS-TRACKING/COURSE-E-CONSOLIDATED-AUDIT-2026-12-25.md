@@ -22,7 +22,7 @@ Governance remains restricted: E01–E08 are DRAFT-AUTHORIZED for limited workin
 
 ## Learner manuscript depth
 
-Approximate whitespace-delimited word counts from the live Markdown files:
+Approximate whitespace-delimited word counts at the initial audit baseline (before the post-audit E05 v0.2 retrofit):
 
 | Chapter | Approx. words | Audit note |
 |---|---:|---|
@@ -35,7 +35,7 @@ Approximate whitespace-delimited word counts from the live Markdown files:
 | E07 | 5,443 | Within the normal range |
 | E08 | 6,026 | At the upper edge of the normal range |
 
-The standard describes 4,500–6,000 words as a general target, not a quota. E05 is the only clear under-depth outlier. Its learner file already contains the main topic structure, worked examples, a case laboratory, two activities, a reusable worksheet, self-assessment and glossary. The retrofit should deepen source close-reading, the interpretation pathway, evidence of learning/readiness, case feedback and transfer—not add padding. The owner-authorized working status remains v0.1 until an updated package is actually produced and verified.
+The standard describes 4,500–6,000 words as a general target, not a quota. At the baseline snapshot, E05 was the only clear under-depth outlier. Its post-audit retrofit is recorded below: the current E05 v0.2 learner manuscript is approximately 5,078 words. The original 2,709-word figure is retained only as the pre-retrofit baseline.
 
 E02 and E03 are the longest. Their length is not automatically a defect, but an editorial pass should check whether definitions, warnings and methodological explanations are repeated across adjacent sections.
 
@@ -53,14 +53,16 @@ All eight chapter-specific source registers are present and include claim-to-sou
 | E02 | 10 |
 | E03 | 15 |
 | E04 | 8 |
-| E05 | 9 |
+| E05 | 9 at baseline; 10 current |
 | E06 | 11 |
 | E07 | 10 |
 | E08 | 10 |
 
 For E07, the register also contains an internal prerequisite record. Locator count is not a quality score. Across all eight registers, the operative status remains preliminary: **zero sources are VERIFIED-FOR-SCOPE**. Exact primary-text/edition and translation collation, full-text appraisal where required, community-context analysis and specialist decisions remain open. A URL, abstract or search result does not constitute verification.
 
-## Visual assets, embedding and rendering
+## Visual assets, embedding and rendering — initial audit baseline
+
+The table below records the initial pre-remediation snapshot. Current completion is summarised in the post-audit matrix and dated log that follow.
 
 Two original SVG source assets are indexed for every chapter. The learner-manuscript embedding check found:
 
@@ -94,14 +96,30 @@ Historical, date-labelled progress notes are retained as historical sequence rec
 
 **E04 visual embedding completed after the baseline audit.** The two existing chapter-specific SVGs are now embedded in the learner manuscript with relative paths, descriptive alt text and Urdu captions: the Home-Learning Ecosystem appears after the four-level home/institution map, and the Contextual Practice Evidence Ladder appears in the bounded-comparison section. The learner Markdown was read back from the repository and the two image references were confirmed. The pre-remediation count in the baseline table above remains as an audit snapshot; the current E04 embed count is 2/2. No fresh DOCX/PDF render or full-page export inspection is claimed.
 
+**E05 pedagogical retrofit completed after the baseline audit.** The learner manuscript has advanced from v0.1 to v0.2 within the same limited DRAFT-AUTHORIZED package and is approximately 5,078 words. It adds source-specific explanation of Avot 5:21, Sukkah 42a, Kiddushin 29a and 30a, Bava Batra 21a, and Rambam's separate Talmud Torah 1:2 and 1:6 passages. The source register now contains ten external locators (the original nine plus Bava Batra 21a); all remain LOCATED-ONLINE only, and none is VERIFIED-FOR-SCOPE. Both SVGs are embedded with relative paths, alt text and Urdu captions, and were rendered at 1600 × 1100 with Inkscape and visually inspected. No visible clipping, text overlap or connector collision was found.
+
+**E06 internal visual QA completed after the baseline audit.** Both SVGs were rendered with Inkscape at 1600 × 1100 and visually inspected. No visible clipping, text overlap or connector collision was found. The diagrams were already embedded in the learner manuscript. Independent Urdu/RTL and accessibility review remains pending.
+
+## Current status after post-audit remediation
+
+| Chapter | Current learner manuscript | Current SVG embeds | Internal render/inspection |
+|---|---:|---:|---|
+| E01 | ~5,741 words | 2/2 | Complete |
+| E02 | ~7,255 words | 2/2 | Complete |
+| E03 | ~7,323 words | 2/2 | Complete |
+| E04 | ~6,502 words | 2/2 | Complete |
+| E05 | ~5,078 words (v0.2) | 2/2 | Complete |
+| E06 | ~5,454 words | 2/2 | Complete |
+| E07 | ~5,443 words | 2/2 | Complete |
+| E08 | ~6,026 words | 0/2 | Complete; embeds outstanding |
+
+E05's ten external locators remain LOCATED-ONLINE only. E06's eleven external locators remain LOCATED-ONLINE only. Internal diagram rendering does not confer source, scholarly, language or accessibility approval. All chapters still require independent Urdu/RTL and accessibility review.
+
 ## Recommended remediation order
 
-1. **E04:** embed its two existing SVGs at the appropriate teaching points; inspect the rendered learner chapter.
-2. **E05:** expand the learner unit to the normal teaching depth through additional source-grounded explanation and applied feedback; embed its two SVGs; render and inspect both diagrams; update version, word count, pending-work record and index only after verification.
-3. **E06:** render and inspect both existing SVGs; document internal QA separately from external Urdu/RTL/accessibility review.
-4. **E08:** embed its two already-rendered SVGs in the learner manuscript and verify the final document render and relative asset paths.
-5. **E02/E03:** perform a focused editorial de-duplication review only where genuine repetition is found.
-6. **All chapters:** complete exact text/translation collation, claim-level research appraisal, qualified Jewish-studies/rabbinic and other discipline-specific review, comparative-method review where relevant, Urdu/English editing and independent accessibility review before any approval or release decision.
+1. **E08:** embed its two already-rendered SVGs in the learner manuscript, check relative paths and alt text, then inspect an updated rendered learner edition if an export is produced.
+2. **E02/E03:** perform a focused editorial de-duplication review only where genuine repetition is found; preserve important source/context distinctions.
+3. **All chapters:** complete exact text/translation collation, claim-level research appraisal, qualified Jewish-studies/rabbinic and other discipline-specific review, comparative-method review where relevant, Urdu/English editing and independent accessibility review before any approval or release decision.
 
 ## Release status
 
@@ -112,4 +130,4 @@ Historical, date-labelled progress notes are retained as historical sequence rec
 - Publication approvals: **0**
 - Platform integration: not certified by this audit
 
-The correct next phase is targeted harmonisation and E05 pedagogical retrofit, followed by independent source and specialist review. No chapter should be described as academically approved, publication-ready or a universal account of Jewish practice on the basis of this audit.
+The next concrete package task is to embed E08's two indexed SVGs in its learner manuscript. E05's depth gap and E05/E06 internal render-QA tasks are complete; the remaining external scholarly, source, Urdu/English and accessibility gates are still open. No chapter should be described as academically approved, publication-ready or a universal account of Jewish practice on the basis of this audit.
