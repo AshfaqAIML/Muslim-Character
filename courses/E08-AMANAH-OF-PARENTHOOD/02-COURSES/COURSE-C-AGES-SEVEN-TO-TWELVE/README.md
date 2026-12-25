@@ -5,7 +5,7 @@
 **Proposed size:** 8 chapters · approximately 20 guided hours (planning estimate only).  
 **Outline revision:** C-OUTLINE v1.1.  
 **Status:** revised outline draft; curriculum-owner and specialist approval pending.  
-**Manuscript status:** C01–C06 have separate limited owner-directed v0.1 working packages on main. C02–C06 were authorised by the owner's `nxt` directions on 25 December 2026. DOCX/PDF review exports and specialist approvals remain pending. C07–C08 remain on production hold; Course C outline approval remains pending.
+**Manuscript status:** C01–C07 have separate limited owner-directed v0.1 working packages on main. C02–C07 were authorised by the owner's `nxt` directions on 25 December 2026. DOCX/PDF review exports and specialist approvals remain pending. C08 remains on production hold; Course C outline approval remains pending.
 
 ## Purpose
 
@@ -52,7 +52,7 @@ Required review includes inclusive education, educational psychology, school lea
 
 ## Production gate
 
-C-OUTLINE v1.1 is not approved. The curriculum owner must approve the scope, prerequisites, title, outcomes and assessments, and named reviewers must be assigned before source collation and learner-manuscript production. C01, C02, C03, C04, C05 and C06 have limited draft packages only; none is approved or publishable. DOCX/PDF exports, source verification, specialist review and accessibility sign-off remain outstanding. C07–C08 manuscripts, instructor keys and visuals are not authorised.
+C-OUTLINE v1.1 is not approved. The curriculum owner must approve the scope, prerequisites, title, outcomes and assessments, and named reviewers must be assigned before source collation and learner-manuscript production. C01, C02, C03, C04, C05 and C06 have limited draft packages only; none is approved or publishable. DOCX/PDF exports, source verification, specialist review and accessibility sign-off remain outstanding. C08 manuscript, instructor key and visuals are not authorised.
 
 
 ## C01 working-package index
@@ -113,3 +113,17 @@ The v0.1 package includes the Urdu-first learner manuscript, instructor answer k
 - [Visual 2 — Flexible family routine design](chapters/visuals/CHAPTER-06-FLEXIBLE-FAMILY-HEALTH-ROUTINE-DESIGN.svg)
 
 The C06 v0.1 working package includes an Urdu-first learner manuscript, instructor answer key, preliminary source register and two separate SVG diagrams. Both SVGs rendered at 1600 × 1100 with Inkscape and were visually inspected for Nastaliq Urdu shaping, legibility, contrast, spacing, connectors and clipping; no visible overlap or clipping was found. The RBSK 2.0 PDF screenshot checks failed and this is recorded in the source register. DOCX/PDF review exports have not been generated. Paediatric/public-health, registered dietitian, physical/adapted-activity, disability-inclusion/body-respect, evidence-methods and Urdu/accessibility review remain pending. C06 is DRAFT-AUTHORIZED only; formal C-OUTLINE v1.1 approval, source verification, platform integration and publication remain unapproved.
+
+
+## C07 working package index
+
+**Family Media Agreements: Privacy, Platform Literacy and Growing Autonomy**  
+*خاندانی میڈیا معاہدے: رازداری، ڈیجیٹل پلیٹ فارم کی سمجھ اور بڑھتی ہوئی خودمختاری*
+
+- [Learner manuscript](chapters/CHAPTER-07-FAMILY-MEDIA-AGREEMENTS-PRIVACY-PLATFORM-LITERACY-AND-GROWING-AUTONOMY.md)
+- [Instructor answer key](chapters/answer-keys/CHAPTER-07-INSTRUCTOR-ANSWER-KEY.md)
+- [Preliminary source register](chapters/source-registers/CHAPTER-07-SOURCE-REGISTER.md)
+- [Visual 1 — Platform literacy seven-point check](chapters/visuals/CHAPTER-07-PLATFORM-LITERACY-SEVEN-POINT-CHECK.svg)
+- [Visual 2 — Family media agreement cycle](chapters/visuals/CHAPTER-07-FAMILY-MEDIA-AGREEMENT-CYCLE.svg)
+
+The C07 v0.1 working package includes an Urdu-first learner manuscript, instructor answer key, preliminary source register and two separate SVG diagrams. Both SVGs rendered at 1600 × 1100 with Inkscape and were visually inspected for Urdu shaping, text fit, contrast, spacing, card hierarchy and clipping; no visible overlap or clipping was found. NCPCR's December 2026 social-media/gaming guidelines are recorded as a public-consultation draft, not final/binding rules. The DPDP Act Section 9 commencement timeline and the 2026 Removal of Difficulties Order are distinguished in the source register. The official NCPCR parent-role PDF screenshot checks failed for relevant later pages, and the e-Gazette PDF for the 2026 order could not be retrieved; both limitations are recorded. DOCX/PDF review exports have not been generated. Child online-safety, digital/media literacy, privacy/data-protection, family/child development, safeguarding, legal (if statutory claims remain), Urdu and accessibility review remain pending. C07 is DRAFT-AUTHORIZED only; formal C-OUTLINE v1.1 approval, source verification, platform integration and publication remain unapproved.
