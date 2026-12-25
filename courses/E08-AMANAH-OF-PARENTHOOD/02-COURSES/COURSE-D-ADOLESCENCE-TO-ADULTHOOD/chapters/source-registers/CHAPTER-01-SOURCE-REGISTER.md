@@ -27,6 +27,9 @@ A web link alone never warrants VERIFIED-FOR-SCOPE.
 | D01-S05 | Qur'an, Surah al-Isra 17:70. Primary Islamic text. | General ethical framing of human dignity; referenced as a broad value, not as a medical or developmental claim. | UNLOCATED for final source use: the verse reference is identified, but exact selected Mushaf text, Urdu translation, tafsir and contextual interpretation have not yet been collated in the project's chosen edition. Qualified Hanafi/Ahl-e-Sunnat scholarly review required. |
 | D01-S06 | Qur'an, Surah al-Shura 42:38. Primary Islamic text. | General ethical framing of consultation; used as a broad educational principle, not a new legal ruling or claim that every parental decision requires identical procedure. | UNLOCATED for final source use: the verse reference is identified, but exact selected Mushaf text, Urdu translation, tafsir and contextual interpretation have not yet been collated in the project's chosen edition. Qualified Hanafi/Ahl-e-Sunnat scholarly review required. |
 
+| D01-S07 | UNICEF Parenting. “Mental health conversation starters: 11–13 years.” [Official UNICEF Parenting page](https://www.unicef.org/parenting/mental-health/conversation-starters-11-13-years) | Live public guidance page; access checked 25 Dec 2026. No publication date was displayed in the accessible page extract. | Illustrates listening without immediate judgement, acknowledging a young person's feelings, asking what support would help, and avoiding comparison. | Age-labelled 11–13 examples only; do not generalise every prompt to all adolescents or convert this into a mental-health screening tool. Public-facing parent guidance, not therapy or clinical assessment. Family/clinical reviewer pending. |
+| D01-S08 | UNICEF Parenting. “How to talk to your kids about mental health.” [Official UNICEF Parenting page](https://www.unicef.org/parenting/mental-health/how-to-talk-to-kids-mental-health) | Live public guide/interview transcript; access checked 25 Dec 2026. No publication date was displayed in the accessible extract. | Supports choosing a calm time, listening more than speaking, avoiding dismissive reactions and asking young people how they would like the adult to respond before giving advice. | Communication examples only; not an intervention protocol, assessment or crisis response guide. Any safeguarding/emergency concern must use current qualified routes. Clinical/family educator review pending. |
+
 ## Claims-to-source map
 
 | Chapter claim | Supporting source(s) | Wording and use rule |
@@ -73,3 +76,6 @@ A web link alone never warrants VERIFIED-FOR-SCOPE.
 - 25 Dec 2026 — Qur'an references selected as proposed ethical leads only; exact edition, Urdu translation and tafsir collation remain open.
 
 **No source is marked VERIFIED-FOR-SCOPE. All specialist decisions remain open.**
+
+- 25 Dec 2026 — UNICEF Parenting “Mental health conversation starters: 11–13 years” opened; age-specific examples checked for listening, acknowledging views and avoiding comparison. No publication date shown in accessible extract; not used as a universal adolescent framework.
+- 25 Dec 2026 — UNICEF Parenting “How to talk to your kids about mental health” opened; transcript checked for calm timing, listening more than speaking, and asking how the young person would like the adult to respond. Used only as communication guidance.
