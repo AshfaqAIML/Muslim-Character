@@ -27,7 +27,7 @@
 |---|---:|---:|---:|---:|---:|
 | A — Preconception and Pregnancy | 8 | 8 | 0 | 8 (A01–A08 v0.1) | 0 |
 | B — Birth to Six | 8 | 8 | 0 | 8 (B01–B08 v0.1) | 0 |
-| C — Ages Seven to Twelve | 8 | 8 | 0 | 8 (C01–C06 v0.2; C07–C08 v0.1) | 0 |
+| C — Ages Seven to Twelve | 8 | 8 | 0 | 8 (C01–C07 v0.2; C08 v0.1) | 0 |
 | D — Adolescence to Adulthood | 10 | 10 | 0 | 10 (D01–D09 v0.2; D10 v0.1) | 0 |
 | E — Jewish Chinuch Comparative Study | 8 | 8 | 0 | 8 (E01–E03 and E05 v0.2; E04 and E06–E08 v0.1) | 0 |
 | **Total** | **42** | **42** | **0** | **42 DRAFT-AUTHORIZED chapter directions** | **0** |
@@ -358,3 +358,12 @@ D09 has been expanded in place from v0.1 to v0.2 under the Course D Chapter Deve
 The instructor guide includes case D–F answer keys, accessible-information redesign and supporter-conflict activity guidance, legal/financial teaching notes and performance descriptors for the 40-point rubric. The source register now contains eight official/international source groups, including J&K/NALSA legal-services locators. No source is VERIFIED-FOR-SCOPE.
 
 Both D09 SVGs retain their prior internal Inkscape render QA at 1600 × 1120; no fresh render is claimed for this textual retrofit. External Urdu/RTL, accessibility, legal, disability-rights, financial-capability, safeguarding and source review remain pending. D-OUTLINE v1.1 remains formally unapproved. DOCX/PDF exports, platform integration and publication remain open.
+
+
+## Course C Chapter 07 teaching-unit upgrade — 25 December 2026
+
+C07 has been expanded in place from v0.1 to v0.2 under the chapter-specific limited DRAFT-AUTHORIZED direction. The learner manuscript adds a six-dimensional family media environment audit; impact-based rather than minute-only review of screen use; age-, ability- and accessibility-sensitive autonomy; realistic shared-device/low-bandwidth adaptations; a non-investigative response to online incidents; a complete family media agreement; a worked screen-use claim appraisal; and a practical household planning worksheet. The instructor key adds a 120-minute lesson plan, safeguards against disclosure/coercion and secret surveillance, three fictional assessment cases, a recalibrated 40-point rubric with critical errors and a transfer task.
+
+The source register adds UNICEF's sharenting and negative-online-experience guidance, WHO's recommendation to limit sedentary behaviour (especially recreational screen time) for ages 5–17, official India Code DPDP Act text, the official DPDP Rules Gazette locator and PIB's 19 December 2026 confirmation that NCPCR's 18 December social-media/gaming guidelines remain a public-consultation draft with comments due 20 January 2027. Legal status remains date-bounded: as at 25 December 2026, Sections 7–10 of the Act (including Section 9) are scheduled for commencement on 13 May 2027 under G.S.R. 843(E); the 2025 Rules have their own staged commencement and are not conflated with commencement of Section 9. The Removal of Difficulties Order official e-Gazette PDF remains inaccessible for this automated visual check and still requires human legal collation.
+
+Both existing C07 SVGs are retained unchanged; their earlier 1600 × 1100 Inkscape rendering/inspection is the recorded QA. No fresh render, DOCX/PDF export, independent Urdu/accessibility approval or platform integration is claimed. No source is VERIFIED-FOR-SCOPE. Child online-safety, media-literacy, privacy/legal, child-development, safeguarding, Urdu and accessibility reviewers remain unassigned. Formal C-OUTLINE v1.1 and publication approval remain pending.
