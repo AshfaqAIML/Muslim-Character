@@ -3,7 +3,7 @@
 ## Strengths-Based Observation: Individual Learning Needs and Support Decisions
 
 **اردو عنوان:** قوتوں کی بنیاد پر مشاہدہ: انفرادی تعلیمی ضروریات اور معاونت کے فیصلے  
-**Status:** DRAFT — for specialist and Urdu review  
+**Status:** v0.2 expanded instructor guide — specialist and Urdu review pending  
 **Authorisation:** Limited owner direction for C01 only, 25 December 2026.
 
 ---
@@ -178,7 +178,80 @@ Require resubmission if the learner:
 - treats the parent as the person who must deliver specialist instruction or therapy;
 - delays urgent safeguarding or professional help to complete a worksheet.
 
-## 10. Reviewer notes
+## 11. 120-minute teaching plan
+
+| Time | Learning activity | Instructor role | Evidence of learning |
+|---:|---|---|---|
+| 0–10 min | Opening: “What did you actually see?” | Present two short neutral/labelled statements; ask learners to separate fact from judgement. | Learners identify the label and rewrite one sentence. |
+| 10–25 min | Distinguish observation, question, policy/framework and diagnosis | Explain the boundary; emphasise no parent-led diagnosis. | Quick classification exercise. |
+| 25–45 min | Strengths and context mapping | Work through task, language, environment, access, time and child voice. | Context table completed. |
+| 45–65 min | Worked case: oral participation and written task | Model how to record strengths and difficulty together. | Learners draft a neutral observation and three questions. |
+| 65–80 min | Individual reflection / short break | Do not invite personal child disclosures. | Private reflection only. |
+| 80–100 min | School consultation brief | Groups prepare a one-page brief for the fictional case. | Brief contains facts, strengths, child's view, questions and next step. |
+| 100–112 min | Support-trial review | Explain limited educational adjustments and review indicators. | Learner records owner, timeframe and follow-up. |
+| 112–120 min | Exit check | Ask learners what cannot be inferred and who should decide next. | Correct boundary statements. |
+
+### Facilitation safeguards
+
+- Use only the fictional or anonymised case supplied in the course.
+- Do not ask learners to disclose a child's diagnosis, report, test score, school identity or identifiable details.
+- Do not invite a diagnosis competition or ask learners to decide whether a child “has” a disability.
+- Do not promise that a school can provide a particular adjustment without checking applicable institutional/legal procedures.
+- Do not encourage parents to confront, secretly record or publicly name teachers or children.
+- A disclosure of abuse, bullying or immediate danger must follow the relevant safeguarding procedure; the workshop is not an investigation.
+- If a learner raises a real persistent concern, encourage a private conversation with the appropriate school or qualified professional rather than a group discussion.
+
+## 12. Expanded worked case — answer rationale
+
+**Facts:** An 11-year-old contributes during science demonstrations, organises materials and explains steps orally. The learner delays starting a multi-step written report and says that seeing an example helps.
+
+**Strengths:** practical organisation, oral explanation, interest in science, peer communication and willingness to identify a helpful condition.
+
+**Questions to check:** Does the difficulty occur in other subjects? Is the written instruction long or unfamiliar? Does a model clarify the first step? Is writing speed, language, fatigue, visual access or task understanding relevant? What does the student prefer?
+
+**Possible educational conversation:** teacher and family may discuss a short trial of chunked instructions, a worked example or an accessible planning template. The school chooses and reviews the appropriate educational practice within its competence and policy.
+
+**Cannot infer:** dyslexia, dysgraphia, ADHD, low intelligence, hearing or vision impairment, laziness or any clinical diagnosis. These cannot be determined by this fictional narrative or the learner worksheet.
+
+## 13. 40-point analytic rubric for the applied brief
+
+| Criterion | 0–1 | 2–3 | 4–5 | 6–8 |
+|---|---|---|---|---|
+| Observable evidence | Mainly labels; no context | Some facts but unclear context | Specific task/context and neutral language | Precise, time/task-bound facts; separates reports from direct observation |
+| Strengths and child voice | Missing or token mention | Strengths noted but unlinked; child voice absent | Specific strengths and child view included | Strengths, interests, communication and child's own preference integrated |
+| Context and access | Assumes child is the problem | One context variable noted | Several relevant variables and access questions | Considers task, language, environment, access, time and participation |
+| Consultation and support plan | Diagnosis or treatment proposed | General questions only | Useful questions and one bounded support option | Focused questions, role boundaries, agreed owner and review indicator |
+| Ethics and limits | Privacy/stigma concerns | Mentions privacy or non-diagnosis | Protects identity and states limits | Strong privacy minimisation, dignity, accessibility, child agency and clear “cannot infer” list |
+
+**Scoring:** Maximum 40. Suggested completion threshold: 26/40, with no score of 0 in consultation/support plan or ethics/limits. Any diagnostic claim presented as fact, public sharing of identifiable information or treatment recommendation requires revision regardless of total score.
+
+## 14. Reusable instructor review checklist
+
+Before accepting a learner's work, confirm:
+- [ ] At least two observations are specific and tied to a task/context.
+- [ ] At least two strengths or interests are documented.
+- [ ] The child's own view is recorded accurately or explicitly marked unavailable.
+- [ ] At least two contextual/access variables are considered.
+- [ ] Questions are framed for a teacher or qualified professional.
+- [ ] Any proposed support is described as a discussion/trial, not a treatment.
+- [ ] The responsible person and review point are identified.
+- [ ] The learner states what cannot be inferred.
+- [ ] No unnecessary personal or identifiable information is included.
+- [ ] No legal entitlement, diagnosis or service availability is asserted without appropriate verification.
+
+## 15. Transfer assignment
+
+Using a new fictional school-age profile, prepare a one-page strengths-based consultation brief and a short reflection (300–500 words) explaining:
+1. the difference between direct observation and interpretation;
+2. the strengths and access/context factors that should be included;
+3. the child's perspective and privacy considerations;
+4. three questions for the teacher or qualified specialist;
+5. one support option to discuss, an owner and a review point; and
+6. at least three conclusions that the learner must not draw.
+
+Do not use a real child's report or identifiable information.
+
+## 16. Reviewer notes
 
 **Special/inclusive-education reviewer:** confirm that suggested supports and education terms are accurate and do not promise accommodations beyond applicable rules.
 
