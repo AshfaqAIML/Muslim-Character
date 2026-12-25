@@ -23,7 +23,7 @@
 | 12 | Women and Leadership in Islamic History | Initial seven-file Urdu-first working package committed | [Learner manuscript](CHAPTER-12-WOMEN-AND-LEADERSHIP-IN-ISLAMIC-HISTORY.md) | [Answer key](answer-keys/CHAPTER-12-ANSWER-KEY.md) |
 | 13 | Leadership in Modern Institutions | Initial seven-file Urdu-first working package committed | [Learner manuscript](CHAPTER-13-LEADERSHIP-IN-MODERN-INSTITUTIONS.md) | [Answer key](answer-keys/CHAPTER-13-ANSWER-KEY.md) |
 | 14 | Community Leadership and Service | Initial seven-file Urdu-first working package committed | [Learner manuscript](CHAPTER-14-COMMUNITY-LEADERSHIP-AND-SERVICE.md) | [Answer key](answer-keys/CHAPTER-14-ANSWER-KEY.md) |
-| 15 | The Ethics of Authority | Outline only | — | — |
+| 15 | The Ethics of Authority | Initial working package committed; review gates open | [Learner manuscript](CHAPTER-15-THE-ETHICS-OF-AUTHORITY.md) | [Answer key](answer-keys/CHAPTER-15-ANSWER-KEY.md) |
 | 16 | Building Responsible Future Leaders | Outline only | — | — |
 
 ## Chapter 02 deliverables
@@ -346,3 +346,19 @@ Chapter 13 follows the controlling outline: modern institutional settings; the i
 ## Chapter 14 scope controls
 
 Chapter 14 follows the controlling outline's three areas: community role spectrum, volunteer discipline and leadership pipeline. It addresses visible and behind-the-scenes roles, volunteer commitments, burnout prevention, rotation, team care, youth progression, shadowing, mentorship and handover. Youth responsibilities remain subject to consent, competence and safeguarding. All source leads remain UNVERIFIED. Both SVGs are embedded in the learner manuscript; visual rendering and accessibility QA remain open.
+
+
+## Chapter 15 deliverables
+
+- Learner manuscript: CHAPTER-15-THE-ETHICS-OF-AUTHORITY.md
+- Instructor answer key: answer-keys/CHAPTER-15-ANSWER-KEY.md
+- Preliminary source register: source-registers/CHAPTER-15-SOURCE-REGISTER.md
+- Visuals: visuals/CHAPTER-15-POWER-TEMPTATIONS-MAP.svg and visuals/CHAPTER-15-GUARDS-COVENANT.svg
+- Package README: CHAPTER-15-README.md
+- Pending-work checklist: pending-work/CHAPTER-15-PENDING-WORK.md
+
+## Chapter 15 scope controls
+
+The chapter follows the controlling outline: flattery and the circle of praise; exception-creep; clinging to office; truth-telling advisers; term and succession planning; humility practices; honourable handover; refusal of informal post-office control; and service from below. It does not prescribe one universal modern term-limit model or treat an advisory role as a right to interfere with a successor.
+
+All Qur'anic, Hadith, classical and modern governance leads remain UNVERIFIED. No religious text is quoted verbatim. Qualified Sunni Hanafi/Ahl-e-Sunnat, Islamic governance, historical, educational, Urdu, privacy and publication reviews remain open. Both SVGs are embedded in the learner manuscript with relative paths, alt text and captions; rendering and accessibility QA remain open. DOCX/PDF and website/CMS integration have not been performed.

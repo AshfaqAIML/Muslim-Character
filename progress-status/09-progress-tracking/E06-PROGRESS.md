@@ -2,8 +2,8 @@
 
 **Last updated:** 25 December 2026  
 **Canonical repository:** AshfaqAIML/Muslim-Character · branch main  
-**Current draft frontier:** Chapter 14 — Community Leadership and Service  
-**Next in syllabus order:** Chapter 15 — The Ethics of Authority  
+**Current draft frontier:** Chapter 15 — The Ethics of Authority  
+**Next in syllabus order:** Chapter 16 — Building Responsible Future Leaders  
 **Permanent course ID:** E06 · School E
 
 ## Production status
@@ -11,17 +11,17 @@
 | Deliverable | Current count | State |
 |---|---:|---|
 | Controlling chapter outlines | 16/16 | Preserved; syllabus order unchanged |
-| Learner manuscripts in repository | 13/16 | Chapters 02–14 committed |
-| Separate instructor answer keys | 13/16 | Chapters 02–14 committed |
-| Preliminary source registers | 13/16 | Chapters 02–14 committed; entries remain UNVERIFIED |
-| SVG working assets | 26 | Two per current package, Chapters 02–14 |
+| Learner manuscripts in repository | 14/16 | Chapters 02–15 committed |
+| Separate instructor answer keys | 14/16 | Chapters 02–15 committed |
+| Preliminary source registers | 14/16 | Chapters 02–15 committed; entries remain UNVERIFIED |
+| SVG working assets | 28 | Two per current package, Chapters 02–15 |
 | Approved manuscripts | 0/16 | No approval claimed |
 | Learner DOCX/PDF editions | 0 | Not produced |
 | Instructor DOCX/PDF editions | 0 | Not produced |
 | Browser/print/assistive visual QA | 0/13 | Rendered visual QA not recorded as complete |
 | Website/CMS integration | 0/13 | Not performed |
 
-**Counting rule:** Chapter 01 is not included because its earlier handoff was not found as a committed package in the current main read-back. The current 13-package count covers Chapters 02–14 only.
+**Counting rule:** Chapter 01 is not included because its earlier handoff was not found as a committed package in the current main read-back. The current 14-package count covers Chapters 02–15 only.
 
 ## Chapter frontier
 
@@ -41,7 +41,7 @@
 | 12 | Women and Leadership in Islamic History | Initial package committed; review gates open |
 | 13 | Leadership in Modern Institutions | Initial package committed |
 | 14 | Community Leadership and Service | Initial package committed |
-| 15 | The Ethics of Authority | Outline only |
+| 15 | The Ethics of Authority | Initial package committed |
 | 16 | Building Responsible Future Leaders | Outline only |
 
 ## Chapter 11 package
@@ -99,7 +99,7 @@ Continue with Chapter 12 — Women and Leadership in Islamic History — after r
 
 ## Next authorised work
 
-Continue with Chapter 15 — The Ethics of Authority — after consulting its controlling outline and the E06 course boundaries. Produce one complete package in syllabus order; leave sources and review gates explicitly unverified until evidence and human decisions are recorded.
+Continue with Chapter 16 — Building Responsible Future Leaders — after consulting its controlling outline and the E06 course boundaries. Produce one complete package in syllabus order; leave sources and review gates explicitly unverified until evidence and human decisions are recorded.
 
 
 ## Chapter 14 package
@@ -109,5 +109,16 @@ Continue with Chapter 15 — The Ethics of Authority — after consulting its co
 **Scope controls:** The chapter follows the role spectrum, volunteer discipline and leadership pipeline. It covers imams, teachers, organisers, advocates and behind-the-scenes contributors; neighbourhood/town/city scales; realistic volunteer commitments; burnout prevention, rotation and team care; youth progression, shadowing, mentorship and handover. It does not romanticise overwork or diagnose burnout. Youth participation is subject to competence, consent, supervision and safeguarding.
 
 **Source and review state:** all Qur'anic, Hadith, classical and modern research leads remain UNVERIFIED. No religious text is quoted verbatim. Qualified Sunni Hanafi/Ahl-e-Sunnat, Islamic governance, safeguarding, youth participation, privacy, educational, Urdu and publication reviews remain open.
+
+**Visual and production state:** two SVGs are embedded with relative paths, alt text and captions. Actual rendering, RTL, mobile, print and assistive-technology QA remain open. DOCX/PDF and website/CMS integration have not been performed. Approved manuscripts remain 0/16.
+
+
+## Chapter 15 package
+
+**Package files:** Urdu-first learner manuscript; separate instructor answer key; preliminary source register; two original SVG working assets embedded in the learner manuscript; package README; pending-work checklist.
+
+**Scope controls:** The chapter follows the outline's three parts: temptations (flattery, exception-creep, clinging to office); guards (truth-telling adviser, term and succession planning, humility); and exit ethics (honourable handover, refusal of informal post-office control, service from below). It distinguishes institutional term rules from universal religious prescriptions and avoids treating former office-holders as shadow decision-makers.
+
+**Source and review state:** all Qur'anic, Hadith, classical and modern governance leads remain UNVERIFIED. No religious text is quoted verbatim. Qualified Sunni Hanafi/Ahl-e-Sunnat, Islamic governance, historical, educational, Urdu, privacy and publication reviews remain open.
 
 **Visual and production state:** two SVGs are embedded with relative paths, alt text and captions. Actual rendering, RTL, mobile, print and assistive-technology QA remain open. DOCX/PDF and website/CMS integration have not been performed. Approved manuscripts remain 0/16.
