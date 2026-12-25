@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" aria-labelledby="title desc">
+<title id="title">C02 — Separate text, interpretation, custom and opinion</title>
+<desc id="desc">قرآن، حدیث، تفسیر، فقہ، تاریخ، ثقافت اور ذاتی رائے کے درمیان فرق۔</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8fafc"/><stop offset="1" stop-color="#eaf0f5"/></linearGradient>
+ <linearGradient id="head" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#193a55"/><stop offset="1" stop-color="#315f79"/></linearGradient>
+ <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="5" stdDeviation="8" flood-color="#203040" flood-opacity=".12"/></filter>
+ <style>
+ .en{font-family:'DejaVu Sans',sans-serif;fill:#22384a;text-anchor:middle}.light{fill:#fff}
+ .small{font-family:'DejaVu Sans',sans-serif;font-size:18px;fill:#536778;text-anchor:middle}
+ .ur{font-family:'Noto Nastaliq Urdu',serif;font-size:30px;fill:#243d52;text-anchor:middle;direction:rtl;unicode-bidi:plaintext}
+ .white{font-family:'Noto Nastaliq Urdu',serif;font-size:25px;fill:#fff;text-anchor:middle;direction:rtl;unicode-bidi:plaintext}
+</style></defs>
+<rect width="1600" height="1100" rx="28" fill="url(#bg)"/>
+<rect x="0" y="0" width="1600" height="165" rx="28" fill="url(#head)"/>
+<text x="800" y="68" class="en light" font-size="34" font-weight="700">C02 | WHAT KIND OF ANSWER IS THIS?</text>
+<text x="800" y="130" class="white">یہ بات کس درجے کے ماخذ سے آئی ہے؟</text>
+<g filter="url(#shadow)">
+ <rect x="80" y="235" width="440" height="225" rx="24" fill="#fff" stroke="#cbd8e2" stroke-width="2"/>
+ <rect x="580" y="235" width="440" height="225" rx="24" fill="#fff" stroke="#cbd8e2" stroke-width="2"/>
+ <rect x="1080" y="235" width="440" height="225" rx="24" fill="#fff" stroke="#cbd8e2" stroke-width="2"/>
+ <rect x="80" y="535" width="440" height="225" rx="24" fill="#fff" stroke="#cbd8e2" stroke-width="2"/>
+ <rect x="580" y="535" width="440" height="225" rx="24" fill="#fff" stroke="#cbd8e2" stroke-width="2"/>
+ <rect x="1080" y="535" width="440" height="225" rx="24" fill="#fff" stroke="#cbd8e2" stroke-width="2"/>
+</g>
+<g>
+ <rect x="80" y="235" width="440" height="12" rx="6" fill="#376a8c"/><text x="300" y="320" class="en" font-size="27" font-weight="700">PRIMARY TEXT</text><text x="300" y="400" class="ur">قرآن اور حدیث</text><text x="300" y="435" class="small">Verify exact wording and reference</text>
+ <rect x="580" y="235" width="440" height="12" rx="6" fill="#4d806c"/><text x="800" y="320" class="en" font-size="27" font-weight="700">SCHOLARLY EXPLANATION</text><text x="800" y="400" class="ur">تفسیر، شرح اور فقہ</text><text x="800" y="435" class="small">Name the author, work and context</text>
+ <rect x="1080" y="235" width="440" height="12" rx="6" fill="#9a7446"/><text x="1300" y="320" class="en" font-size="27" font-weight="700">HISTORY / REPORT</text><text x="1300" y="400" class="ur">تاریخی روایت</text><text x="1300" y="435" class="small">Check provenance and limits</text>
+ <rect x="80" y="535" width="440" height="12" rx="6" fill="#78649b"/><text x="300" y="620" class="en" font-size="27" font-weight="700">COMMUNITY CUSTOM</text><text x="300" y="700" class="ur">خاندانی یا معاشرتی رواج</text><text x="300" y="735" class="small">Do not call custom a universal ruling</text>
+ <rect x="580" y="535" width="440" height="12" rx="6" fill="#b16c5b"/><text x="800" y="620" class="en" font-size="27" font-weight="700">PERSONAL OPINION</text><text x="800" y="700" class="ur">ذاتی رائے</text><text x="800" y="735" class="small">State that it is your own view</text>
+ <rect x="1080" y="535" width="440" height="12" rx="6" fill="#327f83"/><text x="1300" y="620" class="en" font-size="27" font-weight="700">TEACHING TOOL</text><text x="1300" y="700" class="ur">تعلیمی مثال یا مشق</text><text x="1300" y="735" class="small">Never present it as revelation</text>
+</g>
+<rect x="140" y="835" width="1320" height="180" rx="26" fill="#9c4b4b"/>
+<text x="800" y="900" class="en light" font-size="27" font-weight="700">WHEN YOU ARE NOT SURE</text>
+<text x="800" y="965" class="white">غلط جواب دینے کے بجائے تصدیق کریں اور بچے سے دوبارہ بات کریں</text>
+</svg>
