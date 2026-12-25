@@ -5,7 +5,7 @@
 **Proposed size:** 8 chapters · approximately 22 guided hours (planning estimate only).  
 **Outline revision:** A-OUTLINE v1.1.  
 **Status:** revised outline draft; curriculum-owner and specialist approval pending.  
-**Manuscript status:** A01 and A02 working drafts v0.1 prepared under limited owner directions; other chapter manuscripts not started. Specialist and publication review remain pending.
+**Manuscript status:** A01, A02 and A03 working drafts v0.1 prepared under limited owner directions; other chapter manuscripts not started. Specialist and publication review remain pending.
 
 ## Purpose
 
@@ -50,4 +50,4 @@ Required specialist review includes obstetrics/midwifery, reproductive health, p
 
 ## Production gate
 
-A-OUTLINE v1.1 remains formally unapproved. The curriculum owner's instructions authorise limited A01 and A02 working drafts only; they do not constitute formal outline approval, source-plan acceptance, reviewer appointment, scholarly sign-off or publication permission. Their manuscripts, instructor keys and two SVGs each are working deliverables with all human review gates open. No other chapter has started.
+A-OUTLINE v1.1 remains formally unapproved. The curriculum owner's instructions authorise limited A01, A02 and A03 working drafts only; they do not constitute formal outline approval, source-plan acceptance, reviewer appointment, scholarly sign-off or publication permission. Their manuscripts, instructor keys and two SVGs each are working deliverables with all human review gates open. A03 has a preliminary source dossier and 16-page DOCX/PDF review exports; all human review gates remain open. No other chapter has started.
