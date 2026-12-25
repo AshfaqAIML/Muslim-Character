@@ -5,7 +5,7 @@
 **Proposed size:** 8 chapters · approximately 20 guided hours (planning estimate only).  
 **Outline revision:** C-OUTLINE v1.1.  
 **Status:** revised outline draft; curriculum-owner and specialist approval pending.  
-**Manuscript status:** C01–C07 have separate limited owner-directed v0.1 working packages on main. C02–C07 were authorised by the owner's `nxt` directions on 25 December 2026. DOCX/PDF review exports and specialist approvals remain pending. C08 remains on production hold; Course C outline approval remains pending.
+**Manuscript status:** C01–C08 have separate limited owner-directed v0.1 working packages on main. C02–C08 were authorised by the owner's `nxt` directions on 25 December 2026. DOCX/PDF review exports, source verification and specialist approvals remain pending. Course C outline approval remains pending.
 
 ## Purpose
 
@@ -52,7 +52,7 @@ Required review includes inclusive education, educational psychology, school lea
 
 ## Production gate
 
-C-OUTLINE v1.1 is not approved. The curriculum owner must approve the scope, prerequisites, title, outcomes and assessments, and named reviewers must be assigned before source collation and learner-manuscript production. C01, C02, C03, C04, C05 and C06 have limited draft packages only; none is approved or publishable. DOCX/PDF exports, source verification, specialist review and accessibility sign-off remain outstanding. C08 manuscript, instructor key and visuals are not authorised.
+C-OUTLINE v1.1 is not approved. The curriculum owner must approve the scope, prerequisites, title, outcomes and assessments, and named reviewers must be assigned before source collation and learner-manuscript production. C01–C08 have limited draft packages only; none is approved or publishable. DOCX/PDF exports, source verification, specialist review and accessibility sign-off remain outstanding. C08 is DRAFT-AUTHORIZED for its working package only.
 
 
 ## C01 working-package index
@@ -127,3 +127,18 @@ The C06 v0.1 working package includes an Urdu-first learner manuscript, instruct
 - [Visual 2 — Family media agreement cycle](chapters/visuals/CHAPTER-07-FAMILY-MEDIA-AGREEMENT-CYCLE.svg)
 
 The C07 v0.1 working package includes an Urdu-first learner manuscript, instructor answer key, preliminary source register and two separate SVG diagrams. Both SVGs rendered at 1600 × 1100 with Inkscape and were visually inspected for Urdu shaping, text fit, contrast, spacing, card hierarchy and clipping; no visible overlap or clipping was found. NCPCR's December 2026 social-media/gaming guidelines are recorded as a public-consultation draft, not final/binding rules. The DPDP Act Section 9 commencement timeline and the 2026 Removal of Difficulties Order are distinguished in the source register. The official NCPCR parent-role PDF screenshot checks failed for relevant later pages, and the e-Gazette PDF for the 2026 order could not be retrieved; both limitations are recorded. DOCX/PDF review exports have not been generated. Child online-safety, digital/media literacy, privacy/data-protection, family/child development, safeguarding, legal (if statutory claims remain), Urdu and accessibility review remain pending. C07 is DRAFT-AUTHORIZED only; formal C-OUTLINE v1.1 approval, source verification, platform integration and publication remain unapproved.
+
+
+
+## C08 working package index
+
+**Fair Household Contribution: Skill-Building Without Parentification**  
+*خاندانی ذمہ داری میں منصفانہ حصہ: مہارت کی تربیت، والدین کا بدل بنائے بغیر*
+
+- [Learner manuscript](chapters/CHAPTER-08-FAIR-HOUSEHOLD-CONTRIBUTION-SKILL-BUILDING-WITHOUT-PARENTIFICATION.md)
+- [Instructor answer key](chapters/answer-keys/CHAPTER-08-INSTRUCTOR-ANSWER-KEY.md)
+- [Preliminary source register](chapters/source-registers/CHAPTER-08-SOURCE-REGISTER.md)
+- [Visual 1 — FAIR contribution audit](chapters/visuals/CHAPTER-08-FAIR-CONTRIBUTION-AUDIT-MAP.svg)
+- [Visual 2 — Adult responsibility and child choice](chapters/visuals/CHAPTER-08-ADULT-RESPONSIBILITY-AND-CHILD-CHOICE.svg)
+
+The C08 v0.1 working package contains an Urdu-first learner manuscript, instructor answer key, preliminary source register and two separate SVG diagrams. Both SVGs were rendered at 1600 × 1100 with Inkscape and visually inspected for Urdu shaping, text fit, card spacing, contrast, connectors and clipping; no visible overlap or clipping remained. The source dossier distinguishes household contribution from family-enterprise work and parentification, records the evidence limits and failed page-image verification for the official 2017 Rules PDF. Child-development/family-systems, safeguarding, qualified Islamic-ethics/Hanafi, India legal (if statutory text remains), Urdu and accessibility reviews remain pending. No source is VERIFIED-FOR-SCOPE. DOCX/PDF review exports, platform integration and publication approval have not been completed or authorised. C08 is DRAFT-AUTHORIZED only; the formal Course C outline remains unapproved.
