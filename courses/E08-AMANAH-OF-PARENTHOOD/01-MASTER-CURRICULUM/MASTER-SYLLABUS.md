@@ -18,7 +18,7 @@
 | 1 | A — Preconception and Pregnancy | Family-systems readiness; reproductive-health information literacy; antenatal information navigation; nutrition-claim appraisal; perinatal mental-health literacy; measurable father engagement; respectful maternity communication; postpartum support design | 8 | 22 |
 | 2 | B — Birth to Six Years | Newborn-care information and handover; postpartum support navigation; feeding-information literacy; responsive interaction and inclusion; sleep-safety information and caregiver fatigue; multilingual early learning; non-coercive spiritual nurture; preventive-health and developmental-service navigation | 8 | 24 |
 | 3 | C — Ages Seven to Twelve | Strengths-based learning observation; difficult-question facilitation; parent–school support and follow-through; family routine improvement and repair; peer-harm coordination; non-stigmatising health routines; family media agreements; fair household contribution | 8 | 20 |
-| 4 | D — Adolescence to Adulthood | Puberty; fiqh boundaries; reproductive health; mental wellbeing; identity; relationships; careers; digital citizenship; autonomy; adulthood | 10 | 28 |
+| 4 | D — Adolescence to Adulthood | Developmental-context communication; biological/fiqh/civil-status boundaries; reproductive-health communication; mental-health referral navigation; belonging and mentorship; safeguarding response; education/work decision support; digital autonomy; supported decision-making; adult-family boundaries | 10 | 28 |
 | 5 | E — Jewish Chinuch: Comparative Study | Method; Jewish diversity; pregnancy/birth customs; early childhood; chinuch; parental roles; comparative synthesis; research ethics | 8 | 18 |
 | — | Integrative practicum | Family learning plan, evidence appraisal and capstone presentation | — | 8 |
 | **Total** |  |  | **42** | **120** |
@@ -45,9 +45,9 @@ Controlling outline: [Course C revised chapter outlines](../02-COURSES/COURSE-C-
 
 ## Course D — Adolescence to Adulthood
 
-Subject areas: puberty and developmental change; distinction between biological puberty and fiqh bulugh; reproductive health and privacy; mental wellbeing; identity and belonging; relationships and safeguarding; education and work; digital citizenship; autonomy; adult transition.
+**Advanced focus:** parent support, cross-disciplinary decision-making and transition to adult partnership. Course D extends C03/C04/C05 and A08 foundations; it does not repeat adolescent development, puberty/taharah, identity, peer influence, digital-risk or safeguarding primers. Its ten chapters focus on developmental-context communication; biological/fiqh/civil-status distinctions; reproductive-health communication and referral; non-diagnostic mental-health support; belonging and mentorship; safe disclosure response; education/work decision support; digital autonomy; supported decision-making; and adult-family boundaries.
 
-Controlling outline: [Course D chapter outlines](../02-COURSES/COURSE-D-ADOLESCENCE-TO-ADULTHOOD/CHAPTER-OUTLINES.md)
+Controlling outline: [Course D revised chapter outlines](../02-COURSES/COURSE-D-ADOLESCENCE-TO-ADULTHOOD/CHAPTER-OUTLINES.md) — revision D-OUTLINE v1.1, pending owner and specialist approval.
 
 ## Course E — Jewish Chinuch: Comparative Study
 

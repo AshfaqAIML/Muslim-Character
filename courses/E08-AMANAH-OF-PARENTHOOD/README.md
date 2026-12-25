@@ -128,18 +128,22 @@ Each course README explains the scope, objectives, subjects and overlap boundari
 
 ### Course D — Adolescence to Adulthood
 
-[Course overview](02-COURSES/COURSE-D-ADOLESCENCE-TO-ADULTHOOD/README.md) · [All ten chapter outlines](02-COURSES/COURSE-D-ADOLESCENCE-TO-ADULTHOOD/CHAPTER-OUTLINES.md)
+[Course overview](02-COURSES/COURSE-D-ADOLESCENCE-TO-ADULTHOOD/README.md) · [All ten revised chapter outlines](02-COURSES/COURSE-D-ADOLESCENCE-TO-ADULTHOOD/CHAPTER-OUTLINES.md)
 
-1. Adolescence: Physical, Cognitive and Social Change
-2. Puberty, Bulugh and Religious Responsibility
-3. Reproductive Health, Menstruation, Privacy and Dignity
-4. Adolescent Emotional and Mental Wellbeing
-5. Faith, Identity, Belonging and Peer Influence
-6. Relationships, Boundaries, Consent and Safeguarding
-7. Education, Skills, Vocation and Livelihood
-8. Digital Citizenship and Online Safety in Adolescence
-9. Autonomy, Decision-Making and Financial Literacy
-10. Transition to Adulthood: Partnership, Marriage and Family Ties
+1. Supporting Developmental Variation: Parent Communication and Autonomy
+2. Biological Puberty, Fiqh Bulūgh and Civil Status: A Parent-Communication Boundary Lab
+3. Reproductive-Health Conversations: Privacy, Dignity and Professional Referral
+4. Adolescent Distress: Supportive Conversation and Referral Navigation
+5. Sustaining Belonging: Parent Support for Identity, Faith and Mentorship
+6. Relationship and Safeguarding Concerns: Parent Response, Consent and Referral
+7. Education and Work Transitions: Strengths-Based Family Decision Support
+8. Adolescent Digital Autonomy: Privacy, AI Content and Family Agreements
+9. Supported Decision-Making: Autonomy, Money and Family Risk
+10. Parent–Adult Child Partnership: Boundaries, Consultation and Family Transition
+
+**Revision state:** D-OUTLINE v1.1 is a proposed revision, not approved. Learner manuscripts remain blocked.
+
+
 
 ### Course E — Jewish Chinuch: Comparative Study
 

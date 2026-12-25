@@ -2,7 +2,7 @@
 
 **Last updated:** 25 December 2026  
 **Branch:** main  
-**State:** architecture created; C03/C04/C05 desk audit complete; Courses A, B and C outline reworks v1.1 drafted; Courses D–E remain held for overlap rework  
+**State:** architecture created; C03/C04/C05 desk audit complete; Courses A–D outline reworks v1.1 drafted; Course E remains held for comparative-method rework  
 **Permanent catalogue status:** pending owner approval
 
 ## Architecture inventory
@@ -12,7 +12,7 @@
 | Course charter files | 4 | 4 | Draft; owner review pending |
 | Master curriculum files | 4 | 4 | Draft; owner review pending |
 | Course overviews | 5 | 5 | Draft; overlap review pending |
-| Course chapter-outline documents | 5 | 5 | Draft; 42 entries; Courses A–C v1.1 revised drafts; D–E held for overlap rework |
+| Course chapter-outline documents | 5 | 5 | Draft; 42 entries; Courses A–D v1.1 revised drafts; E held for rework |
 | Mothers' pathway | 1 | 1 | Draft |
 | Fathers' pathway | 1 | 1 | Draft |
 | Co-parenting pathway | 1 | 1 | Draft |
@@ -30,9 +30,9 @@
 | A — Preconception and Pregnancy | 8 | 8 | v1.1 revised draft; owner approval open | 0 | 0 |
 | B — Birth to Six | 8 | 8 | v1.1 revised draft; owner approval open | 0 | 0 |
 | C — Ages Seven to Twelve | 8 | 8 | v1.1 revised draft; owner approval open | 0 | 0 |
-| D — Adolescence to Adulthood | 10 | 10 | v1.0 draft; overlap rework pending | 0 | 0 |
+| D — Adolescence to Adulthood | 10 | 10 | v1.1 revised draft; owner approval open | 0 | 0 |
 | E — Jewish Chinuch Comparative Study | 8 | 8 | v1.0 draft; comparative review pending | 0 | 0 |
-| **Total** | **42** | **42** | **A–C: 24 revised entries; D–E: 18 entries not yet revised** | **0** | **0** |
+| **Total** | **42** | **42** | **A–D: 34 revised entries; E: 8 entries not yet revised** | **0** | **0** |
 
 These counts describe this E08 workspace only; they do not alter or replace existing C03/C04/C05 course content. "Revised draft" is not the same as "approved outline".
 
@@ -45,6 +45,7 @@ These counts describe this E08 workspace only; they do not alter or replace exis
 | Course A v1.1 revised scope and outcomes | DRAFTED; OWNER APPROVAL OPEN |
 | Course B v1.1 revised scope and outcomes | DRAFTED; OWNER APPROVAL OPEN |
 | Course C v1.1 revised scope and outcomes | DRAFTED; OWNER APPROVAL OPEN |
+| Course D v1.1 revised scope and outcomes | DRAFTED; OWNER APPROVAL OPEN |
 | Curriculum-owner approval of five-course plan | OPEN |
 | Qur'an and tafsir collation | OPEN |
 | Hadith text, numbering and grading collation | OPEN |
@@ -64,7 +65,7 @@ These counts describe this E08 workspace only; they do not alter or replace exis
 
 - [OVERLAP-AUDIT.md](OVERLAP-AUDIT.md) maps all 42 E08 proposed chapter entries to existing C03/C04/C05 chapter owners.
 - Major overlap is confirmed across Courses A–D. Course E is the most distinctive strand but must follow D08 comparative-method safeguards.
-- Courses A, B and C now have proposed v1.1 revisions; Courses D–E still require their own boundary rework.
+- Courses A–D now have proposed v1.1 revisions; Course E still requires its own boundary and comparative-source rework.
 - This is a desk audit, not formal curriculum-owner approval or scholarly review.
 
 ## Course A revision checkpoint — A-OUTLINE v1.1
@@ -127,10 +128,32 @@ Each revised chapter records prerequisite course references, exclusions/non-repe
 
 **Not completed:** owner approval, named reviewer assignment, source collation, learner manuscripts, instructor keys, SVGs, document rendering, platform integration or publication.
 
+## Course D revision checkpoint — D-OUTLINE v1.1
+
+**Revised entries:** 10/10  
+**Outline file:** [Course D revised chapter outlines](../02-COURSES/COURSE-D-ADOLESCENCE-TO-ADULTHOOD/CHAPTER-OUTLINES.md)  
+**Course overview:** [Course D README](../02-COURSES/COURSE-D-ADOLESCENCE-TO-ADULTHOOD/README.md)
+
+The revision narrows Course D to:
+1. developmental-context communication and consultation;
+2. biological, clinical, Hanafi fiqh and civil-status distinctions;
+3. reproductive-health conversation and professional referral;
+4. non-diagnostic mental-health support and service navigation;
+5. belonging, faith dialogue and safe mentorship;
+6. parent response and referral after safeguarding concerns;
+7. evidence-informed education/work decision support;
+8. digital autonomy, AI-content literacy and family agreements;
+9. supported decision-making and financial-risk education boundaries; and
+10. adult-family partnership, privacy and transition boundaries.
+
+Each revised chapter records prerequisite course references, exclusions/non-repeat boundaries, E08-specific outcomes, new source domains, specialist reviewers, deferred expertise boundaries and an applied assessment.
+
+**Not completed:** owner approval, named reviewer assignment, source collation, learner manuscripts, instructor keys, SVGs, document rendering, platform integration or publication.
+
 ## Next authorised work
 
-1. Obtain owner review of Course A v1.1, Course B v1.1 and Course C v1.1; resolve titles, prerequisites, outcomes and specialist-review assignments.
-2. Continue outline rework with Course D, then E, using the same per-chapter boundary and assessment requirements.
+1. Obtain owner review of Courses A–D v1.1; resolve titles, prerequisites, outcomes and specialist-review assignments.
+2. Rework Course E using D08 comparative-method safeguards and Jewish primary-source/community-context distinctions.
 3. Obtain owner decisions on permanent catalogue placement, school assignment and parent-course versus certificate/supplement status.
 4. Assign named religious, clinical/developmental, Jewish-studies, safeguarding, educational and language reviewers; begin source collation.
 5. Only after the revised outline set is approved: create the first learner chapter package in syllabus order.
@@ -141,3 +164,4 @@ Each revised chapter records prerequisite course references, exclusions/non-repe
 - 25 December 2026 — Course A outline v1.1 drafted against the C03/C04/C05 overlap audit; synchronized Course A README, master syllabus and programme README; no manuscript production authorised.
 - 25 December 2026 — Course B outline v1.1 drafted against the C03/C04/C05 overlap audit; synchronized Course B README, master syllabus and programme README; no manuscript production authorised.
 - 25 December 2026 — Course C outline v1.1 drafted against the C03/C04/C05 overlap audit; synchronized Course C README, master syllabus and programme README; no manuscript production authorised.
+- 25 December 2026 — Course D outline v1.1 drafted against the C03/C04/C05 overlap audit; synchronized Course D README, master syllabus and programme README; no manuscript production authorised.

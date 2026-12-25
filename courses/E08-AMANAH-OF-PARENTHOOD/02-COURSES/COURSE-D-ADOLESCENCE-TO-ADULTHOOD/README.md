@@ -1,34 +1,55 @@
 # Course D — Adolescence to Adulthood
 
-**Lifecycle:** puberty, adolescence, emerging adulthood and adult family relationships.  
-**Proposed size:** 10 chapters · approximately 28 guided hours.  
-**Status:** chapter-outline draft; specialist, legal, religious and overlap reviews pending.
+**Advanced focus:** parent support, cross-disciplinary decision-making and transition to adult partnership.  
+**Lifecycle:** adolescence through adult family relationships; age bands are illustrative, not legal or diagnostic thresholds.  
+**Proposed size:** 10 chapters · approximately 28 guided hours (planning estimate only).  
+**Outline revision:** D-OUTLINE v1.1.  
+**Status:** revised outline draft; curriculum-owner and specialist approval pending.  
+**Manuscript status:** not started; production hold remains active.
 
 ## Purpose
 
-Prepare parents to support adolescents and young adults through physical development, religious accountability, identity, mental wellbeing, relationships, education, work and increasing autonomy.
+Course D is an advanced parent-support and transition-planning laboratory. It helps learners adapt communication to developmental variation; distinguish biological, clinical, religious and civil concepts; navigate reproductive-health and mental-health questions; sustain belonging; respond safely to disclosures; support education and work transitions; negotiate digital privacy; practise supported decision-making; and build respectful adult-family boundaries.
 
-## Subjects
+It does not repeat foundational adolescent-development, puberty/taharah, peer, identity, digital-risk, safeguarding or responsibility teaching owned by C03–C05. A08 retains detailed Hanafi fiqh instruction. C01/C02 retain marriage preparation and marital rights. B05/B06 and D05 retain their respective supporting course material.
 
-1. Puberty and adolescent development.
-2. Biological puberty and fiqh bulugh.
-3. Reproductive health, menstruation, privacy and dignity.
-4. Emotional and mental wellbeing.
-5. Faith, identity, belonging and peer influence.
-6. Relationships, boundaries, consent and safeguarding.
-7. Education, skills, vocation and livelihood.
-8. Digital citizenship and online safety.
-9. Autonomy, decision-making and financial literacy.
-10. Transition to adulthood and family partnership.
+## Prerequisites and overlap boundary
+
+Learners should complete relevant C03, C04 and C05 chapters, or demonstrate equivalent knowledge. A08 is the prerequisite for detailed Hanafi fiqh; Course A supplies reproductive-health information-literacy foundations; Course B supplies early spiritual-nurture foundations; D05 supplies digital-ethics foundations; C01/C02 supply marriage education.
+
+Each chapter identifies exact prerequisite course references and exclusions. The course distinguishes biological development, clinical assessment, religious accountability, civil legal status, decision-making capacity and adult autonomy. Learners are not clinicians, legal advisers, investigators or muftis.
+
+See the [E08 cross-course overlap audit](../../09-PROGRESS-TRACKING/OVERLAP-AUDIT.md) and the [revised chapter outlines](CHAPTER-OUTLINES.md).
+
+## Subject sequence
+
+| Chapter | Revised title | Distinct E08 contribution |
+|---|---|---|
+| 01 | Supporting Developmental Variation: Parent Communication and Autonomy | Adapt parental expectations and prepare respectful consultation briefs without diagnosis. |
+| 02 | Biological Puberty, Fiqh Bulūgh and Civil Status: A Parent-Communication Boundary Lab | Distinguish disciplines and refer medical, fiqh and civil questions correctly. |
+| 03 | Reproductive-Health Conversations: Privacy, Dignity and Professional Referral | Support private, non-shaming communication while keeping clinical and fiqh advice separate. |
+| 04 | Adolescent Distress: Supportive Conversation and Referral Navigation | Practise non-diagnostic support, privacy boundaries and verified service navigation. |
+| 05 | Sustaining Belonging: Parent Support for Identity, Faith and Mentorship | Build trust and safe mentorship without coercion or identity policing. |
+| 06 | Relationship and Safeguarding Concerns: Parent Response, Consent and Referral | Respond safely to disclosures without investigating or adjudicating. |
+| 07 | Education and Work Transitions: Strengths-Based Family Decision Support | Compare education and work options with current evidence and access considerations. |
+| 08 | Adolescent Digital Autonomy: Privacy, AI Content and Family Agreements | Support privacy, source verification, digital judgement and proportionate oversight. |
+| 09 | Supported Decision-Making: Autonomy, Money and Family Risk | Transfer decision responsibility with support, evidence and review. |
+| 10 | Parent–Adult Child Partnership: Boundaries, Consultation and Family Transition | Renegotiate adult privacy, family support and boundaries without coercion. |
 
 ## Outcomes
 
-Learners should hold respectful milestone conversations, separate medical development from legal/religious rulings, recognise safeguarding and referral needs, support education and work, and shift from control toward partnership.
+Learners should prepare developmental-context conversation plans; classify medical, fiqh and civil-status questions; develop reproductive-health communication and referral plans; navigate mental-health support without diagnosing; support belonging and safe mentorship; respond appropriately to safeguarding disclosures; compare education/work options; co-create digital autonomy agreements; plan supported decision-making; and negotiate adult-family boundaries.
 
-## Overlap boundary
+Assessments do not grade puberty, health, diagnosis, faith, relationships, career choices, finances, disability or willingness to disclose private matters. They do not authorise learners to diagnose, investigate abuse, issue rulings or provide legal advice.
 
-C05 owns core developmental and puberty/tarbiyah foundations; C03 owns general adolescent parenting; B05/B06 and A08 own related identity, emotional wellbeing and fiqh material. E08 focuses on the parent's advanced support role, cross-disciplinary decision-making and responsible transition to adulthood.
+## Source and review requirements
 
-## Controlling outline
+Source leads include current WHO and UNICEF guidance, exact A08 Hanafi authorities, current Indian/local legal primary sources where strictly necessary, recognised adolescent-health and mental-health professional guidance, current safeguarding pathways, education/vocational information, platform primary documentation, digital/AI literacy research and adult-development/family-transition studies.
 
-See [Chapter Outlines](CHAPTER-OUTLINES.md).
+Every source must carry exact title, issuing body, publication/update date, population, jurisdiction, stable location and verification status. Legal and clinical claims require competent, current, local review. Religious evidence must be distinguished from tafsir, fiqh, custom and teaching method.
+
+Required review includes qualified Sunni Hanafi/Ahl-e-Sunnat scholarship, adolescent medicine, gynaecology, mental health, child protection, Indian/local legal expertise, education/career guidance, privacy/digital safety, disability inclusion, family systems and Urdu/Arabic language.
+
+## Production gate
+
+D-OUTLINE v1.1 is not approved. The curriculum owner must approve its scope, prerequisites, title, outcomes and assessments, and named reviewers must be assigned before source collation and learner-manuscript production. No learner manuscript, instructor key or chapter visual is claimed as complete.
