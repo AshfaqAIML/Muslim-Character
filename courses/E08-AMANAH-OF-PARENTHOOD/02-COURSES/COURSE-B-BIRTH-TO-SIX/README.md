@@ -1,32 +1,55 @@
 # Course B — Birth to Six Years
 
-**Lifecycle:** newborn period through early childhood (birth–6 years).  
-**Proposed size:** 8 chapters · approximately 24 guided hours.  
-**Status:** chapter-outline draft; clinical, religious and overlap reviews pending.
+**Advanced focus:** early-years practice, evidence literacy and inclusive family support.  
+**Lifecycle:** birth through six years.  
+**Proposed size:** 8 chapters · approximately 24 guided hours (planning estimate only).  
+**Outline revision:** B-OUTLINE v1.1.  
+**Status:** revised outline draft; curriculum-owner and specialist approval pending.  
+**Manuscript status:** not started; production hold remains active.
 
 ## Purpose
 
-Study early care as a shared family responsibility by integrating maternal recovery, infant health and feeding literacy, responsive relationships, early learning, spiritual nurture and safeguarding.
+Course B is an advanced early-years practice and evidence-literacy module. It helps learners evaluate current newborn, infant and early-childhood information; design inclusive and non-coercive caregiving and learning practices; navigate preventive-health and developmental-support services; and coordinate family support.
 
-## Subjects
+It does not reproduce introductory parenting, attachment, spiritual-home, education or safeguarding content already owned by C03–C05. It is not a clinical course and does not diagnose, prescribe, interpret screening scores or replace paediatric, developmental, lactation, mental-health or other qualified services.
 
-1. Newborn transition and family adjustment.
-2. Maternal recovery and postpartum mental health.
-3. Infant feeding, breastfeeding support and complementary nutrition.
-4. Responsive caregiving, attachment and serve-and-return interaction.
-5. Sleep, crying, soothing and co-regulation.
-6. Language, play and early learning.
-7. Fitrah, family spirituality and early religious nurture.
-8. Safety, preventive health and early developmental support.
+## Prerequisites and overlap boundary
+
+Learners should complete the relevant C03, C04 and C05 chapters, or demonstrate equivalent knowledge. Course A Chapters 05 and 08 provide the perinatal mental-health and postpartum family-support foundations referenced in B02. Course A Chapter 04 supports evidence appraisal in B03.
+
+C03 retains foundational infancy, attachment, early education, spiritual-home and child-safety teaching. C04 retains foundational maternal care, fatherhood and family-support responsibilities. C05 retains developmental-stage and safeguarding foundations.
+
+E08 Course B assesses source appraisal, continuity-of-care handovers, service navigation, inclusive practice design, non-coercive interaction and early-years family-support cases.
+
+See the [E08 cross-course overlap audit](../../09-PROGRESS-TRACKING/OVERLAP-AUDIT.md) and the [revised chapter outlines](CHAPTER-OUTLINES.md).
+
+## Subject sequence
+
+| Chapter | Revised title | Distinct E08 contribution |
+|---|---|---|
+| 01 | Newborn Transition at Home: Guidance Appraisal and Caregiver Handover | Audit newborn information and preserve continuity between care services and caregivers. |
+| 02 | Postpartum Follow-Through: Maternal Recovery Support and Service Navigation | Apply Course A support foundations to changing postpartum circumstances and professional-service navigation. |
+| 03 | Infant Feeding Information: Responsive, Non-Coercive Family Support | Appraise feeding claims and design non-shaming, consent-based support. |
+| 04 | Responsive Interaction in Practice: Evidence, Inclusion and Caregiver Adaptation | Translate research into accessible activities without attachment diagnosis or caregiver blame. |
+| 05 | Infant Sleep and Crying: Safety Information and Caregiver Fatigue | Audit current safety information and plan caregiver handovers; no sleep-training prescription. |
+| 06 | Multilingual Play and Early Learning: Inclusive Home-Learning Design | Design adaptable, low-pressure learning experiences for varied language and access needs. |
+| 07 | Early Spiritual Nurture: Questions, Modelling and Non-Coercive Practice | Distinguish religious sources from pedagogy and practise respectful responses to children's questions. |
+| 08 | Preventive Health and Developmental Support: Observation, Access and Referral | Navigate services and distinguish observation, screening and diagnosis. |
 
 ## Outcomes
 
-Learners should create an infant-care support map, explain responsive interaction, understand the limits of feeding advice, design developmentally appropriate play and identify professional referral boundaries.
+Learners should be able to audit newborn-care information; prepare caregiver handovers; review postpartum support arrangements; appraise infant-feeding claims; design inclusive responsive-interaction activities; evaluate sleep information; plan multilingual play-based learning; develop non-coercive spiritual-nurture activities; and navigate preventive-health and developmental-support services.
 
-## Overlap boundary
+Assessments do not diagnose or grade children, parents, feeding choices, sleep patterns, disability, developmental status or mental health.
 
-C03 already covers infancy and early childhood; C04 includes maternal care and father support. E08 must focus on integration of current health/development evidence with family role-sharing, not reproduce C03's existing introductory manuscripts.
+## Source and review requirements
 
-## Controlling outline
+Source leads include current WHO and UNICEF materials, current Indian national and relevant local child-health guidance, recognised professional clinical and educational resources, peer-reviewed early-childhood research, verified Islamic sources and qualified scholarly interpretation.
 
-See [Chapter Outlines](CHAPTER-OUTLINES.md).
+Each source must be recorded with exact title, issuing body, date, population, jurisdiction, source location and verification status before manuscript production. Schedules, service contacts, screening pathways and clinical information must be checked for currency and local applicability.
+
+Required specialist review includes paediatrics, neonatology/midwifery, lactation, perinatal mental health, developmental psychology, early-childhood education, disability inclusion, public health, safeguarding, Urdu/Arabic language and qualified Islamic scholarship for religious claims. Each reviewer must remain within their competence.
+
+## Production gate
+
+B-OUTLINE v1.1 is not approved. The curriculum owner must approve the scope, prerequisites, title, outcomes and assessments, and named reviewers must be assigned before source collation and learner-manuscript production. No learner manuscript, instructor key or chapter visual is claimed as complete.

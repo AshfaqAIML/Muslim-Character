@@ -96,16 +96,18 @@ Each course README explains the scope, objectives, subjects and overlap boundari
 
 ### Course B — Birth to Six Years
 
-[Course overview](02-COURSES/COURSE-B-BIRTH-TO-SIX/README.md) · [All eight chapter outlines](02-COURSES/COURSE-B-BIRTH-TO-SIX/CHAPTER-OUTLINES.md)
+[Course overview](02-COURSES/COURSE-B-BIRTH-TO-SIX/README.md) · [All eight revised chapter outlines](02-COURSES/COURSE-B-BIRTH-TO-SIX/CHAPTER-OUTLINES.md)
 
-1. The Newborn Transition: Care, Signals and Family Adjustment
-2. Maternal Recovery and Postpartum Mental Health
-3. Infant Feeding, Breastfeeding Support and Nutrition
-4. Responsive Caregiving, Attachment and Serve-and-Return
-5. Sleep, Crying, Soothing and Early Regulation
-6. Language, Play and Early Learning
-7. Fitrah, Family Spirituality and Early Religious Nurture
-8. Safety, Preventive Health and Early Support
+1. Newborn Transition at Home: Guidance Appraisal and Caregiver Handover
+2. Postpartum Follow-Through: Maternal Recovery Support and Service Navigation
+3. Infant Feeding Information: Responsive, Non-Coercive Family Support
+4. Responsive Interaction in Practice: Evidence, Inclusion and Caregiver Adaptation
+5. Infant Sleep and Crying: Safety Information and Caregiver Fatigue
+6. Multilingual Play and Early Learning: Inclusive Home-Learning Design
+7. Early Spiritual Nurture: Questions, Modelling and Non-Coercive Practice
+8. Preventive Health and Developmental Support: Observation, Access and Referral
+
+**Revision state:** B-OUTLINE v1.1 is a proposed revision, not approved. Learner manuscripts remain blocked.
 
 ### Course C — Ages Seven to Twelve
 

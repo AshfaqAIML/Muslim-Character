@@ -16,7 +16,7 @@
 | Sequence | Course | Subjects | Chapters | Guided hours |
 |---|---|---|---:|---:|
 | 1 | A — Preconception and Pregnancy | Family-systems readiness; reproductive-health information literacy; antenatal information navigation; nutrition-claim appraisal; perinatal mental-health literacy; measurable father engagement; respectful maternity communication; postpartum support design | 8 | 22 |
-| 2 | B — Birth to Six Years | Newborn transition; maternal recovery; feeding; responsive care; sleep and regulation; play and language; spiritual environment; safety | 8 | 24 |
+| 2 | B — Birth to Six Years | Newborn-care information and handover; postpartum support navigation; feeding-information literacy; responsive interaction and inclusion; sleep-safety information and caregiver fatigue; multilingual early learning; non-coercive spiritual nurture; preventive-health and developmental-service navigation | 8 | 24 |
 | 3 | C — Ages Seven to Twelve | Development; faith and character; learning; discipline; peers; health; digital safety; responsibility | 8 | 20 |
 | 4 | D — Adolescence to Adulthood | Puberty; fiqh boundaries; reproductive health; mental wellbeing; identity; relationships; careers; digital citizenship; autonomy; adulthood | 10 | 28 |
 | 5 | E — Jewish Chinuch: Comparative Study | Method; Jewish diversity; pregnancy/birth customs; early childhood; chinuch; parental roles; comparative synthesis; research ethics | 8 | 18 |
@@ -33,9 +33,9 @@ Controlling outline: [Course A revised chapter outlines](../02-COURSES/COURSE-A-
 
 ## Course B — Birth to Six Years
 
-Subject areas: newborn and infant transition; maternal recovery; feeding and nutrition; responsive caregiving; attachment and regulation; language, play and early learning; spiritual nurture; safeguarding and preventive health.
+**Advanced focus:** early-years practice, evidence literacy and inclusive family support. Course B extends C03–C05 rather than repeating foundational infancy, attachment, parental duties, spiritual-home, education or safeguarding lessons. Its eight chapters focus on newborn information handovers; postpartum support follow-through; feeding-information appraisal; inclusive responsive interaction; sleep-safety source evaluation and caregiver fatigue; multilingual early-learning design; non-coercive spiritual nurture; and preventive-health/developmental-service navigation.
 
-Controlling outline: [Course B chapter outlines](../02-COURSES/COURSE-B-BIRTH-TO-SIX/CHAPTER-OUTLINES.md)
+Controlling outline: [Course B revised chapter outlines](../02-COURSES/COURSE-B-BIRTH-TO-SIX/CHAPTER-OUTLINES.md) — revision B-OUTLINE v1.1, pending owner and specialist approval.
 
 ## Course C — Ages Seven to Twelve
 
