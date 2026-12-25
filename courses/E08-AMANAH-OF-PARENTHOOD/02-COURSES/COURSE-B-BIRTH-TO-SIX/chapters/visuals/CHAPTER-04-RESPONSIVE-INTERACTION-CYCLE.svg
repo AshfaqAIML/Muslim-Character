@@ -23,7 +23,7 @@
     <path d="M1025 350 H1095"/>
     <path d="M1325 470 V555"/>
     <path d="M1095 705 H1025"/>
-    <path d="M565 705 H495"/>
+    <path d="M565 705 H495"/><path d="M275 585 V520 H25 V350 H45"/>
   </g>
 
   <g filter="url(#shadow)">
