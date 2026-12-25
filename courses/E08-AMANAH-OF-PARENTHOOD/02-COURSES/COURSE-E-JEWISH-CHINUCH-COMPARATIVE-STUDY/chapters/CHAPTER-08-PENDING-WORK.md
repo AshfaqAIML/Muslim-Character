@@ -35,6 +35,14 @@
 
 Both diagrams were parsed and rendered with Inkscape at 1600 × 1100. The claim-audit workflow and four-claim/evidence-type matrix were visually inspected. No visible clipping, overlap or connector collision was found. The labels are legible in the local render. This is internal visual QA only; Urdu/RTL editorial review and independent accessibility review remain pending.
 
+## Learner-file visual embedding update — 25 December 2026
+
+Both existing SVG assets are now embedded in the learner manuscript with relative paths, descriptive Urdu alt text and captions:
+- `visuals/CHAPTER-08-CLAIM-AUDIT-WORKFLOW.svg` appears after the claim-decomposition lesson, before source provenance.
+- `visuals/CHAPTER-08-FOUR-CLAIMS-FOUR-EVIDENCE-TYPES.svg` appears after the required-case verdict table.
+
+The two SVGs had already passed internal Inkscape rendering and visual inspection at 1600 × 1100. The learner Markdown and both image references were read back from `main`. No fresh DOCX/PDF export render or full-page inspection is claimed. Independent Urdu/RTL and accessibility review remains pending.
+
 ## Non-claims
 This chapter does not establish that no Jewish individual has ever practised prenatal mathematics; it establishes only that the practice was not verified as a general Jewish custom in the bounded search recorded in the source register. It does not establish a clinical benefit from mathematics exercises, music, prayer, Torah study or any other prenatal activity. It does not give personal medical advice, issue halakhic rulings or blame pregnant women for ordinary emotions or distress. No source is VERIFIED-FOR-SCOPE.
 
