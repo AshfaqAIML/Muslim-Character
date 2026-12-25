@@ -3,7 +3,7 @@
 **Revision under review:** A–E chapter outlines v1.1  
 **Current status:** NOT SUBMITTED FOR FORMAL APPROVAL  
 **Decision authority:** Programme/curriculum owner  
-**Rule:** A drafted or internally audited outline is not an approved outline. The default is no learner-manuscript production while an entry is PENDING, HOLD or CHANGES-REQUIRED. A narrow owner direction may be recorded as DRAFT-AUTHORIZED for a limited v0.1 working package only; this does not approve the outline, accept the source plan, appoint reviewers or permit publication. Full progression beyond that limited draft still requires APPROVED status, assigned specialist roles and an accepted source-collation plan.
+**Rule:** A drafted or internally audited outline is not an approved outline. The default is no learner-manuscript production while an entry is PENDING, HOLD or CHANGES-REQUIRED. A narrow owner direction may be recorded as DRAFT-AUTHORIZED for a limited, explicitly versioned working package only; this does not approve the outline, accept the source plan, appoint reviewers or permit publication. Full progression beyond that limited draft still requires APPROVED status, assigned specialist roles and an accepted source-collation plan.
 
 ## Decision codes
 
