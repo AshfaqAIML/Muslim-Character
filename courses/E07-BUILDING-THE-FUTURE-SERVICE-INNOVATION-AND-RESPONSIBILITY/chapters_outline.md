@@ -56,7 +56,7 @@
 | Prerequisites | School A foundations, B01, D01, D02 and E06 |
 | Primary discipline | Leadership, social development and applied ethics |
 | Primary explanatory language | Urdu (Arabic for verified revealed texts; English supplementary) |
-| Current production state | Initial Urdu-first draft packages for Chapters 01–11; Chapters 12–16 outline-only; 0 approved manuscripts |
+| Current production state | Initial Urdu-first draft packages for Chapters 01–13; Chapters 14–16 outline-only; 0 approved manuscripts |
 
 ### Course description (Master Curriculum Catalogue, verbatim)
 
@@ -1069,7 +1069,7 @@ Why it belongs here: the chapter carries its part's purpose — service, environ
 - Volume assignment: Volume I — Complete single-volume core textbook (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 3 — The Muslim as a Builder of the Future (mid-part chapter; proposed grouping, decision D-04 open).
 - Target learner: 16–30.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial Urdu-first editorial working package committed 25 December 2026; review gates remain open.
 
 **Educational purpose**
 
@@ -1137,11 +1137,13 @@ Why it belongs here: the chapter carries its part's purpose — service, environ
 - Urdu-first chapter manuscript following the chapter template and this outline; Arabic only for verified revealed texts, with Urdu translation underneath; English sparingly and explained at first use.
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
-- Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
+- Two original non-depicting SVG visuals for this chapter are committed and embedded in the learner Markdown; responsive browser, print and accessibility checks remain open.
 - Cross-references to preserve: E06 (Leadership and the future).
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+- Current production state: learner manuscript, separate instructor key, preliminary source register, package README, pending-work checklist and two SVG source assets committed; all source, scholarly, specialist, safeguarding, educational, language, visual, accessibility and publication reviews remain open.
 
 ---
+
+**Package and QA commit trail:** The learner manuscript, package README, instructor key, source register, pending checklist and two SVGs were added in separate commits; the covenant SVG also received an RTL title refinement. Native-size static Inkscape inspections of both SVGs are recorded in the package QA notes. This is not responsive browser, print or assistive-technology approval.
 
 ### Chapter 13 — Collaboration Across Communities
 
@@ -1152,7 +1154,7 @@ Why it belongs here: the chapter carries its part's purpose — service, environ
 - Volume assignment: Volume I — Complete single-volume core textbook (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 3 — The Muslim as a Builder of the Future (mid-part chapter; proposed grouping, decision D-04 open).
 - Target learner: 16–30.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial Urdu-first editorial working package committed 25 December 2026; review gates remain open.
 
 **Educational purpose**
 
@@ -1220,11 +1222,13 @@ Why it belongs here: the chapter carries its part's purpose — service, environ
 - Urdu-first chapter manuscript following the chapter template and this outline; Arabic only for verified revealed texts, with Urdu translation underneath; English sparingly and explained at first use.
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
-- Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
+- Two original non-depicting SVG visuals for this chapter are committed and embedded in the learner Markdown; responsive browser, print and accessibility checks remain open.
 - Cross-references to preserve: E06 (Leadership and the future).
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+- Current production state: learner manuscript, separate instructor key, preliminary source register, package README, pending-work checklist and two SVG source assets committed; all source, scholarly, specialist, safeguarding, educational, language, visual, accessibility and publication reviews remain open.
 
 ---
+
+**Package commit trail:** Learner manuscript [7464e17b](https://github.com/AshfaqAIML/Muslim-Character/commit/7464e17b6199df12e32eb1eab61680801291e85c); package README [1d35fac1](https://github.com/AshfaqAIML/Muslim-Character/commit/1d35fac1ebeb2872ff55be412ba86121cf31e8b5); instructor answer key [a1d7a228](https://github.com/AshfaqAIML/Muslim-Character/commit/a1d7a228bacfcff82f0171a1bea36a8eb97b7f60); source register [82bdeca8](https://github.com/AshfaqAIML/Muslim-Character/commit/82bdeca82bad8cf34c00606ce13afba86117ec6b); pending checklist [3a6d990d](https://github.com/AshfaqAIML/Muslim-Character/commit/3a6d990d5cf352925d46a3004ec4f7f00dbc1f83); visuals and RTL fixes [94d57373](https://github.com/AshfaqAIML/Muslim-Character/commit/94d57373f376269abefa9d8542580242b504d933), [6acd004b](https://github.com/AshfaqAIML/Muslim-Character/commit/6acd004bd7eab584ec01f9dd098b73b0db431dc4), [197ec375](https://github.com/AshfaqAIML/Muslim-Character/commit/197ec37591aeb40361ebc27fd155eb273ed41640), [bfdfa1de](https://github.com/AshfaqAIML/Muslim-Character/commit/bfdfa1de5a7ca5b99c85f09223254b3425d875ce).
 
 ### Chapter 14 — Building Sustainable Projects
 
