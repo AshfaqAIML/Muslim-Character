@@ -173,13 +173,23 @@
 
 **Chapter status:** Initial Urdu-first editorial draft; religious, legal/financial, partnership-governance, safeguarding, educational, language, visual, accessibility and publication reviews remain open.
 
-## Chapters 14–16 — Outline-only
+## Chapter 14 — Building Sustainable Projects
+
+- [Chapter package README](CHAPTER-14-README.md)
+- [Learner manuscript](CHAPTER-14-BUILDING-SUSTAINABLE-PROJECTS.md)
+- [Instructor answer key](answer-keys/CHAPTER-14-ANSWER-KEY.md)
+- [Preliminary source register](source-registers/CHAPTER-14-SOURCE-REGISTER.md)
+- [Sustainability triangle SVG](visuals/CHAPTER-14-SUSTAINABILITY-TRIANGLE.svg)
+- [Stress-test worksheet SVG](visuals/CHAPTER-14-STRESS-TEST-WORKSHEET.svg)
+- [Pending-work checklist](pending-work/CHAPTER-14-PENDING-WORK.md)
+- [Controlling chapter outline](../chapter-outlines/CHAPTER-14-OUTLINE.md)
+
+**Chapter status:** Initial Urdu-first editorial draft; religious source locators remain UNVERIFIED. Finance/accounting, legal/governance, safeguarding, educational, language, visual, accessibility and publication reviews remain open.
+
+## Chapters 15–16 — Outline-only
 
 | Chapter | Official title | Status |
 |---:|---|---|
-
-
-| 14 | Building Sustainable Projects | Outline only |
 | 15 | Evaluating Social Impact | Outline only |
 | 16 | The Responsibilities of the Next Muslim Generation | Outline only |
 
