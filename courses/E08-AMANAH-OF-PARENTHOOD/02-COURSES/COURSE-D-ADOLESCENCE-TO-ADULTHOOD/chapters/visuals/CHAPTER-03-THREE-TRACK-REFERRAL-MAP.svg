@@ -16,7 +16,7 @@
 <rect x="430" y="155" width="740" height="132" rx="24" fill="#183f61"/>
 <text x="800" y="204" text-anchor="middle" class="head" font-size="28">A private question or concern</text>
 <text x="800" y="246" text-anchor="middle" class="urw">نوجوان کا نجی سوال یا تشویش</text>
-<path class="arrow" marker-end="url(#arr)" d="M800 287 V340 M800 340 H285 V390 M800 340 V390 M800 340 H1315 V390"/>
+<path class="arrow" marker-end="url(#arr)" d="M800 287 V325 H285 V375"/><path class="arrow" marker-end="url(#arr)" d="M800 287 V375"/><path class="arrow" marker-end="url(#arr)" d="M800 287 V325 H1315 V375"/>
 <rect x="65" y="390" width="440" height="365" rx="24" class="panel"/>
 <rect x="65" y="390" width="440" height="78" rx="24" fill="#246b87"/>
 <text x="285" y="439" text-anchor="middle" class="head">1. CLINICAL HEALTH</text>
@@ -41,7 +41,7 @@
 <text x="1130" y="608" class="body">• Current local pathway / legal advice</text>
 <text x="1130" y="651" class="body">• Protect safety; do not investigate</text>
 <text x="1315" y="704" text-anchor="middle" class="smallur">تربیت یافتہ حفاظتی ماہر</text>
-<path class="arrow" marker-end="url(#arr)" d="M285 755 V815 H800 V855 M800 755 V855 M1315 755 V815 H800"/>
+<path class="arrow" d="M285 755 V815 H800 M800 755 V815 M1315 755 V815 H800"/><path class="arrow" marker-end="url(#arr)" d="M800 815 V845"/>
 <rect x="155" y="855" width="1290" height="194" rx="24" fill="#e7eef5" stroke="#c2d2e0" stroke-width="2"/>
 <text x="800" y="902" text-anchor="middle" class="ink" font-size="29" font-family="sans-serif" font-weight="700">FAMILY SUPPORT — ACROSS ALL THREE TRACKS</text>
 <text x="800" y="949" text-anchor="middle" class="ur" font-size="32">خاندانی تعاون — تینوں راستوں میں</text>
