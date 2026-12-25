@@ -37,13 +37,15 @@ Time is adjustable. Do not convert it into a prescribed daily play duration for 
 
 The instructor should ensure learners do not use the 3–8 NCF-FS as though it were a birth-to-three curriculum. Nor should a national Anganwadi activity calendar be presented as a mandatory home timetable. [B06-S01] [B06-S02] [B06-S03]
 
+**Source-page caution:** the WCD ECCE page's main overview distinguishes Navchetana (birth–3) from Aadharshila (3–6), but one FAQ question heading appears to attach “three to six years” to Navchetana. Do not quote that ambiguous heading as an authoritative age label. Check the full named framework documents before final approval; this draft uses the main overview and framework titles only, and does not claim page-by-page review of the underlying PDFs.
+
 ### Multilingual development
 
 The 2017 National Academies synthesis finds no evidence that two languages in the home during birth–5 inherently put development of either language at risk. It also stresses that bilingual and monolingual children do not have identical trajectories or exactly the same skills in each language; quality and quantity of input, home-language maintenance and sociocultural context matter. The report focuses substantially on dual-language learners in the United States, so it is used as a research synthesis, not Indian language policy. [B06-S06]
 
 OECD's 2025 review supports a strengths-based approach: multilingualism should be recognised as an asset in ECEC; the evidence for a general bilingual cognitive/executive-function advantage is less conclusive, and superficial exposure alone is not a guaranteed developmental benefit. [B06-S07]
 
-The 2026 systematic review of language mixing in children aged 2–6 synthesised 80 studies. Social context was prominent; children were more likely to mix in less-proficient, minority or lower-input languages. Cognitive-factor findings were scarce or inconclusive, and Global South samples were underrepresented. The instructor must not turn this into a single causal rule for any individual child. [B06-S08]
+The 2026 systematic review of language mixing in children aged 2–6 included 80 studies, but six high-risk-of-bias studies were excluded from the remaining results synthesis; its main findings therefore synthesise 74 studies. Social context was prominent; children were more likely to mix in less-proficient, minority or lower-input languages. Cognitive-factor findings were scarce or inconclusive, and Global South samples were underrepresented. The instructor must not turn this into a single causal rule for any individual child. [B06-S08]
 
 ### Home language and adult fluency
 
