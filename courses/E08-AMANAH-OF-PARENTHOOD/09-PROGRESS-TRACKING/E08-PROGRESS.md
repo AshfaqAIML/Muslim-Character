@@ -100,3 +100,5 @@ A01–A06, B01 and C01 have specific owner directions to prepare limited working
 
 
 - 25 December 2026 — A06's two SVG assets rendered at 1600 × 1120 with Inkscape and visually inspected. Nastaliq Urdu labels and the weekly responsibility table rendered without visible overlap or clipping. This internal production render check supersedes the earlier A06 changelog entry that marked SVG rendering as pending; formal accessibility and external reviewer sign-off remain open. DOCX/PDF review exports were not generated in this pass.
+
+- 25 December 2026 — Course C C01 learner manuscript, instructor answer key, preliminary source register and two SVG assets committed to main. This follows the explicit owner instruction “MOVE TO C 01 CH 1” and is recorded as DRAFT-AUTHORIZED for C01 only. Both diagrams rendered at 1600 × 1100 with Inkscape; text contrast was corrected and both images visually inspected. DOCX/PDF review exports not generated. C02–C08 remain on hold; C01 specialist review, source verification, Urdu review and formal approval remain pending.
