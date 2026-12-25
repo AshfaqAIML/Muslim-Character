@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" aria-labelledby="title desc">
+<title id="title">Chinuch interpretation pathway</title>
+<desc id="desc">A three-layer pathway distinguishes a primary rabbinic text, a named later interpretation and contemporary practice evidence. A side panel asks the learner to record source, authority, period, community, claim and limitation. The diagram warns that no layer automatically proves the next.</desc>
+<defs><style>
+.bg{fill:#f7f5ef}.h{font:700 42px Arial;fill:#1c3040}.sub{font:22px Arial;fill:#536471}
+.card{stroke:#415b67;stroke-width:3;rx:22}.t{font:700 29px Arial;fill:#203844}.b{font:21px Arial;fill:#334e5b}
+.note{fill:#f5eadd;stroke:#9a744a;stroke-width:2;rx:18}.small{font:19px Arial;fill:#574b3c}.arrow{stroke:#536f7a;stroke-width:5;fill:none}
+</style><marker id="a" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1 1 L11 6 L1 11" fill="none" stroke="#536f7a" stroke-width="2"/></marker></defs>
+<rect class="bg" width="1600" height="1100"/>
+<text class="h" x="800" y="75" text-anchor="middle">Chinuch: Interpretation Pathway</text>
+<text class="sub" x="800" y="115" text-anchor="middle">Keep the source layers separate — each answers a different question</text>
+<rect class="card" x="140" y="185" width="900" height="190" fill="#e7eff4"/>
+<text class="t" x="190" y="238">1. Primary rabbinic text</text>
+<text class="b" x="190" y="282">What does the exact passage say?</text>
+<text class="b" x="190" y="320">Record tractate / chapter / folio, edition and translation.</text>
+<path class="arrow" marker-end="url(#a)" d="M590 380 L590 425"/>
+<rect class="card" x="140" y="435" width="900" height="190" fill="#eaf1e7"/>
+<text class="t" x="190" y="488">2. Named later interpretation</text>
+<text class="b" x="190" y="532">Who interprets it, when, and within which tradition?</text>
+<text class="b" x="190" y="570">Separate the authority's conclusion from the earlier text.</text>
+<path class="arrow" marker-end="url(#a)" d="M590 630 L590 675"/>
+<rect class="card" x="140" y="685" width="900" height="190" fill="#f2eddf"/>
+<text class="t" x="190" y="738">3. Contemporary practice evidence</text>
+<text class="b" x="190" y="782">Which named community, institution, place, period or sample?</text>
+<text class="b" x="190" y="820">If no evidence exists, write “not established”.</text>
+<rect class="card" x="1090" y="185" width="370" height="690" fill="#fff"/>
+<text class="t" x="1125" y="238">Dossier fields</text>
+<text class="b" x="1125" y="300">Source + locator</text>
+<text class="b" x="1125" y="355">Authority + period</text>
+<text class="b" x="1125" y="410">Community / sample</text>
+<text class="b" x="1125" y="465">Claim supported</text>
+<text class="b" x="1125" y="520">What is not said</text>
+<text class="b" x="1125" y="575">Evidence missing</text>
+<text class="b" x="1125" y="630">Review required</text>
+<rect class="note" x="140" y="925" width="1320" height="100"/>
+<text class="small" x="800" y="967" text-anchor="middle">A primary text does not automatically prove a later interpretation;</text>
+<text class="small" x="800" y="999" text-anchor="middle">a later interpretation does not automatically describe every contemporary family.</text>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" aria-labelledby="title desc">
+<title id="title">Readiness and learning stages in selected chinuch sources</title>
+<desc id="desc">A non-linear comparison of three textual lenses: Avot 5:21 age-linked study stages, Sukkah 42a practice-specific capabilities, and Rambam's staged early instruction. A warning states that these are not a single modern developmental scale or universal curriculum.</desc>
+<defs><style>
+.bg{fill:#f7f5ef}.h{font:700 42px Arial;fill:#1c3040}.sub{font:22px Arial;fill:#536471}
+.card{stroke:#405c68;stroke-width:3;rx:22}.t{font:700 27px Arial;fill:#203844}.b{font:20px Arial;fill:#344f5c}
+.warn{fill:#f5e8df;stroke:#a76d49;stroke-width:2;rx:18}.small{font:19px Arial;fill:#574b3c}
+</style></defs>
+<rect class="bg" width="1600" height="1100"/>
+<text class="h" x="800" y="75" text-anchor="middle">Readiness and Learning: Three Textual Lenses</text>
+<text class="sub" x="800" y="115" text-anchor="middle">Compare the question each source addresses; do not merge them into one scale</text>
+<rect class="card" x="110" y="190" width="430" height="570" fill="#e6eef3"/>
+<text class="t" x="145" y="245">Avot 5:21</text>
+<text class="b" x="145" y="305">Age-linked study stages</text>
+<text class="b" x="145" y="370">5 — Scripture</text>
+<text class="b" x="145" y="420">10 — Mishnah</text>
+<text class="b" x="145" y="470">13 — commandments</text>
+<text class="b" x="145" y="520">15 — Talmud</text>
+<text class="b" x="145" y="610">A concise rabbinic</text>
+<text class="b" x="145" y="645">life-stage schema.</text>
+<rect class="card" x="585" y="190" width="430" height="570" fill="#eaf1e7"/>
+<text class="t" x="620" y="245">Sukkah 42a</text>
+<text class="b" x="620" y="305">Practice-specific capabilities</text>
+<text class="b" x="620" y="370">Knowing how to wave lulav</text>
+<text class="b" x="620" y="430">Knowing how to wrap</text>
+<text class="b" x="620" y="490">Care for tefillin</text>
+<text class="b" x="620" y="550">Beginning speech / Shema</text>
+<text class="b" x="620" y="640">Different acts, different</text>
+<text class="b" x="620" y="675">capability descriptions.</text>
+<rect class="card" x="1060" y="190" width="430" height="570" fill="#f2eddf"/>
+<text class="t" x="1095" y="245">Rambam, Talmud Torah</text>
+<text class="b" x="1095" y="305">Staged early instruction</text>
+<text class="b" x="1095" y="370">Basic teaching after speech</text>
+<text class="b" x="1095" y="430">Selected verses gradually</text>
+<text class="b" x="1095" y="490">Organised teacher setting</text>
+<text class="b" x="1095" y="550">Around six or seven in</text>
+<text class="b" x="1095" y="585">the cited formulation</text>
+<text class="b" x="1095" y="675">A later legal codification.</text>
+<rect class="warn" x="110" y="830" width="1380" height="170"/>
+<text class="t" x="150" y="885">Interpretive caution</text>
+<text class="small" x="150" y="930">These passages address different questions and belong to different textual layers.</text>
+<text class="small" x="150" y="968">They do not create one universal modern developmental scale or a curriculum followed by every Jewish child.</text>
+</svg>

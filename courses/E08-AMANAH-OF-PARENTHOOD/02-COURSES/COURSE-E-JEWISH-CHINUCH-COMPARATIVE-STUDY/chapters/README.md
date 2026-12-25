@@ -2,7 +2,7 @@
 
 **Course:** E — Jewish Chinuch: A Comparative Study  
 **Outline:** E-OUTLINE v1.1  
-**Working packages:** E01–E03 v0.2; E04 v0.1 limited teaching-unit package  
+**Working packages:** E01–E03 v0.2; E04–E05 v0.1 limited teaching-unit packages  
 **Formal outline approvals:** 0/8  
 **Publication approvals:** 0
 
@@ -14,7 +14,7 @@
 | E02 | Jewish Texts and Community Diversity in Family Education | DRAFT-AUTHORIZED v0.2; Course C teaching-unit structure applied; independent review pending |
 | E03 | Pregnancy and Birth in Selected Jewish Sources and Communities | DRAFT-AUTHORIZED v0.2; Course C teaching-unit structure applied; independent review pending |
 | E04 | Home, Ritual and Early Childhood Learning in Selected Jewish Contexts | DRAFT-AUTHORIZED v0.1; first full teaching-unit package; independent review pending |
-| E05 | Chinuch and Gradual Religious Learning: Textual Meaning and Interpretive Diversity | PENDING |
+| E05 | Chinuch and Gradual Religious Learning: Textual Meaning and Interpretive Diversity | DRAFT-AUTHORIZED v0.1; primary-source collation and specialist review pending |
 | E06 | Parental Education, Gender and Family Roles: Texts, Interpretations and Lived Context | PENDING |
 | E07 | A Bounded Comparison: Selected Jewish Chinuch and Islamic Tarbiyah | PENDING |
 | E08 | Fact-Checking Jewish Parenting Claims and Communicating Findings Responsibly | PENDING |
@@ -49,7 +49,7 @@ Both E03 SVGs were rendered at 1600 × 1100 with Inkscape and visually inspected
 
 ## Course E chapter development standard
 
-All E chapters follow [CHAPTER-DEVELOPMENT-STANDARD.md](../CHAPTER-DEVELOPMENT-STANDARD.md), modelled on Course C learner/instructor architecture. E01, E02 and E03 are v0.2 expanded teaching units. E04 is the first new chapter authored to the standard from its first full draft; E05–E08 must follow the same standard.
+All E chapters follow [CHAPTER-DEVELOPMENT-STANDARD.md](../CHAPTER-DEVELOPMENT-STANDARD.md), modelled on Course C learner/instructor architecture. E01, E02 and E03 are v0.2 expanded teaching units. E04 and E05 are new chapters authored to the standard from their first full drafts; E06–E08 must follow the same standard.
 
 ## Production rules
 
@@ -59,11 +59,11 @@ All E chapters follow [CHAPTER-DEVELOPMENT-STANDARD.md](../CHAPTER-DEVELOPMENT-S
 4. Do not generalise from one authority, denomination, community, school, family or study sample to all Jews.
 5. No source is VERIFIED-FOR-SCOPE until claim-level collation and qualified human review are recorded.
 6. DRAFT-AUTHORIZED permits only the named limited working package and its recorded pedagogical expansion; it is not formal outline approval or publication approval.
-7. Do not begin E05–E08 while their owner decisions remain PENDING.
+7. Do not begin E06–E08 while their owner decisions remain PENDING.
 
 ## Current review state
 
-E01, E02 and E03 are DRAFT-AUTHORIZED v0.2; E04 is DRAFT-AUTHORIZED v0.1. These are limited working packages only; none has formal outline, scholarly or publication approval. Formal E-OUTLINE v1.1 approval, accepted source plans, Jewish textual/community-context review, comparative-method review, research-methods appraisal, early-childhood review, Urdu/English review, accessibility review, platform integration and publication approval remain open. E05–E08 remain PENDING.
+E01, E02 and E03 are DRAFT-AUTHORIZED v0.2; E04 and E05 are DRAFT-AUTHORIZED v0.1. These are limited working packages only; none has formal outline, scholarly or publication approval. Formal E-OUTLINE v1.1 approval, accepted source plans, Jewish textual/community-context review, comparative-method review, research-methods appraisal, early-childhood review, Urdu/English review, accessibility review, platform integration and publication approval remain open. E06–E08 remain PENDING.
 
 
 ## E01 v0.2 teaching-unit retrofit — 25 December 2026
@@ -81,3 +81,10 @@ E02 has been expanded to the Course C learner/instructor architecture while reta
 The curriculum owner directed continuation to E04 with the instruction "nxt" after the E03 package. E04 is **DRAFT-AUTHORIZED** for a limited v0.1 working package only. The package contains the [learner manuscript](CHAPTER-04-HOME-RITUAL-AND-EARLY-CHILDHOOD-LEARNING.md), [instructor answer key](answer-keys/CHAPTER-04-INSTRUCTOR-ANSWER-KEY.md), [preliminary source register](source-registers/CHAPTER-04-SOURCE-REGISTER.md), [pending-work record](CHAPTER-04-PENDING-WORK.md), and two original SVG source assets: [Home-Learning Ecosystem](visuals/CHAPTER-04-HOME-LEARNING-ECOSYSTEM.svg) and [Contextual Practice Evidence Ladder](visuals/CHAPTER-04-CONTEXTUAL-PRACTICE-EVIDENCE-LADDER.svg).
 
 The chapter studies selected household, family, language, ritual and institutional learning contexts. Its source dossier records eight preliminary locators, each bounded by its own textual, geographic, community, sample and methodological context. No source is VERIFIED-FOR-SCOPE. The source plan is not accepted; no reviewer is appointed; no scholarly, language, accessibility or publication approval is implied. Both SVGs were rendered at 1600 × 1100 with Inkscape and visually inspected; no visible text clipping, overlap or connector collision was found. This is internal render QA only; external accessibility and Urdu typography review remain pending. E05–E08 remain PENDING.
+
+
+## E05 limited working package — 25 December 2026
+
+Following completion of E04, the curriculum owner directed continuation to E05 with "Next". The owner register records DRAFT-AUTHORIZED for E05 only. The v0.1 package includes the [learner manuscript](CHAPTER-05-CHINUCH-AND-GRADUAL-RELIGIOUS-LEARNING.md), [instructor answer key](answer-keys/CHAPTER-05-INSTRUCTOR-ANSWER-KEY.md), [preliminary source register](source-registers/CHAPTER-05-SOURCE-REGISTER.md), [pending-work record](CHAPTER-05-PENDING-WORK.md), and two SVG working assets: [Interpretation Pathway](visuals/CHAPTER-05-INTERPRETATION-PATHWAY.svg) and [Readiness and Learning Stages](visuals/CHAPTER-05-READINESS-AND-LEARNING-STAGES.svg).
+
+The chapter distinguishes Mishnah Avot 5:21, Sukkah 42a, Kiddushin 29a–30a and Rambam's later codification. It does not treat the passages as one age schedule, a modern developmental scale or universal contemporary Jewish practice. The source register contains nine preliminary entries, all LOCATED-ONLINE only; no source is VERIFIED-FOR-SCOPE. Hebrew/Aramaic collation, qualified rabbinic and Jewish-studies review, Jewish education review, Urdu/English review, visual rendering and accessibility review remain pending. E06–E08 remain PENDING.
