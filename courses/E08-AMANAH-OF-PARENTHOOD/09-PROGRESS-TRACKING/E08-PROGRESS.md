@@ -27,7 +27,7 @@
 |---|---:|---:|---:|---:|---:|
 | A — Preconception and Pregnancy | 8 | 8 | 0 | 8 (A01–A08 v0.1) | 0 |
 | B — Birth to Six | 8 | 8 | 0 | 8 (B01–B08 v0.1) | 0 |
-| C — Ages Seven to Twelve | 8 | 8 | 0 | 8 (C01–C07 v0.2; C08 v0.1) | 0 |
+| C — Ages Seven to Twelve | 8 | 8 | 0 | 8 (C01–C08 v0.2) | 0 |
 | D — Adolescence to Adulthood | 10 | 10 | 0 | 10 (D01–D10 v0.2) | 0 |
 | E — Jewish Chinuch Comparative Study | 8 | 8 | 0 | 8 (E01–E03 and E05 v0.2; E04 and E06–E08 v0.1) | 0 |
 | **Total** | **42** | **42** | **0** | **42 DRAFT-AUTHORIZED chapter directions** | **0** |
@@ -376,3 +376,10 @@ The curriculum owner continued the Course D sequence after D09. D10 was expanded
 The separate instructor guide now includes a 110-minute teaching sequence, 12-outcome evidence map, case answer guides for six fictional cases, a model Urdu facilitation response, two activity guides, self-assessment answers, a criterion-level 40-point rubric and critical-error rules. The preliminary source register has ten entries, adding WHO's UN Decade of Healthy Ageing material and the UN Principles for Older Persons for limited non-clinical and non-legal claims.
 
 The two D10 SVG files were not modified. Their prior internal Inkscape rendering and visual inspection record remains the current QA evidence; no fresh v0.2 render is claimed. The v0.2 expansion does not change the DRAFT-AUTHORIZED state into formal outline or publication approval. D-OUTLINE v1.1 remains unapproved; no source is VERIFIED-FOR-SCOPE; reviewers remain unappointed; external Urdu/RTL and accessibility review, DOCX/PDF exports, platform integration and publication remain open. Earlier dashboard sentences stating D10 was v0.1 describe the state before this dated retrofit and are superseded by this entry.
+
+
+## Course C Chapter 08 teaching-unit upgrade — 25 December 2026
+
+C08 has been expanded in place from v0.1 to v0.2 under the chapter-specific limited DRAFT-AUTHORIZED direction. The learner manuscript adds a four-level classification separating self-care, supported household contribution, family-enterprise work and adult-level role transfer; a comprehensive visible/invisible task map; a FAIR-based decision pathway; low-resource and accessibility-sensitive adaptations; three applied fictional cases; a family contribution agreement; and professional-support boundaries. The existing two SVG diagrams are embedded inline with Urdu alt text and figure captions. The instructor answer key adds a 120-minute lesson plan, facilitator safeguards, three calibrated cases, explicit critical errors/remediation and a transfer assignment; the existing 40-point rubric is retained.
+
+The source register adds the Government of India's official Lok Sabha Unstarred Question 2658 answer dated 9 March 2026. The earlier Rule 2B PDF page-image failure is corrected: the official Ministry of Labour and Employment Gazette PDF was reopened and the English Rule 2B text on zero-based PDF pages 9 and 10 (printed Gazette pages 10–11) was successfully rendered and visually inspected on 25 December 2026. The text confirms specific conditions for the family-enterprise assistance provision, including non-hazardous work, no interference with education, no substitution for an adult/adolescent and the stated rest/daily limit; this is not a task-specific legal opinion. No source is VERIFIED-FOR-SCOPE. Child-development/family-systems, safeguarding, qualified Islamic-ethics/Hanafi, India labour-law, Urdu and accessibility reviewers remain unassigned. Existing SVGs were not modified or freshly rendered in this textual update. DOCX/PDF exports, formal outline approval, platform integration and publication remain pending.
