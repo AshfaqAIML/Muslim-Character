@@ -32,6 +32,6 @@ WHO adolescent mental-health fact sheet (1 September 2025), WHO/UNICEF caregiver
 
 ## QA and approvals
 
-Both SVGs created as standalone vector sources; local render and visual inspection have not yet been completed at the time of this record. Clinical, safeguarding, privacy, local-service navigation, Urdu, accessibility and publication reviews remain pending.
+Both standalone SVGs were rendered at 1600 × 1120 with Inkscape and visually inspected. Text shaping, RTL labels, arrows, card spacing, footer contrast and margins were checked; no visible clipping or overlap remained. Clinical, safeguarding, privacy, local-service navigation, Urdu, external accessibility and publication reviews remain pending.
 
 D04 is v0.1 working draft only. D-OUTLINE v1.1 remains formally unapproved.
