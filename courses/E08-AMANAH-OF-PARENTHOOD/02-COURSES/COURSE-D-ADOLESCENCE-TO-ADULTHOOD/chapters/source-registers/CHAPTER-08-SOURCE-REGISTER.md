@@ -140,7 +140,7 @@
 - Visual 1: CHAPTER-08-AI-CONTENT-VERIFICATION-FLOW.svg — seven-stage verification decision path.
 - Visual 2: CHAPTER-08-ADOLESCENT-DIGITAL-AUTONOMY-AGREEMENT.svg — family digital autonomy agreement domains.
 - Both SVG sources remain present and embedded in the learner manuscript with captions and alt text.
-- Internal XML parse, Inkscape render and visual inspection are **pending** in this v0.2 update. No fresh render is claimed.
+- Both SVGs were XML-parsed, rendered with Inkscape at 1600 × 1120 and visually inspected on 25 December 2026. The Urdu text, hierarchy, label spacing and canvas boundaries showed no obvious clipping or overlap. This is internal render QA only; external Urdu/RTL, screen-reader and accessibility approval remains pending.
 - External Urdu/RTL, screen-reader and accessibility approval remains pending.
 
 ## Release status
