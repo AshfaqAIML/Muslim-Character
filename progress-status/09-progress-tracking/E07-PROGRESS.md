@@ -3,7 +3,7 @@
 
 **Last updated:** 25 December 2026  
 **Canonical repository:** AshfaqAIML/Muslim-Character · branch main  
-**Coordinated review frontier:** Chapter 04 — Education and Human Development completed; Chapter 05 is next  
+**Coordinated review frontier:** Chapter 09 — Environmental Responsibility first-pass review completed; Chapter 10 is next  
 **Drafting status:** All 16 official chapter packages are present; Chapter 16 is the final chapter in the sequence
 
 ## Production status
@@ -130,8 +130,8 @@
 - **Source register:** [Preliminary source register](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/source-registers/CHAPTER-09-SOURCE-REGISTER.md)
 - **Visuals:** [Environmental screen](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/visuals/CHAPTER-09-ENVIRONMENTAL-SCREEN.svg) · [Community green team cycle](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/visuals/CHAPTER-09-COMMUNITY-GREEN-TEAM-CYCLE.svg)
 - **Pending work:** [Review and publication checklist](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/pending-work/CHAPTER-09-PENDING-WORK.md)
-- **Read-back:** To be recorded after publication; repository read-back and structural SVG checks do not constitute visual rendering or browser approval.
-- **Review:** All source-register entries remain UNVERIFIED. No environmental impact assessment, legal compliance, ecological survey, energy/water saving, religious ruling or project approval is claimed. DOCX/PDF, browser/print visual QA, accessibility conformance and LMS/CMS integration remain open.
+- **Read-back:** The learner manuscript, package README, instructor key, source register, pending checklist, both SVGs, controlling outline, volume index and progress tracker were fetched from main after review updates. Both SVG paths and relative Markdown references are confirmed. XML parser validation, native rendering, visual inspection, browser/print and assistive-technology QA were not performed.
+- **Review:** First-pass outline/package review recorded at [Chapter 09 Review and QA](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/reviews/CHAPTER-09-REVIEW-AND-QA.md). D06/E07 scope boundary is explicit; environmental-screen escalation triggers and claim-level scientific source mapping remain follow-up work. All source-register entries remain UNVERIFIED. No environmental impact assessment, legal compliance, ecological survey, energy/water saving, religious ruling or project approval is claimed. DOCX/PDF, browser/print visual QA, accessibility conformance and LMS/CMS integration remain open.
 
 ### Chapter 10 — Community Institutions and Voluntary Service
 
@@ -332,6 +332,20 @@ This is a first-pass editorial record only. Approved manuscripts remain 0/16. D-
 - All source-register entries remain UNVERIFIED. Qualified Hanafi/Ahl-e-Sunnat, Hadith, finance/waqf, legal, development, humanitarian, educational, safeguarding and Urdu review remain open.
 - Both SVG assets exist and are linked in the learner manuscript. XML validation, native rendering, visual inspection, browser/print and accessibility QA were not performed in this pass.
 - DOCX/PDF production, LMS/CMS integration and independent publication approval remain open. Approved manuscripts remain 0/16; D-03 and D-04 remain OPEN.
-- **Next coordinated review in syllabus order:** Chapter 09 — Environmental Responsibility.
+- **Next coordinated review in syllabus order:** Chapter 10 — Community Institutions and Voluntary Service.
 
 This is a first-pass editorial record only; Chapter 08 remains unapproved.
+
+
+## Chapter 09 coordinated review — 25 December 2026
+
+- **Chapter 09 — Environmental Responsibility:** First-pass outline/package review recorded at [CHAPTER-09-REVIEW-AND-QA.md](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/reviews/CHAPTER-09-REVIEW-AND-QA.md).
+- All three official topics, nine subtopics, both key questions and the environmental-screen practical application are substantially covered.
+- The D06/E07 boundary has been clarified in the learner manuscript and package README: D06 owns advanced environmental ethical and applied-fiqh analysis; E07 owns practical community action and build-project application. D06 remains architecture/outline-level and is not cited as an approved chapter.
+- The environmental screen is correctly labelled preliminary, not a full EIA, engineering report, legal permission or safety certificate. Follow-up work is to add explicit stop-and-escalate triggers for serious environmental, safety and statutory risks, and map scientific claims to exact verified report sections.
+- All source-register entries remain UNVERIFIED. Qualified Sunni Hanafi/Ahl-e-Sunnat, Hadith, environmental-science, local ecology/forestry, water/soil/food-safety, legal/regulatory, engineering, educational, safeguarding, accessibility and Urdu reviews remain open.
+- Both SVG assets exist and their relative paths are confirmed. XML validation, native rendering, visual inspection, browser/print/RTL and assistive-technology QA were not performed in this review.
+- DOCX/PDF production, LMS/CMS integration and independent publication approval remain open. Approved manuscripts remain 0/16; D-03 and D-04 remain OPEN.
+- **Next coordinated review in syllabus order:** Chapter 10 — Community Institutions and Voluntary Service.
+
+This is a first-pass editorial record only; Chapter 09 remains unapproved.
