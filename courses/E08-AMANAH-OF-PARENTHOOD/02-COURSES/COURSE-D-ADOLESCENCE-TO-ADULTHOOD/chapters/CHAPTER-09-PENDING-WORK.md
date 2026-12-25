@@ -12,7 +12,7 @@
 - Reusable Supported Decision Record and self-assessment.
 - Separate instructor guide with 110-minute lesson plan, outcome-to-evidence map and 40-point rubric.
 - Preliminary source dossier with seven official source records and claim-to-source map.
-- Two original SVG visual sources created and embedded in the learner manuscript.
+- Two original SVG visual sources created, embedded, rendered and internally visually inspected at 1600 × 1120.
 
 ## Source and legal verification still required
 
@@ -36,10 +36,10 @@
 
 ## Visual and editorial gates
 
-- Parse both SVG files as XML.
-- Render both at authored dimensions with Inkscape.
-- Inspect Urdu shaping, alignment, text fit, contrast, overlap, clipping and connector logic.
-- Correct defects and rerender before marking internal visual QA complete.
+- [x] Both SVGs parsed as XML and rendered at 1600 × 1120 with Inkscape.
+- [x] Both rendered images inspected for Urdu shaping, alignment, text fit, contrast, overlap, clipping and connector logic.
+- [x] Mixed-language labels simplified to improve Urdu reading order; corrected SVGs rerendered and reinspected with no visible overlap or clipping.
+- External visual accessibility and Urdu review remain pending.
 - External accessibility and Urdu review remain pending.
 - DOCX/PDF review exports, platform/CMS integration and final release testing are not completed.
 
