@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1120" viewBox="0 0 1600 1120" role="img" aria-labelledby="title desc">
+<title id="title">بالغ خاندانی زندگی کے مختلف راستے</title>
+<desc id="desc">A non-prescriptive map of adult-family pathways: co-residence, living separately, moving for study or work, care responsibilities and ongoing disability support. Each pathway requires privacy, consultation and review.</desc>
+<defs><style>
+.bg{fill:#f5f7fa}.navy{fill:#17324d}.card{fill:#fff;stroke:#b8c8d6;stroke-width:3}.soft{fill:#e8f0f6;stroke:#bdccd8;stroke-width:2}
+.h1{font-family:'Noto Nastaliq Urdu','Noto Naskh Arabic',sans-serif;font-size:42px;font-weight:700;fill:#fff;text-anchor:middle}
+.sub{font-family:'Noto Naskh Arabic',sans-serif;font-size:23px;fill:#e6eef5;text-anchor:middle}
+.head{font-family:'Noto Nastaliq Urdu','Noto Naskh Arabic',sans-serif;font-size:28px;font-weight:700;fill:#17324d;text-anchor:end}
+.body{font-family:'Noto Naskh Arabic',sans-serif;font-size:21px;fill:#2b3c4d;text-anchor:end}
+.foot{font-family:'Noto Naskh Arabic',sans-serif;font-size:23px;fill:#17324d;text-anchor:middle}
+</style></defs>
+<rect class="bg" width="1600" height="1120"/><rect class="navy" width="1600" height="150"/>
+<text class="h1" x="800" y="72">بالغ خاندانی زندگی کے مختلف راستے</text>
+<text class="sub" x="800" y="118">کوئی ایک رہائشی یا خاندانی نمونہ سب کے لیے لازم نہیں</text>
+<g>
+<rect class="card" x="65" y="205" width="700" height="180" rx="22"/>
+<text class="head" x="700" y="270">مشترکہ رہائش</text>
+<text class="body" x="700" y="320">ذاتی جگہ، مشترکہ کام، گھر کے خرچ اور مہمانوں کی حدود۔</text>
+<rect class="card" x="835" y="205" width="700" height="180" rx="22"/>
+<text class="head" x="1470" y="270">الگ رہائش</text>
+<text class="body" x="1470" y="320">رابطہ، دورے، ہنگامی مدد اور باہمی توقعات۔</text>
+<rect class="card" x="65" y="435" width="700" height="180" rx="22"/>
+<text class="head" x="700" y="500">تعلیم یا کام کے لیے سفر</text>
+<text class="body" x="700" y="550">رابطے کا معمول، سفر، وقت اور عملی تعاون۔</text>
+<rect class="card" x="835" y="435" width="700" height="180" rx="22"/>
+<text class="head" x="1470" y="500">دیکھ بھال کی ذمہ داریاں</text>
+<text class="body" x="1470" y="550">کام کی منصفانہ تقسیم، آرام اور متبادل مدد۔</text>
+<rect class="card" x="65" y="665" width="700" height="180" rx="22"/>
+<text class="head" x="700" y="730">مسلسل مدد کی ضرورت</text>
+<text class="body" x="700" y="780">بالغ فرد کی پسند، سہولت اور accessible support۔</text>
+<rect class="card" x="835" y="665" width="700" height="180" rx="22"/>
+<text class="head" x="1470" y="730">نئے خاندانی رشتے</text>
+<text class="body" x="1470" y="780">نجی معاملات، مشاورت اور رابطے کی نئی حدود۔</text>
+</g>
+<rect class="soft" x="150" y="900" width="1300" height="145" rx="22"/>
+<text class="head" x="1390" y="955">ہر راستے میں چار مشترک سوال</text>
+<text class="body" x="1390" y="1000">رازداری کیا ہے؟ کس سے مشاورت ہو؟ کون سی مدد مطلوب ہے؟ جائزہ کب ہوگا؟</text>
+<text class="foot" x="800" y="1085">تعلق برقرار رہ سکتا ہے؛ مدد اور حدود حالات کے مطابق بدلتی ہیں۔</text>
+</svg>
