@@ -30,7 +30,11 @@
   <text class="urdu" x="820" y="305" text-anchor="middle" direction="rtl">سوال کا دائرہ پہچانیں</text>
   <text class="eng" x="820" y="335" text-anchor="middle">Medical · Fiqh · Civil law · Family communication</text>
 
-  <path class="line" d="M800 357 V385 M250 385 H1350 M250 385 V405 M617 385 V405 M983 385 V405 M1350 385 V405" marker-end="url(#arrow)"/>
+  <path class="line" d="M800 357 V385 M250 385 H1350"/>
+  <path class="line" d="M250 385 V405" marker-end="url(#arrow)"/>
+  <path class="line" d="M617 385 V405" marker-end="url(#arrow)"/>
+  <path class="line" d="M983 385 V405" marker-end="url(#arrow)"/>
+  <path class="line" d="M1350 385 V405" marker-end="url(#arrow)"/>
 
   <rect class="green" x="90" y="415" width="320" height="125" rx="18"/>
   <text class="urdu" x="250" y="463" text-anchor="middle" direction="rtl">طبی سوال</text>
