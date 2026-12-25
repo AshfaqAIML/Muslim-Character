@@ -174,8 +174,9 @@
 - [Indicator worksheet SVG](visuals/CHAPTER-11-INDICATOR-WORKSHEET.svg)
 - [Pending-work checklist](pending-work/CHAPTER-11-PENDING-WORK.md)
 - [Controlling chapter outline](../chapter-outlines/CHAPTER-11-OUTLINE.md)
+- [First-pass review and QA record](reviews/CHAPTER-11-REVIEW-AND-QA.md)
 
-**Chapter status:** Initial Urdu-first editorial draft; religious, M&E/statistical, research-ethics, privacy, educational, safeguarding, language, visual, accessibility and publication reviews remain open.
+**Chapter status:** First-pass outline/package review recorded 25 December 2026; manuscript remains unapproved. D02/E06/E07 boundaries are explicit. All religious and modern source entries remain UNVERIFIED. M&E/statistical, research-ethics, privacy/legal, safeguarding, educational, Urdu, SVG XML/render, accessibility, DOCX/PDF, LMS/CMS and publication gates remain open. See [Chapter 11 first-pass review](reviews/CHAPTER-11-REVIEW-AND-QA.md).
 
 ## Chapter 12 — Youth Leadership and Mentorship
 
