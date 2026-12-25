@@ -2,7 +2,7 @@
 ## Parental Education, Gender and Family Roles: Texts, Interpretations and Lived Context
 ### استاد کے لیے تدریسی رہنما
 
-**Version:** v0.1 — limited working package  
+**Version:** v0.2 — expanded Course C-style instructor guide  
 **Authorization:** DRAFT-AUTHORIZED for E06 only; not a formal outline approval or publication authorization  
 **Suggested duration:** 110 minutes  
 **Audience:** advanced learners who have completed E01–E02 and E05 and D08 Chapter 04  
@@ -147,3 +147,110 @@
 
 ## Remaining review gates
 Hebrew/Aramaic primary-text collation; exact selected editions/translations; rabbinic/halakhic specialist review; Jewish-studies historical review; gender/family sociology review; Jewish education review; Urdu/English review; accessibility and internal SVG rendering/visual QA; owner outline/source-plan decisions; platform integration; publication review.
+
+
+---
+
+# E06 v0.2 — expanded teaching plan, case calibration and assessment
+
+**Revision date:** 25 December 2026  
+**Status:** Limited DRAFT-AUTHORIZED teaching-unit expansion only. The outline, source plan, scholarly review and publication remain unapproved.
+
+## 120-minute session sequence
+
+The original 110-minute core sequence is retained as the short route. The following 120-minute version adds time for source-fit and research-sample calibration rather than extending the lecture.
+
+| Time | Session | Instructor action | Evidence of learning |
+|---:|---|---|---|
+| 0–10 | Opening claim | Ask whether an ancient text can describe every present household | Learner names the source-class problem |
+| 10–25 | Four evidence layers | Distinguish primary text, halakhic interpretation, institution and lived practice | Four-column evidence map |
+| 25–45 | Kiddushin 29a–29b | Read the baraita and the argument at 29b:9; separate text from inference | Annotated claim and exact locator |
+| 45–60 | Mishnah and codification | Compare Mishnah Kiddushin 1:7 with the later Rambam reference without issuing a ruling | Bounded comparison note |
+| 60–75 | Bais Yaakov | Contrast the YIVO historical locator with Seidman's 2019 scholarly book | Historical case card with place/time/community |
+| 75–95 | Contemporary research | Appraise the U.S. longitudinal study and Israeli household-duties survey | Sample/method/measure/limit matrix |
+| 95–110 | Three-case laboratory | Groups analyse textual, institutional and empirical claims | Model bounded conclusion |
+| 110–117 | Individual self-assessment | Use questions 1–10 in the learner chapter | Accurate classification and limitations |
+| 117–120 | Exit ticket | Write one supported claim and one unproven inference | Two-sentence evidence boundary |
+
+## Outcome-to-evidence calibration
+
+| Outcome | Acceptable evidence | Instructor check |
+|---|---|---|
+| Identify primary-text wording | Correct *Kiddushin* locator and description of the baraita | No invented wording or unverified translation |
+| Explain the 29b:9 argument | A narrow statement about the specific teaching obligation | No claim about women’s intellectual capacity or all family practices |
+| Distinguish later interpretation | Rambam identified as a later codifier | No legal ruling or unsupported edition/page claim |
+| Contextualise girls’ education | Bais Yaakov described as a specific Orthodox historical movement | No universal claim about Jewish girls or all Orthodox groups |
+| Appraise empirical data | Correct population, sample, measure and limits | No causal overstatement or sample expansion |
+| Write a bounded conclusion | Supported claim plus explicit unknowns | No stereotype, polemic or false equivalence |
+
+## Case calibration A — The “father-only education” claim
+
+**Prompt:** A learner states that *Kiddushin 29a–29b* proves only fathers teach Jewish children.
+
+**Expected reasoning:** The text concerns a specific father–son teaching duty, while 29b:9 gives an argument about whether a woman is obligated in that specific duty. Neither source is a contemporary household survey. The learner must separate legal obligation from practical teaching roles and from institutional provision.
+
+**Acceptable conclusion:** “The cited sugya discusses a specific paternal teaching duty and a related legal argument; it does not establish who performs all teaching in contemporary Jewish families.”
+
+**Critical error:** Presenting the Talmudic discussion as proof that mothers do not teach, are not permitted to teach, or lack educational capacity.
+
+## Case calibration B — Bais Yaakov as universal model
+
+**Prompt:** A public article describes the 1917 Kraków Bais Yaakov school as the model for all Jewish girls’ education.
+
+**Expected reasoning:** The YIVO entry locates an initial school in Schenirer’s apartment for 25 girls from Hasidic families and describes later growth. Seidman's 2019 monograph studies the movement’s discourse and institutional history. Neither supports a universal description of all Jewish girls or all Orthodox communities.
+
+**Acceptable conclusion:** “Bais Yaakov is a historically influential Orthodox girls’ education movement with a specific Kraków/Polish history; the evidence does not make it representative of all Jewish communities.”
+
+## Case calibration C — Longitudinal educational outcomes
+
+**Prompt:** A learner claims the 2022 U.S. study proves Jewish religious teaching causes every Jewish girl to achieve higher educational outcomes.
+
+**Expected reasoning:** The study uses a longitudinal U.S. dataset of 3,238 adolescents and links outcomes to later educational records. The separate interview subset includes 33 girls: 15 with at least one Jewish parent and 18 matched non-Jewish comparison participants; the Jewish-upbringing interviewees were all middle-upper-class and all but one White. It studies habitus, self-concept and educational outcomes, not a direct causal experiment on who teaches Torah at home. The source's setting and sample must remain visible in the conclusion.
+
+**Acceptable conclusion:** “The study reports patterns in a particular U.S. longitudinal dataset and a small qualitative interview subset; it does not establish a universal Jewish educational effect or a causal religious-teaching mechanism.”
+
+## Model source-fit response
+
+A complete learner answer should have five moves:
+
+1. Name the claim precisely.
+2. Identify the source class and exact locator.
+3. State the population/community, time and measure.
+4. Say what the source can support.
+5. State what it cannot support and what evidence is still needed.
+
+A strong answer does not use more sources as decoration. Each source must answer a question it actually measured or addressed.
+
+## 40-point rubric — v0.2 calibration notes
+
+Retain the existing ten criteria at four points each. The instructor should award full marks only when the learner:
+- traces the exact primary source and distinguishes its wording from a translation or inference;
+- separates obligation, participation, institution and outcome;
+- labels Bais Yaakov as a specific Orthodox historical movement;
+- identifies the actual research sample and outcome measure;
+- distinguishes association from causation;
+- writes a limited conclusion and identifies at least one missing source or reviewer.
+
+**Critical errors requiring remediation regardless of total score:**
+
+1. Claiming that women lack intellectual capacity or cannot participate in teaching because of the cited legal passage.
+2. Describing one historical movement, denomination, family or interviewee as representative of all Jews.
+3. Treating a survey or longitudinal association as proof of a universal causal effect.
+4. Using a household-duties survey as direct evidence about Torah teaching when that outcome was not measured.
+5. Issuing a halakhic ruling or advising a person how to act on a disputed legal question.
+6. Forcing a Jewish learner or family to disclose religious identity, practice or household roles.
+7. Equating *chinuch* and Islamic *tarbiyah* or importing Islamic conclusions into Jewish sources without a separately sourced comparison.
+
+A learner who makes a critical error should receive specific feedback, repeat the relevant source classification and submit a corrected bounded conclusion before the work is accepted.
+
+## Transfer assignment and marking guide
+
+Learners submit a 600–800 word evidence dossier with:
+- one primary-text source;
+- one later interpretive/codification or scholarly source;
+- one historically situated institutional example;
+- one empirical study with its sample and method;
+- two claims that the available sources do not establish;
+- one cautious conclusion and one open research question.
+
+Mark the dossier out of 40 using the existing analytic rubric. Do not grade the learner's personal religious view, gender ideology or opinion about a community. Grade traceability, accuracy, fair representation and uncertainty.
