@@ -5,7 +5,7 @@
 **Proposed size:** 10 chapters · approximately 28 guided hours (planning estimate only).  
 **Outline revision:** D-OUTLINE v1.1.  
 **Status:** revised outline draft; curriculum-owner and specialist approval pending.  
-**Manuscript status:** D01–D08 package artifacts present; D03–D08 are DRAFT-AUTHORIZED; D01–D02 remain PENDING in the owner register. D07 is v0.2 pedagogically expanded; D08 is v0.1. D09–D10 not started.
+**Manuscript status:** D01–D09 package artifacts present; D03–D09 are DRAFT-AUTHORIZED; D01–D02 remain PENDING in the owner register. D07 is v0.2 pedagogically expanded; D08–D09 are v0.1. D10 remains not started.
 
 ## Purpose
 
@@ -46,7 +46,8 @@ See the [E08 cross-course overlap audit](../../09-PROGRESS-TRACKING/OVERLAP-AUDI
 | 05 | D05 limited working package; see status table below | v0.1 DRAFT-AUTHORIZED; scholarly, mentoring, safeguarding, legal and editorial review pending |
 | 06 | [Learner manuscript](chapters/CHAPTER-06-RELATIONSHIP-AND-SAFEGUARDING-CONCERNS-PARENT-RESPONSE-CONSENT-AND-REFERRAL.md) · [Instructor key](chapters/answer-keys/CHAPTER-06-INSTRUCTOR-ANSWER-KEY.md) · [Source register](chapters/source-registers/CHAPTER-06-SOURCE-REGISTER.md) · [Pending work](chapters/CHAPTER-06-PENDING-WORK.md) · [Two SVGs](chapters/visuals/) | v0.1 DRAFT-AUTHORIZED; both diagrams rendered at 1600 × 1120 and visually inspected after label/header corrections; child-protection, legal, adolescent-health, privacy, Urdu/accessibility and publication review pending |
 | 07 | [Learner manuscript](chapters/CHAPTER-07-EDUCATION-AND-WORK-TRANSITIONS-STRENGTHS-BASED-FAMILY-DECISION-SUPPORT.md) · [Instructor key](chapters/answer-keys/CHAPTER-07-INSTRUCTOR-ANSWER-KEY.md) · [Source register](chapters/source-registers/CHAPTER-07-SOURCE-REGISTER.md) · [Pending work](chapters/CHAPTER-07-PENDING-WORK.md) · [Two SVGs](chapters/visuals/) | v0.1 DRAFT-AUTHORIZED; both diagrams rendered at 1600 × 1120 and visually inspected after Urdu row-label correction; education/vocational, labour-market, disability-inclusion, Urdu/accessibility and publication review pending |
-| 08 | [Learner manuscript](chapters/CHAPTER-08-ADOLESCENT-DIGITAL-AUTONOMY-PRIVACY-AI-CONTENT-AND-FAMILY-AGREEMENTS.md) · [Instructor key](chapters/answer-keys/CHAPTER-08-INSTRUCTOR-ANSWER-KEY.md) · [Source register](chapters/source-registers/CHAPTER-08-SOURCE-REGISTER.md) · [Pending work](chapters/CHAPTER-08-PENDING-WORK.md) · [Two SVGs](chapters/visuals/) | v0.1 DRAFT-AUTHORIZED; SVG render/inspection and specialist/legal/Urdu review pending |\n| 09–10 | No learner packages | Not started; remain pending owner decisions |
+| 08 | [Learner manuscript](chapters/CHAPTER-08-ADOLESCENT-DIGITAL-AUTONOMY-PRIVACY-AI-CONTENT-AND-FAMILY-AGREEMENTS.md) · [Instructor key](chapters/answer-keys/CHAPTER-08-INSTRUCTOR-ANSWER-KEY.md) · [Source register](chapters/source-registers/CHAPTER-08-SOURCE-REGISTER.md) · [Pending work](chapters/CHAPTER-08-PENDING-WORK.md) · [Two SVGs](chapters/visuals/) | v0.1 DRAFT-AUTHORIZED; SVG render/inspection and specialist/legal/Urdu review pending |\n| 09 | [Learner manuscript](chapters/CHAPTER-09-SUPPORTED-DECISION-MAKING-AUTONOMY-MONEY-AND-FAMILY-RISK.md) · [Instructor key](chapters/answer-keys/CHAPTER-09-INSTRUCTOR-ANSWER-KEY.md) · [Source register](chapters/source-registers/CHAPTER-09-SOURCE-REGISTER.md) · [Pending work](chapters/CHAPTER-09-PENDING-WORK.md) · [Two SVGs](chapters/visuals/) | v0.1 DRAFT-AUTHORIZED; both SVGs rendered at 1600 × 1120 and visually inspected; legal, financial-capability, disability, safeguarding, Urdu/accessibility review pending |
+| 10 | No learner package | Not started; PENDING owner decision |
 
 The D01 working-draft direction is not formal approval of D-OUTLINE v1.1. It does not appoint reviewers, verify the sources, or authorise platform publication.
 
@@ -101,3 +102,12 @@ Following comparison with Course C's complete teaching units, the Course D [Chap
 D08 has been created as a v0.1 Urdu-first working package with an instructor guide, preliminary source dossier, pending-work record and two original SVGs. The chapter focuses on AI-content verification, adolescent privacy, consent, proportionate oversight and a family agreement. It does not repeat C05's foundational digital-risk lesson or D05's broad digital ethics.
 
 D08 SVG source files are committed, but Inkscape rendering and visual inspection are still pending; no internal visual QA is claimed for them yet. D03–D06 remain earlier v0.1 packages and require the same pedagogical retrofit before all of Course D can be described as C-standard. D-OUTLINE v1.1 remains formally unapproved; no source is VERIFIED-FOR-SCOPE and no named reviewer or publication approval is implied.
+
+
+## D09 teaching-unit package — 25 December 2026
+
+D09 is now a limited v0.1 Urdu-first working package following the Course D [Chapter Development and Teaching Standard](CHAPTER-DEVELOPMENT-STANDARD.md). It includes the learner chapter, 110-minute instructor guide, 40-point rubric, preliminary seven-entry source dossier, pending-work record, package README and two original SVG visuals.
+
+Both SVGs were parsed, rendered at 1600 × 1120 with Inkscape and visually inspected after Urdu-label refinements. No visible overlap or clipping was found. External Urdu/accessibility review remains pending.
+
+The chapter distinguishes supported decision-making from legal authority; avoids treating disability as automatic incapacity; and uses RBI/SEBI/consumer-protection materials only for financial literacy and fraud-awareness. It does not offer personal financial, investment, credit or legal advice. D-OUTLINE v1.1 remains unapproved; no source is VERIFIED-FOR-SCOPE and publication is not authorised.
