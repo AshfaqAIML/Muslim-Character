@@ -22,7 +22,7 @@ The package includes fictional case laboratories, two practical activities, a Pl
 
 ## Visual status
 
-Both original SVG files remain present and embedded in the learner manuscript with alt text and Urdu captions. Internal XML validation, Inkscape rendering and visual inspection remain pending. External Urdu/RTL and accessibility approval also remain pending; no visual QA is claimed in this v0.2 text retrofit.
+Both original SVG files remain present and embedded in the learner manuscript with alt text and Urdu captions. Both original SVGs were XML-parsed, rendered with Inkscape at 1600 × 1120 and visually inspected on 25 December 2026; no obvious clipping or overlap was found. External Urdu/RTL, screen-reader and accessibility approval remain pending.
 
 ## Source and release status
 
