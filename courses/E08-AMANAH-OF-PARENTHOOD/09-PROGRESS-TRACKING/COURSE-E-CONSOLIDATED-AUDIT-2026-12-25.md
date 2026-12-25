@@ -1,0 +1,111 @@
+# Course E — Consolidated Package Audit
+
+**Audit date:** 25 December 2026  
+**Repository:** `AshfaqAIML/Muslim-Character`  
+**Branch inspected:** `main`  
+**Course:** E — Jewish Chinuch: A Comparative Study  
+**Controlling teaching standard:** [Course E Chapter Development and Teaching Standard](../02-COURSES/COURSE-E-JEWISH-CHINUCH-COMPARATIVE-STUDY/CHAPTER-DEVELOPMENT-STANDARD.md)
+
+## Audit purpose and limits
+
+This is a repository-structure, teaching-package, visual-integration and governance-consistency audit of E01–E08. It checks the live learner manuscripts, instructor keys, source registers, pending-work records, indexed SVG assets, Course E README, chapter index, owner register, progress dashboard and source-collation tracker.
+
+It is not a Jewish-studies, rabbinic, Hanafi, clinical, developmental-science or research-methods approval. The audit does not certify the accuracy of every source quotation, translation, interpretation or empirical summary. Those remain subject to the qualified human review recorded in the package files.
+
+## Overall determination
+
+**All eight chapter packages exist.** E01–E08 each have a learner manuscript, separate instructor answer key, chapter-specific source register and pending-work record. Two chapter-specific SVG source files are indexed for every chapter (16 SVG assets total).
+
+**The Course E package set is not yet uniformly compliant with its own teaching standard.** The clearest issues are E05's short learner manuscript, missing visual embeds in E04/E05/E08, and outstanding internal SVG rendering for E05/E06. Several course-level status documents also retained earlier sequence-state text after E08 was completed.
+
+Governance remains restricted: E01–E08 are DRAFT-AUTHORIZED for limited working packages only; formal outline approvals are 0/8; publication approvals are 0; and no source is VERIFIED-FOR-SCOPE. The owner register and the chapter index both preserve these distinctions.
+
+## Learner manuscript depth
+
+Approximate whitespace-delimited word counts from the live Markdown files:
+
+| Chapter | Approx. words | Audit note |
+|---|---:|---|
+| E01 | 5,741 | Within the normal 4,500–6,000-word range |
+| E02 | 7,255 | Above the normal range; check for avoidable repetition, but do not trim useful distinctions mechanically |
+| E03 | 7,323 | Above the normal range; check for avoidable repetition, while preserving source/context boundaries |
+| E04 | 6,502 | Slightly above the normal range |
+| E05 | 2,709 | Substantially below the normal range; priority pedagogical retrofit |
+| E06 | 5,454 | Within the normal range |
+| E07 | 5,443 | Within the normal range |
+| E08 | 6,026 | At the upper edge of the normal range |
+
+The standard describes 4,500–6,000 words as a general target, not a quota. E05 is the only clear under-depth outlier. Its learner file already contains the main topic structure, worked examples, a case laboratory, two activities, a reusable worksheet, self-assessment and glossary. The retrofit should deepen source close-reading, the interpretation pathway, evidence of learning/readiness, case feedback and transfer—not add padding. The owner-authorized working status remains v0.1 until an updated package is actually produced and verified.
+
+E02 and E03 are the longest. Their length is not automatically a defect, but an editorial pass should check whether definitions, warnings and methodological explanations are repeated across adjacent sections.
+
+## Instructor materials
+
+All eight separate instructor answer keys are present. The checked guides include timed lesson sequences, outcome-to-evidence mapping, model teaching responses, safeguards/critical-error checks and a 40-point analytic rubric. Their approximate lengths range from 1,381 to 2,161 words. These are working instructor aids, not a substitute for specialist review or instructor qualification.
+
+## Source registers
+
+All eight chapter-specific source registers are present and include claim-to-source mapping and explicit limits. The preliminary external locator counts are:
+
+| Chapter | External source locators |
+|---|---:|
+| E01 | 8 |
+| E02 | 10 |
+| E03 | 15 |
+| E04 | 8 |
+| E05 | 9 |
+| E06 | 11 |
+| E07 | 10 |
+| E08 | 10 |
+
+For E07, the register also contains an internal prerequisite record. Locator count is not a quality score. Across all eight registers, the operative status remains preliminary: **zero sources are VERIFIED-FOR-SCOPE**. Exact primary-text/edition and translation collation, full-text appraisal where required, community-context analysis and specialist decisions remain open. A URL, abstract or search result does not constitute verification.
+
+## Visual assets, embedding and rendering
+
+Two original SVG source assets are indexed for every chapter. The learner-manuscript embedding check found:
+
+| Chapter | SVGs embedded in learner file | Internal render/inspection record |
+|---|---:|---|
+| E01 | 2 | Recorded complete |
+| E02 | 2 | Recorded complete |
+| E03 | 2 | Recorded complete |
+| E04 | 0 | Recorded complete; assets exist but are not embedded in the learner manuscript |
+| E05 | 0 | Pending; assets exist but are not embedded in the learner manuscript |
+| E06 | 2 (HTML figure/img) | Pending internal render/inspection |
+| E07 | 2 (HTML figure/img) | Recorded complete |
+| E08 | 0 | Recorded complete; assets exist but are not embedded in the learner manuscript |
+
+The Course E standard requires two chapter-specific visuals to be embedded at relevant teaching points with accessible descriptions. Therefore E04, E05 and E08 need the two existing SVGs embedded in the learner manuscripts, with relative paths and captions checked. E05 and E06 also need the two source SVGs rendered and visually inspected at authored dimensions; record any corrections and do not confuse internal rendering with external accessibility approval.
+
+For E06/E07, the HTML figure elements include descriptive alt text and captions. E01–E03 use Markdown image references. All chapters still require independent Urdu/RTL and accessibility review; internal PNG inspection does not close that gate.
+
+## Governance and tracking discrepancies identified
+
+The owner register correctly records E01–E08 as DRAFT-AUTHORIZED for limited working packages. The following course records had stale or conflicting status text at the time of inspection:
+
+1. The Course E README's production-gate note still said only E01–E04 packages were present.
+2. The chapter production index's current-review section said E08 remained PENDING and its production rules said not to begin E08 while its owner decision was PENDING, although E08 had a completed limited working package and DRAFT-AUTHORIZED owner direction.
+3. The E08 progress dashboard counted only seven Course E working manuscripts and listed E01–E07, omitting E08 in its production rule.
+4. The chapter source-collation tracker still labelled E08 PENDING, despite its completed preliminary register containing ten external locators.
+
+Historical, date-labelled progress notes are retained as historical sequence records; only their current-state summaries should be harmonised.
+
+## Recommended remediation order
+
+1. **E04:** embed its two existing SVGs at the appropriate teaching points; inspect the rendered learner chapter.
+2. **E05:** expand the learner unit to the normal teaching depth through additional source-grounded explanation and applied feedback; embed its two SVGs; render and inspect both diagrams; update version, word count, pending-work record and index only after verification.
+3. **E06:** render and inspect both existing SVGs; document internal QA separately from external Urdu/RTL/accessibility review.
+4. **E08:** embed its two already-rendered SVGs in the learner manuscript and verify the final document render and relative asset paths.
+5. **E02/E03:** perform a focused editorial de-duplication review only where genuine repetition is found.
+6. **All chapters:** complete exact text/translation collation, claim-level research appraisal, qualified Jewish-studies/rabbinic and other discipline-specific review, comparative-method review where relevant, Urdu/English editing and independent accessibility review before any approval or release decision.
+
+## Release status
+
+- Limited working packages present: **8/8**
+- Owner DRAFT-AUTHORIZED directions: **8/8**
+- Formal outline approvals: **0/8**
+- Sources VERIFIED-FOR-SCOPE: **0**
+- Publication approvals: **0**
+- Platform integration: not certified by this audit
+
+The correct next phase is targeted harmonisation and E05 pedagogical retrofit, followed by independent source and specialist review. No chapter should be described as academically approved, publication-ready or a universal account of Jewish practice on the basis of this audit.
