@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" aria-labelledby="title desc">
+<title id="title">Source classification for Jewish family education research</title><desc id="desc">A map separating primary texts, interpretations, halakhah, custom, lived practice and empirical research.</desc>
+<defs><style>
+.head{font-family:'Noto Sans Arabic','DejaVu Sans',sans-serif;font-size:42px;font-weight:700;fill:#17324d}
+.sub{font-family:'Noto Sans Arabic','DejaVu Sans',sans-serif;font-size:24px;fill:#40566b}
+.boxhead{font-family:'Noto Sans Arabic','DejaVu Sans',sans-serif;font-size:26px;font-weight:700;fill:#17324d}
+.body{font-family:'Noto Sans Arabic','DejaVu Sans',sans-serif;font-size:21px;fill:#24384b}
+.small{font-family:'Noto Sans Arabic','DejaVu Sans',sans-serif;font-size:20px;fill:#24384b}
+.line{stroke:#6b8298;stroke-width:4;fill:none}.card{fill:#f7fafc;stroke:#8fa4b7;stroke-width:2.5;rx:22}
+</style><marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#6b8298"/></marker></defs>
+<rect width="1600" height="1100" fill="#fff"/>
+<text x="800" y="78" text-anchor="middle" class="head">یہودی خاندانی تعلیم: ماخذ کی درجہ بندی</text><text x="800" y="122" text-anchor="middle" class="sub">Source type first — then ask what the source can actually support</text>
+<rect x="130" y="170" width="1340" height="110" class="card"/><text x="800" y="215" text-anchor="middle" class="boxhead">تحقیقی دعویٰ (Research claim)</text><text x="800" y="250" text-anchor="middle" class="body">ایک واضح، محدود اور قابلِ جانچ جملہ بنائیں</text><path d="M800 280 V325" class="line" marker-end="url(#arrow)"/>
+<rect x="100" y="350" width="430" height="150" class="card"/><text x="315" y="395" text-anchor="middle" class="boxhead">بنیادی متن</text><text x="315" y="435" text-anchor="middle" class="body">Primary text</text><text x="315" y="472" text-anchor="middle" class="small">تورات، مشناہ، تلمود</text>
+<rect x="585" y="350" width="430" height="150" class="card"/><text x="800" y="395" text-anchor="middle" class="boxhead">تشریح اور فقہی بحث</text><text x="800" y="435" text-anchor="middle" class="body">Interpretation / Halakhah</text><text x="800" y="472" text-anchor="middle" class="small">نامزد عالم، authority، زمانہ</text>
+<rect x="1070" y="350" width="430" height="150" class="card"/><text x="1285" y="395" text-anchor="middle" class="boxhead">رواج اور عملی زندگی</text><text x="1285" y="435" text-anchor="middle" class="body">Minhag / Lived practice</text><text x="1285" y="472" text-anchor="middle" class="small">جماعت، مقام، خاندان، ادارہ</text>
+<path d="M315 500 V555 H800 M800 500 V555 M1285 500 V555 H800" class="line"/><path d="M800 555 V605" class="line" marker-end="url(#arrow)"/>
+<rect x="250" y="630" width="1100" height="150" class="card"/><text x="800" y="680" text-anchor="middle" class="boxhead">جدید تحقیق (Modern research)</text><text x="800" y="722" text-anchor="middle" class="body">Sample • Method • Date • Place • Recruitment • Limitations</text><text x="800" y="755" text-anchor="middle" class="small">تحقیق اپنے نمونے اور طریقۂ کار کی حد تک نتیجہ دیتی ہے</text>
+<rect x="130" y="845" width="1340" height="170" rx="26" fill="#fff8e8" stroke="#b88b3a" stroke-width="3"/><text x="800" y="900" text-anchor="middle" class="boxhead">اہم اصول: ماخذ کی قسمیں ایک دوسرے کا بدل نہیں</text><text x="800" y="945" text-anchor="middle" class="body">ایک قدیم متن آج کے ہر گھر کے عمل کا ثبوت نہیں۔</text><text x="800" y="983" text-anchor="middle" class="body">ایک جماعت یا نمونہ تمام یہودیوں کی نمائندگی نہیں کرتا۔</text>
+</svg>
