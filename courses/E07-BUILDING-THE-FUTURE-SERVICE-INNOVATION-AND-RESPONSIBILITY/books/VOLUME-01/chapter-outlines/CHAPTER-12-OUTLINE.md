@@ -93,7 +93,7 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 - Source collation and human verification: Not started
 - Scholarly review: Not started
 - Educational review: Not started
-- Editorial review: Not started
+- First-pass coordinated outline/package review: completed 25 December 2026; independent editorial review: pending
 - Publication: Not started
 
 ## Editorial Notes
@@ -102,3 +102,6 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 - This outline is a structural proposal; the manuscript writer may refine subtopic wording but must preserve the chapter's purpose, objectives and boundaries, or document the change.
 - Cross-references to other chapters in this course and to other courses must be preserved (see the course architecture's overlap register).
 - Urdu is the primary manuscript language; Arabic for revealed texts; English supplementary (Master Project Charter language policy).
+- First-pass review found substantial coverage of all three topics and nine subtopics. A learner-directed method for analysing a documented contemporary youth-led initiative has been added, but a named and source-verified case example is still required before approval.
+- The manuscript must distinguish safeguarding requirements for ages 16–17 from arrangements for adults aged 18–30, and must keep mentor selection, training, supervision and independent complaint/referral procedures explicit.
+- First-pass review is not scholarly, safeguarding, educational or publication approval.
