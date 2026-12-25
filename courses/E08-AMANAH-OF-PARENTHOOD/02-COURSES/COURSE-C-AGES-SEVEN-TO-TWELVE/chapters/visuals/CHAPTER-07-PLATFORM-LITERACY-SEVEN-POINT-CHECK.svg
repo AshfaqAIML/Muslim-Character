@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" aria-labelledby="title desc">
+<title id="title">ڈیجیٹل پلیٹ فارم کی جانچ کے سات سوالات</title>
+<desc id="desc">Urdu-first diagram showing a seven-part platform literacy check: source, date/version, intended age, data and permissions, contacts, purchases and recommendations, and reporting/help routes. A final reminder says to check the current product documentation and distinguish unknown facts.</desc>
+<defs>
+<style>
+.bg{fill:#f6f8fb}.header{fill:#17324d}.panel{fill:#fff;stroke:#aebfce;stroke-width:3}.band{fill:#e8f0f6;stroke:#b8c8d6;stroke-width:2}
+.h1{font-family:'Noto Nastaliq Urdu','Noto Naskh Arabic',sans-serif;font-size:42px;font-weight:700;fill:#fff;text-anchor:middle}
+.sub{font-family:'Noto Naskh Arabic',sans-serif;font-size:22px;fill:#e5edf5;text-anchor:middle}
+.head{font-family:'Noto Nastaliq Urdu','Noto Naskh Arabic',sans-serif;font-size:30px;font-weight:700;fill:#17324d;text-anchor:end}
+.body{font-family:'Noto Naskh Arabic',sans-serif;font-size:22px;fill:#263746;text-anchor:end}
+.n{fill:#17324d}.nt{font-family:Arial,sans-serif;font-size:22px;font-weight:700;fill:#fff;text-anchor:middle}
+.foot{font-family:'Noto Naskh Arabic',sans-serif;font-size:22px;fill:#334e68;text-anchor:middle}
+</style>
+</defs>
+<rect class="bg" width="1600" height="1100"/>
+<rect class="header" width="1600" height="150"/>
+<text class="h1" x="800" y="72">ڈیجیٹل پلیٹ فارم کی جانچ کے سات سوالات</text>
+<text class="sub" x="800" y="118">نام یا مقبولیت سے نہیں؛ اصل ماخذ اور موجودہ معلومات سے فیصلہ کریں</text>
+
+<!-- Top row -->
+<g>
+<rect class="panel" x="55" y="190" width="470" height="245" rx="24"/>
+<circle class="n" cx="480" cy="230" r="27"/><text class="nt" x="480" y="238">1</text>
+<text class="head" x="470" y="293">اصل ماخذ کون ہے؟</text>
+<text class="body" x="470" y="345"><tspan x="470">کمپنی کی سرکاری دستاویز یا</tspan><tspan x="470" dy="35">صرف اشتہار/کسی کی رائے؟</tspan></text>
+</g>
+<g>
+<rect class="panel" x="565" y="190" width="470" height="245" rx="24"/>
+<circle class="n" cx="990" cy="230" r="27"/><text class="nt" x="990" y="238">2</text>
+<text class="head" x="980" y="293">تاریخ اور ورژن؟</text>
+<text class="body" x="980" y="345"><tspan x="980">معلومات کب تازہ ہوئیں؟</tspan><tspan x="980" dy="35">کیا یہی فیچر موجودہ ورژن میں ہے؟</tspan></text>
+</g>
+<g>
+<rect class="panel" x="1075" y="190" width="470" height="245" rx="24"/>
+<circle class="n" cx="1500" cy="230" r="27"/><text class="nt" x="1500" y="238">3</text>
+<text class="head" x="1490" y="293">کس عمر کے لیے؟</text>
+<text class="body" x="1490" y="345"><tspan x="1490">کیا خدمت بچوں کے لیے ہے؟</tspan><tspan x="1490" dy="35">عمر اور اکاؤنٹ کی شرائط کیا ہیں؟</tspan></text>
+</g>
+
+<!-- Middle row -->
+<g>
+<rect class="panel" x="55" y="475" width="470" height="245" rx="24"/>
+<circle class="n" cx="480" cy="515" r="27"/><text class="nt" x="480" y="523">4</text>
+<text class="head" x="470" y="578">ڈیٹا اور اجازتیں؟</text>
+<text class="body" x="470" y="630"><tspan x="470">مقام، تصاویر، مائیکروفون،</tspan><tspan x="470" dy="35">کیمرہ یا رابطے کیوں درکار ہیں؟</tspan></text>
+</g>
+<g>
+<rect class="panel" x="565" y="475" width="470" height="245" rx="24"/>
+<circle class="n" cx="990" cy="515" r="27"/><text class="nt" x="990" y="523">5</text>
+<text class="head" x="980" y="578">رابطہ کون کر سکتا ہے؟</text>
+<text class="body" x="980" y="630"><tspan x="980">پیغام، دعوت یا وائس چیٹ</tspan><tspan x="980" dy="35">کس کے لیے کھلی ہے؟</tspan></text>
+</g>
+<g>
+<rect class="panel" x="1075" y="475" width="470" height="245" rx="24"/>
+<circle class="n" cx="1500" cy="515" r="27"/><text class="nt" x="1500" y="523">6</text>
+<text class="head" x="1490" y="578">خرچ اور مواد؟</text>
+<text class="body" x="1490" y="630"><tspan x="1490">خریداری، اشتہار اور تجویزاتی</tspan><tspan x="1490" dy="35">مواد کیسے کام کرتے ہیں؟</tspan></text>
+</g>
+
+<!-- Bottom -->
+<g>
+<rect class="panel" x="300" y="760" width="1000" height="190" rx="24"/>
+<circle class="n" cx="1235" cy="800" r="27"/><text class="nt" x="1235" y="808">7</text>
+<text class="head" x="1195" y="855">مدد اور رپورٹ کہاں ہے؟</text>
+<text class="body" x="1195" y="900"><tspan x="1195">بلاک، رپورٹ، شکایت یا مدد کا موجودہ راستہ معلوم کریں۔</tspan></text>
+</g>
+
+<rect class="band" x="55" y="985" width="1490" height="80" rx="18"/>
+<text class="foot" x="800" y="1034">اگر تاریخ، ورژن یا فیچر کی تصدیق نہ ہو سکے تو اسے معلوم حقیقت کے طور پر نہ لکھیں۔</text>
+</svg>
