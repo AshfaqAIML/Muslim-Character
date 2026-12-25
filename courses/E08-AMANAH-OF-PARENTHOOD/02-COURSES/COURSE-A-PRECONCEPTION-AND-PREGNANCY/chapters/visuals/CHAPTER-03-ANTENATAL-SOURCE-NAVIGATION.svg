@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1120" viewBox="0 0 1600 1120" role="img" aria-labelledby="title desc">
+<title id="title">Antenatal source navigation - seven questions</title>
+<desc id="desc">Seven steps for appraising an antenatal information source: issuer, date, audience, geography, purpose, evidence and next step.</desc>
+<defs><style>
+.bg{fill:#f7f5f0}.card{fill:#fff;stroke:#41566f;stroke-width:3}.num{fill:#17324d}.numtxt{font:700 34px sans-serif;fill:#fff;text-anchor:middle}.en{font:700 26px sans-serif;fill:#17324d;text-anchor:middle}.ur{font:30px 'Noto Nastaliq Urdu',serif;fill:#2b3440;text-anchor:middle;direction:rtl;unicode-bidi:plaintext}.small{font:20px sans-serif;fill:#4b5968;text-anchor:middle}.arrow{stroke:#74889a;stroke-width:5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+</style></defs>
+<rect class="bg" width="1600" height="1120" rx="26"/>
+<text x="800" y="72" class="en">ANTENATAL INFORMATION: CHECK BEFORE YOU SHARE</text>
+<text x="800" y="133" class="ur">معلومات شیئر کرنے سے پہلے سات سوال</text>
+<g transform="translate(65,205)">
+<rect class="card" x="0" y="0" width="440" height="220" rx="24"/><circle class="num" cx="55" cy="55" r="32"/><text class="numtxt" x="55" y="67">1</text><text class="en" x="220" y="76">ISSUER</text><text class="ur" x="220" y="133">ناشر کون ہے؟</text><text class="small" x="220" y="181">Official body, author, conflict?</text>
+<rect class="card" x="500" y="0" width="440" height="220" rx="24"/><circle class="num" cx="555" cy="55" r="32"/><text class="numtxt" x="555" y="67">2</text><text class="en" x="720" y="76">DATE / VERSION</text><text class="ur" x="720" y="133">تاریخ اور ورژن؟</text><text class="small" x="720" y="181">Issued, updated, superseded?</text>
+<rect class="card" x="1000" y="0" width="440" height="220" rx="24"/><circle class="num" cx="1055" cy="55" r="32"/><text class="numtxt" x="1055" y="67">3</text><text class="en" x="1220" y="76">AUDIENCE</text><text class="ur" x="1220" y="133">یہ کس کے لیے ہے؟</text><text class="small" x="1220" y="181">Public, worker, or specific group?</text>
+<rect class="card" x="0" y="300" width="440" height="220" rx="24"/><circle class="num" cx="55" cy="355" r="32"/><text class="numtxt" x="55" y="367">4</text><text class="en" x="220" y="376">GEOGRAPHY</text><text class="ur" x="220" y="433">کس علاقے کے لیے؟</text><text class="small" x="220" y="481">Global, national, state, facility?</text>
+<rect class="card" x="500" y="300" width="440" height="220" rx="24"/><circle class="num" cx="555" cy="355" r="32"/><text class="numtxt" x="555" y="367">5</text><text class="en" x="720" y="376">PURPOSE</text><text class="ur" x="720" y="433">مقصد یا دعویٰ؟</text><text class="small" x="720" y="481">Education, policy, evidence, promotion?</text>
+<rect class="card" x="1000" y="300" width="440" height="220" rx="24"/><circle class="num" cx="1055" cy="355" r="32"/><text class="numtxt" x="1055" y="367">6</text><text class="en" x="1220" y="376">EVIDENCE / LIMITS</text><text class="ur" x="1220" y="433">شواہد اور حدود؟</text><text class="small" x="1220" y="481">References, uncertainty, missing detail?</text>
+<rect class="card" x="500" y="600" width="440" height="220" rx="24"/><circle class="num" cx="555" cy="655" r="32"/><text class="numtxt" x="555" y="667">7</text><text class="en" x="720" y="676">NEXT STEP</text><text class="ur" x="720" y="733">اگلا قدم کیا ہے؟</text><text class="small" x="720" y="781">Verify locally or ask the care team?</text>
+</g>
+<rect x="250" y="1095" width="1100" height="2" fill="#c5ced6"/>
+<text x="800" y="1075" class="small">A teaching checklist - not a clinical decision or scoring tool.</text>
+</svg>
