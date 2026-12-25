@@ -69,3 +69,18 @@
 - [ ] D-04 — approve the proposed Parts grouping; remains OPEN.
 
 **Current package limits:** Learner manuscript, separate instructor answer key, preliminary source register, package README, pending-work checklist and two standalone SVG source files are committed. DOCX/PDF editions, browser/print visual approval, formal accessibility conformance, legal/fiqh review and LMS/CMS integration have not been completed or claimed.
+
+## First-pass coordinated review — 25 December 2026
+
+- [x] First-pass outline/package review recorded in [CHAPTER-10-REVIEW-AND-QA.md](../reviews/CHAPTER-10-REVIEW-AND-QA.md).
+- [x] Confirmed both SVG assets exist and both relative image references appear in the learner manuscript.
+- [x] Clarified the E05/E06/E07 boundary in the learner manuscript.
+- [ ] Confirm the E05/E06 overlap wording against the current master course architecture if those architectures change.
+- [ ] Validate both SVGs with an XML parser, render at native size and visually inspect; then conduct browser/print/RTL/accessibility review.
+- [ ] Pilot the institution diagnosis sheet and one-contribution activity; check learner comprehension and marking fairness.
+- [ ] Check the 100-point instructor rubric against the course-level weighting in the Master Curriculum Catalogue.
+- [ ] Complete qualified Hanafi/Ahl-e-Sunnat, Hadith, waqf, local legal, governance, financial, volunteer/employment, insurance, safeguarding, education and Urdu reviews.
+- [ ] Verify the full modern source texts, publication versions, methods, dates, populations, jurisdictional scope and limitations before changing any UNVERIFIED entry.
+- [ ] Produce learner/instructor DOCX and PDF, inspect every page, integrate into LMS/CMS, and obtain independent publication approval.
+
+**Decision:** The first-pass review is not approval. All source entries remain UNVERIFIED; no religious, legal, financial, governance, volunteer-safeguarding, educational, technical or publication clearance is claimed.
