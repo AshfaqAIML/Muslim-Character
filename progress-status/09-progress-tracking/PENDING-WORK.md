@@ -1,3 +1,25 @@
+# E06 — Chapter 10 source, scholarly and production work
+
+**Financial Accountability and Public Resources — مالی جواب دہی اور عوامی وسائل** now has an initial seven-file Urdu-first working package in the proposed E06 Volume I workspace. The learner manuscript embeds the Treasury Categories Chart and Governance Audit Checklist; separate instructor key, preliminary source register, README and pending-work checklist are present.
+
+The chapter distinguishes bayt al-māl as a legal/fiscal concept from changing historical administrative practices. Zakah, voluntary sadaqah, kharaj, jizyah, ʿushr, fayʾ, ghanīmah/khums, waqf and public property are not treated as interchangeable funds. The Sunan Abi Dawud 3477 commons report remains a source locator, not a complete rule for all natural resources. Historical stipends are not equated with modern salaries; public works could have multiple funding sources. Contemporary charity controls are identified as modern applications; Charity Commission sources are England/Wales comparative guidance, not Indian law.
+
+**E06 progress after Chapter 10:** 9/16 learner manuscripts, 9/16 instructor keys, 9/16 preliminary source registers, 18 SVG working assets and 0 approved manuscripts. Chapter 01 remains outside the count until integrated/read back from main. All 11 substantive source leads, five Qur'anic locators and one Hadith locator for Chapter 10 remain UNVERIFIED. Source collation, Hanafi/Ahl-e-Sunnat, public-finance and waqf review, contemporary nonprofit governance, local Indian legal/accounting review, education/Urdu/safeguarding review, SVG browser RTL/mobile/print/accessibility QA, DOCX/PDF and website/CMS integration remain open.
+
+- [ ] Collate five Qur'anic locators against a selected printed Mushaf, translation and tafsir.
+- [ ] Collate Sunan Abi Dawud 3477, all relevant isnad routes, grading, printed edition and fiqh commentary.
+- [ ] Collate Abu Yusuf, Abu Ubayd and al-Mawardi in selected printed editions.
+- [ ] Review Hasan-uz-Zaman, Ziauddin Ahmad, the 2025 Springer finance chapter, Mestyan/Nori (2022) and Atçıl/Markiewicz (2024) against their cited primary materials.
+- [ ] Review the distinction between zakah, voluntary sadaqah, kharaj, jizyah, ʿushr, fayʾ, ghanīmah/khums, waqf and public property with qualified Hanafi/Ahl-e-Sunnat scholars.
+- [ ] Obtain qualified waqf and Islamic public-finance historian review.
+- [ ] Review charity controls and restricted funds with a contemporary nonprofit-finance specialist; confirm local Indian legal/accounting application independently.
+- [ ] Complete educational, Urdu, safeguarding/privacy and editorial review.
+- [ ] Render both SVGs and inspect RTL shaping, font fallback, mobile, print, contrast and assistive access.
+- [ ] Integrate into DOCX/PDF and website/CMS only through approved pipelines, with actual tests and evidence.
+- [ ] Keep Chapter 10 an unapproved working draft until the human review gates are recorded.
+
+---
+
 # E06 — Chapter 09 source, scholarly and production work
 
 **Justice and Legal Responsibilities — عدالتی انصاف اور قانونی ذمہ داریاں** now has an initial seven-file Urdu-first working package in the proposed E06 Volume I workspace. The learner manuscript embeds the Judiciary Principles Poster and Case Evidence Worksheet; separate instructor key, preliminary source register, README and pending-work checklist are present.

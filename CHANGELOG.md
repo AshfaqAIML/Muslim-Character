@@ -1,3 +1,17 @@
+## 25 December 2026 — E06 Chapter 10 initial Urdu-first working package
+
+- Added **Financial Accountability and Public Resources (مالی جواب دہی اور عوامی وسائل)** as an initial Urdu-first learner manuscript, separate instructor answer key, preliminary source register, package README, pending-work checklist and two original non-depictive SVG working assets: **Treasury Categories Chart** and **Governance Audit Checklist**. Both SVGs are stored under `visuals/` and embedded in the learner manuscript with relative paths, descriptive alt text and captions.
+- Followed the controlling outline: bayt al-māl categories; public commons and ruler's personal wealth; salary fairness, stipends and welfare; roads, bridges and caravanserais; charity governance, conflict of interest, and donor/manager accountability.
+- Distinguished the legal/fiscal concept of bayt al-māl from changing historical administrative practice. Avoided treating zakah, voluntary sadaqah, kharaj, jizyah, ʿushr, fayʾ, ghanīmah/khums, waqf and public property as interchangeable or unrestricted funds.
+- Included Sunan Abi Dawud 3477 only as a research locator for commons; no wording is quoted and no universal modern resource rule is inferred. Historical stipends are not equated with modern salary grades. Public works are not attributed to one universal funding source.
+- Added contemporary charity controls covering restricted funds, approvals, segregation of duties, procurement, assets, audit, conflicts of interest and beneficiary privacy. Charity Commission guidance is clearly labelled England/Wales comparative material, not Indian law.
+- Used Qur'anic locators 4:58, 9:60, 8:41, 59:7 and 4:135 without reproducing unverified Arabic or translation. All 11 substantive source leads, five Qur'anic locators and one Hadith locator remain **UNVERIFIED**.
+- Updated the Chapter 10 outline, Volume I chapter index, E06 README and architecture, book specification, consolidated chapters outline, root courses directory, central course-status dashboard, architecture tracker, pending-work ledger, master architecture and changelog.
+- **E06 repository first-draft count after Chapter 10:** 9/16 learner manuscripts, 9/16 instructor keys, 9/16 preliminary source registers and 18 SVG working assets; approved manuscripts: **0**. Chapter 01 remains unintegrated and excluded from the count.
+- Qualified Hanafi/Ahl-e-Sunnat, Islamic public-finance, waqf, historical, contemporary nonprofit governance, local legal/accounting, educational, Urdu proofreading, safeguarding/privacy, SVG browser RTL/mobile/print/accessibility, editorial and publication reviews remain OPEN. No DOCX/PDF or website/CMS integration is claimed. This is an initial working draft, not scholarly approval.
+
+---
+
 ## 25 December 2026 — E06 Chapter 09 initial Urdu-first working package
 
 - Added **Justice and Legal Responsibilities (عدالتی انصاف اور قانونی ذمہ داریاں)** as an initial Urdu-first learner manuscript, separate instructor answer key, preliminary source register, package README, pending-work checklist and two original non-depictive SVG working assets: **Judiciary Principles Poster** and **Case Evidence Worksheet**. Both SVGs are stored under `visuals/` and embedded in the learner manuscript with relative paths, descriptive alt text and captions.

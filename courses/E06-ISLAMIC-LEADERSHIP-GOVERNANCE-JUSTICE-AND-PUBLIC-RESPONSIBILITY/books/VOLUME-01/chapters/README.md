@@ -233,3 +233,28 @@ Chapter 09 focuses on qadi standards and ethics, fair hearing, evidence, judicia
 - DOCX/PDF and website/CMS integration: not performed.
 
 **E06 repository first-draft count after Chapter 09:** 8/16 learner manuscripts; 8/16 instructor keys; 8/16 preliminary source registers; 16 SVG working assets; 0 approved manuscripts. Chapter 01 remains outside the count until integrated and verified from main.
+
+## Chapter 10 deliverables
+
+- Learner manuscript: [CHAPTER-10-FINANCIAL-ACCOUNTABILITY-AND-PUBLIC-RESOURCES.md](CHAPTER-10-FINANCIAL-ACCOUNTABILITY-AND-PUBLIC-RESOURCES.md)
+- Instructor answer key: [CHAPTER-10-ANSWER-KEY.md](answer-keys/CHAPTER-10-ANSWER-KEY.md)
+- Preliminary source register: [CHAPTER-10-SOURCE-REGISTER.md](source-registers/CHAPTER-10-SOURCE-REGISTER.md)
+- Visuals: [Treasury Categories Chart](visuals/CHAPTER-10-TREASURY-CATEGORIES-CHART.svg) and [Governance Audit Checklist](visuals/CHAPTER-10-GOVERNANCE-AUDIT-CHECKLIST.svg)
+- Package README: [CHAPTER-10-README.md](CHAPTER-10-README.md)
+- Pending-work checklist: [CHAPTER-10-PENDING-WORK.md](pending-work/CHAPTER-10-PENDING-WORK.md)
+
+## Chapter 10 scope controls
+
+Chapter 10 concentrates on public money, fiscal categories, treasury and public-property distinctions, stipends/welfare, public works, and present-day charity governance. It preserves Chapter 05's general accountability framework and Chapter 08's institutional survey. Zakah, voluntary sadaqah, kharaj, jizyah, ʿushr, fayʾ, ghanīmah/khums, waqf and public property are not treated as interchangeable funds. Bayt al-māl as legal doctrine is separated from variable historical administrative practice. The commons report remains a research locator rather than a complete modern resource-law formula. Historical stipends are not equated with salary grids; public works had multiple possible funding sources. Charity audit exercises use public documents only; UK guidance is identified as England/Wales comparative material, not Indian law.
+
+## Chapter 10 production state
+
+- Learner manuscript and separate instructor key: initial Urdu-first drafts committed.
+- Preliminary source register: 11 substantive source leads, 5 Qur'anic locators and 1 Hadith locator; all UNVERIFIED.
+- Two original SVG working assets: both embedded in learner manuscript.
+- Approved manuscripts: 0.
+- Printed-source collation and qualified review: open.
+- SVG browser/RTL/mobile/print/accessibility QA: open.
+- DOCX/PDF and website/CMS integration: not performed.
+
+**E06 repository first-draft count after Chapter 10:** 9/16 learner manuscripts; 9/16 instructor keys; 9/16 preliminary source registers; 18 SVG working assets; 0 approved manuscripts. Chapter 01 remains outside the count until integrated and read back from main.

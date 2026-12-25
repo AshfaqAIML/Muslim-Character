@@ -2,7 +2,7 @@
 
 **School E — Islamic Civilisation, Leadership and the Future** · Permanent course ID E06
 
-This is the E06 course architecture and manuscript workspace. The course has 16 controlling chapter outlines. **Chapters 02–09 now have initial Urdu-first working packages**; the other chapters remain at their documented planning stages. No manuscript has been approved or published.
+This is the E06 course architecture and manuscript workspace. The course has 16 controlling chapter outlines. **Chapters 02–10 now have initial Urdu-first working packages**; the other chapters remain at their documented planning stages. No manuscript has been approved or published.
 
 ## Documents
 
@@ -18,7 +18,7 @@ This is the E06 course architecture and manuscript workspace. The course has 16 
 - Planned volumes: 1 · Planned chapters: 16
 - Target age: 17+ · Prerequisites: A03, B01, D01 and E01
 - Language: Urdu-first; Arabic source text only after verification; limited English support
-- Current first-draft repository count: 8/16 learner manuscripts; 0 approved manuscripts
+- Current first-draft repository count: 9/16 learner manuscripts; 0 approved manuscripts
 - Chapter 02 package: learner manuscript, separate answer key, preliminary source register, two SVG working assets, README and pending-work checklist
 - Chapter 03 package: learner manuscript, separate answer key, preliminary source register, two SVG working assets, README and pending-work checklist
 - Chapter 04 package: learner manuscript, separate answer key, preliminary source register, two SVG working assets embedded in the learner manuscript, README and pending-work checklist
@@ -27,7 +27,7 @@ This is the E06 course architecture and manuscript workspace. The course has 16 
 - Chapter 07 package: learner manuscript, separate answer key, preliminary source register, two SVG working assets embedded in the learner manuscript, README and pending-work checklist
 - Chapter 08 package: learner manuscript, separate answer key, preliminary source register, two SVG working assets embedded in the learner manuscript, README and pending-work checklist
 - Chapter 01: previously reported as prepared in the conversation handoff, but no committed package was found in the master-branch read-back; it is not included in repository counts until integrated and verified.
-- Status: **In progress — initial Chapter 02–09 working packages; all source and review gates remain open**
+- Status: **In progress — initial Chapter 02–10 working packages; all source and review gates remain open**
 
 ## Writing and review rules
 
@@ -123,4 +123,16 @@ This is the E06 course architecture and manuscript workspace. The course has 16 
 - All 11 substantive source records and four Qur'anic locators remain UNVERIFIED. No Hadith wording is quoted.
 - Specialist Hanafi/Ahl-e-Sunnat, Islamic legal history, comparative law, educational, Urdu, safeguarding, visual accessibility and publication review remain open.
 - SVGs are embedded in the learner manuscript; actual browser RTL/mobile/print/accessibility QA remains open.
+- DOCX/PDF and website/CMS integration have not been performed.
+
+## Chapter 10 review state
+
+- Chapter 10 distinguishes the legal concept of bayt al-māl from specific fiscal offices and administrative practices across time.
+- Zakah, voluntary sadaqah, kharaj, jizyah, ʿushr, fayʾ, ghanīmah/khums, waqf and public property are treated as distinct categories with different sources and restrictions.
+- The Sunan Abi Dawud 3477 commons report is a research locator; its sanad, grading, selected edition and school-specific application remain open for review.
+- Historical stipends and public works are not represented as a universal modern salary or state-budget model.
+- Contemporary charity controls include restricted funds, dual approvals, procurement, asset registers, audit, conflict disclosure and privacy; UK Charity Commission references are comparative England/Wales material only.
+- All 11 substantive source leads, five Qur'anic locators and one Hadith locator remain UNVERIFIED.
+- Specialist Hanafi/Ahl-e-Sunnat, Islamic public finance, waqf, historical, nonprofit governance, educational, Urdu, safeguarding and publication review remain open.
+- Both SVGs are embedded in the learner manuscript; actual browser RTL/mobile/print/accessibility QA remains open.
 - DOCX/PDF and website/CMS integration have not been performed.

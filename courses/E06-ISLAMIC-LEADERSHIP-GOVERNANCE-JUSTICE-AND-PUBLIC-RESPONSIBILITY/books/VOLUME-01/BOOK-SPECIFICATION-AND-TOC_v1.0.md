@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Initial Urdu-first working drafts exist for Chapters 02–09; the book remains in progress.** Each chapter has a learner manuscript, separate instructor key, preliminary source register, two SVG working assets, README and pending-work checklist. Other chapters remain at their documented planning stages. Nothing on this page or in either chapter package has been approved by qualified scholars; religious references require printed-source collation and human review.
+**Status: Initial Urdu-first working drafts exist for Chapters 02–10; the book remains in progress.** Each chapter has a learner manuscript, separate instructor key, preliminary source register, two SVG working assets, README and pending-work checklist. Other chapters remain at their documented planning stages. Nothing on this page or in either chapter package has been approved by qualified scholars; religious references require printed-source collation and human review.
 
 ## Book Identity
 
@@ -91,3 +91,9 @@ The chapter-to-volume allocation above is a **new editorial proposal** (decision
 Chapter 09 concentrates on judicial standards, the qadi's ethics, fair hearing, evidence, oversight and historically bounded case studies. It distinguishes the qadi from a mufti and an arbitrator; separates judicial independence in decision-making from institutional appointment and removal; and does not equate maẓālim or medieval review with a modern appeal hierarchy. Non-Muslim court access and testimony rules varied among schools, regions and periods. The Fez 1881 case is one specific Moroccan/Mālikī example. The ʿAlī/Shurayḥ shield narrative remains a source-critical lead, while the outline's Abu Yusuf example and “letter tradition” require exact source identification.
 
 The Chapter 09 learner manuscript, separate instructor key, preliminary source register, two embedded SVG working assets, README and pending-work checklist are committed as an initial package. All 11 substantive source records and four Qur'anic locators remain UNVERIFIED. Printed-source collation, qualified review, SVG rendering/accessibility QA, DOCX/PDF generation and website/CMS integration remain open. No manuscript is approved.
+
+## Chapter 10 scope and production status
+
+Chapter 10 covers the classification and permitted use of public financial resources, the historical and legal concept of bayt al-māl, public commons, separation of ruler's private wealth from public funds, salary/stipend and welfare arrangements, public works, and contemporary charity governance. It distinguishes zakah, voluntary sadaqah, kharaj, jizyah, ʿushr, fayʾ, ghanīmah/khums, waqf and public property. It does not treat these as freely interchangeable funds. Bayt al-māl as normative doctrine is separated from changing historical treasury and administrative practices. Historical ʿaṭāʾ is not equated with a modern salary scale; state, waqf, private and local funding may all appear in public works history. Contemporary charity governance is a modern application, not a claim that historic institutions were identical to present-day NGOs.
+
+The Chapter 10 learner manuscript, separate instructor key, preliminary source register, two SVG working assets, README and pending-work checklist form an initial package. Both SVGs are stored separately and embedded within the learner manuscript. The source register contains 11 substantive source leads, five Qur'anic locators and one Hadith locator; all remain UNVERIFIED. Printed-source collation, qualified reviews, actual SVG rendering/accessibility QA, DOCX/PDF and website/CMS integration remain open. No manuscript is approved.

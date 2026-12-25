@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1200" viewBox="0 0 1600 1200" role="img" aria-labelledby="title desc">
+  <title id="title">مالی وسائل کی اقسام اور ان کی حدود</title>
+  <desc id="desc">تعلیمی چارٹ جو زکوٰۃ، صدقات، فَے، غنیمت، خراج، وقف، اور عوامی املاک کو الگ خانوں میں دکھاتا ہے اور یاددہانی کراتا ہے کہ ہر فنڈ کی شرط اور مصرف الگ جانچا جائے۔</desc>
+  <defs>
+    <style>
+      .bg{fill:#f6f3eb}.ink{fill:#1d2b32}.muted{fill:#52636a}.card{fill:#fff;stroke:#9aa9aa;stroke-width:3}
+      .head{fill:#dce9e2;stroke:#527567;stroke-width:3}.warn{fill:#f6e9d8;stroke:#a77b42;stroke-width:3}
+      .urdu{font-family:"Noto Naskh Arabic","Noto Sans Arabic",serif;fill:#1d2b32}.en{font-family:Arial,sans-serif;fill:#52636a}
+      .rule{stroke:#91a09e;stroke-width:4;fill:none;stroke-linecap:round}
+    </style>
+  </defs>
+  <rect class="bg" width="1600" height="1200"/>
+  <text x="800" y="82" text-anchor="middle" class="urdu" font-size="49" font-weight="700">مالی وسائل کی اقسام اور ان کی حدود</text>
+  <text x="800" y="128" text-anchor="middle" class="en" font-size="23">Classify the source, rights and permitted use before spending</text>
+  <rect x="365" y="165" width="870" height="128" rx="22" class="head"/>
+  <text x="800" y="214" text-anchor="middle" class="urdu" font-size="36" font-weight="700">پہلا سوال: یہ مال کس ذریعے سے آیا؟</text>
+  <text x="800" y="260" text-anchor="middle" class="en" font-size="21">Origin • ownership/right • restriction • authorised decision</text>
+  <path class="rule" d="M800 293 V340 M205 340 H1395 M205 340 V385 M602 340 V385 M998 340 V385 M1395 340 V385"/>
+  <rect x="50" y="385" width="310" height="235" rx="18" class="card"/>
+  <text x="205" y="432" text-anchor="middle" class="urdu" font-size="34" font-weight="700">زکوٰۃ</text>
+  <text x="205" y="479" text-anchor="middle" class="urdu" font-size="25">واجب مالی عبادت</text>
+  <text x="205" y="520" text-anchor="middle" class="urdu" font-size="22">متعیّن مصارف</text>
+  <text x="205" y="571" text-anchor="middle" class="en" font-size="18">Zakah • Q-02</text>
+  <rect x="445" y="385" width="310" height="235" rx="18" class="card"/>
+  <text x="600" y="432" text-anchor="middle" class="urdu" font-size="34" font-weight="700">صدقہ</text>
+  <text x="600" y="479" text-anchor="middle" class="urdu" font-size="25">نفلی خیرات / عطیہ</text>
+  <text x="600" y="520" text-anchor="middle" class="urdu" font-size="22">شرط اور مقصد دیکھیں</text>
+  <text x="600" y="571" text-anchor="middle" class="en" font-size="18">Voluntary giving • donor terms</text>
+  <rect x="840" y="385" width="310" height="235" rx="18" class="card"/>
+  <text x="995" y="432" text-anchor="middle" class="urdu" font-size="34" font-weight="700">فَے اور غنیمت</text>
+  <text x="995" y="479" text-anchor="middle" class="urdu" font-size="25">مخصوص تاریخی/فقہی</text>
+  <text x="995" y="520" text-anchor="middle" class="urdu" font-size="22">حالات اور قواعد</text>
+  <text x="995" y="571" text-anchor="middle" class="en" font-size="18">Fayʾ • Ghanimah • Q-03/04</text>
+  <rect x="1235" y="385" width="310" height="235" rx="18" class="card"/>
+  <text x="1390" y="432" text-anchor="middle" class="urdu" font-size="34" font-weight="700">خراج اور جزیہ</text>
+  <text x="1390" y="479" text-anchor="middle" class="urdu" font-size="25">تاریخی محصولات</text>
+  <text x="1390" y="520" text-anchor="middle" class="urdu" font-size="22">دور، زمین اور قانون</text>
+  <text x="1390" y="571" text-anchor="middle" class="en" font-size="18">Historical fiscal categories</text>
+  <path class="rule" d="M205 620 V670 M600 620 V670 M995 620 V670 M1390 620 V670"/>
+  <rect x="205" y="670" width="390" height="205" rx="18" class="card"/>
+  <text x="400" y="719" text-anchor="middle" class="urdu" font-size="35" font-weight="700">وقف</text>
+  <text x="400" y="767" text-anchor="middle" class="urdu" font-size="25">اصل مال مخصوص</text>
+  <text x="400" y="810" text-anchor="middle" class="urdu" font-size="22">آمدنی وقف نامے کے تحت</text>
+  <text x="400" y="847" text-anchor="middle" class="en" font-size="18">Waqf • deed and beneficiary rules</text>
+  <rect x="695" y="670" width="390" height="205" rx="18" class="card"/>
+  <text x="890" y="719" text-anchor="middle" class="urdu" font-size="35" font-weight="700">عوامی املاک</text>
+  <text x="890" y="767" text-anchor="middle" class="urdu" font-size="25">اجتماعی حق / استعمال</text>
+  <text x="890" y="810" text-anchor="middle" class="urdu" font-size="22">ملکیت اور رسائی الگ سوال</text>
+  <text x="890" y="847" text-anchor="middle" class="en" font-size="18">Commons • Q-05 / H-01</text>
+  <rect x="1185" y="670" width="360" height="205" rx="18" class="head"/>
+  <text x="1365" y="719" text-anchor="middle" class="urdu" font-size="35" font-weight="700">پھر جانچیں</text>
+  <text x="1365" y="767" text-anchor="middle" class="urdu" font-size="24">حق دار، مصرف، اختیار</text>
+  <text x="1365" y="810" text-anchor="middle" class="urdu" font-size="22">اور ثبوتِ خرچ</text>
+  <text x="1365" y="847" text-anchor="middle" class="en" font-size="18">Before any disbursement</text>
+  <rect x="145" y="940" width="1310" height="170" rx="22" class="warn"/>
+  <text x="800" y="992" text-anchor="middle" class="urdu" font-size="32" font-weight="700">اہم احتیاط</text>
+  <text x="800" y="1043" text-anchor="middle" class="urdu" font-size="25">یہ تعلیمی نقشہ ہے؛ مکمل فقہی درجہ بندی نہیں۔</text>
+  <text x="800" y="1081" text-anchor="middle" class="urdu" font-size="23">ہر category کی شرائط منتخب فقہی مکتب، زمانے اور معتبر ماخذ سے جانچیں۔</text>
+</svg>

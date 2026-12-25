@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1200" viewBox="0 0 1600 1200" role="img" aria-labelledby="title desc">
+  <title id="title">خیراتی ادارے کا مالی نظم اور جواب دہی</title>
+  <desc id="desc">ایک آٹھ مرحلوں کی audit checklist جو عطیہ، فنڈ کی پابندی، منظوری، خریداری، اثاثوں، حساب، نگرانی اور اصلاح کو جانچنے میں مدد دیتی ہے۔</desc>
+  <defs>
+    <style>
+      .bg{fill:#f6f3eb}.ink{fill:#1d2b32}.muted{fill:#52636a}.card{fill:#fff;stroke:#97a7a7;stroke-width:3}
+      .head{fill:#dce9e2;stroke:#527567;stroke-width:3}.last{fill:#f4e8d7;stroke:#a77b42;stroke-width:3}
+      .urdu{font-family:"Noto Naskh Arabic","Noto Sans Arabic",serif;fill:#1d2b32}.en{font-family:Arial,sans-serif;fill:#52636a}
+      .rule{stroke:#91a09e;stroke-width:4;fill:none;stroke-linecap:round}
+    </style>
+  </defs>
+  <rect class="bg" width="1600" height="1200"/>
+  <text x="800" y="80" text-anchor="middle" class="urdu" font-size="48" font-weight="700">خیراتی ادارے کا مالی نظم اور جواب دہی</text>
+  <text x="800" y="126" text-anchor="middle" class="en" font-size="23">Eight governance checks for a proportionate charity audit</text>
+  <rect x="500" y="165" width="600" height="100" rx="18" class="head"/>
+  <text x="800" y="226" text-anchor="middle" class="urdu" font-size="35" font-weight="700">فنڈ کا ماخذ اور مقصد معلوم کریں</text>
+  <path class="rule" d="M800 265 V315 M200 315 H1400 M200 315 V355 M600 315 V355 M1000 315 V355 M1400 315 V355"/>
+  <g>
+    <rect x="55" y="355" width="290" height="205" rx="18" class="card"/>
+    <text x="200" y="401" text-anchor="middle" class="urdu" font-size="33" font-weight="700">1 — عطیہ اور فنڈ</text>
+    <text x="200" y="452" text-anchor="middle" class="urdu" font-size="23">ماخذ، شرط اور مقصد</text>
+    <text x="200" y="495" text-anchor="middle" class="urdu" font-size="22">الگ درج ہے؟</text>
+    <text x="200" y="535" text-anchor="middle" class="en" font-size="18">Donor terms and fund coding</text>
+    <rect x="455" y="355" width="290" height="205" rx="18" class="card"/>
+    <text x="600" y="401" text-anchor="middle" class="urdu" font-size="33" font-weight="700">2 — منظوری</text>
+    <text x="600" y="452" text-anchor="middle" class="urdu" font-size="23">دوہری منظوری اور</text>
+    <text x="600" y="495" text-anchor="middle" class="urdu" font-size="22">کام کی تقسیم؟</text>
+    <text x="600" y="535" text-anchor="middle" class="en" font-size="18">Authorisation and segregation</text>
+    <rect x="855" y="355" width="290" height="205" rx="18" class="card"/>
+    <text x="1000" y="401" text-anchor="middle" class="urdu" font-size="33" font-weight="700">3 — خریداری</text>
+    <text x="1000" y="452" text-anchor="middle" class="urdu" font-size="23">Quotation، قیمت اور</text>
+    <text x="1000" y="495" text-anchor="middle" class="urdu" font-size="22">تعارضِ مفاد؟</text>
+    <text x="1000" y="535" text-anchor="middle" class="en" font-size="18">Procurement and disclosure</text>
+    <rect x="1255" y="355" width="290" height="205" rx="18" class="card"/>
+    <text x="1400" y="401" text-anchor="middle" class="urdu" font-size="33" font-weight="700">4 — اثاثے</text>
+    <text x="1400" y="452" text-anchor="middle" class="urdu" font-size="23">گاڑی، سامان، زمین</text>
+    <text x="1400" y="495" text-anchor="middle" class="urdu" font-size="22">اور custodian؟</text>
+    <text x="1400" y="535" text-anchor="middle" class="en" font-size="18">Asset register and control</text>
+  </g>
+  <path class="rule" d="M200 560 V620 M600 560 V620 M1000 560 V620 M1400 560 V620 M200 620 H1400 M200 620 V665 M600 620 V665 M1000 620 V665 M1400 620 V665"/>
+  <g>
+    <rect x="55" y="665" width="290" height="205" rx="18" class="card"/>
+    <text x="200" y="711" text-anchor="middle" class="urdu" font-size="33" font-weight="700">5 — رسید اور حساب</text>
+    <text x="200" y="762" text-anchor="middle" class="urdu" font-size="23">Ledger، bank record</text>
+    <text x="200" y="805" text-anchor="middle" class="urdu" font-size="22">اور reconciliation؟</text>
+    <text x="200" y="845" text-anchor="middle" class="en" font-size="18">Records and bank matching</text>
+    <rect x="455" y="665" width="290" height="205" rx="18" class="card"/>
+    <text x="600" y="711" text-anchor="middle" class="urdu" font-size="33" font-weight="700">6 — نگرانی</text>
+    <text x="600" y="762" text-anchor="middle" class="urdu" font-size="23">بورڈ، بجٹ اور audit</text>
+    <text x="600" y="805" text-anchor="middle" class="urdu" font-size="22">کون دیکھتا ہے؟</text>
+    <text x="600" y="845" text-anchor="middle" class="en" font-size="18">Board oversight and review</text>
+    <rect x="855" y="665" width="290" height="205" rx="18" class="card"/>
+    <text x="1000" y="711" text-anchor="middle" class="urdu" font-size="33" font-weight="700">7 — شکایت</text>
+    <text x="1000" y="762" text-anchor="middle" class="urdu" font-size="23">محفوظ اطلاع اور</text>
+    <text x="1000" y="805" text-anchor="middle" class="urdu" font-size="22">privacy؟</text>
+    <text x="1000" y="845" text-anchor="middle" class="en" font-size="18">Reporting and safeguarding</text>
+    <rect x="1255" y="665" width="290" height="205" rx="18" class="last"/>
+    <text x="1400" y="711" text-anchor="middle" class="urdu" font-size="33" font-weight="700">8 — اصلاح</text>
+    <text x="1400" y="762" text-anchor="middle" class="urdu" font-size="23">ذمہ دار شخص، وقت</text>
+    <text x="1400" y="805" text-anchor="middle" class="urdu" font-size="22">اور follow-up؟</text>
+    <text x="1400" y="845" text-anchor="middle" class="en" font-size="18">Corrective action and follow-up</text>
+  </g>
+  <rect x="115" y="950" width="1370" height="145" rx="18" class="head"/>
+  <text x="800" y="1000" text-anchor="middle" class="urdu" font-size="31" font-weight="700">audit نتیجہ: ثبوت + غیر یقینی + اگلا سوال</text>
+  <text x="800" y="1047" text-anchor="middle" class="urdu" font-size="23">ثبوت نہ ملنا، بذاتِ خود fraud ثابت ہونے کے برابر نہیں۔</text>
+  <text x="800" y="1080" text-anchor="middle" class="en" font-size="18">Use public records only; local law and privacy rules still apply.</text>
+</svg>
