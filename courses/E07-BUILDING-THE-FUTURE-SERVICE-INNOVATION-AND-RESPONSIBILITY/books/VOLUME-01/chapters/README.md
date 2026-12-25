@@ -14,6 +14,7 @@
 - [Project charter template SVG](visuals/CHAPTER-01-PROJECT-CHARTER-TEMPLATE.svg)
 - [Pending-work checklist](pending-work/CHAPTER-01-PENDING-WORK.md)
 - [Controlling chapter outline](../chapter-outlines/CHAPTER-01-OUTLINE.md)
+- [Coordinated review and QA record](reviews/CHAPTER-01-REVIEW-AND-QA.md)
 
 **Chapter status:** First editorial draft; all source, scholarly, educational, safeguarding, language, accessibility and publication reviews remain open.
 
