@@ -5,7 +5,7 @@
 **Proposed size:** 8 chapters · approximately 24 guided hours (planning estimate only).  
 **Outline revision:** B-OUTLINE v1.1.  
 **Status:** revised outline draft; curriculum-owner and specialist approval pending.  
-**Manuscript status:** B01–B04 v0.1 limited working drafts by owner direction; B05–B08 not started. Formal outline and specialist approval remain pending.
+**Manuscript status:** B01–B05 v0.1 limited working drafts by owner direction; B06–B08 not started. Formal outline and specialist approval remain pending.
 
 ## Purpose
 
@@ -52,7 +52,10 @@ Required specialist review includes paediatrics, neonatology/midwifery, lactatio
 
 ## Production gate
 
-B-OUTLINE v1.1 is not approved. By specific owner directions dated 25 December 2026, B01, B02, B03 and B04 alone have limited v0.1 working packages. These narrow exceptions do not approve the scope, prerequisites, title, outcomes or assessments; they do not accept source plans, assign reviewers, verify sources for scope, or authorise publication. B05–B08 remain pending owner decisions. B03-specific reviews include paediatric, qualified lactation, public-health nutrition, evidence-methods, safeguarding/privacy and Urdu expertise. Qualified Hanafi/Ahl-e-Sunnat scholarly review is required only if Qur'anic/fiqh interpretation is added. All required specialist, clinical, safeguarding, accessibility and Urdu reviews remain open.
+B-OUTLINE v1.1 is not approved. By specific owner directions dated 25 December 2026, B01, B02, B03, B04 and B05 alone have limited v0.1 working packages. These narrow exceptions do not approve the scope, prerequisites, title, outcomes or assessments; they do not accept source plans, assign reviewers, verify sources for scope, or authorise publication. B06–B08 remain pending owner decisions. B03-specific reviews include paediatric, qualified lactation, public-health nutrition, evidence-methods, safeguarding/privacy and Urdu expertise. Qualified Hanafi/Ahl-e-Sunnat scholarly review is required only if Qur'anic/fiqh interpretation is added. All required specialist, clinical, safeguarding, accessibility and Urdu reviews remain open.
 
 
 B04's draft focuses on evidence appraisal, observation versus interpretation, multimodal communication, disability-inclusive activity design, multilingual context and realistic caregiver capacity. It does not assess attachment, diagnose developmental conditions or prescribe therapy. Its preliminary sources include WHO, UNICEF and professional practice portals; no source is VERIFIED-FOR-SCOPE. Required reviews include early-childhood development, inclusive education, speech-language/occupational therapy for relevant adaptations, disability inclusion, evidence methods, safeguarding and Urdu. Its two SVG diagrams were rendered at 1600 × 1120 with Inkscape, visually inspected and embedded in the learner manuscript. DOCX/PDF exports, platform integration, formal outline approval and publication approval remain pending.
+
+
+B05's limited draft focuses on safe-sleep source appraisal, the jurisdictional limits of public guidance, product-claim evaluation, non-blaming crying information and caregiver-fatigue handover planning. It does not prescribe a sleep routine, diagnose a child, recommend a sleep product or offer a crying treatment. The preliminary source dossier includes NHM SSBSK Operational Guidelines 2026, an older NHM 2018 booklet used as a source-appraisal example, UNICEF, AAP, NHS, The Lullaby Trust, CDC, WHO and an October 2026 systematic review. PDF screenshot checks for both NHM documents failed and are recorded; claims are limited accordingly. Both SVGs were rendered at 1600 × 1120 and visually inspected after connector and Urdu-spacing refinements. No source is VERIFIED-FOR-SCOPE. Paediatric/neonatal, safe-sleep, safeguarding, family-systems/social-work, evidence-methods and Urdu review remain pending. DOCX/PDF exports, platform integration, formal outline approval and publication approval remain open.
