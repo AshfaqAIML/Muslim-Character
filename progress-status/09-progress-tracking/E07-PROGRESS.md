@@ -146,7 +146,20 @@
 - **Read-back:** Repository read-back and structural SVG checks are completed; these checks do not constitute browser, print or assistive-technology approval.
 - **Review:** All source-register entries remain UNVERIFIED. No waqf ruling, organisational legal advice, volunteer employment classification, safeguarding certification, financial audit or governance approval is claimed. DOCX/PDF, browser/print visual QA, accessibility conformance and LMS/CMS integration remain open.
 
-### Chapters 11–16
+### Chapter 11 — Research and Evidence-Based Decision-Making
+
+- **Status:** Initial Urdu-first editorial working package; no scholarly, research-ethics, educational or publication approval.
+- **Commit:** 57008b8a2282bf6b05b54e20187c47af603c2871
+- **Learner manuscript:** [Chapter 11](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/CHAPTER-11-RESEARCH-AND-EVIDENCE-BASED-DECISION-MAKING.md)
+- **Package README:** [Chapter 11 package](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/CHAPTER-11-README.md)
+- **Instructor answer key:** [Separate answer key](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/answer-keys/CHAPTER-11-ANSWER-KEY.md)
+- **Source register:** [Preliminary source register](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/source-registers/CHAPTER-11-SOURCE-REGISTER.md)
+- **Visuals:** [Evidence habit card](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/visuals/CHAPTER-11-EVIDENCE-HABIT-CARD.svg) · [Indicator worksheet](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/visuals/CHAPTER-11-INDICATOR-WORKSHEET.svg)
+- **Pending work:** [Review and publication checklist](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/pending-work/CHAPTER-11-PENDING-WORK.md)
+- **Read-back:** Repository read-back and structural SVG checks are completed; these checks do not constitute browser, print or assistive-technology approval.
+- **Review:** All source-register entries remain UNVERIFIED. No research-ethics approval, attribution claim, statistical certification, legal interpretation or institutional endorsement is claimed. DOCX/PDF, browser/print visual QA, accessibility conformance and LMS/CMS integration remain open.
+
+### Chapters 12–16
 
 Outline-only. Generate one complete chapter package at a time, in syllabus order, after reading its controlling outline and current course architecture.
 
