@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1120" viewBox="0 0 1600 1120" role="img" aria-labelledby="title desc">
+<defs><style>
+.bg{fill:#f4f7fa}.card{fill:#fff;stroke:#d4dde6;stroke-width:2}.heading{font:700 37px Aptos,Arial,sans-serif;fill:#203a54;text-anchor:middle}.subheading{font:40px 'Noto Nastaliq Urdu',serif;fill:#203a54;text-anchor:middle;direction:rtl;unicode-bidi:plaintext}.en{font:700 27px Aptos,Arial,sans-serif;fill:#203a54;text-anchor:middle}.ur{font:37px 'Noto Nastaliq Urdu',serif;fill:#203a54;text-anchor:middle;direction:rtl;unicode-bidi:plaintext}.small{font:21px Aptos,Arial,sans-serif;fill:#596a7b;text-anchor:middle}.num{font:700 28px Aptos,Arial,sans-serif;fill:#fff;text-anchor:middle}.foot{font:34px 'Noto Nastaliq Urdu',serif;fill:#fff;text-anchor:middle;direction:rtl;unicode-bidi:plaintext}
+</style></defs>
+<title id="title">Food access and individual support</title><desc id="desc">Six food access dimensions in English and Urdu.</desc>
+<rect class="bg" width="1600" height="1120" rx="28"/>
+<text class="heading" x="800" y="68">FOOD ACCESS AND INDIVIDUAL SUPPORT</text>
+<text class="subheading" x="800" y="138">خوراک تک رسائی اور انفرادی معاونت کے پہلو</text>
+<rect class="card" x="90" y="205" width="430" height="315" rx="24"/>
+<rect x="90" y="205" width="430" height="13" rx="6" fill="#356889"/>
+<circle cx="455" cy="267" r="29" fill="#356889"/>
+<text class="num" x="455" y="277">1</text>
+<text class="en" x="305" y="325">AFFORDABILITY</text>
+<text class="ur" x="305" y="405">قیمت اور بجٹ</text>
+<text class="small" x="305" y="470">Can the household afford it?</text>
+<rect class="card" x="575" y="205" width="430" height="315" rx="24"/>
+<rect x="575" y="205" width="430" height="13" rx="6" fill="#4f806e"/>
+<circle cx="940" cy="267" r="29" fill="#4f806e"/>
+<text class="num" x="940" y="277">2</text>
+<text class="en" x="790" y="325">AVAILABILITY</text>
+<text class="ur" x="790" y="405">دستیابی اور موسم</text>
+<text class="small" x="790" y="470">Is it locally available and stable?</text>
+<rect class="card" x="1060" y="205" width="430" height="315" rx="24"/>
+<rect x="1060" y="205" width="430" height="13" rx="6" fill="#a47d4c"/>
+<circle cx="1425" cy="267" r="29" fill="#a47d4c"/>
+<text class="num" x="1425" y="277">3</text>
+<text class="en" x="1275" y="325">ACCEPTABILITY</text>
+<text class="ur" x="1275" y="405">ثقافت اور ترجیح</text>
+<text class="small" x="1275" y="470">Is it acceptable to the person?</text>
+<rect class="card" x="90" y="590" width="430" height="315" rx="24"/>
+<rect x="90" y="590" width="430" height="13" rx="6" fill="#7b659c"/>
+<circle cx="455" cy="652" r="29" fill="#7b659c"/>
+<text class="num" x="455" y="662">4</text>
+<text class="en" x="305" y="710">PREPARATION</text>
+<text class="ur" x="305" y="790">وقت اور سہولت</text>
+<text class="small" x="305" y="855">Are time, storage and cooking accessible?</text>
+<rect class="card" x="575" y="590" width="430" height="315" rx="24"/>
+<rect x="575" y="590" width="430" height="13" rx="6" fill="#39898d"/>
+<circle cx="940" cy="652" r="29" fill="#39898d"/>
+<text class="num" x="940" y="662">5</text>
+<text class="en" x="790" y="710">INCLUSION</text>
+<text class="ur" x="790" y="790">جسمانی رسائی</text>
+<text class="small" x="790" y="855">Are disability and support needs considered?</text>
+<rect class="card" x="1060" y="590" width="430" height="315" rx="24"/>
+<rect x="1060" y="590" width="430" height="13" rx="6" fill="#b2645e"/>
+<circle cx="1425" cy="652" r="29" fill="#b2645e"/>
+<text class="num" x="1425" y="662">6</text>
+<text class="en" x="1275" y="710">PROFESSIONAL SUPPORT</text>
+<text class="ur" x="1275" y="790">ماہر سے رہنمائی</text>
+<text class="small" x="1275" y="855">Who can advise on individual needs?</text>
+<rect x="135" y="1000" width="1330" height="66" rx="18" fill="#203a54"/>
+<text class="foot" x="800" y="1045">مقصد سہولت، اختیار اور باعزت مدد ہے؛ شرمندگی یا کنٹرول نہیں</text>
+</svg>
