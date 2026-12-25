@@ -108,7 +108,25 @@ UK NHS کی safer-sleep guidance بھی الگ cot/Moses basket اور caregiver
 
 **اہم اصول:** مختلف اداروں کی پالیسیوں کو اپنی طرف سے ملا کر نیا clinical protocol نہ بنائیں۔ کسی خاندان کے مخصوص گھر، بچے کی پیدائش کی تاریخ/وزن، صحت، دستیاب جگہ یا نگہداشت کرنے والے کی حالت کے بارے میں سوال ہو تو بچے کے paediatric clinician سے انفرادی رہنمائی لیں۔
 
-### 6. تجارتی مصنوعات اور غیر مصدقہ دعوے
+### 6. IAP کے دو والدین guides میں اہم اختلاف
+
+Indian Academy of Pediatrics (IAP) کے موجودہ *Guidelines for Parents* صفحے پر دو الگ parent guides درج ہیں۔ دونوں 2020–2021 Action Plan کے تحت تیار ہوئے تھے، اس لیے انہیں 2026 کی نئی یا باہم ہم آہنگ policy سمجھنا درست نہیں۔ ان کے محفوظ نیند والے حصوں میں ایک اہم اختلاف موجود ہے۔ [B05-S11] [B05-S12] [B05-S13]
+
+- **نومولود کی تیاری کا guide (B05-S11):** اس کے سوال 4 میں بچے کو پیٹھ کے بل، firm mattress اور صاف fitted sheet پر رکھنے اور toys، pillows اور blankets ہٹانے کا ذکر ہے۔ اسی جواب میں یہ بھی لکھا ہے کہ اگر ماں مطمئن ہو تو الگ cot ضروری نہیں اور ماں اور بچے کا ایک ہی بستر پر سونا بہتر ہے۔ اس مخصوص PDF صفحے کی تصویر دستیاب نہ ہو سکی؛ یہ عبارت صرف official PDF کے extracted text سے درج ہے۔
+- **Normal Sleep and Physical Activity guide (B05-S12):** اس کے سوال 4 میں پیٹھ کے بل سلانے، پہلے 6–12 ماہ room-sharing مگر bed-sharing نہیں، الگ cot/sleep space، firm surface اور fitted sheet، اور نرم تکیوں یا stuffed toys سے پاک جگہ کی بات ہے۔ اسی صفحے کی تصویر بھی دیکھی گئی ہے۔
+
+IAP کا موجودہ index دونوں documents کو دستیاب دکھاتا ہے، لیکن index listing اس بات کا ثبوت نہیں کہ ان کے پرانے متضاد جملوں کا 2026 میں جائزہ لے کر انہیں یکجا کیا گیا ہے۔ اس لیے learner:
+- کسی ایک guide کے جملے کو خاموشی سے منتخب کر کے اسے “IAP کی واحد موجودہ پالیسی” نہ کہے؛
+- bed-sharing کو ان متضاد parent-facing passages کی بنیاد پر universal safe-sleep recommendation کے طور پر نہ سکھائے؛
+- NHM SSBSK 2026 کے مختصر safe-sleep table کو بھی اس اختلاف کا مکمل حل نہ سمجھے؛
+- مختلف اداروں اور ملکوں کے مواد کو ملا کر اپنی طرف سے clinical protocol نہ بنائے؛
+- ایسے انفرادی سوالات کو بچے کی paediatric/neonatal team اور مناسب safe-sleep specialist تک پہنچائے۔
+
+اس مثال کا تعلیمی سبق یہ ہے کہ دو معتبر ادارہ جاتی اشاعتیں بھی مختلف تاریخ یا مقصد کی وجہ سے متضاد باتیں رکھ سکتی ہیں۔ اختلاف کو چھپانے کے بجائے ماخذ، تاریخ، اصل عبارت، بصری verification کی حالت اور مطلوبہ specialist review واضح درج کرنا evidence literacy کا حصہ ہے۔ [B05-S11] [B05-S12] [B05-S13]
+
+### 7. تجارتی مصنوعات اور غیر مصدقہ دعوے
+
+### 7. تجارتی مصنوعات اور غیر مصدقہ دعوے
 
 کسی product advertisement میں ’’longer sleep‘‘، ’’anti-reflux sleep‘‘، ’’position correction‘‘، ’’medical grade’’ یا ’’100% safe‘‘ جیسے الفاظ ہونا اس کی clinical safety ثابت نہیں کرتا۔
 
