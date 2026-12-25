@@ -4,7 +4,7 @@
 **Outline revision:** C-OUTLINE v1.1  
 **State:** REVISED OUTLINE DRAFT — CURRICULUM-OWNER AND SPECIALIST REVIEW REQUIRED  
 **Chapter count:** 8 (sequence retained; scopes and assessments revised)  
-**Production gate:** HOLD for C05–C08. C01–C04 have chapter-specific `DRAFT-AUTHORIZED` working-draft exceptions only; this does not approve C-OUTLINE v1.1 or permit publication.
+**Production gate:** HOLD for C06–C08. C01–C05 have chapter-specific `DRAFT-AUTHORIZED` working-draft exceptions only; this does not approve C-OUTLINE v1.1 or permit publication.
 
 > **Revision purpose:** Convert Course C from another general middle-childhood parenting guide into an applied school-age family-support and decision-making laboratory. C03 and C05 remain the owners of foundational child development, Islamic parenting, faith/character, discipline, peer relationships, digital risk, responsibility and safeguarding; C04 remains the owner of foundational parental roles and shared educational responsibility. This revision follows the [E08 overlap audit](../../09-PROGRESS-TRACKING/OVERLAP-AUDIT.md) and is a proposed editorial revision, not an approval decision.
 
@@ -307,3 +307,10 @@ This does not approve C-OUTLINE v1.1, the wider Course C architecture, any relig
 ## Production update — C04, 25 December 2026
 
 C04 v0.1 working package has been committed to `main` following the chapter-specific owner direction. The package includes the Urdu-first learner manuscript, instructor answer key, preliminary source register and two SVG diagrams. Both diagrams were rendered at 1600 × 1100 with Inkscape and visually inspected. The source dossier collates UNICEF's 2026 positive-parenting pages, UNICEF's 2020 parenting-programme design guidance, American Academy of Pediatrics discipline guidance (policy statement reaffirmed June 2024) and Dilworth-Bart's systematic review of family routines. These are used with explicit age, evidence and jurisdictional limitations; no diagnosis, treatment prescription, punishment catalogue or religious proof-text is created. DOCX/PDF exports, source claim verification, family/parenting, child-development, safeguarding and Urdu review, platform integration and publication approval remain pending. C04 is DRAFT-AUTHORIZED only; no source is marked VERIFIED-FOR-SCOPE.
+
+
+## Owner decision addendum — C05, 25 December 2026
+
+The curriculum owner directed `nxt` following the completed C04 working package. This direction is recorded as `DRAFT-AUTHORIZED` for C05 only and permits source collation plus preparation of a working learner manuscript, instructor key, preliminary source register and draft visual assets for *Responding to Peer Harm: Parent–School Coordination and Child Inclusion*.
+
+This does not approve C-OUTLINE v1.1, the programme architecture, any legal interpretation or source claim, reviewer appointments, a school-specific or J&K reporting process, adjudication of an allegation or publication. The contribution remains non-investigative parent–school coordination. C05-12 retains safeguarding ownership. Parents do not confront alleged perpetrators, interrogate children, promise secrecy, repeat interviews, investigate abuse or replace trained safeguarding personnel. Any current legal duty or local route must be checked by a qualified reviewer before use. School safeguarding, child-protection, educational-psychology/counselling, disability-inclusion and Urdu reviews remain required.
