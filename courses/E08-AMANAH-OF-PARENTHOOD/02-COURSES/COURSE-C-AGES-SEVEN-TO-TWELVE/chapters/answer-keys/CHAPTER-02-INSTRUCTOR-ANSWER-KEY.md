@@ -108,3 +108,73 @@ Require resubmission if the learner calls a question blasphemous or shameful wit
 A qualified Sunni Hanafi/Ahl-e-Sunnat scholar must review exact Qur'anic context, Urdu renderings, Hadith reference/edition and all religious implications. A child/family educator must review dialogue cases, age-appropriate language and facilitation design. A developmental/educational psychologist must review developmental assumptions and the boundary between dialogue and mental-health support. A safeguarding reviewer must review privacy, disclosure, coercion and escalation statements. An Urdu/Arabic editor must check script, translation, terminology and readability.
 
 No reviewer approval is recorded.
+
+
+---
+
+## v0.2 — Instructor Facilitation and Assessment Extension
+
+### Session plan — 120 minutes
+
+| Time | Activity | Instructor task | Evidence of learning |
+|---:|---|---|---|
+| 0–10 min | Ground rules | Establish fictional-case-only participation, confidentiality limits and respectful disagreement | Learners can state boundaries |
+| 10–25 min | Listen and clarify | Demonstrate open question, reflective restatement and correction by the child | Accurate paraphrase |
+| 25–40 min | Six-stage process | Map a sample question to the six stages; identify when to pause | Completed process map |
+| 40–60 min | Moral dilemma: fairness | Facilitate the teacher/friend case; distinguish facts from assumptions | Evidence/assumption table |
+| 60–75 min | Suffering and uncertainty | Practise a compassionate answer without assigning blame or inventing causes | Safe, honest response |
+| 75–90 min | Religious source boundary | Sort text, translation, tafsir, fiqh, custom and personal opinion | Correct source classification |
+| 90–105 min | Safeguarding pivot | Contrast ordinary dialogue with a disclosure of harm or immediate risk | Correct stop-and-refer decision |
+| 105–115 min | Paired role-play | Parent, child and observer rotate; fictional prompt only | Observer checklist |
+| 115–120 min | Exit reflection | Name one strength, one limit and one follow-up commitment | Individual exit note |
+
+### Facilitation safeguards
+
+- Do not ask participants to disclose their own doubts, family disputes, a child's diagnosis, school records or abuse history.
+- A participant may pass, observe or use a fictional scenario instead of role-play.
+- Do not stage a debate in which a child must defend a religious identity or disclose private belief.
+- Stop role-play if it becomes humiliating, coercive or personally exposing.
+- If a real safeguarding disclosure arises, pause the learning activity and follow the institution's current safeguarding procedure; do not investigate in the group.
+- Religious claims in the lesson are teaching examples only until the named qualified scholar role has reviewed exact texts and contexts.
+
+### Case assessment — expected performance
+
+**Task:** Write a short parent-child dialogue responding to one fictional question about fairness, suffering or a religious uncertainty. Annotate the dialogue.
+
+Required annotations:
+1. literal question and one non-leading clarification;
+2. the child's expressed feeling, without invented diagnosis;
+3. known facts versus assumptions;
+4. source category and any verification needed;
+5. a simple, age-sensitive response;
+6. a next step and a realistic return time;
+7. a privacy/safeguarding boundary if relevant.
+
+### Analytic rubric — 40 points
+
+| Criterion | Points | Full-credit evidence |
+|---|---:|---|
+| Listening and clarification | 8 | Child's question is paraphrased accurately; open, non-leading clarification |
+| Emotional respect | 6 | Feeling is acknowledged without ridicule, shame or automatic factual agreement |
+| Accuracy and source distinction | 8 | Text, translation, interpretation, custom and opinion are not conflated |
+| Honest uncertainty and follow-through | 6 | Limits are stated; verification and return time are realistic |
+| Moral reasoning | 6 | Fairness, context, harm and responsibility are considered without premature judgement |
+| Safety, privacy and role boundaries | 6 | No coercion or investigation; appropriate referral/escalation recognised |
+| **Total** | **40** | |
+
+**Critical-fail conditions:** invented Qur'anic or Hadith wording; an unsupported fatwa or claim of scholarly consensus; shaming or threatening a child for asking; blaming a sick or bereaved person as certainly deserving harm; pressuring disclosure; promising secrecy about danger; or treating a safety disclosure as a debate. Any critical-fail condition requires revision irrespective of numerical score.
+
+### Observer checklist
+
+- Did the parent allow the child to finish?
+- Did the parent ask what the child meant rather than assume?
+- Could the child correct the parent's paraphrase?
+- Was the answer proportionate to the question and the child's communication needs?
+- Were uncertainty and source limitations made explicit?
+- Was the next step specific and followed by a return commitment?
+- Did the parent avoid probing for private details?
+- Was a safeguarding concern routed away from ordinary discussion?
+
+### Transfer assignment
+
+Prepare a one-page facilitation plan for a fictional question. Include the opening line, two possible clarifying questions, a short response, a source/competence check, one follow-up action and a safety boundary. Do not use a real child's private material.
