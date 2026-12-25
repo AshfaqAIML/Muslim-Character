@@ -17,7 +17,7 @@
 <rect class="bg" width="1600" height="1120"/>
 <rect class="navy" width="1600" height="160"/>
 <text class="title" x="72" y="76">Choose the Right Support Route</text>
-<text class="sub" x="1520" y="127" text-anchor="end" direction="rtl" unicode-bidi="plaintext">صورتِ حال کے مطابق محفوظ مدد تک پہنچیں</text>
+<text class="sub" x="1450" y="127" text-anchor="end" direction="rtl" unicode-bidi="plaintext">صورتِ حال کے مطابق محفوظ مدد تک پہنچیں</text>
 
 <rect class="start" x="500" y="205" width="600" height="108" rx="20"/>
 <text class="eng" x="800" y="250" text-anchor="middle">A young person raises a concern</text>
