@@ -17,9 +17,9 @@
 | 06 | The Prophetic Model of Leadership | Initial seven-file Urdu-first working package committed | [Learner manuscript](CHAPTER-06-THE-PROPHETIC-MODEL-OF-LEADERSHIP.md) | [Answer key](answer-keys/CHAPTER-06-ANSWER-KEY.md) |
 | 07 | Leadership of the Rashidun Caliphs | Initial seven-file Urdu-first working package committed | [Learner manuscript](CHAPTER-07-LEADERSHIP-OF-THE-RASHIDUN-CALIPHS.md) | [Answer key](answer-keys/CHAPTER-07-ANSWER-KEY.md) |
 | 08 | Administration and Public Institutions | Initial seven-file Urdu-first working package committed | [Learner manuscript](CHAPTER-08-ADMINISTRATION-AND-PUBLIC-INSTITUTIONS.md) | [Answer key](answer-keys/CHAPTER-08-ANSWER-KEY.md) |
-| 09 | Justice and Legal Responsibilities | Outline only | — | — |
-| 10 | Financial Accountability and Public Resources | Outline only | — | — |
-| 11 | Rights, Protection and Human Dignity | Outline only | — | — |
+| 09 | Justice and Legal Responsibilities | Initial seven-file Urdu-first working package committed | [Learner manuscript](CHAPTER-09-JUSTICE-AND-LEGAL-RESPONSIBILITIES.md) | [Answer key](answer-keys/CHAPTER-09-ANSWER-KEY.md) |
+| 10 | Financial Accountability and Public Resources | Initial seven-file Urdu-first working package committed | [Learner manuscript](CHAPTER-10-FINANCIAL-ACCOUNTABILITY-AND-PUBLIC-RESOURCES.md) | [Answer key](answer-keys/CHAPTER-10-ANSWER-KEY.md) |
+| 11 | Rights, Protection and Human Dignity | Initial seven-file Urdu-first working package committed | [Learner manuscript](CHAPTER-11-RIGHTS-PROTECTION-AND-HUMAN-DIGNITY.md) | [Answer key](answer-keys/CHAPTER-11-ANSWER-KEY.md) |
 | 12 | Women and Leadership in Islamic History | Outline only | — | — |
 | 13 | Leadership in Modern Institutions | Outline only | — | — |
 | 14 | Community Leadership and Service | Outline only | — | — |
@@ -258,3 +258,45 @@ Chapter 10 concentrates on public money, fiscal categories, treasury and public-
 - DOCX/PDF and website/CMS integration: not performed.
 
 **E06 repository first-draft count after Chapter 10:** 9/16 learner manuscripts; 9/16 instructor keys; 9/16 preliminary source registers; 18 SVG working assets; 0 approved manuscripts. Chapter 01 remains outside the count until integrated and read back from main.
+
+
+## Chapter 09 production state
+
+- Learner manuscript and separate instructor answer key: initial Urdu-first drafts committed.
+- Preliminary source register: 11 substantive source records and 4 Qur'anic locators; all UNVERIFIED.
+- Two original SVG working visuals: both embedded in the learner manuscript.
+- Scholarly, historical, educational, Urdu, safeguarding, visual-accessibility and publication gates remain open.
+- DOCX/PDF and website/CMS integration: not performed.
+
+## Chapter 10 production state
+
+- Learner manuscript and separate instructor key: initial Urdu-first drafts committed.
+- Preliminary source register: 11 substantive source leads, 5 Qur'anic locators and 1 Hadith locator; all UNVERIFIED.
+- Two original SVG working visuals: both embedded in the learner manuscript.
+- Islamic public-finance, Hanafi/Ahl-e-Sunnat, historical, nonprofit governance, educational, Urdu, safeguarding and visual-accessibility gates remain open.
+- DOCX/PDF and website/CMS integration: not performed.
+
+## Chapter 11 deliverables
+
+- Learner manuscript: [Rights, Protection and Human Dignity](CHAPTER-11-RIGHTS-PROTECTION-AND-HUMAN-DIGNITY.md)
+- Instructor answer key: [Chapter 11 answer key](answer-keys/CHAPTER-11-ANSWER-KEY.md)
+- Preliminary source register: [Chapter 11 source register](source-registers/CHAPTER-11-SOURCE-REGISTER.md)
+- Visuals: [Rights and Human Dignity Chart](visuals/CHAPTER-11-RIGHTS-PROTECTION-AND-DIGNITY-CHART.svg) and [Institutional Protection Pathway](visuals/CHAPTER-11-INSTITUTIONAL-PROTECTION-PATHWAY.svg)
+- Package README: [Chapter 11 README](CHAPTER-11-README.md)
+- Pending-work checklist: [Chapter 11 pending work](pending-work/CHAPTER-11-PENDING-WORK.md)
+
+## Chapter 11 scope controls
+
+Chapter 11 develops rights-based governance, human dignity, privacy, covenant obligations, historical non-Muslim protection, and safeguards for orphans, widows, poor people and travellers. It distinguishes the classical five necessities (commonly religion, life, intellect, lineage/family and property) from the separate ethical importance of dignity and honour. It does not equate the historical categories mu'ahid, musta'man or dhimmi with modern citizenship.
+
+E01 Chapter 05 owns the detailed history and source criticism of the Sahifah/Kitab of Madinah. E06 Chapter 09 owns judicial procedure; Chapter 08 owns the institutional history of hisbah; D07 Chapter 10 owns consumer/business ethics; D07 Chapter 11 owns employment relations. This chapter cross-refers to those sources and does not duplicate them.
+
+## Chapter 11 production state
+
+- Initial Urdu-first learner manuscript, separate instructor key, preliminary source register, two original SVGs, README and pending-work checklist.
+- Ten Qur'anic locators, six Hadith locators, six early/classical legal leads and five modern academic/comparative sources are recorded; all remain UNVERIFIED.
+- Both SVGs are embedded inside the learner manuscript with relative paths, descriptive alt text and captions.
+- No religious text is quoted verbatim.
+- Specialist religious, historical, human-rights/legal-scope, educational, safeguarding, Urdu/Arabic, editorial, SVG rendering/accessibility and publication review remain open.
+- DOCX/PDF and website/CMS integration: not performed.
+- Approved manuscripts: 0.

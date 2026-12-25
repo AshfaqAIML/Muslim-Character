@@ -48,7 +48,7 @@ The programme contains five schools and 36 permanent parent courses. The core pl
 | E03 | South Asian Islamic History | 2 | Planned; architecture workspace and consolidated chapter-outline document ready, no manuscript | [E03](E03-ISLAMIC-HISTORY-IN-SOUTH-ASIA-SCHOLARS-SOCIETIES-AND-INSTITUTIONS/README.md) |
 | E04 | Islamic Civilisation | 3 | Planned; architecture workspace and consolidated chapter-outline document ready, no manuscript | [E04](E04-ISLAMIC-CIVILISATION-KNOWLEDGE-INSTITUTIONS-ARTS-AND-ACHIEVEMENTS/README.md) |
 | E05 | Muslim Scholars and Intellectual Heritage | 3 | Planned; architecture workspace and consolidated chapter-outline document ready, no manuscript | [E05](E05-MUSLIM-SCHOLARS-AND-INTELLECTUAL-HERITAGE-MEN-AND-WOMEN-OF-KNOWLEDGE/README.md) |
-| E06 | Islamic Leadership and Governance | 1 | In progress; Chapters 02–10 have initial Urdu-first seven-file working packages; Chapter 01 handoff package not yet integrated into master repository | [E06](E06-ISLAMIC-LEADERSHIP-GOVERNANCE-JUSTICE-AND-PUBLIC-RESPONSIBILITY/README.md) |
+| E06 | Islamic Leadership and Governance | 1 | In progress; Chapters 02–11 have initial Urdu-first seven-file working packages (10/16 learner manuscripts, answer keys and preliminary source registers; 20 SVG working assets); Chapter 01 handoff package not yet integrated into master repository | [E06](E06-ISLAMIC-LEADERSHIP-GOVERNANCE-JUSTICE-AND-PUBLIC-RESPONSIBILITY/README.md) |
 | E07 | Building the Muslim Future | 1 | Planned; architecture workspace and consolidated chapter-outline document ready, no manuscript | [E07](E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/README.md) |
 
 ## Young Explorers pathway editions — active workspaces

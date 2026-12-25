@@ -1398,3 +1398,15 @@ This is a planning release. No textbook manuscripts are marked complete or schol
 - Updated the Chapter 03 outline status, Volume I chapter index, E06 course README and architecture, book specification, course directory, progress dashboard, course-status ledger, central pending-work ledger and changelog.
 - E06 first-draft repository progress: **2/16 learner manuscripts, 2/16 instructor keys, 2/16 preliminary source registers and 4 SVG working assets; 0 approved manuscripts.** Chapter 01 handoff materials are not counted because they were not found committed in the master repository.
 - Printed-source collation, Hadith/tafsir/history/Islamic governance and Hanafi fiqh review, education, Urdu/Arabic, safeguarding, SVG rendering/accessibility, editorial and publication gates remain open. D-03 and D-04 remain curriculum-owner decisions. No DOCX/PDF or website/CMS integration is claimed.
+
+
+## 25 December 2026 — E06 Chapter 11 initial Urdu-first working package
+
+- Added **Rights, Protection and Human Dignity — حقوق، تحفظ اور انسانی وقار** as the next E06 chapter package in syllabus order.
+- Added the Urdu-first learner manuscript, separate instructor answer key, preliminary source register, two original Urdu-first SVG working visuals, package README and chapter-specific pending-work checklist.
+- Covered human dignity; the classical five necessities with a clear distinction between lineage/family and the separately important value of honour; privacy of the home; fair hearing as a right; covenant obligations; historically varied minority experiences; and institutional protection for orphans, widows, poor people and travellers.
+- Used Qur'anic and Hadith locators only; no unverified Arabic or translated religious wording is quoted. All religious and historical source leads remain UNVERIFIED.
+- Preserved boundaries: E01 Chapter 05 owns detailed Sahifah/Kitab history; E06 Chapter 08 owns the historical institutions survey; E06 Chapter 09 owns judicial procedure; D07 Chapters 10 and 11 own consumer and employment detail respectively.
+- Updated the E06 chapter index, course README, Chapter 11 outline status, central course directory, E06 progress dashboard and changelog.
+- E06 repository first-draft progress: **10/16 learner manuscripts, 10/16 instructor keys, 10/16 preliminary source registers and 20 SVG working assets; 0 approved manuscripts.** Chapter 01 remains outside the count because its earlier handoff was not found committed in the current main branch.
+- Printed-source collation, qualified Hanafi/Ahl-e-Sunnat, maqasid, historical/minority-studies, Hadith/tafsir, educational, safeguarding, Urdu/Arabic, SVG rendering/accessibility and publication gates remain open. D-03 and D-04 remain curriculum-owner decisions. DOCX/PDF and website/CMS integration are not claimed.

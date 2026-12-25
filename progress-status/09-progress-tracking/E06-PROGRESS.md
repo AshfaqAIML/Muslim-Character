@@ -1,0 +1,76 @@
+# E06 Progress Dashboard
+
+**Last updated:** 25 December 2026  
+**Canonical repository:** AshfaqAIML/Muslim-Character · branch main  
+**Current draft frontier:** Chapter 11 — Rights, Protection and Human Dignity  
+**Next in syllabus order:** Chapter 12 — Women and Leadership in Islamic History  
+**Permanent course ID:** E06 · School E
+
+## Production status
+
+| Deliverable | Current count | State |
+|---|---:|---|
+| Controlling chapter outlines | 16/16 | Preserved; syllabus order unchanged |
+| Learner manuscripts in repository | 10/16 | Chapters 02–11 committed |
+| Separate instructor answer keys | 10/16 | Chapters 02–11 committed |
+| Preliminary source registers | 10/16 | Chapters 02–11 committed; entries remain UNVERIFIED |
+| SVG working assets | 20 | Two per current package, Chapters 02–11 |
+| Approved manuscripts | 0/16 | No approval claimed |
+| Learner DOCX/PDF editions | 0 | Not produced |
+| Instructor DOCX/PDF editions | 0 | Not produced |
+| Browser/print/assistive visual QA | 0/10 | Rendered visual QA not recorded as complete |
+| Website/CMS integration | 0/10 | Not performed |
+
+**Counting rule:** Chapter 01 is not included because its earlier handoff was not found as a committed package in the current main read-back. The current 10-package count covers Chapters 02–11 only.
+
+## Chapter frontier
+
+| Chapter | Official title | Package state |
+|---:|---|---|
+| 01 | What Is Leadership? | Earlier handoff reported; not integrated/read back from main |
+| 02 | Leadership as Amanah | Initial package committed |
+| 03 | Justice and Fairness | Initial package committed |
+| 04 | Shura and Consultation | Initial package committed |
+| 05 | Accountability and Public Trust | Initial package committed |
+| 06 | The Prophetic Model of Leadership | Initial package committed |
+| 07 | Leadership of the Rashidun Caliphs | Initial package committed |
+| 08 | Administration and Public Institutions | Initial package committed |
+| 09 | Justice and Legal Responsibilities | Initial package committed; review gates open |
+| 10 | Financial Accountability and Public Resources | Initial package committed; review gates open |
+| 11 | Rights, Protection and Human Dignity | Initial package committed; review gates open |
+| 12 | Women and Leadership in Islamic History | Outline only |
+| 13 | Leadership in Modern Institutions | Outline only |
+| 14 | Community Leadership and Service | Outline only |
+| 15 | The Ethics of Authority | Outline only |
+| 16 | Building Responsible Future Leaders | Outline only |
+
+## Chapter 11 package
+
+**Package files:** learner manuscript; separate instructor key; preliminary source register; two original SVG working assets; package README; pending-work checklist.
+
+**Scope controls:**
+- Chapter 03 remains the broad ethics-of-justice chapter; Chapter 05 remains the full accountability framework.
+- Chapter 08 owns the historical institutions survey; Chapter 09 owns judicial procedure; Chapter 10 owns public finance.
+- E01 Chapter 05 owns detailed Sahifah/Kitab history and textual cautions.
+- D07 Chapter 10 owns consumer/business ethics; D07 Chapter 11 owns detailed employment relations.
+- The classical five necessities are described as commonly religion, life, intellect, lineage/family and property; dignity/honour is not wrongly substituted for lineage.
+
+**Source and review state:** all Qur'anic, Hadith, classical, historical and modern comparative entries remain UNVERIFIED. No exact religious text is quoted. Qualified maqasid/Hanafi/Ahl-e-Sunnat, early Islamic history, minority-history, education, privacy/safeguarding, Urdu/Arabic, editorial and accessibility review remain open.
+
+**Visual status:** two original SVGs are stored separately and embedded inside the learner manuscript with relative paths and descriptions. Native rendering, responsive browser, print, Arabic/Urdu shaping, contrast and assistive-technology checks remain open.
+
+## Course-wide open gates
+
+1. **Religious sources:** exact printed Mushaf and translation collation, tafsir, Hadith numbering/takhrij and qualified interpretation.
+2. **Historical sources:** Arabic primary-source collation, documentary context, regional/chronological differentiation and modern academic review.
+3. **Education:** learning outcomes, assessment validity and adult learner suitability.
+4. **Safeguarding and privacy:** confidential case studies, safe complaint pathways and no forced personal disclosure.
+5. **Language and visuals:** Urdu/Arabic proofreading, shaping, RTL, mobile, print, contrast and assistive access.
+6. **Production:** learner/instructor DOCX and PDF, page-by-page visual inspection and website/CMS integration.
+7. **Approval:** named human reviewers, written decisions and publication authorisation.
+
+D-03 (volume allocation) and D-04 (parts grouping) remain curriculum-owner decisions.
+
+## Next authorised work
+
+Continue with Chapter 12 — Women and Leadership in Islamic History — after reading its controlling outline and course-level overlap boundaries. Produce one complete chapter package in syllabus order; preserve historical and religious distinctions; leave all sources and reviews explicitly unverified; update this dashboard only after commit and read-back.

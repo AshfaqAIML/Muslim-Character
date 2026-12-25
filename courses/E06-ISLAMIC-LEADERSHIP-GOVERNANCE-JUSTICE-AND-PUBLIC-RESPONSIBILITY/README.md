@@ -2,7 +2,7 @@
 
 **School E — Islamic Civilisation, Leadership and the Future** · Permanent course ID E06
 
-This is the E06 course architecture and manuscript workspace. The course has 16 controlling chapter outlines. **Chapters 02–10 now have initial Urdu-first working packages**; the other chapters remain at their documented planning stages. No manuscript has been approved or published.
+This is the E06 course architecture and manuscript workspace. The course has 16 controlling chapter outlines. **Chapters 02–11 now have initial Urdu-first working packages**; the other chapters remain at their documented planning stages. No manuscript has been approved or published.
 
 ## Documents
 
@@ -18,7 +18,7 @@ This is the E06 course architecture and manuscript workspace. The course has 16 
 - Planned volumes: 1 · Planned chapters: 16
 - Target age: 17+ · Prerequisites: A03, B01, D01 and E01
 - Language: Urdu-first; Arabic source text only after verification; limited English support
-- Current first-draft repository count: 9/16 learner manuscripts; 0 approved manuscripts
+- Current first-draft repository count: 10/16 learner manuscripts; 10/16 instructor keys; 10/16 preliminary source registers; 20 SVG working assets; 0 approved manuscripts
 - Chapter 02 package: learner manuscript, separate answer key, preliminary source register, two SVG working assets, README and pending-work checklist
 - Chapter 03 package: learner manuscript, separate answer key, preliminary source register, two SVG working assets, README and pending-work checklist
 - Chapter 04 package: learner manuscript, separate answer key, preliminary source register, two SVG working assets embedded in the learner manuscript, README and pending-work checklist
@@ -26,8 +26,15 @@ This is the E06 course architecture and manuscript workspace. The course has 16 
 - Chapter 06 package: learner manuscript, separate answer key, preliminary source register, two SVG working assets embedded in the learner manuscript, README and pending-work checklist
 - Chapter 07 package: learner manuscript, separate answer key, preliminary source register, two SVG working assets embedded in the learner manuscript, README and pending-work checklist
 - Chapter 08 package: learner manuscript, separate answer key, preliminary source register, two SVG working assets embedded in the learner manuscript, README and pending-work checklist
+- [Chapter 09 package](books/VOLUME-01/chapters/CHAPTER-09-README.md): learner manuscript, separate answer key, preliminary source register, two embedded SVG working assets, README and pending-work checklist
+- [Chapter 10 package](books/VOLUME-01/chapters/CHAPTER-10-README.md): learner manuscript, separate answer key, preliminary source register, two embedded SVG working assets, README and pending-work checklist
+- [Chapter 11 package](books/VOLUME-01/chapters/CHAPTER-11-README.md): learner manuscript, separate answer key, preliminary source register, two embedded SVG working assets, README and pending-work checklist
 - Chapter 01: previously reported as prepared in the conversation handoff, but no committed package was found in the master-branch read-back; it is not included in repository counts until integrated and verified.
-- Status: **In progress — initial Chapter 02–10 working packages; all source and review gates remain open**
+- Status: **In progress — initial Chapter 02–11 working packages; all source and review gates remain open**
+
+## E06 progress dashboard
+
+See [E06-PROGRESS.md](../../progress-status/09-progress-tracking/E06-PROGRESS.md) for the current chapter frontier, package counts and open review gates.
 
 ## Writing and review rules
 
@@ -135,4 +142,14 @@ This is the E06 course architecture and manuscript workspace. The course has 16 
 - All 11 substantive source leads, five Qur'anic locators and one Hadith locator remain UNVERIFIED.
 - Specialist Hanafi/Ahl-e-Sunnat, Islamic public finance, waqf, historical, nonprofit governance, educational, Urdu, safeguarding and publication review remain open.
 - Both SVGs are embedded in the learner manuscript; actual browser RTL/mobile/print/accessibility QA remains open.
+- DOCX/PDF and website/CMS integration have not been performed.
+
+
+## Chapter 11 review state
+
+- All Qur'anic, Hadith, classical, historical and comparative source leads remain UNVERIFIED.
+- The classical five necessities list and treatment of dignity/honour require qualified maqasid review.
+- Sahifah/Kitab text and non-Muslim historical experience require specialist historical review; E01 Chapter 05 remains the detailed Sahifah owner.
+- D07 Chapters 10 and 11 remain the detailed owners of consumer and employment topics.
+- Urdu/Arabic proofreading, safeguarding, SVG rendering, browser RTL, mobile, print, screen-reader and accessibility reviews remain open.
 - DOCX/PDF and website/CMS integration have not been performed.

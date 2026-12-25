@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1200" viewBox="0 0 1600 1200" role="img" aria-labelledby="title desc">
+<title id="title">حقوق اور انسانی وقار کے بنیادی میدان</title>
+<desc id="desc">تعلیمی چارٹ: انسانی وقار کے گرد زندگی، دین و ضمیر، عقل و علم، مال و ملکیت، نجی زندگی اور کمزور طبقات کے تحفظ کے میدان دکھائے گئے ہیں۔</desc>
+<defs><style>.bg{fill:#f6f3eb}.card{fill:#fff;stroke:#99aaa8;stroke-width:3}.head{fill:#dce9e2;stroke:#527567;stroke-width:3}.warm{fill:#f5eadc;stroke:#aa8050;stroke-width:3}.urdu{font-family:"Noto Naskh Arabic","Noto Sans Arabic",serif;fill:#1d2b32}.en{font-family:Arial,sans-serif;fill:#53656b}.line{stroke:#80948e;stroke-width:4;fill:none;stroke-linecap:round}</style></defs>
+<rect class="bg" width="1600" height="1200"/>
+<text x="800" y="76" text-anchor="middle" class="urdu" font-size="48" font-weight="700">حقوق اور انسانی وقار کے بنیادی میدان</text>
+<text x="800" y="120" text-anchor="middle" class="en" font-size="22">A teaching map — not a complete legal code or a single classical taxonomy</text>
+<rect x="510" y="155" width="580" height="120" rx="24" class="head"/>
+<text x="800" y="207" text-anchor="middle" class="urdu" font-size="40" font-weight="700">کرامتِ انسانی</text>
+<text x="800" y="245" text-anchor="middle" class="en" font-size="20">Dignity • justice • entrusted responsibility</text>
+<path class="line" d="M800 275 V325 M210 325 H1390 M210 325 V375 M604 325 V375 M996 325 V375 M1390 325 V375"/>
+<rect x="55" y="375" width="310" height="230" rx="18" class="card"/>
+<text x="210" y="425" text-anchor="middle" class="urdu" font-size="33" font-weight="700">زندگی اور سلامتی</text><text x="210" y="474" text-anchor="middle" class="urdu" font-size="24">تشدد سے تحفظ</text><text x="210" y="516" text-anchor="middle" class="urdu" font-size="22">فوری خطرے کا جواب</text><text x="210" y="566" text-anchor="middle" class="en" font-size="18">Life • safety • protection</text>
+<rect x="447" y="375" width="310" height="230" rx="18" class="card"/>
+<text x="602" y="425" text-anchor="middle" class="urdu" font-size="33" font-weight="700">دین اور ضمیر</text><text x="602" y="474" text-anchor="middle" class="urdu" font-size="24">عہد کی پاسداری</text><text x="602" y="516" text-anchor="middle" class="urdu" font-size="22">تحقیر سے اجتناب</text><text x="602" y="566" text-anchor="middle" class="en" font-size="18">Faith • conscience • covenant</text>
+<rect x="843" y="375" width="310" height="230" rx="18" class="card"/>
+<text x="998" y="425" text-anchor="middle" class="urdu" font-size="33" font-weight="700">عقل اور علم</text><text x="998" y="474" text-anchor="middle" class="urdu" font-size="24">معلومات تک رسائی</text><text x="998" y="516" text-anchor="middle" class="urdu" font-size="22">دھوکے سے تحفظ</text><text x="998" y="566" text-anchor="middle" class="en" font-size="18">Intellect • learning • information</text>
+<rect x="1235" y="375" width="310" height="230" rx="18" class="card"/>
+<text x="1390" y="425" text-anchor="middle" class="urdu" font-size="33" font-weight="700">مال اور ملکیت</text><text x="1390" y="474" text-anchor="middle" class="urdu" font-size="24">حق دار کا حق</text><text x="1390" y="516" text-anchor="middle" class="urdu" font-size="22">محفوظ ریکارڈ</text><text x="1390" y="566" text-anchor="middle" class="en" font-size="18">Property • trust • records</text>
+<path class="line" d="M210 605 V665 M602 605 V665 M998 605 V665 M1390 605 V665 M210 665 H1390 M410 665 V700 M800 665 V700"/>
+<rect x="180" y="700" width="460" height="220" rx="18" class="head"/>
+<text x="410" y="754" text-anchor="middle" class="urdu" font-size="34" font-weight="700">عزت اور نجی زندگی</text><text x="410" y="805" text-anchor="middle" class="urdu" font-size="24">گھر، معلومات، آبرو</text><text x="410" y="850" text-anchor="middle" class="urdu" font-size="22">اجازت اور رازداری</text><text x="410" y="890" text-anchor="middle" class="en" font-size="18">Privacy • home • reputation</text>
+<rect x="720" y="700" width="460" height="220" rx="18" class="head"/>
+<text x="950" y="754" text-anchor="middle" class="urdu" font-size="34" font-weight="700">منصفانہ سماعت</text><text x="950" y="805" text-anchor="middle" class="urdu" font-size="24">غیر جانب داری اور ثبوت</text><text x="950" y="850" text-anchor="middle" class="urdu" font-size="22">شکایت اور جائزہ</text><text x="950" y="890" text-anchor="middle" class="en" font-size="18">Fair process • evidence • review</text>
+<rect x="180" y="965" width="1240" height="150" rx="20" class="warm"/>
+<text x="800" y="1017" text-anchor="middle" class="urdu" font-size="32" font-weight="700">کمزور افراد: یتیم، بیوہ، محتاج، مسافر اور دیگر متاثرہ افراد</text>
+<text x="800" y="1062" text-anchor="middle" class="urdu" font-size="24">باوقار مدد • قابلِ رسائی شکایت • تحفظ • رازداری</text>
+<text x="800" y="1095" text-anchor="middle" class="en" font-size="18">The classical five necessities commonly include religion, life, intellect, lineage and property;</text>
+<text x="800" y="1118" text-anchor="middle" class="en" font-size="18">dignity and honour are important values, not a universal fifth item replacing lineage.</text>
+</svg>
