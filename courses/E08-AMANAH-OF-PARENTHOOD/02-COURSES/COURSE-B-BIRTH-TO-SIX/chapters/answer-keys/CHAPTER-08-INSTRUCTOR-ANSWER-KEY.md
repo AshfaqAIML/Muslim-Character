@@ -2,127 +2,119 @@
 ## Preventive Health and Developmental Support: Observation, Access and Referral
 
 **Version:** v0.1 — limited working draft  
-**Audience:** Instructor and specialist reviewers  
-**Status:** Draft only; not approved for clinical teaching or publication.
+**Status:** Draft only; not approved for delivery or publication.
 
 ## Instructor purpose
 
-B08 teaches service and information literacy. Learners should distinguish ordinary observation, ongoing developmental monitoring, screening and clinical assessment; appraise the currency and applicability of public-health information; and prepare a respectful, strengths-based referral brief.
+B08 teaches family health-information literacy and navigation. It does not train parents to conduct clinical screening, interpret scores, diagnose developmental conditions or prescribe interventions.
 
-The instructor must not diagnose a child, interpret screening scores, prescribe treatment or treat this chapter as a substitute for paediatric/developmental professional guidance.
-
-## Learning outcomes
+### Learning outcomes
 
 Learners should be able to:
-1. separate observation, developmental monitoring, screening and clinical assessment;
-2. appraise public-health information by issuer, date, jurisdiction, age group and purpose;
-3. prepare non-diagnostic observations and professional questions;
-4. describe the RBSK 2.0 national service model without claiming local availability;
-5. document access barriers and follow-up responsibilities.
+1. differentiate observation, ongoing developmental monitoring/surveillance, screening and professional assessment;
+2. record specific observations and strengths without labels;
+3. prepare questions for a qualified provider;
+4. identify possible India-level service entry points while verifying local availability;
+5. understand that a screening result is not a diagnosis;
+6. protect privacy, dignity, language access and disability-related needs.
 
-## Key conceptual distinctions
+## Key definitions
 
-| Term | Expected interpretation | Frequent learner error |
+| Term | Model explanation | Do not teach as |
 |---|---|---|
-| Observation | A concrete description of what happened, where and when | Replacing observation with a label such as “lazy”, “stubborn” or “autistic” |
-| Developmental monitoring | Ongoing tracking and support over time with family participation | Treating it as a single pass/fail milestone test |
-| Screening | A brief, structured check intended to identify possible need for further evaluation | Calling a positive screen a diagnosis |
-| Clinical assessment | Evaluation by an appropriately qualified professional to clarify needs and possible diagnosis | Asking parents or teachers to assign a clinical label |
+| Observation | Specific description of what was seen in a context | Diagnosis or label |
+| Monitoring/surveillance | Ongoing attention to development and caregiver questions over time | One checklist or one visit |
+| Screening | Structured brief method for identifying possible need for further attention | Diagnosis, certainty or prediction |
+| Assessment/evaluation | Detailed professional evaluation by appropriately qualified providers | Parent-led test |
+| Referral | Connecting to another qualified service/provider where indicated | Guaranteed appointment or outcome |
 
-WHO's 2020 report is a technical-meeting report, not a country-specific clinical protocol. Its terminology supports the distinctions above. RBSK 2.0 uses programme screening and referral language; learners should not assume the terms or roles are interchangeable across all systems.
+Screening validity depends on the tool's intended population, age, language, setting, administration and interpretation. Do not recommend an internet checklist, unvalidated translation or informal test.
 
-## RBSK 2.0 — instructor facts and limits
+## India health-service navigation
 
-The Ministry of Health and Family Welfare released the RBSK 2.0 operational guidelines on 3 May 2026. The national programme covers children from birth to 18 years and maintains the 4Ds framework: defects at birth, diseases, deficiencies and developmental delays.
+The learner material describes possible entry points: Anganwadi/community worker, ASHA/ANM, PHC/UPHC or local health centre, RBSK-related routes, DEIC where functional, paediatrician and relevant developmental professional.
 
-The 2026 guidelines describe:
-- public-facility newborns from birth to 6 weeks;
-- preschool children from 6 weeks to 6 years through Anganwadi platforms;
-- government and government-aided school children from 6 to 18 years;
-- Mobile Health Teams, District Early Intervention Centres and referral/follow-up structures;
-- multidisciplinary DEIC roles and services.
+This is a navigation map, not a universal linear pathway. Verify current State/UT and district programme arrangements, age eligibility, local centre availability, staffing, service menu and referral details before naming an exact route. Do not invent local contacts.
 
-The course boundary remains birth to six. Do not teach the school-age programme as Course B content. DEIC services in the national document are a programme design; actual district staffing, availability, hours, wait times, eligibility and referral steps must be confirmed locally before publication or family use.
+RBSK is generally described as a child-health screening and referral framework across defects at birth, diseases, deficiencies and developmental delays/disability. The current programme model and operational schedule require current official source and local confirmation. Do not state a universal visit calendar or guarantee a mobile health team.
 
-## Preventive-health information appraisal
+## Model answers
 
-Ask learners to identify the issuing authority, exact date, target age, population, jurisdiction, purpose, update history and next referral route. Separate a general public-health schedule from an individual clinical instruction.
+1. **Observation:** a caregiver's specific note of what happened. **Monitoring/surveillance:** ongoing discussion and review over time. **Screening:** a brief structured tool to identify whether further attention may be useful. **Assessment:** detailed evaluation by qualified professionals.
+2. A screen-positive result indicates a possible need for further evaluation; it does not establish a condition. A screen-negative result does not permanently rule out every concern.
+3. Date, context, what happened, language, environment, frequency/repetition, child's condition and what supports were available. Keep the record descriptive.
+4. Strengths and interests help the professional understand the child's full participation and communication profile; they prevent the record from becoming deficit-only.
+5. RBSK/DEIC are possible public-system routes. Service structures and availability vary, so the family must confirm at local level.
+6. Examples: Who will assess the child? Which tool is being used and why? Is it appropriate for age and language? What does the result mean and not mean? What follow-up is required?
+7. A checklist may not be validated for that child, language or setting; a parent cannot interpret it as diagnosis.
+8. Ask about interpreters, communication alternatives, physical/sensory access, privacy, minimum necessary data sharing and explaining procedures to the child.
 
-The PIB backgrounder dated 17 March 2026 includes the National Immunisation Schedule as published on that date. The chapter avoids copying vaccine ages or dose lists. Learners should be directed to the child's vaccination record and current official/clinical guidance, not an old social-media image or an unsourced schedule.
+## Applied-case model
 
-## Model observation note
+**Scenario:** A four-year-old often sits apart during group story time but uses pictures, gestures and a few spoken words to communicate at home.
 
-**Case:** Caregivers are concerned about a 3½-year-old child's communication.
+A strong learner response:
+- records the observed situations without calling the child withdrawn, delayed or non-compliant;
+- identifies interests and effective communication modes;
+- asks about context, language, group size, noise and fatigue without assuming a cause;
+- discusses the concern with a qualified health professional;
+- asks whether monitoring, a locally appropriate screening tool or professional assessment is indicated;
+- does not diagnose or make the child perform for a score;
+- plans accessible, enjoyable story participation at home;
+- checks the actual local referral route and agrees on follow-up.
 
-A strong observation brief records:
-- what the child does or communicates, with examples and contexts;
-- the languages the child hears and uses;
-- gestures, pointing, facial expressions, AAC or other communication modes;
-- what the child enjoys and can already do;
-- what prompted caregiver concern;
-- any environmental or access factors relevant to participation;
-- questions to ask the professional.
-
-It does not infer a diagnosis, blame multilingual exposure, or describe the child as deficient. The professional decides whether monitoring, screening or assessment is appropriate.
-
-## Model service-navigation brief
-
-A secure answer:
-1. documents the family concern and the child's strengths;
-2. suggests a routine health contact with an appropriate local provider;
-3. asks whether local developmental monitoring or RBSK screening is relevant and available;
-4. requests the current district referral/DEIC route from an authorised health-system source;
-5. records any required referral document, eligibility, cost and appointment details only after confirmation;
-6. assigns a follow-up owner and date;
-7. does not interpret a screening result or prescribe therapy.
-
-The J&K NHM website contains a DEIC page, but the accessible page content used for this draft did not expose a district-wise current DEIC staffing/service directory. Do not invent a Jammu, Kashmir or district-level centre listing. Ask the local NHM/CMO/district health authority for a current route.
-
-## Model answers to knowledge questions
-
-1. **Observation vs monitoring:** observation is a specific description; monitoring is the ongoing process of understanding the child's development and support needs over time with family participation.
-2. **Why screening is not diagnosis:** a screening tool identifies possible risk or need for further evaluation; clinical diagnosis requires professional assessment.
-3. **Milestone-chart limitation:** children vary; charts are reference aids, not standalone diagnostic tests or value judgments.
-4. **RBSK 2.0 age platforms:** public-facility newborns birth–6 weeks; preschool children 6 weeks–6 years at Anganwadi Centres. Programme coverage extends to 18 years, but school-age material is outside Course B's age scope.
-5. **DEIC role:** district-level referral and service-delivery hub for further evaluation, confirmation and multidisciplinary support under the national programme design.
-6. **National vs local:** a national guideline describes the programme model; district implementation, staffing, availability and eligibility need current local verification.
-7. **Source appraisal:** issuer, date, jurisdiction, age/population and purpose; also check version/update and referral pathway.
-8. **Follow-up:** record contact, responsible person, appointment/referral details, unresolved questions and the next date.
-9. **Strengths-based recording:** preserves the child's abilities and context, avoids deficit-only framing and supports a more useful professional discussion.
-10. **Privacy/access:** share only relevant information with an appropriate provider, identify communication/access needs and avoid unnecessary public sharing of recordings or personal data.
+No diagnosis can be derived from this fictional case.
 
 ## Assessment rubric
 
 | Criterion | 0 — Not yet demonstrated | 1 — Developing | 2 — Secure |
 |---|---|---|---|
-| Distinguishes stages | Confuses observation, screening and diagnosis | Some distinctions but imprecise | Correctly separates all four stages |
-| Evidence literacy | Uses undated/unsourced claims | Checks issuer or date, misses applicability | Checks issuer, date, jurisdiction, age and purpose |
-| Observation quality | Labels or blames child/family | Some factual examples | Concrete, neutral and strengths-based |
-| RBSK/service literacy | Claims national design guarantees local service | Notes some local caveats | Separates national design and local verification |
-| Referral preparation | No next step or follow-up | Basic questions but incomplete record | Clear professional questions, access checks and follow-up owner |
-| Privacy and inclusion | Shares unnecessary personal data or excludes access needs | Partial attention | Protects privacy and plans language/disability access |
+| Term distinction | Conflates screening and diagnosis | Distinguishes some terms | Correctly separates all four levels |
+| Observation quality | Labels or judgments | Partial description | Specific date/context and strengths, no diagnosis |
+| Referral literacy | Invents route or assumes availability | Identifies route but lacks verification | Verifies local route, provider and next step |
+| Result interpretation | Treats score as diagnosis | Notes some limits | Explains positive/negative limits and follow-up |
+| Inclusion/privacy | Omits access and privacy | Mentions one consideration | Language, disability access, dignity and minimum data sharing |
+| Follow-through | No owner or next step | Partial plan | Named next step, responsibility, date and open question |
 
-**Suggested standard:** 8/12 overall, with no zero in clinical boundaries, RBSK/local verification or privacy/inclusion.
+**Suggested pass standard:** 8/12, with no zero in term distinction, result interpretation or inclusion/privacy. Any learner who diagnoses the fictional child or recommends treatment must revise.
 
-## Facilitation safeguards
+## Common errors
 
-- Use fictional cases; learners must not disclose a child's private medical or developmental information.
-- Do not ask participants to score a real child or interpret a screening tool.
-- Do not allow peer diagnosis or comparison of children's developmental worth.
-- Avoid deficit-only language; include strengths, interests, environments and family priorities.
-- Do not reproduce time-sensitive vaccine or health-service schedules without current official verification.
-- Do not invent local centre contacts, availability, costs or eligibility.
-- If a safeguarding concern arises, follow the relevant current safeguarding curriculum and verified local procedures; B08 is not an investigation or legal-response manual.
+- “The milestone chart proves the child has a disorder.”  
+  Correction: developmental information is not a diagnosis; discuss specific concerns with a qualified provider.
+
+- “The child passed screening, so we can ignore future concerns.”  
+  Correction: screening is one input, not a permanent guarantee.
+
+- “A positive screen means the child definitely has a condition.”  
+  Correction: further professional evaluation may be indicated.
+
+- “Every district has the same DEIC services.”  
+  Correction: check current local centre status, service menu, eligibility and referral details.
+
+- “Only weaknesses belong in the note.”  
+  Correction: record interests, abilities and communication strengths as well.
+
+- “A child must repeat a task for the parent to decide whether it is normal.”  
+  Correction: do not turn home play into an informal test; record ordinary observations and ask a professional.
+
+## Safeguarding and facilitation controls
+
+- Use fictional or anonymised cases; do not collect learner's child health records.
+- Never ask a learner to disclose diagnosis, disability, therapy, screening score or identifiable details.
+- Do not ask parents to upload reports to class groups or informal messaging channels.
+- Do not interrogate a child, repeatedly test the same skill or promise confidentiality where safeguarding duties require action.
+- If a real safeguarding concern arises, follow the current institutional procedure and verified local referral route; the class is not an investigation or case-management service.
+- Avoid language that blames parents, stigmatises disability or treats a child's difference as reduced worth.
 
 ## Required review gates
 
-Before formal approval:
-1. paediatrician reviews preventive-health and referral boundaries;
-2. developmental paediatrician / child-development specialist reviews the monitoring, screening and assessment distinctions;
-3. public-health / RBSK programme specialist checks current 2026 national guidelines and programme language;
-4. disability-inclusion reviewer checks access and strengths-based framing;
-5. safeguarding specialist checks the disclosure and safety boundaries;
-6. local service navigator verifies current J&K district pathways, DEIC staffing and service availability;
-7. Urdu editor reviews terminology and readability.
+Before approval:
+1. paediatric/developmental professional reviews definitions, referral boundaries and urgent-care wording;
+2. safeguarding reviewer reviews privacy and response to disclosures;
+3. health-literacy educator reviews clarity and referral navigation;
+4. Urdu editor reviews terminology, translation and readability;
+5. disability/accessibility reviewer reviews inclusive communication and access;
+6. relevant Indian/State/UT programme specialist checks current RBSK, DEIC and frontline-service arrangements.
 
-No reviewer is appointed by this draft. No source is VERIFIED-FOR-SCOPE. This key is not approved for instructor certification or clinical use.
+No reviewer is appointed by this draft direction. No source is VERIFIED-FOR-SCOPE. No clinical or publication approval is implied.

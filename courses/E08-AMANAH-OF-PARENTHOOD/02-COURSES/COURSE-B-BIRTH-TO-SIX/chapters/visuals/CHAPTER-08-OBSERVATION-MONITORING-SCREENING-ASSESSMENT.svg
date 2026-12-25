@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1120" viewBox="0 0 1600 1120" role="img" aria-labelledby="title desc">
+<title id="title">B08: Four Different Levels of Developmental Information</title>
+<desc id="desc">Four cards explain observation, ongoing monitoring, screening and professional assessment, ending with a note that screening is not diagnosis.</desc>
+<defs><style>
+.bg{fill:#f6f7f7}.ink{fill:#203044}.muted{fill:#536779}.card{fill:#fff;stroke:#c6d2dc;stroke-width:2}.num{fill:#274d67}.numtxt{fill:#fff;font:700 25px 'DejaVu Sans',sans-serif}.en{fill:#203044;font:700 26px 'DejaVu Sans',sans-serif}.ur{fill:#203044;font:28px 'Noto Naskh Arabic',serif}.body{fill:#536779;font:19px 'DejaVu Sans',sans-serif}.small{fill:#536779;font:17px 'DejaVu Sans',sans-serif}.line{stroke:#8699a8;stroke-width:4;fill:none;stroke-linecap:round}.alert{fill:#fff4e6;stroke:#ddc18e;stroke-width:2}.alerttxt{fill:#73511c;font:700 22px 'DejaVu Sans',sans-serif}
+</style><marker id="arr" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#8699a8"/></marker></defs>
+<rect width="1600" height="1120" class="bg"/>
+<text x="800" y="70" text-anchor="middle" class="ink" style="font:700 35px 'DejaVu Sans',sans-serif">Four Different Levels of Developmental Information</text>
+<text x="800" y="117" text-anchor="middle" class="ur">نشوونما سے متعلق معلومات کی چار الگ سطحیں</text>
+<rect x="80" y="190" width="690" height="260" rx="24" class="card"/>
+<circle cx="140" cy="250" r="30" class="num"/><text x="140" y="259" text-anchor="middle" class="numtxt">1</text>
+<text x="200" y="248" class="en">Observation</text><text x="200" y="294" class="ur">روزمرہ مشاہدہ</text>
+<text x="130" y="360" class="body">Specific examples from daily life, recorded without labels.</text>
+<text x="130" y="399" class="ur" style="font-size:23px">روزمرہ کی مخصوص بات، بغیر تشخیص یا لیبل کے۔</text>
+<rect x="830" y="190" width="690" height="260" rx="24" class="card"/>
+<circle cx="890" cy="250" r="30" class="num"/><text x="890" y="259" text-anchor="middle" class="numtxt">2</text>
+<text x="950" y="248" class="en">Monitoring / Surveillance</text><text x="950" y="294" class="ur">وقت کے ساتھ نشوونمائی نگرانی</text>
+<text x="880" y="360" class="body">Ongoing attention and discussion over time.</text>
+<text x="880" y="399" class="ur" style="font-size:23px">وقت کے ساتھ صلاحیتوں اور سوالات پر نظر رکھنا۔</text>
+<path d="M770 320 L815 320" class="line" marker-end="url(#arr)"/>
+<rect x="80" y="510" width="690" height="260" rx="24" class="card"/>
+<circle cx="140" cy="570" r="30" class="num"/><text x="140" y="579" text-anchor="middle" class="numtxt">3</text>
+<text x="200" y="568" class="en">Screening</text><text x="200" y="614" class="ur">منظم مختصر اسکریننگ</text>
+<text x="130" y="680" class="body">A suitable structured method to identify possible need.</text>
+<text x="130" y="719" class="ur" style="font-size:23px">مزید توجہ کی ممکنہ ضرورت کی نشاندہی۔</text>
+<rect x="830" y="510" width="690" height="260" rx="24" class="card"/>
+<circle cx="890" cy="570" r="30" class="num"/><text x="890" y="579" text-anchor="middle" class="numtxt">4</text>
+<text x="950" y="568" class="en">Professional Assessment</text><text x="950" y="614" class="ur">اہل ماہر کا تفصیلی جائزہ</text>
+<text x="880" y="680" class="body">Qualified evaluation when professionally indicated.</text>
+<text x="880" y="719" class="ur" style="font-size:23px">ضرورت کے مطابق ماہر کا تفصیلی جائزہ۔</text>
+<path d="M770 640 L815 640" class="line" marker-end="url(#arr)"/>
+<rect x="130" y="850" width="1340" height="165" rx="24" class="alert"/>
+<text x="800" y="905" text-anchor="middle" class="alerttxt">SCREENING IS NOT A DIAGNOSIS</text>
+<text x="800" y="956" text-anchor="middle" class="ur" style="font-size:31px">اسکریننگ تشخیص نہیں ہوتی۔</text>
+<text x="800" y="990" text-anchor="middle" class="small">Parents describe concerns; qualified professionals decide the next step.</text>
+</svg>

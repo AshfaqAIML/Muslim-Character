@@ -5,7 +5,7 @@
 **Proposed size:** 8 chapters · approximately 24 guided hours (planning estimate only).  
 **Outline revision:** B-OUTLINE v1.1.  
 **Status:** revised outline draft; curriculum-owner and specialist approval pending.  
-**Manuscript status:** B01–B07 v0.1 limited working drafts by owner direction; B08 not started. Formal outline and specialist approval remain pending.
+**Manuscript status:** B01–B08 v0.1 limited working drafts by owner direction. Formal outline and specialist approval remain pending.
 
 ## Purpose
 
@@ -52,7 +52,7 @@ Required specialist review includes paediatrics, neonatology/midwifery, lactatio
 
 ## Production gate
 
-B-OUTLINE v1.1 is not approved. By specific owner directions dated 25 December 2026, B01–B07 alone have limited v0.1 working packages. These narrow exceptions do not approve the scope, prerequisites, title, outcomes or assessments; they do not accept source plans, appoint reviewers, verify sources for scope, or authorise publication. B08 remains a pending owner decision. B07's limited draft distinguishes Qur'anic text, selected Ahl-e-Sunnat tafsir, Hadith and modern child-development guidance; it does not infer the age of Luqman's son from Qur'an 31:13–19 or issue fiqh rulings. Qualified Sunni Hanafi/Ahl-e-Sunnat, early-childhood religious-education/child-development, safeguarding, Urdu/Arabic and disability/accessibility reviews remain unassigned. No B07 source is VERIFIED-FOR-SCOPE. All required specialist, clinical, safeguarding, accessibility and Urdu reviews remain open.
+B-OUTLINE v1.1 is not approved. By specific owner directions dated 25 December 2026, B01–B08 have limited v0.1 working packages. These narrow exceptions do not approve the scope, prerequisites, title, outcomes or assessments; they do not accept source plans, appoint reviewers, verify sources for scope, or authorise publication. B08's draft distinguishes observation, ongoing monitoring, screening and professional assessment; screening is not diagnosis. RBSK/DEIC and frontline service routes are treated as possible navigation points only; local J&K availability and current eligibility remain unverified. Qualified paediatric/developmental, safeguarding, health-literacy, Urdu and accessibility reviews remain pending. B07's limited draft distinguishes Qur'anic text, selected Ahl-e-Sunnat tafsir, Hadith and modern child-development guidance; it does not infer the age of Luqman's son from Qur'an 31:13–19 or issue fiqh rulings. Qualified Sunni Hanafi/Ahl-e-Sunnat, early-childhood religious-education/child-development, safeguarding, Urdu/Arabic and disability/accessibility reviews remain unassigned. No B07 source is VERIFIED-FOR-SCOPE. All required specialist, clinical, safeguarding, accessibility and Urdu reviews remain open.
 
 
 B04's draft focuses on evidence appraisal, observation versus interpretation, multimodal communication, disability-inclusive activity design, multilingual context and realistic caregiver capacity. It does not assess attachment, diagnose developmental conditions or prescribe therapy. Its preliminary sources include WHO, UNICEF and professional practice portals; no source is VERIFIED-FOR-SCOPE. Required reviews include early-childhood development, inclusive education, speech-language/occupational therapy for relevant adaptations, disability inclusion, evidence methods, safeguarding and Urdu. Its two SVG diagrams were rendered at 1600 × 1120 with Inkscape, visually inspected and embedded in the learner manuscript. DOCX/PDF exports, platform integration, formal outline approval and publication approval remain pending.
@@ -65,3 +65,6 @@ B06's limited draft focuses on play-based home-learning design, multilingual dev
 
 
 B07's limited working draft includes a learner manuscript, instructor key, preliminary source register and two separately rendered SVGs. The draft uses Qur'an 31:13–19 only as a bounded example of counsel and values (the passage does not specify the son's age), and Sahih Muslim 2594a as a general ethical orientation toward gentleness, not a complete discipline protocol. WHO and UNICEF material supports general age-sensitive communication and responsive care, not theological claims. No source is VERIFIED-FOR-SCOPE; specialist religious, child-development, safeguarding, language and accessibility review remains open.
+
+
+B08's limited working package includes a learner manuscript, instructor key, preliminary source dossier and two SVG assets. The chapter focuses on health-information literacy and referral navigation, not clinical screening or diagnosis. Its India service map names possible public-system entry points (Anganwadi, ASHA/ANM, PHC/UPHC, RBSK/DEIC) without asserting district-level availability. Current State/UT and J&K implementation, age eligibility, staffing and referrals require official confirmation. No source is VERIFIED-FOR-SCOPE; specialist and language review remain pending.

@@ -58,7 +58,7 @@ For each decision, record the decision-maker, role/authority, date, outline vers
 | B05 | Infant Sleep and Crying: Safety Information and Caregiver Fatigue | DRAFT-AUTHORIZED (owner direction, 25 Dec 2026; draft only) | Paediatrician or neonatologist; safe-sleep specialist; child-safeguarding specialist; family-systems/social-work reviewer; evidence-methods reviewer; Urdu |
 | B06 | Multilingual Play and Early Learning: Inclusive Home-Learning Design | DRAFT-AUTHORIZED (owner direction, 25 Dec 2026; draft only) | Early-childhood educator; developmental psychologist; multilingual education/language specialist; disability-inclusion reviewer; curriculum/assessment reviewer; Urdu |
 | B07 | Early Spiritual Nurture: Questions, Modelling and Non-Coercive Practice | DRAFT-AUTHORIZED (owner direction, 25 Dec 2026; limited v0.1 draft only) | Qualified Sunni Hanafi/Ahl-e-Sunnat scholar; early-childhood religious-education/child-development specialist; safeguarding; Urdu/Arabic; disability/accessibility reviewer |
-| B08 | Preventive Health and Developmental Support: Observation, Access and Referral | PENDING | Paediatric/developmental professional; safeguarding; health-literacy educator; Urdu |
+| B08 | Preventive Health and Developmental Support: Observation, Access and Referral | DRAFT-AUTHORIZED (owner direction, 25 Dec 2026; limited v0.1 draft only) | Paediatric/developmental professional; safeguarding; health-literacy educator; Urdu; disability/accessibility reviewer; India/State/UT programme specialist for local service details |
 
 ## Course C — Ages Seven to Twelve
 
@@ -313,3 +313,12 @@ This direction does not approve C-OUTLINE v1.1 or the wider Course C architectur
 ## E01 v0.2 teaching-unit expansion — 25 December 2026
 
 The curriculum owner instructed that the already-generated Course E chapter be changed to the Course C teaching-unit design. E01's existing limited DRAFT-AUTHORIZED package was expanded from v0.1 to v0.2: learner manuscript, separate instructor guide, chapter-specific source register, pending-work record and two existing SVG assets. This is a pedagogical expansion of the same limited package, not a new outline approval or permission to publish. The source plan remains unaccepted, no specialist reviewer is appointed, and no source is VERIFIED-FOR-SCOPE. E02 remains the outstanding existing chapter retrofit.
+
+
+## B08 limited working-draft direction — 25 December 2026
+
+The curriculum owner directed continuation to Course B Chapter 08 through the instruction `nxt`. This records **DRAFT-AUTHORIZED** status for a limited v0.1 Urdu-first learner manuscript, separate instructor answer key, preliminary chapter source register and two original SVG working assets only.
+
+This direction does **not** approve B-OUTLINE v1.1, accept the source plan, appoint reviewers, provide clinical or safeguarding sign-off, authorise platform integration or permit publication. B08 is a health-literacy and service-navigation chapter: it must distinguish observation, ongoing monitoring, screening and professional assessment; state that screening is not diagnosis; avoid parent-led diagnostic checklists or treatment advice; and avoid asserting that an RBSK/DEIC or other service is active in every district. Current J&K implementation, eligibility, staffing and referral details require official local verification. No source is VERIFIED-FOR-SCOPE.
+
+Paediatric/developmental, safeguarding, health-literacy, Urdu, disability/accessibility and India/State/UT programme review remain unassigned. Formal outline approval, source-plan acceptance, DOCX/PDF exports, platform integration and publication approval remain pending.

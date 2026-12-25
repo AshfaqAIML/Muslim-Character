@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1120" viewBox="0 0 1600 1120" role="img" aria-labelledby="title desc">
+<title id="title">B08: Family Service Navigation Pathway</title>
+<desc id="desc">An adaptable service-navigation map from family observation to community contact, local health centre, possible RBSK or DEIC route, qualified provider and follow-up.</desc>
+<defs><style>
+.bg{fill:#f7f6f1}.ink{fill:#21344a}.muted{fill:#536579}.card{fill:#fff;stroke:#c9d3dc;stroke-width:2}.start{fill:#eaf3ee;stroke:#b8cfbe;stroke-width:2}.end{fill:#edf2f9;stroke:#bfcbdb;stroke-width:2}.note{fill:#fff5e8;stroke:#ddc69f;stroke-width:2}.en{fill:#21344a;font:700 25px 'DejaVu Sans',sans-serif}.ur{fill:#21344a;font:27px 'Noto Naskh Arabic',serif}.body{fill:#536579;font:18px 'DejaVu Sans',sans-serif}.small{fill:#536579;font:16px 'DejaVu Sans',sans-serif}.line{stroke:#8093a2;stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round}.tag{fill:#e9eef3}
+</style><marker id="arr" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#8093a2"/></marker></defs>
+<rect width="1600" height="1120" class="bg"/>
+<text x="800" y="65" text-anchor="middle" class="ink" style="font:700 35px 'DejaVu Sans',sans-serif">Family Service Navigation — An Adaptable Map</text>
+<text x="800" y="112" text-anchor="middle" class="ur">خاندان سے صحت اور ابتدائی معاونت تک ممکنہ راستہ</text>
+<text x="800" y="151" text-anchor="middle" class="small">Confirm the active service and route in your district; this is not a compulsory sequence.</text>
+<rect x="350" y="195" width="900" height="145" rx="22" class="start"/>
+<text x="800" y="245" text-anchor="middle" class="en">1. Notice and record</text><text x="800" y="290" text-anchor="middle" class="ur">مشاہدہ کریں، بچے کی طاقتیں بھی درج کریں</text>
+<path d="M800 343 L800 390" class="line" marker-end="url(#arr)"/>
+<rect x="350" y="405" width="900" height="145" rx="22" class="card"/>
+<text x="800" y="455" text-anchor="middle" class="en">2. Ask a local health / community contact</text><text x="800" y="500" text-anchor="middle" class="ur">آنگن واڑی، ASHA، ANM یا متعلقہ صحت مرکز</text>
+<path d="M800 553 L800 600" class="line" marker-end="url(#arr)"/>
+<rect x="350" y="615" width="900" height="145" rx="22" class="card"/>
+<text x="800" y="665" text-anchor="middle" class="en">3. Confirm the appropriate provider and route</text><text x="800" y="710" text-anchor="middle" class="ur">PHC/UPHC، ماہرِ اطفال یا مجاز referral service</text>
+<path d="M800 763 L800 810" class="line" marker-end="url(#arr)"/>
+<rect x="115" y="825" width="650" height="150" rx="22" class="end"/>
+<text x="440" y="875" text-anchor="middle" class="en">Possible public pathway</text><text x="440" y="919" text-anchor="middle" class="ur">RBSK / DEIC — جہاں فعال اور موزوں ہوں</text>
+<rect x="835" y="825" width="650" height="150" rx="22" class="end"/>
+<text x="1160" y="875" text-anchor="middle" class="en">Qualified clinical pathway</text><text x="1160" y="919" text-anchor="middle" class="ur">متعلقہ مستند طبی یا ترقیاتی ماہر</text>
+<path d="M800 760 L800 790 L440 790 L440 815" class="line" marker-end="url(#arr)"/>
+<path d="M800 790 L1160 790 L1160 815" class="line" marker-end="url(#arr)"/>
+<path d="M440 977 L440 1000 L1160 1000 L1160 977" class="line" marker-end="url(#arr)"/>
+<rect x="140" y="1015" width="1320" height="75" rx="18" class="note"/>
+<text x="800" y="1045" text-anchor="middle" class="body" style="font-weight:700">5. Agree the next step, responsible person and follow-up date.</text>
+<text x="800" y="1076" text-anchor="middle" class="ur" style="font-size:23px">اگلا قدم، ذمہ دار شخص اور پیروی کی تاریخ طے کریں۔</text>
+</svg>
