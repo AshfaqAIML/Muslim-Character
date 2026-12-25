@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1120" viewBox="0 0 1600 1120">
+<defs>
+<style>
+.bg{fill:#f7f8fb}.card{fill:#fff;stroke:#cbd5e1;stroke-width:2}.blue{fill:#e9eef7;stroke:#a9bad3;stroke-width:2}.green{fill:#eaf3ed;stroke:#a8c6b3;stroke-width:2}.warm{fill:#fff2e8;stroke:#d6a17c;stroke-width:2}
+.urdu{font-family:'Noto Nastaliq Urdu','Noto Naskh Arabic',serif;fill:#18212f;text-anchor:middle;direction:rtl;unicode-bidi:plaintext}
+.en{font-family:Arial,sans-serif;fill:#526174;text-anchor:middle}
+.title{font-size:42px;font-weight:700}.sub{font-size:24px}.head{font-size:29px;font-weight:700}.body{font-size:23px}.small{font-size:20px}
+.line{stroke:#718096;stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round}
+</style>
+<marker id="arr" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#718096"/></marker>
+</defs>
+<rect class="bg" width="1600" height="1120"/>
+<text class="urdu title" x="800" y="76">باوقار اور غیر جبری feeding support</text>
+<text class="en sub" x="800" y="116">A NON-COERCIVE FAMILY SUPPORT PATHWAY</text>
+
+<rect class="blue" x="400" y="160" width="800" height="105" rx="22"/>
+<text class="urdu head" x="800" y="207">والدین کی ترجیح سنیں</text>
+<text class="urdu body" x="800" y="246">اجازت، رازداری اور احترام کو مرکز میں رکھیں</text>
+<path class="line" d="M800 265 V315" marker-end="url(#arr)"/>
+
+<rect class="card" x="430" y="335" width="740" height="105" rx="22"/>
+<text class="urdu head" x="800" y="382">سوال کی نوعیت واضح کریں</text>
+<text class="urdu body" x="800" y="421">معلومات، lactation support، طبی تشویش یا غذائی سوال؟</text>
+
+<path class="line" d="M800 440 V495 H250 V535 M800 495 V535 M800 495 H1350 V535" marker-end="url(#arr)"/>
+
+<rect class="card" x="65" y="555" width="370" height="190" rx="22"/>
+<text class="urdu head" x="250" y="605">Lactation support</text>
+<text class="urdu body" x="250" y="650">اہل lactation professional</text>
+<text class="urdu body" x="250" y="690">یا تربیت یافتہ counsellor</text>
+<text class="en small" x="250" y="725">Counselling and practical support</text>
+
+<rect class="card" x="615" y="555" width="370" height="190" rx="22"/>
+<text class="urdu head" x="800" y="605">بچے کی صحت</text>
+<text class="urdu body" x="800" y="650">Paediatrician یا متعلقہ</text>
+<text class="urdu body" x="800" y="690">مجاز medical service</text>
+<text class="en small" x="800" y="725">Individual clinical assessment</text>
+
+<rect class="card" x="1165" y="555" width="370" height="190" rx="22"/>
+<text class="urdu head" x="1350" y="605">غذائی معلومات</text>
+<text class="urdu body" x="1350" y="650">Qualified nutrition professional</text>
+<text class="urdu body" x="1350" y="690">یا مقامی public-health service</text>
+<text class="en small" x="1350" y="725">Complementary-feeding guidance</text>
+
+<path class="line" d="M250 745 V805 H800 M800 745 V805 M1350 745 V805 H800 V825" marker-end="url(#arr)"/>
+<rect class="green" x="350" y="845" width="900" height="115" rx="22"/>
+<text class="urdu head" x="800" y="895">عملی مدد اور follow-up</text>
+<text class="urdu body" x="800" y="936">سفر، appointment، privacy، زبان اور گھر کے کام میں مدد</text>
+
+<rect class="warm" x="180" y="985" width="1240" height="75" rx="18"/>
+<text class="urdu head" x="800" y="1036">تشخیص، feeding prescription اور علاج اس کورس کا کام نہیں۔</text>
+<text class="en small" x="800" y="1090">No coercion. No parent-shaming. No substitute for qualified care.</text>
+</svg>
