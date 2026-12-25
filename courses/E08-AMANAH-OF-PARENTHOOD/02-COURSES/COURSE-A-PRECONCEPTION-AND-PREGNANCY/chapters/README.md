@@ -1,8 +1,8 @@
 # Course A — Chapter Production Index
 
 **Course:** E08 — Amanah of Parenthood / Course A — Preconception and Pregnancy  
-**Chapter frontier:** A07  
-**Status:** seven owner-directed working drafts created; specialist approvals pending.
+**Chapter frontier:** A08  
+**Status:** eight owner-directed working drafts created; specialist approvals pending.
 
 | Chapter | Learner manuscript | Instructor key | Source register | Visuals | Status |
 |---|---|---|---|---|---|
@@ -13,6 +13,7 @@
 | A05 | [Perinatal Mental-Health Literacy](CHAPTER-05-PERINATAL-MENTAL-HEALTH-LITERACY.md) | [Instructor answer key](answer-keys/CHAPTER-05-INSTRUCTOR-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-05-SOURCE-REGISTER.md) | [Supportive response map](visuals/CHAPTER-05-SUPPORTIVE-RESPONSE-MAP.svg) · [Referral and safety pathway](visuals/CHAPTER-05-REFERRAL-AND-SAFETY-PATHWAY.svg) | Working draft v0.1; all human review gates open |
 | A06 | [Father Engagement and Shared-Care Plan](CHAPTER-06-FATHER-ENGAGEMENT-SHARED-CARE-PLAN.md) | [Instructor answer key](answer-keys/CHAPTER-06-INSTRUCTOR-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-06-SOURCE-REGISTER.md) | [Shared-care plan cycle](visuals/CHAPTER-06-SHARED-CARE-PLAN-CYCLE.svg) · [Weekly responsibility map](visuals/CHAPTER-06-WEEKLY-RESPONSIBILITY-MAP.svg) | Working draft v0.1; all human review gates open |
 | A07 | [Respectful Maternity Care: Consent and Communication](CHAPTER-07-RESPECTFUL-MATERNITY-CARE-CONSENT-COMMUNICATION.md) | [Instructor answer key](answer-keys/CHAPTER-07-INSTRUCTOR-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-07-SOURCE-REGISTER.md) | [Birth preference conversation map](visuals/CHAPTER-07-BIRTH-PREFERENCE-CONVERSATION-MAP.svg) · [Flexible birth preferences sheet](visuals/CHAPTER-07-FLEXIBLE-BIRTH-PREFERENCES-SHEET.svg) | Working draft v0.1; all human review gates open |
+| A08 | [Postpartum Family Systems](CHAPTER-08-POSTPARTUM-FAMILY-SYSTEMS.md) | [Instructor answer key](answer-keys/CHAPTER-08-INSTRUCTOR-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-08-SOURCE-REGISTER.md) | [Postpartum support rota](visuals/CHAPTER-08-POSTPARTUM-SUPPORT-ROTA.svg) · [Adaptive plan and referral boundaries](visuals/CHAPTER-08-ADAPTIVE-PLAN-AND-REFERRAL-BOUNDARIES.svg) | Working draft v0.1; all human review gates open |
 
 ## Local editorial exports
 
@@ -20,10 +21,13 @@ A01's DOCX and PDF convenience editions were generated and visually inspected as
 
 ## Review and publication
 
-Owner directions to prepare A01, A02, A03, A04, A05, A06 and A07 are limited drafting authorisations, not formal programme approvals, reviewer appointments or scholarly sign-offs. Do not label any of these chapters “approved”, “verified” or “published” until the approval register and relevant reviewer decision records are complete. None is approved for publication or unsupervised clinical/religious advice.
+Owner directions to prepare A01, A02, A03, A04, A05, A06, A07 and A08 are limited drafting authorisations, not formal programme approvals, reviewer appointments or scholarly sign-offs. Do not label any of these chapters “approved”, “verified” or “published” until the approval register and relevant reviewer decision records are complete. None is approved for publication or unsupervised clinical/religious advice.
 
 
 A06's Markdown learner manuscript, instructor key, preliminary source dossier and two SVG source files were added as v0.1 working drafts. Both SVGs were rendered at 1600 × 1120 with Inkscape and visually checked; the Nastaliq labels, table cells and footer fit without visible overlap or clipping. DOCX/PDF review exports have not yet been generated; source verification, specialist review, formal accessibility review and publication approval remain open.
 
 
 A07's Markdown learner manuscript, instructor answer key, preliminary source dossier and two SVG source files were added as v0.1 working drafts. Both SVGs were rendered at 1600 × 1120 with Inkscape and visually inspected after adjusting the worksheet footer; Urdu labels and field areas were clean in the reviewed renders. DOCX/PDF review exports have not yet been generated. Formal outline approval, claim-level source verification, specialist review, external accessibility review, platform integration and publication approval remain open.
+
+
+A08's Markdown learner manuscript, instructor answer key, preliminary source dossier and two SVG source files were added as v0.1 working drafts. Both diagrams were rendered at 1600 × 1120 with Inkscape and visually inspected after correcting an unsupported drop-shadow filter and Urdu text alignment; no visible clipping or overlap remained in the final reviewed images. DOCX/PDF review exports have not been generated. Claim-level source verification, maternal-health, family-systems, perinatal mental-health, safeguarding, accessibility and Urdu review, platform integration and publication approval remain open. The SSBSK 2026 PDF page-image check could not be completed; that limitation is recorded in the A08 source register.
