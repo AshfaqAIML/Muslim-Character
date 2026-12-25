@@ -1,38 +1,52 @@
 # Course E — Jewish Chinuch: A Comparative Study
 
-**Focus:** Jewish child education and family traditions in respectful comparison with Islamic tarbiyah.  
-**Proposed size:** 8 chapters · approximately 18 guided hours.  
-**Status:** chapter-outline draft; Jewish-studies, Islamic-scholarly and comparative-method review pending.
+**Focus:** selected Jewish family-education texts, interpretations and practices in carefully bounded comparison with Islamic tarbiyah.  
+**Proposed size:** 8 chapters · approximately 18 guided hours (planning estimate).  
+**Outline revision:** E-OUTLINE v1.1.  
+**Status:** revised outline draft; curriculum-owner, Jewish-studies, Islamic-scholarly and comparative-method approval pending.  
+**Manuscript status:** not started; production hold remains active.
 
 ## Purpose
 
-Study selected Jewish educational texts, practices and concepts—especially chinuch—using primary and reputable contextual sources, then compare them carefully with Islamic parenting and tarbiyah. The course is descriptive and analytical, not polemical or a ranking of religions.
+This course examines selected Jewish sources and educational ideas, especially *chinuch*, and compares a limited set of family-education questions with Islamic tarbiyah. It is descriptive and analytical, not polemical or a ranking of religions. No single Jewish community is treated as representative of all Jews.
 
-## Subjects
+D08 — Comparative Religion and Respectful Dialogue — owns general comparative method, responsible approaches to other faiths, Judaism's foundational survey, and respectful disagreement. Course E applies those methods specifically to Jewish family education.
 
-1. Comparative method, terminology and research ethics.
-2. Jewish traditions, texts and internal diversity.
-3. Pregnancy, birth and family customs in context.
-4. Home, ritual and early childhood education.
-5. Chinuch, mitzvot and age-sensitive learning.
-6. Parental duties, gender, family roles and community.
-7. Comparison with Islamic tarbiyah and family ethics.
-8. Evaluating popular claims and presenting a balanced comparative project.
+## Essential method
+
+Every claim must distinguish primary text, interpretation, halakhah, minhag/custom, lived practice and modern research. State community, denomination/setting, place, time, authority and sample wherever material. A text does not prove universal practice; one community's advice does not become a universal Jewish rule; a study of one population cannot be generalised to all Jews.
+
+The course recognises internal diversity across Orthodox (including diverse Hasidic and non-Hasidic settings), Conservative/Masorti, Reform, Reconstructionist, secular/cultural and other communities, without treating these labels as exhaustive or internally uniform.
+
+## Revised chapter sequence
+
+| Chapter | Revised title | Distinct E08 contribution |
+|---|---|---|
+| 01 | Researching Jewish Family Education: Text, Interpretation, Practice and Evidence | Apply D08 method to source-tracing and claim classification in family education. |
+| 02 | Jewish Texts and Community Diversity in Family Education | Map how a family-education concept moves from text to interpretation and practice. |
+| 03 | Pregnancy and Birth in Selected Jewish Sources and Communities | Contextual practice dossier distinguishing religious meaning, community custom and medical evidence. |
+| 04 | Home, Ritual and Early Childhood Learning in Selected Jewish Contexts | Analyse documented home/community learning practices without generalisation. |
+| 05 | Chinuch and Gradual Religious Learning: Textual Meaning and Interpretive Diversity | Close-read selected rabbinic sources and trace later interpretations. |
+| 06 | Parental Education, Gender and Family Roles: Texts, Interpretations and Lived Context | Compare historical sources, later interpretation and contemporary practice. |
+| 07 | A Bounded Comparison: Selected Jewish Chinuch and Islamic Tarbiyah | Build a two-sided, source-based comparison that recognises asymmetry and non-comparability. |
+| 08 | Fact-Checking Jewish Parenting Claims and Communicating Findings Responsibly | Audit popular claims and communicate evidence limits without stereotyping. |
 
 ## Outcomes
 
-Learners should distinguish law from custom, identify community context, read selected Jewish sources carefully, compare similarities and differences accurately, and reject unsupported internet generalisations.
+Learners should classify source types; trace claims; identify community context; interpret selected Jewish texts carefully; distinguish religious guidance from medical evidence; analyse documented home-learning and parental-role examples; compare a narrow question with Islamic tarbiyah; and correct unsupported claims responsibly.
 
 ## Critical fact-check note
 
-Some Chabad publications recommend a positive spiritual environment, prayer, Psalms, Torah learning and good deeds during pregnancy. These are examples of guidance from a particular Orthodox/Chabad setting; they are not evidence of a uniform Jewish practice. No credible evidence is established that Jewish pregnant mothers commonly solve mathematics problems to raise fetal intelligence. The course must not repeat that claim as fact.
+Some Chabad publications provide pregnancy-related spiritual guidance, including prayer and other religious practices. These are examples from a particular Orthodox/Chabad setting, not evidence of a uniform Jewish practice. No credible evidence has been established for presenting “Jewish pregnant women solve mathematics problems to increase fetal intelligence” as a general Jewish practice or proven developmental intervention. The course must not repeat this claim as fact.
 
-The advice to avoid every difficult story or negative emotion must also not be taught as a universal Jewish requirement or as medical advice. Mothers should not be blamed for normal emotional experiences.
+Advice about cultivating a positive spiritual environment must not be presented as a universal Jewish requirement, medical prescription or reason to blame mothers for ordinary stress, sadness or anxiety.
 
-## Overlap boundary
+## Source and review requirements
 
-D08 owns general comparative-religion method. E08 Course E specialises in family education, parenting-related texts and child-rearing practices. D08's respectful-dialogue safeguards remain binding.
+The [Jewish comparative source register](../../04-SOURCE-REGISTERS/JEWISH-COMPARATIVE-SOURCES/README.md) contains preliminary locators, not completed scholarly verification. Use exact primary-text passages and checked translations; record edition, community, authority and date. Sefaria and introductory websites are locators, not substitutes for specialist interpretation. Chabad sources must be labelled as Chabad sources.
 
-## Controlling outline
+Required reviewers include Jewish-studies and rabbinic/community specialists, a qualified Sunni Hanafi/Ahl-e-Sunnat scholar for Islamic comparisons, comparative-method and research-method reviewers, maternal-health expertise for clinical claims, and Urdu/English language review.
 
-See [Chapter Outlines](CHAPTER-OUTLINES.md).
+## Production gate
+
+E-OUTLINE v1.1 is a proposed revision only. The curriculum owner and named specialists must approve scope, community representation, sources, outcomes and assessments before manuscript production. No learner manuscript, instructor key or chapter visual is claimed as complete.

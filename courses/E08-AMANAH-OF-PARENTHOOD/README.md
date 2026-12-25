@@ -147,52 +147,18 @@ Each course README explains the scope, objectives, subjects and overlap boundari
 
 ### Course E — Jewish Chinuch: Comparative Study
 
-[Course overview](02-COURSES/COURSE-E-JEWISH-CHINUCH-COMPARATIVE-STUDY/README.md) · [All eight chapter outlines](02-COURSES/COURSE-E-JEWISH-CHINUCH-COMPARATIVE-STUDY/CHAPTER-OUTLINES.md)
+[Course overview](02-COURSES/COURSE-E-JEWISH-CHINUCH-COMPARATIVE-STUDY/README.md) · [All eight revised chapter outlines](02-COURSES/COURSE-E-JEWISH-CHINUCH-COMPARATIVE-STUDY/CHAPTER-OUTLINES.md)
 
-1. How to Compare Religious Parenting Traditions
-2. Jewish Traditions, Texts and Community Diversity
-3. Jewish Pregnancy and Birth Customs: Text, Practice and Community
-4. Home, Ritual, Belonging and Early Childhood Education
-5. Chinuch: Gradual Introduction to Mitzvot and Learning
-6. Parental Duties, Gender and the Jewish Family
-7. Comparative Synthesis: Jewish Chinuch and Islamic Tarbiyah
-8. Evaluating Online Claims and Building a Responsible Comparative Project
+1. Researching Jewish Family Education: Text, Interpretation, Practice and Evidence
+2. Jewish Texts and Community Diversity in Family Education
+3. Pregnancy and Birth in Selected Jewish Sources and Communities
+4. Home, Ritual and Early Childhood Learning in Selected Jewish Contexts
+5. Chinuch and Gradual Religious Learning: Textual Meaning and Interpretive Diversity
+6. Parental Education, Gender and Family Roles: Texts, Interpretations and Lived Context
+7. A Bounded Comparison: Selected Jewish Chinuch and Islamic Tarbiyah
+8. Fact-Checking Jewish Parenting Claims and Communicating Findings Responsibly
 
-## Specialist pathways
-
-- [Mothers' Pathway](03-SPECIALIST-PATHWAYS/MOTHERS-PATHWAY/README.md) — maternal dignity, agency, pregnancy, birth, recovery, mental wellbeing and support.
-- [Fathers' Pathway](03-SPECIALIST-PATHWAYS/FATHERS-PATHWAY/README.md) — active fatherhood, direct caregiving, household labour, emotional presence and support through adulthood.
-- [Co-Parenting Pathway](03-SPECIALIST-PATHWAYS/CO-PARENTING-PATHWAY/README.md) — shared responsibilities, communication, decision-making, boundaries, family transitions and safety-first exceptions.
-
-These pathways are integrated across the five courses; they are not a claim that all families have the same structure or that direct co-parent contact is always safe.
-
-## Core learning objectives
-
-Graduates should be able to:
-1. Explain parenthood as amanah involving rights, duties, compassion, justice and accountability.
-2. Describe broad preconception, pregnancy, birth, postpartum and child-development stages using reliable sources.
-3. Explain why maternal wellbeing is a family and community responsibility, not a private burden placed on mothers alone.
-4. Plan concrete father involvement in care, household labour, emotional support, education and shared decision-making.
-5. Apply age- and ability-sensitive caregiving without treating milestones as rigid deadlines.
-6. Distinguish religious education, medical care, mental-health support, safeguarding and legal advice.
-7. Use Islamic primary and classical sources with traceable citations and qualified verification.
-8. Evaluate contemporary research without converting association or hypothesis into certainty.
-9. Compare Jewish chinuch and selected family practices without stereotyping Jewish people or assuming a uniform Jewish tradition.
-10. Design safe, practical and culturally responsive family-learning plans.
-11. Recognise when to refer a question to qualified medical, psychological, educational, safeguarding, legal or religious professionals.
-12. Produce an evidence-based parent-education resource with limitations and a review plan.
-
-Full measurable outcomes: [Learning Outcomes](00-COURSE-CHARTER/LEARNING-OUTCOMES.md).
-
-## Academic and pastoral philosophy
-
-The course is guided by **amanah** (trust), **rahmah** (mercy), **adl** (justice), **hikmah** (wisdom) and **shura** (consultation).
-
-The mother is treated as a whole person with dignity, rights, agency and wellbeing beyond caregiving. The father is treated as a responsible parent, not merely an assistant. The child is treated as a person with rights, temperament, developmental needs and growing autonomy.
-
-Parenting is not reduced to maternal sacrifice, paternal authority, academic achievement, obedience or one cultural model. Safety, mercy, justice, consultation, health and the child's dignity remain central.
-
-## Important evidence safeguards
+**Revision state:** E-OUTLINE v1.1 is a proposed revision. D08 comparative-method safeguards are binding; owner and specialist approval is pending. Learner manuscripts remain blocked.
 
 ### Pregnancy and prenatal intelligence claims
 

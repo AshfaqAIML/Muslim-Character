@@ -49,11 +49,14 @@ Controlling outline: [Course C revised chapter outlines](../02-COURSES/COURSE-C-
 
 Controlling outline: [Course D revised chapter outlines](../02-COURSES/COURSE-D-ADOLESCENCE-TO-ADULTHOOD/CHAPTER-OUTLINES.md) — revision D-OUTLINE v1.1, pending owner and specialist approval.
 
-## Course E — Jewish Chinuch: Comparative Study
+## Course E — Jewish Chinuch: A Comparative Study
 
-Subject areas: comparative method; Jewish texts and community diversity; pregnancy and birth customs; home-based education; chinuch and age-sensitive mitzvah learning; parental roles; comparative analysis with Islamic tarbiyah; evidence appraisal and ethical dialogue.
+**Advanced focus:** selected Jewish family-education texts, interpretations and practices in context, compared with carefully bounded Islamic tarbiyah questions. D08 — Comparative Religion and Respectful Dialogue — owns general comparative method and its respectful-dialogue safeguards; Course E applies those methods to family education. No single Jewish community is treated as representative of all Jews.
 
-Controlling outline: [Course E chapter outlines](../02-COURSES/COURSE-E-JEWISH-CHINUCH-COMPARATIVE-STUDY/CHAPTER-OUTLINES.md)
+Its eight chapters cover research method and source classification; Jewish textual/community diversity; selected pregnancy and birth sources/practices; home, ritual and early-childhood learning; close reading of *chinuch*; parental education and family roles; a bounded Jewish/Islamic comparison; and evidence-checking of popular claims.
+
+Controlling outline: [Course E revised chapter outlines](../02-COURSES/COURSE-E-JEWISH-CHINUCH-COMPARATIVE-STUDY/CHAPTER-OUTLINES.md) — revision E-OUTLINE v1.1, pending curriculum-owner, Jewish-studies, Islamic-scholarly and comparative-method approval.
+
 
 ## Course-wide developmental strands
 
