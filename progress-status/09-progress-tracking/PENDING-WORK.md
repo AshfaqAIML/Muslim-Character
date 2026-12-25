@@ -3960,3 +3960,12 @@ Chapter 01 — **اللہ تعالیٰ کون ہیں؟** — has been refined in
 Both SVGs were parsed and rendered at 1600 × 1100 with Inkscape and internally visually inspected. This does not replace independent Urdu/RTL, screen-reader or accessibility review.
 
 **Status remains draft only.** The 12-chapter sequence is still a working editorial proposal. Qur'anic text and Urdu translation still require printed Mushaf/Kanz-ul-Iman collation; Hadith text, edition and grading require the full register and qualified Hadith review; Aqeedah wording, Urdu copy-edit, child educational suitability, safeguarding, accessibility and final publication gates remain open. No source is VERIFIED and no scholarly approval is claimed.
+
+
+# YE-01 — Chapter 02 v0.2 editorial refinement — 25 December 2026
+
+Chapter 02 — **اللہ تعالیٰ ہمارے خالق ہیں** — has been refined in place from its existing first child-level draft. The revised learner manuscript and separate answer key are aligned. The v0.2 edit clarifies the chapter's learning outcomes and boundaries with Chapters 01, 03 and 06; distinguishes human manufacture from Allah's true creation; improves the seed/germination explanation; adds safe plant and animal guidance, family/caregiver inclusion and disability-aware language; and makes the observation activity accessible indoors, outdoors or through an appropriate visual resource. Personal reflection is optional/private and not graded.
+
+Two original non-depictive SVGs are committed and embedded: **Making and Creating Distinction** and **Creation, Gift and Care Map**. Both were parsed, rendered at 1600 × 1100 with Inkscape and visually inspected. This is internal visual QA only; independent Urdu/RTL, screen-reader, mobile/print and accessibility review remains open.
+
+**Still pending:** printed Mushaf and Kanz-ul-Iman collation for every Qur'anic excerpt and explanatory meaning; complete printed-edition Hadith collation and qualified review of Sunan Abi Dawud 2549 and Sahih al-Bukhari 4569; qualified Aqeedah/tafsir/Hadith review; Urdu proofreading; age-suitability and safeguarding review; independent accessibility review; final assessment consistency; owner acceptance of the proposed 12-chapter sequence. No reference is promoted to VERIFIED. No scholarly approval, fatwa or publication clearance is claimed. Keep the chapter at draft status until these gates are evidenced.
