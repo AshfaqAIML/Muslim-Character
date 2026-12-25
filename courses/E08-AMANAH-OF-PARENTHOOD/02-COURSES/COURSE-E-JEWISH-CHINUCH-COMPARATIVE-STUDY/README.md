@@ -4,7 +4,7 @@
 **Proposed size:** 8 chapters · approximately 18 guided hours (planning estimate).  
 **Outline revision:** E-OUTLINE v1.1.  
 **Status:** revised outline draft; curriculum-owner, Jewish-studies, Islamic-scholarly and comparative-method approval pending.  
-**Manuscript status:** E01–E06 v0.2; E07–E08 v0.1 limited teaching-unit packages. All remain DRAFT-AUTHORIZED working drafts only, with specialist review and publication hold active.
+**Manuscript status:** E01–E07 v0.2; E08 v0.1 limited teaching-unit package. All remain DRAFT-AUTHORIZED working drafts only, with specialist review and publication hold active.
 
 ## Purpose
 
@@ -86,7 +86,7 @@ The [E03 learner manuscript](chapters/CHAPTER-03-PREGNANCY-AND-BIRTH-IN-SELECTED
 
 Course E follows the learner/instructor design established in Course C — Ages Seven to Twelve. The pedagogical structure is adopted without importing Course C subject matter into Jewish studies. Each E chapter must function as a teachable learning unit: introduction and central principle; observable outcomes; prerequisites and scope boundaries; structured teaching parts; worked examples; applied case laboratory; learner activities; reusable worksheet or dossier; self-assessment; glossary; summary and sources; two chapter-specific SVGs; and a separate instructor key with lesson timing, outcome mapping, model responses, analytic rubric and teaching safeguards.
 
-See [Course E — Chapter Development and Teaching Standard](CHAPTER-DEVELOPMENT-STANDARD.md). E01–E05 are v0.2 expanded teaching units; E06–E08 are v0.1 first-draft teaching units. The E08 Academic Standards, E-OUTLINE v1.1 and independent review gates remain controlling.
+See [Course E — Chapter Development and Teaching Standard](CHAPTER-DEVELOPMENT-STANDARD.md). E01–E07 are v0.2 expanded teaching units; E08 remains a v0.1 first-draft teaching unit. The E08 Academic Standards, E-OUTLINE v1.1 and independent review gates remain controlling.
 
 
 ## E01 v0.2 teaching-unit retrofit — 25 December 2026
@@ -155,3 +155,10 @@ The preliminary register contains ten external source locators plus internal pre
 E06 has been expanded in place to v0.2 as a limited teaching-unit draft. The learner manuscript distinguishes textual obligation, halakhic interpretation, institutional education, lived practice and measured outcomes; includes worked cases on *Kiddushin*, Rambam, Bais Yaakov and contemporary educational research; adds a reusable Parent-Role Claim Audit and transfer dossier. The instructor guide now provides a 120-minute teaching sequence, three case calibrations, outcome/evidence checks, 40-point rubric calibration and critical-error remediation.
 
 The source register corrects the *Kiddushin* 29b:9 locator, Ilan Fuchs's publisher metadata and the Naomi Seidman Bais Yaakov chapter reference; refreshes the Horwitz et al., Israeli household-duties and Fishman records; and adds the YIVO historical entry on Sarah Schenirer. All external sources remain LOCATED-ONLINE; none is VERIFIED-FOR-SCOPE. The two original E06 SVGs remain embedded and unchanged; the previous internal render/inspection record is retained. No fresh render, specialist sign-off or publication approval is claimed.
+
+
+## E07 v0.2 bounded-comparison teaching-unit update — 25 December 2026
+
+E07 has been expanded in place to v0.2 under the existing limited DRAFT-AUTHORIZED direction. The learner chapter now includes three source-reading cards, expanded fictional case work, an evidence-asymmetry activity, a revised comparison worksheet, eight learning outcomes and twelve self-assessment questions. The instructor guide is aligned to a 120-minute lesson, eight-outcome evidence map, three worked model readings, case calibration and answer guidance.
+
+The ten external entries in the preliminary source register remain LOCATED-ONLINE only. Public locator/metadata checks corrected the Sefaria Kiddushin segments and refreshed Deuteronomy translation, Qur'an/tafsir, Hadith and terminology-paper notes; full collation and specialist interpretation remain outstanding. Both existing visuals remain embedded and unchanged, with prior internal render/inspection retained and no fresh render claimed. This is not outline approval, source-plan acceptance, scholarly approval, reviewer appointment, platform integration or publication permission.
