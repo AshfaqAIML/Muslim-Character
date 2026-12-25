@@ -2,8 +2,8 @@
 
 **Last updated:** 25 December 2026  
 **Canonical repository:** AshfaqAIML/Muslim-Character · branch main  
-**Current draft frontier:** Chapter 15 — The Ethics of Authority  
-**Next in syllabus order:** Chapter 16 — Building Responsible Future Leaders  
+**Current draft frontier:** Chapter 16 — Building Responsible Future Leaders  
+**Next in syllabus order:** E06 chapter sequence complete — all 16 outlines addressed; repository package review and integration remain  
 **Permanent course ID:** E06 · School E
 
 ## Production status
@@ -11,17 +11,17 @@
 | Deliverable | Current count | State |
 |---|---:|---|
 | Controlling chapter outlines | 16/16 | Preserved; syllabus order unchanged |
-| Learner manuscripts in repository | 14/16 | Chapters 02–15 committed |
-| Separate instructor answer keys | 14/16 | Chapters 02–15 committed |
-| Preliminary source registers | 14/16 | Chapters 02–15 committed; entries remain UNVERIFIED |
-| SVG working assets | 28 | Two per current package, Chapters 02–15 |
+| Learner manuscripts in repository | 15/16 | Chapters 02–16 committed; Chapter 01 not yet integrated |
+| Separate instructor answer keys | 15/16 | Chapters 02–16 committed; Chapter 01 not yet integrated |
+| Preliminary source registers | 15/16 | Chapters 02–16 committed; entries remain UNVERIFIED |
+| SVG working assets | 30 | Two per current package, Chapters 02–16 |
 | Approved manuscripts | 0/16 | No approval claimed |
 | Learner DOCX/PDF editions | 0 | Not produced |
 | Instructor DOCX/PDF editions | 0 | Not produced |
 | Browser/print/assistive visual QA | 0/13 | Rendered visual QA not recorded as complete |
 | Website/CMS integration | 0/13 | Not performed |
 
-**Counting rule:** Chapter 01 is not included because its earlier handoff was not found as a committed package in the current main read-back. The current 14-package count covers Chapters 02–15 only.
+**Counting rule:** Chapter 01 is not included because its earlier handoff was not found as a committed package in the current main read-back. The current 15-package count covers Chapters 02–16 only; Chapter 01 remains unintegrated.
 
 ## Chapter frontier
 
@@ -42,7 +42,7 @@
 | 13 | Leadership in Modern Institutions | Initial package committed |
 | 14 | Community Leadership and Service | Initial package committed |
 | 15 | The Ethics of Authority | Initial package committed |
-| 16 | Building Responsible Future Leaders | Outline only |
+| 16 | Building Responsible Future Leaders | Initial package committed |
 
 ## Chapter 11 package
 
@@ -122,3 +122,16 @@ Continue with Chapter 16 — Building Responsible Future Leaders — after consu
 **Source and review state:** all Qur'anic, Hadith, classical and modern governance leads remain UNVERIFIED. No religious text is quoted verbatim. Qualified Sunni Hanafi/Ahl-e-Sunnat, Islamic governance, historical, educational, Urdu, privacy and publication reviews remain open.
 
 **Visual and production state:** two SVGs are embedded with relative paths, alt text and captions. Actual rendering, RTL, mobile, print and assistive-technology QA remain open. DOCX/PDF and website/CMS integration have not been performed. Approved manuscripts remain 0/16.
+
+
+## Chapter 16 package
+
+**Package files:** Urdu-first learner manuscript; separate instructor answer key; preliminary source register; two original SVG working assets embedded in the learner manuscript; package README; pending-work checklist.
+
+**Scope controls:** The chapter integrates course learning into a leadership formation path, character before position, safe trial leadership, mentor/learner commitments, shadow/assist/lead opportunities, kind and honest feedback, the legacy question, institutions and successors, and a one-year mentorship application. Safeguarding, consent, supervision and safe complaint routes are included. The discussion of sadaqah jariyah remains cautious pending source verification.
+
+**Source and review state:** all Qur'anic, Hadith, classical and modern research leads remain UNVERIFIED. No religious text is quoted verbatim. Qualified Sunni Hanafi/Ahl-e-Sunnat, Islamic governance, educational, safeguarding, youth participation, Urdu and publication reviews remain open.
+
+**Visual and production state:** two SVGs are embedded with relative paths, alt text and captions. Actual rendering, RTL, mobile, print and assistive-technology QA remain open. DOCX/PDF and website/CMS integration have not been performed. Approved manuscripts remain 0/16.
+
+**Course sequence:** all 16 chapter outlines now have initial packages except Chapter 01, whose previously reported handoff remains unintegrated/unverified in main. The E06 chapter sequence is complete; repository-wide reconciliation and approval work remain.

@@ -24,7 +24,7 @@
 | 13 | Leadership in Modern Institutions | Initial seven-file Urdu-first working package committed | [Learner manuscript](CHAPTER-13-LEADERSHIP-IN-MODERN-INSTITUTIONS.md) | [Answer key](answer-keys/CHAPTER-13-ANSWER-KEY.md) |
 | 14 | Community Leadership and Service | Initial seven-file Urdu-first working package committed | [Learner manuscript](CHAPTER-14-COMMUNITY-LEADERSHIP-AND-SERVICE.md) | [Answer key](answer-keys/CHAPTER-14-ANSWER-KEY.md) |
 | 15 | The Ethics of Authority | Initial working package committed; review gates open | [Learner manuscript](CHAPTER-15-THE-ETHICS-OF-AUTHORITY.md) | [Answer key](answer-keys/CHAPTER-15-ANSWER-KEY.md) |
-| 16 | Building Responsible Future Leaders | Outline only | — | — |
+| 16 | Building Responsible Future Leaders | Initial working package committed; review gates open | [Learner manuscript](CHAPTER-16-BUILDING-RESPONSIBLE-FUTURE-LEADERS.md) | [Answer key](answer-keys/CHAPTER-16-ANSWER-KEY.md) |
 
 ## Chapter 02 deliverables
 
@@ -362,3 +362,19 @@ Chapter 14 follows the controlling outline's three areas: community role spectru
 The chapter follows the controlling outline: flattery and the circle of praise; exception-creep; clinging to office; truth-telling advisers; term and succession planning; humility practices; honourable handover; refusal of informal post-office control; and service from below. It does not prescribe one universal modern term-limit model or treat an advisory role as a right to interfere with a successor.
 
 All Qur'anic, Hadith, classical and modern governance leads remain UNVERIFIED. No religious text is quoted verbatim. Qualified Sunni Hanafi/Ahl-e-Sunnat, Islamic governance, historical, educational, Urdu, privacy and publication reviews remain open. Both SVGs are embedded in the learner manuscript with relative paths, alt text and captions; rendering and accessibility QA remain open. DOCX/PDF and website/CMS integration have not been performed.
+
+
+## Chapter 16 deliverables
+
+- Learner manuscript: CHAPTER-16-BUILDING-RESPONSIBLE-FUTURE-LEADERS.md
+- Instructor answer key: answer-keys/CHAPTER-16-ANSWER-KEY.md
+- Preliminary source register: source-registers/CHAPTER-16-SOURCE-REGISTER.md
+- Visuals: visuals/CHAPTER-16-LEADERSHIP-FORMATION-PATH.svg and visuals/CHAPTER-16-MENTORSHIP-COMMITMENT-CARD.svg
+- Package README: CHAPTER-16-README.md
+- Pending-work checklist: pending-work/CHAPTER-16-PENDING-WORK.md
+
+## Chapter 16 scope controls
+
+The chapter closes E06 by integrating leadership formation across the course, character before position, safe trial leadership, mentor and learner commitments, shadow/assist/lead opportunities, honest and kind feedback, leadership legacy, institutions and successors, and a one-year mentorship application. Consent, safeguarding, appropriate supervision and safe complaint routes are explicit. The discussion of sadaqah jariyah remains cautious and does not quote or attribute an unverified report.
+
+All Qur'anic, Hadith, classical and modern research leads remain UNVERIFIED. No religious text is quoted verbatim. Qualified Sunni Hanafi/Ahl-e-Sunnat, Islamic governance, educational, safeguarding, youth participation, Urdu and publication reviews remain open. Both SVGs are embedded in the learner manuscript with relative paths, alt text and captions; rendering and accessibility QA remain open. DOCX/PDF and website/CMS integration have not been performed.
