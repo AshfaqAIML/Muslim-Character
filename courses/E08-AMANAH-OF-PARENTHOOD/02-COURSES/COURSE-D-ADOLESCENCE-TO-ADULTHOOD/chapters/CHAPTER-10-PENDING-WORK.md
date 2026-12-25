@@ -47,8 +47,9 @@
 ## Visual and editorial gates
 
 - [x] Both SVGs remain embedded and unchanged in v0.2.
-- [x] Prior internal XML parsing, Inkscape rendering at 1600 × 1120 and visual inspection from v0.1 retained as the existing internal QA record.
-- [ ] Fresh render not performed in v0.2 because SVG sources were unchanged.
+- [x] Both current SVG source files parsed as XML and freshly rendered with Inkscape at 1600 × 1120 during the D10 v0.2 QA pass.
+- [x] Both rendered images visually inspected: Urdu shaping and reading order are clear; all six pathway cards and seven conversation stages are aligned; no visible clipping, overlap or connector collision.
+- [x] Fresh render/inspection supersedes the prior v0.1-only QA evidence.
 - [ ] External Urdu/RTL, screen-reader and accessibility review.
 - [ ] DOCX/PDF review exports and page-by-page inspection.
 - [ ] Platform/CMS integration and final release testing.
