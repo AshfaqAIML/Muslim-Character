@@ -25,7 +25,7 @@
 <rect class="card" x="65" y="430" width="700" height="175" rx="22"/>
 <circle class="num" cx="705" cy="470" r="27"/><text class="nt" x="705" y="478">3</text>
 <text class="head" x="665" y="525">معلومات قابلِ فہم بنائیں</text>
-<text class="body" x="665" y="570">آسان زبان، مناسب وقت اور مطلوبہ communication support دیں۔</text>
+<text class="body" x="665" y="570">آسان زبان، مناسب وقت اور بات چیت کا موزوں طریقہ اختیار کریں۔</text>
 <rect class="card" x="835" y="430" width="700" height="175" rx="22"/>
 <circle class="num" cx="1475" cy="470" r="27"/><text class="nt" x="1475" y="478">4</text>
 <text class="head" x="1435" y="525">اختیارات کا موازنہ کریں</text>
@@ -37,11 +37,11 @@
 <rect class="card" x="835" y="655" width="700" height="175" rx="22"/>
 <circle class="num" cx="1475" cy="695" r="27"/><text class="nt" x="1475" y="703">6</text>
 <text class="head" x="1435" y="750">حفاظتی پہلو دیکھیں</text>
-<text class="body" x="1435" y="795">دباؤ، مفادات کا ٹکراؤ اور قانونی اختیار verify کریں۔</text>
+<text class="body" x="1435" y="795">دباؤ، مفادات کا ٹکراؤ اور قانونی اختیار کی تصدیق کریں۔</text>
 </g>
 <rect class="soft" x="250" y="890" width="1100" height="145" rx="24"/>
 <circle class="num" cx="1280" cy="930" r="27"/><text class="nt" x="1280" y="938">7</text>
-<text class="head" x="1230" y="985">اگلا قدم اور review date طے کریں</text>
+<text class="head" x="1230" y="985">اگلا قدم اور نظرثانی کی تاریخ طے کریں</text>
 <text class="body" x="1230" y="1020">مدد، فیصلے اور نئی معلومات کا مقررہ وقت پر جائزہ لیں۔</text>
 <text class="foot" x="800" y="1080">مدد کا مقصد نوجوان کی مرضی کو سمجھنا اور ظاہر کرنا آسان بنانا ہے۔</text>
 </svg>
