@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1120" viewBox="0 0 1600 1120" role="img" aria-labelledby="title desc">
+<title id="title">B06 Inclusive Play Activity Design Lab</title>
+<desc id="desc">Six design lenses: child interest, a clear non-competitive purpose, home languages, access and communication, safe low-cost materials, and reflection without testing or diagnosis.</desc>
+<rect width="1600" height="1120" fill="#f3f6fa"/>
+<text x="800" y="76" text-anchor="middle" font-family="Lato,sans-serif" font-size="42" font-weight="700" fill="#16324a">DESIGN AN INCLUSIVE PLAY ACTIVITY</text>
+<text x="800" y="132" text-anchor="middle" font-family="Noto Nastaliq Urdu,Noto Naskh Arabic,sans-serif" font-size="35" fill="#315b78" direction="rtl">شمولیتی کھیل کی سرگرمی بنائیں</text>
+<text x="800" y="178" text-anchor="middle" font-family="Lato,sans-serif" font-size="22" fill="#465a6b">Six practical lenses · child-led, multilingual, accessible and safe</text>
+<g stroke="#ffffff" stroke-width="3">
+<rect x="65" y="235" width="460" height="235" rx="24" fill="#e2edf5" stroke="#8eafc5"/>
+<rect x="570" y="235" width="460" height="235" rx="24" fill="#e8f0e9" stroke="#9ab9a1"/>
+<rect x="1075" y="235" width="460" height="235" rx="24" fill="#f5eddf" stroke="#c8b18b"/>
+<rect x="65" y="515" width="460" height="235" rx="24" fill="#f5eddf" stroke="#c8b18b"/>
+<rect x="570" y="515" width="460" height="235" rx="24" fill="#e2edf5" stroke="#8eafc5"/>
+<rect x="1075" y="515" width="460" height="235" rx="24" fill="#e8f0e9" stroke="#9ab9a1"/>
+</g>
+<g font-family="Lato,sans-serif" font-size="25" font-weight="700" fill="#16324a" text-anchor="middle">
+<text x="295" y="288">01 · CHILD INTEREST</text>
+<text x="800" y="288">02 · PURPOSE</text>
+<text x="1305" y="288">03 · HOME LANGUAGES</text>
+<text x="295" y="568">04 · ACCESS &amp; CHOICE</text>
+<text x="800" y="568">05 · SAFE MATERIALS</text>
+<text x="1305" y="568">06 · REFLECT</text>
+</g>
+<g font-family="Noto Nastaliq Urdu,Noto Naskh Arabic,sans-serif" font-size="30" fill="#234b64" text-anchor="middle" direction="rtl">
+<text x="295" y="340">بچے کی دلچسپی سے آغاز</text>
+<text x="800" y="340">ایک واضح مگر غیر مسابقتی مقصد</text>
+<text x="1305" y="340">گھر کی زبانوں کو جگہ</text>
+<text x="295" y="620">رسائی، ابلاغ اور انتخاب</text>
+<text x="800" y="620">محفوظ اور کم خرچ مواد</text>
+<text x="1305" y="620">بغیر امتحان کے جائزہ</text>
+</g>
+<g font-family="Lato,sans-serif" font-size="20" fill="#40576a" text-anchor="middle">
+<text x="295" y="390"><tspan x="295">What does the child notice,</tspan><tspan x="295" dy="29">choose or enjoy?</tspan></text>
+<text x="800" y="390"><tspan x="800">What can the child explore</tspan><tspan x="800" dy="29">through this activity?</tspan></text>
+<text x="1305" y="390"><tspan x="1305">Use languages adults know</tspan><tspan x="1305" dy="29">well and naturally.</tspan></text>
+<text x="295" y="670"><tspan x="295">Offer speech, gesture, image,</tspan><tspan x="295" dy="29">movement or AAC routes.</tspan></text>
+<text x="800" y="670"><tspan x="800">Check age safety, size, edges,</tspan><tspan x="800" dy="29">choking and supervision.</tspan></text>
+<text x="1305" y="670"><tspan x="1305">What engaged the child?</tspan><tspan x="1305" dy="29">What could be adapted?</tspan></text>
+</g>
+<path d="M800 760 V815" stroke="#315b78" stroke-width="6"/>
+<path d="M788 800 L800 820 L812 800" stroke="#315b78" stroke-width="5" fill="none"/>
+<rect x="100" y="835" width="1400" height="190" rx="26" fill="#16324a"/>
+<text x="800" y="885" text-anchor="middle" font-family="Lato,sans-serif" font-size="27" font-weight="700" fill="#ffffff">CHILD CHOOSES · ADULT SUPPORTS · ACTIVITY ADAPTS</text>
+<text x="800" y="937" text-anchor="middle" font-family="Noto Nastaliq Urdu,Noto Naskh Arabic,sans-serif" font-size="32" fill="#ffffff" direction="rtl">بچہ انتخاب کرے · بالغ مدد دے · سرگرمی حسبِ ضرورت بدلے</text>
+<text x="800" y="984" text-anchor="middle" font-family="Lato,sans-serif" font-size="21" fill="#dce8f0">A play activity is not a language test, milestone test or diagnosis.</text>
+</svg>
