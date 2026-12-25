@@ -2,7 +2,7 @@
 ## Building the Muslim Future: Service, Innovation, Knowledge and Human Development
 
 **Volume status:** One planned core volume · 16 official chapters · D-03 volume allocation remains an owner decision.  
-**Production status:** Chapters 01–12 have initial Urdu-first working packages; Chapters 13–16 remain outline-only. **Approved manuscripts: 0.**
+**Production status:** Chapters 01–13 have initial Urdu-first working packages; Chapters 14–16 remain outline-only. **Approved manuscripts: 0.**
 
 ## Chapter 01 — What Does It Mean to Build the Future?
 
@@ -160,13 +160,25 @@
 
 **Chapter status:** Initial Urdu-first editorial draft; religious, mentoring, safeguarding, educational, language, visual, accessibility and publication reviews remain open.
 
-## Chapters 13–16 — Outline-only
+## Chapter 13 — Collaboration Across Communities
+
+- [Chapter package README](CHAPTER-13-README.md)
+- [Learner manuscript](CHAPTER-13-COLLABORATION-ACROSS-COMMUNITIES.md)
+- [Instructor answer key](answer-keys/CHAPTER-13-ANSWER-KEY.md)
+- [Preliminary source register](source-registers/CHAPTER-13-SOURCE-REGISTER.md)
+- [Partnership disciplines SVG](visuals/CHAPTER-13-PARTNERSHIP-DISCIPLINES.svg)
+- [One-page partnership agreement SVG](visuals/CHAPTER-13-ONE-PAGE-PARTNERSHIP-AGREEMENT.svg)
+- [Pending-work checklist](pending-work/CHAPTER-13-PENDING-WORK.md)
+- [Controlling chapter outline](../chapter-outlines/CHAPTER-13-OUTLINE.md)
+
+**Chapter status:** Initial Urdu-first editorial draft; religious, legal/financial, partnership-governance, safeguarding, educational, language, visual, accessibility and publication reviews remain open.
+
+## Chapters 14–16 — Outline-only
 
 | Chapter | Official title | Status |
 |---:|---|---|
 
 
-| 13 | Collaboration Across Communities | Outline only |
 | 14 | Building Sustainable Projects | Outline only |
 | 15 | Evaluating Social Impact | Outline only |
 | 16 | The Responsibilities of the Next Muslim Generation | Outline only |
