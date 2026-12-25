@@ -8,6 +8,7 @@
 ## Decision codes
 
 - **PENDING** — no owner decision recorded.
+- **DRAFT-AUTHORIZED** — the curriculum owner has explicitly directed a limited working draft for the named chapter. This is not formal outline approval, source-plan acceptance, reviewer appointment, scholarly sign-off or publication permission.
 - **APPROVED** — owner accepts the outline for source collation and specialist review; this does not mean scholarly approval or publication approval.
 - **CHANGES-REQUIRED** — revise the outline and record a new version.
 - **HOLD** — unresolved catalogue, scope, evidence or safety issue prevents progression.
@@ -35,7 +36,7 @@ For each decision, record the decision-maker, role/authority, date, outline vers
 
 | Chapter | Proposed subject | Owner decision | Specialist roles required before manuscript |
 |---|---|---|---|
-| A01 | Family-Systems Readiness: Expectations, Support and Care-Work Mapping | PENDING | Family-systems/education; Islamic ethics; safeguarding; Urdu |
+| A01 | Family-Systems Readiness: Expectations, Support and Care-Work Mapping | DRAFT-AUTHORIZED (owner direction, 25 Dec 2026; draft only) | Family-systems/education; Islamic ethics; safeguarding; Urdu |
 | A02 | Reproductive-Health Information Literacy: Fertility, Uncertainty and Compassionate Referral | PENDING | Reproductive-health clinician; health-literacy educator; Islamic ethics; Urdu |
 | A03 | Antenatal Information Navigation: Appointments, Questions and Referral Boundaries | PENDING | Obstetric/midwifery professional; health-literacy educator; safeguarding; Urdu |
 | A04 | Maternal Nutrition Claims: Evidence, Access and Individualised Advice | PENDING | Dietitian/qualified nutrition professional; obstetric professional; evidence reviewer; Urdu |
@@ -125,3 +126,19 @@ Copy one record per chapter or programme-level decision:
 ## Release gate
 
 No chapter may be marked outline-approved merely because its row exists in this register. No named reviewer may be invented. No manuscript may be started from a PENDING, HOLD or CHANGES-REQUIRED outline. APPROVED means only that the outline may advance to source collation and specialist review; scholarly, clinical, safeguarding, language, accessibility and publication gates remain separate.
+
+
+## Additive decision record — A01
+
+- **Decision:** DRAFT-AUTHORIZED; permission to create a limited working manuscript only.
+- **Authority:** Curriculum owner, through the explicit conversation instruction: “start with A's ch 1”.
+- **Date:** 25 December 2026.
+- **Outline:** A-OUTLINE v1.1.
+- **Scope:** Course A, Chapter A01 only.
+- **Formal outline approval:** still PENDING.
+- **Source-plan acceptance:** not granted; preliminary source register only.
+- **Reviewer appointments:** none; required roles remain unassigned.
+- **Specialist decisions:** pending.
+- **Publication / platform release:** not authorised.
+
+This entry records the narrow owner instruction without converting it into a formal APPROVED decision.
