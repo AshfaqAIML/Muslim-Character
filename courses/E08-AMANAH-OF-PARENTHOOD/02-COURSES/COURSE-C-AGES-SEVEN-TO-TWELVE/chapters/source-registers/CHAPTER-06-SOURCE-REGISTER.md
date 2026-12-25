@@ -95,3 +95,38 @@ The learner manuscript is an educational family health-literacy exercise, not me
 - Noto Nastaliq Urdu / Noto Naskh Arabic rendering was visually present in the inspected preview images.
 - These checks do not constitute independent accessibility review, colour-contrast certification, expert content review or formal visual approval.
 
+
+
+---
+
+## v0.2 — India-specific nutrition source اور source reconciliation
+
+**Research check:** 25 دسمبر 2026۔ درج ذیل سرکاری اور بین الاقوامی ماخذ کے متعلقہ حصے دیکھے گئے۔ PDF page-image verification کی حد بھی درج ہے۔ کسی ماخذ کو VERIFIED-FOR-SCOPE قرار نہیں دیا گیا۔
+
+| ID | Source | متعلقہ مواد | حیثیت اور حدود |
+|---|---|---|---|
+| C06-S09 | ICMR–National Institute of Nutrition. **Dietary Guidelines for Indians-2024**, Revised Edition 2024. Official PDF: https://nin.res.in/dietaryguidelines/pdfjs/locale/DGI_2024.pdf ; publication listing: https://nin.res.in/popular.html | Guideline 5 کا عنوان بچوں اور نوجوانوں کی صحت و بیماری دونوں میں مناسب غذا سے متعلق ہے؛ کتاب میں food variety، غذائی تنوع، محفوظ غذا، جسمانی سرگرمی اور بچوں/نوجوانوں کی غذائی ضروریات پر مواد ہے۔ NIN کی publication listing بھی اس 2024 revised edition اور بچوں/نوجوانوں سمیت مختلف آبادیوں پر توجہ کی تصدیق کرتی ہے۔ | TEXT-COLLATED — LIMITED CLAIM from official NIN PDF text and official publication page, 25 Dec 2026. Relevant printed pages include 37–46 for Guideline 5; page-image screenshot attempt failed with inaccessible-source/internal error. Individual serving charts/quantities are not reproduced as a family meal prescription. Nutritionist/paediatric review and visual page check remain open. |
+| C06-S10 | World Health Organization. **WHO Guidelines on Physical Activity and Sedentary Behaviour**, Geneva, 2020; recommendations and good-practice statements for children aged 5–17, including children living with disability. https://www.ncbi.nlm.nih.gov/sites/books/NBK566046/ | The guidance says activity can include play, games, sports, physical education, transport or household activities. It recommends safe, equitable opportunities for enjoyable activity appropriate to age and ability; for children living with disability it recognises gradual, individually appropriate activity and possible consultation with health/disability-activity professionals. | TEXT-COLLATED — LIMITED CLAIM on the NCBI-hosted WHO guideline. Population guidance, not individual exercise prescription. Retains C06-S02 as primary chapter locator; this entry records the explicit disability/inclusion good-practice boundary. |
+| C06-S11 | UNICEF Parenting. **How to support your child if you are concerned about their weight.** https://www.unicef.org/parenting/food-nutrition/how-support-your-child-if-you-are-concerned-about-their-weight | Current page emphasises empathy, avoiding blame and stigmatising body comments, listening to child concerns, recognising contextual influences and seeking qualified healthcare advice when weight/health concerns arise. | TEXT-COLLATED — LIMITED CLAIM from live UNICEF page accessed 25 Dec 2026. Page date was not explicitly visible in the accessed content. Public-facing parent information, not a diagnostic standard or treatment plan. This complements C06-S07 rather than replacing it. |
+| C06-S12 | US Centers for Disease Control and Prevention. **Sleep and Health**, Healthy Schools, updated 10 September 2026. https://www.cdc.gov/healthy-schools/sleep/ | Gives general age-banded sleep information, including 9–12 hours per 24 hours for ages 6–12; explains sleep as part of overall student health and well-being. | TEXT-COLLATED — LIMITED CLAIM from live CDC page. US public-health guidance and a population age band, not an individual diagnosis, local Indian standard or rigid bedtime prescription. Retains C06-S06 as source ID and updates its scope/date note. |
+
+### Updated claim-to-source mapping
+
+| Claim / teaching principle | Source(s) | Boundary |
+|---|---|---|
+| Indian nutrition literacy should have an India-specific primary source in addition to global guidance. | C06-S09 | ICMR-NIN 2024 is a population-level dietary guidance publication; do not copy its illustrative portion charts into an individual child's prescription. |
+| Children's diets require age- and context-aware consideration, including during illness. | C06-S09 | Specific illness diets, allergy management, supplements and individual requirements belong to clinicians/registered nutrition professionals. |
+| Activity can include play, recreation, school, transport and household contexts. | C06-S02, C06-S10 | A population recommendation is not a parent-issued target or a test of child compliance. |
+| Safe and equitable opportunities should be enjoyable and appropriate for age and ability. | C06-S02, C06-S10 | Individual disability/health adaptation may require a qualified health professional or adapted-activity specialist. |
+| Parents should avoid blame and body-stigmatising language, and listen to children's concerns. | C06-S07, C06-S11 | General parent guidance; if distress or clinical concern persists, refer to qualified care. |
+| Age-banded sleep figures are general population guidance. | C06-S06, C06-S12 | The CDC page is a US public-health source; no individual sleep disorder is diagnosed and no mandatory bedtime is set. |
+
+### Source reconciliation and limitations
+
+1. The ICMR-NIN Dietary Guidelines for Indians-2024 are now included as the principal India-specific nutrition source. The text layer was reviewed for Guideline 5 and its context. The source contains example diets and quantities for reference groups; those charts are not copied into the learner material as universal child portions or family prescriptions.
+2. The PDF page-image screenshot request for the relevant NIN pages failed because the source was inaccessible to the screenshot service. Text extraction is not visual verification; page layout and table/figure rendering remain open.
+3. WHO physical-activity recommendations cover ages 5–17 and explicitly include people living with disability. The 60-minute figure remains population-level guidance; this chapter does not convert it into an individual requirement, school test, punishment or exercise prescription.
+4. CDC's 10 September 2026 sleep page is current at this research check. It is a US public-health page and is not presented as an India-specific clinical standard.
+5. UNICEF's body-respect page supports non-blaming communication and referral to qualified health providers. It does not replace paediatric assessment or establish an individual child's health status.
+6. No clinical treatment, calorie target, restrictive diet, supplement dose, weight-loss plan or individual exercise/sleep prescription has been added.
+7. No source is VERIFIED-FOR-SCOPE. Paediatric/public-health nutrition, adapted physical activity, disability-inclusion, evidence-methods and Urdu/accessibility review remain pending.
