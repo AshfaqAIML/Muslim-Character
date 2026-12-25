@@ -40,7 +40,7 @@ See the [E08 cross-course overlap audit](../../09-PROGRESS-TRACKING/OVERLAP-AUDI
 
 | Chapter | Current working package | Status |
 |---|---|---|
-| 01 | [Learner manuscript](chapters/CHAPTER-01-SUPPORTING-DEVELOPMENTAL-VARIATION.md) · [Instructor key](chapters/answer-keys/CHAPTER-01-INSTRUCTOR-ANSWER-KEY.md) · [Source register](chapters/source-registers/CHAPTER-01-SOURCE-REGISTER.md) · [Two SVGs](chapters/visuals/) | v0.1 owner-directed working draft; specialist, source, Urdu, visual and publication reviews pending |
+| 01 | [Learner manuscript](chapters/CHAPTER-01-SUPPORTING-DEVELOPMENTAL-VARIATION.md) · [Instructor key](chapters/answer-keys/CHAPTER-01-INSTRUCTOR-ANSWER-KEY.md) · [Source register](chapters/source-registers/CHAPTER-01-SOURCE-REGISTER.md) · [Two SVGs](chapters/visuals/) | v0.1 owner-directed working draft; internal SVG render QA complete; specialist, source, external accessibility/Urdu and publication reviews pending |
 | 02–10 | No learner packages | Not started; remain on hold |
 
 The D01 working-draft direction is not formal approval of D-OUTLINE v1.1. It does not appoint reviewers, verify the sources, or authorise platform publication.
@@ -61,4 +61,4 @@ Required review includes qualified Sunni Hanafi/Ahl-e-Sunnat scholarship, adoles
 
 ## Production gate
 
-D-OUTLINE v1.1 is not approved. The curriculum owner must approve its scope, prerequisites, title, outcomes and assessments, and named reviewers must be assigned before source collation and learner-manuscript production. No learner manuscript, instructor key or chapter visual is claimed as complete.
+D-OUTLINE v1.1 remains formally unapproved. D01 is a limited owner-directed working package only; source verification, named reviewer appointments, external accessibility/Urdu review, DOCX/PDF exports, platform integration and publication approval remain pending. Chapters 02–10 remain on hold. The working draft does not authorise clinical/legal advice, unsupervised religious instruction or public release.
