@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1120" viewBox="0 0 1600 1120" role="img" aria-labelledby="title desc">
+<title id="title">B05 Check a Sleep Claim</title>
+<desc id="desc">Six gates for evaluating infant sleep information: authority, date, jurisdiction, child population, evidence type, and missing limits; the result is use cautiously, hold the claim, or ask a qualified clinician.</desc>
+<rect width="1600" height="1120" fill="#f3f6fa"/>
+<text x="800" y="78" text-anchor="middle" font-family="Lato,sans-serif" font-size="42" font-weight="700" fill="#16324a">CHECK THE SLEEP CLAIM</text>
+<text x="800" y="132" text-anchor="middle" font-family="Noto Nastaliq Urdu,Noto Naskh Arabic,sans-serif" font-size="35" fill="#315b78" direction="rtl">نیند سے متعلق دعوے کی جانچ کریں</text>
+<text x="800" y="177" text-anchor="middle" font-family="Lato,sans-serif" font-size="22" fill="#465a6b">Do not turn a partial source into a complete safety protocol</text>
+<g stroke="#fff" stroke-width="3">
+<rect x="55" y="240" width="460" height="205" rx="24" fill="#e2edf5" stroke="#8eafc5"/>
+<rect x="570" y="240" width="460" height="205" rx="24" fill="#e8f0e9" stroke="#9ab9a1"/>
+<rect x="1085" y="240" width="460" height="205" rx="24" fill="#f5eddf" stroke="#c8b18b"/>
+<rect x="55" y="485" width="460" height="205" rx="24" fill="#f5eddf" stroke="#c8b18b"/>
+<rect x="570" y="485" width="460" height="205" rx="24" fill="#e2edf5" stroke="#8eafc5"/>
+<rect x="1085" y="485" width="460" height="205" rx="24" fill="#e8f0e9" stroke="#9ab9a1"/>
+</g>
+<g font-family="Lato,sans-serif" font-weight="700" font-size="25" fill="#16324a" text-anchor="middle">
+<text x="285" y="294">01 · AUTHORITY</text><text x="800" y="294">02 · DATE</text><text x="1315" y="294">03 · JURISDICTION</text>
+<text x="285" y="539">04 · POPULATION</text><text x="800" y="539">05 · EVIDENCE TYPE</text><text x="1315" y="539">06 · LIMITS</text>
+</g>
+<g font-family="Noto Nastaliq Urdu,Noto Naskh Arabic,sans-serif" font-size="31" fill="#234b64" text-anchor="middle" direction="rtl">
+<text x="285" y="346">جاری کنندہ کون ہے؟</text><text x="800" y="346">تازہ کاری کب ہوئی؟</text><text x="1315" y="346">کس ملک کے لیے؟</text>
+<text x="285" y="591">کس عمر اور گروہ کے لیے؟</text><text x="800" y="591">رہنما اصول یا تحقیق؟</text><text x="1315" y="591">کیا بات شامل نہیں؟</text>
+</g>
+<g font-family="Lato,sans-serif" font-size="19" fill="#40576a" text-anchor="middle">
+<text x="285" y="392">Ministry, professional body, UNICEF, journal?</text>
+<text x="800" y="392">Publication, update and review dates</text>
+<text x="1315" y="392">India, US, UK or global?</text>
+<text x="285" y="637">Newborn, preterm, low-birthweight, age?</text>
+<text x="800" y="637">Guideline, review, study, advertisement?</text>
+<text x="1315" y="637">Missing details, exclusions, uncertainty?</text>
+</g>
+<g stroke="#315b78" stroke-width="7" fill="none" stroke-linecap="round">
+<path d="M285 445 V730 H520"/><path d="M800 445 V730"/><path d="M1315 445 V730 H1080"/>
+<path d="M285 690 V730 H520"/><path d="M1315 690 V730 H1080"/>
+</g>
+<path d="M800 730 V795" stroke="#315b78" stroke-width="7" fill="none"/>
+<path d="M790 782 L800 800 L810 782" stroke="#315b78" stroke-width="5" fill="none"/>
+<rect x="100" y="820" width="1400" height="190" rx="26" fill="#16324a"/>
+<text x="800" y="875" text-anchor="middle" font-family="Lato,sans-serif" font-size="29" font-weight="700" fill="#ffffff">USE CAUTIOUSLY  ·  HOLD  ·  ASK A QUALIFIED CLINICIAN</text>
+<text x="800" y="934" text-anchor="middle" font-family="Noto Nastaliq Urdu,Noto Naskh Arabic,sans-serif" font-size="34" fill="#ffffff" direction="rtl">احتیاط سے استعمال کریں  ·  دعویٰ روکیں  ·  ماہر سے پوچھیں</text>
+<text x="800" y="978" text-anchor="middle" font-family="Lato,sans-serif" font-size="20" fill="#dce8f0">A partial guideline, old leaflet or product advertisement is not a complete infant safety protocol.</text>
+</svg>
