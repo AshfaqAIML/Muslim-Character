@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1120" viewBox="0 0 1600 1120" role="img" aria-labelledby="title desc">
+<title id="title">AI مواد کی تصدیق کا مرحلہ وار راستہ</title>
+<desc id="desc">A seven-stage Urdu-first verification process: pause before sharing, identify original source, check date and context, seek independent corroboration, record uncertainty, protect privacy, and choose a safe next step.</desc>
+<defs><style>
+.bg{fill:#f5f7fa}.navy{fill:#17324d}.card{fill:#fff;stroke:#b8c8d6;stroke-width:3}.soft{fill:#e8f0f6;stroke:#bdccd8;stroke-width:2}
+.h1{font-family:'Noto Nastaliq Urdu','Noto Naskh Arabic',sans-serif;font-size:42px;font-weight:700;fill:#fff;text-anchor:middle}
+.sub{font-family:'Noto Naskh Arabic',sans-serif;font-size:23px;fill:#e6eef5;text-anchor:middle}
+.head{font-family:'Noto Nastaliq Urdu','Noto Naskh Arabic',sans-serif;font-size:29px;font-weight:700;fill:#17324d;text-anchor:end}
+.body{font-family:'Noto Naskh Arabic',sans-serif;font-size:22px;fill:#2b3c4d;text-anchor:end}
+.num{fill:#17324d}.nt{font:700 24px Arial;fill:#fff;text-anchor:middle}
+.foot{font-family:'Noto Naskh Arabic',sans-serif;font-size:23px;fill:#17324d;text-anchor:middle}
+.arrow{stroke:#57758d;stroke-width:5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+</style></defs>
+<rect class="bg" width="1600" height="1120"/><rect class="navy" width="1600" height="150"/>
+<text class="h1" x="800" y="72">AI مواد کی تصدیق کا مرحلہ وار راستہ</text>
+<text class="sub" x="800" y="118">صرف دیکھنے سے یقین نہ کریں — ماخذ، سیاق اور آزاد ثبوت تلاش کریں</text>
+<g>
+<rect class="card" x="70" y="205" width="680" height="175" rx="22"/>
+<circle class="num" cx="690" cy="245" r="27"/><text class="nt" x="690" y="253">1</text>
+<text class="head" x="650" y="300">توقف کریں — فوراً شیئر نہ کریں</text>
+<text class="body" x="650" y="345">غیر مصدقہ تصویر، آواز یا ویڈیو آگے نہ پھیلائیں۔</text>
+<rect class="card" x="850" y="205" width="680" height="175" rx="22"/>
+<circle class="num" cx="1470" cy="245" r="27"/><text class="nt" x="1470" y="253">2</text>
+<text class="head" x="1430" y="300">اصل ماخذ تلاش کریں</text>
+<text class="body" x="1430" y="345">سب سے پہلے کس نے، کہاں اور کب شائع کیا؟</text>
+<rect class="card" x="70" y="430" width="680" height="175" rx="22"/>
+<circle class="num" cx="690" cy="470" r="27"/><text class="nt" x="690" y="478">3</text>
+<text class="head" x="650" y="525">تاریخ اور سیاق دیکھیں</text>
+<text class="body" x="650" y="570">کیا پرانی فائل کو نئے واقعے سے جوڑا گیا ہے؟</text>
+<rect class="card" x="850" y="430" width="680" height="175" rx="22"/>
+<circle class="num" cx="1470" cy="470" r="27"/><text class="nt" x="1470" y="478">4</text>
+<text class="head" x="1430" y="525">آزاد تصدیق حاصل کریں</text>
+<text class="body" x="1430" y="570">متعلقہ شخص یا ادارے اور معتبر ذرائع سے جانچیں۔</text>
+<rect class="card" x="70" y="655" width="680" height="175" rx="22"/>
+<circle class="num" cx="690" cy="695" r="27"/><text class="nt" x="690" y="703">5</text>
+<text class="head" x="650" y="750">نامعلوم بات واضح لکھیں</text>
+<text class="body" x="650" y="795">AI detector یا visual clue کو قطعی ثبوت نہ سمجھیں۔</text>
+<rect class="card" x="850" y="655" width="680" height="175" rx="22"/>
+<circle class="num" cx="1470" cy="695" r="27"/><text class="nt" x="1470" y="703">6</text>
+<text class="head" x="1430" y="750">رازداری محفوظ رکھیں</text>
+<text class="body" x="1430" y="795">متاثرہ شخص کی تصویر یا نجی مواد دوبارہ نہ پھیلائیں۔</text>
+</g>
+<rect class="soft" x="250" y="890" width="1100" height="145" rx="24"/>
+<circle class="num" cx="1280" cy="930" r="27"/><text class="nt" x="1280" y="938">7</text>
+<text class="head" x="1230" y="985">محفوظ اگلا قدم منتخب کریں</text>
+<text class="body" x="1230" y="1020">ضرورت ہو تو platform، safeguarding یا سرکاری مدد حاصل کریں۔</text>
+<text class="foot" x="800" y="1080">درست جواب کبھی کبھی یہی ہوتا ہے: “ابھی تصدیق نہیں ہو سکی”۔</text>
+</svg>
