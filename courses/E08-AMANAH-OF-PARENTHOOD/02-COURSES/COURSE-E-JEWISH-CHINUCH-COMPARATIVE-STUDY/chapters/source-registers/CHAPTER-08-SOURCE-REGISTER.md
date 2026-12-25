@@ -1,10 +1,10 @@
 # E08 — Preliminary Source Register
 ## Fact-Checking Jewish Parenting Claims and Communicating Findings Responsibly
 
-**Version:** v0.1 — preliminary locator and claim-audit dossier  
+**Version:** v0.2 — refreshed preliminary locator and claim-audit dossier  
 **Status:** external sources LOCATED-ONLINE; none VERIFIED-FOR-SCOPE  
 **Scope:** limited working package only; source plan not accepted; no publication approval  
-**Research snapshot:** 25 December 2026
+**Research snapshot / public metadata check:** 25 December 2026
 
 ## Search method and scope
 
@@ -31,6 +31,27 @@ Targeted Chabad.org pregnancy guidance pages and a Chabad-community question-and
 | E08-S05 | Eunice Kennedy Shriver National Institute of Child Health and Human Development, “Will stress during pregnancy affect my baby?”, https://www.nichd.nih.gov/health/topics/preconceptioncare/conditioninfo/stress | US NIH health information | States some stress is normal; discusses potential problems associated with high stress and encourages provider conversations | US public information page; exact publication/review date, references and updates should be checked before any formal medical advice use; not a clinical guideline | LOCATED-ONLINE |
 | E08-S06 | NHS, “Anxiety in pregnancy”, https://www.nhs.uk/pregnancy/mental-health-in-pregnancy-and-after-the-birth/anxiety-in-pregnancy/ | UK national public health information | States some worry/stress is common and support/treatment available if anxiety affects daily life | UK system/terminology; not an India-specific service directory or personalised medical advice | LOCATED-ONLINE |
 | E08-M01 | Cherilyn Ireton and Julie Posetti (eds.), *Journalism, Fake News & Disinformation: Handbook for Journalism Education and Training*, UNESCO (2018; page updated 23 April 2024), https://www.unesco.org/en/articles/journalism-fake-news-disinformation | Media-literacy and journalism education handbook; includes fact-checking and online verification | Methodological framework for source tracing, verification and misinformation analysis | General fact-checking method, not specialist Jewish studies or clinical evidence; selected handbook chapters should be read in full | LOCATED-ONLINE |
+
+## Public metadata refresh — 25 December 2026
+
+The following pages were opened for a public metadata/context check on 25 December 2026. This refresh confirms only visible page metadata and selected abstract/page wording; it does **not** complete full-text appraisal, edition collation or specialist review.
+
+| Entry | Metadata/context observed | Effect on this chapter | Status remains |
+|---|---|---|---|
+| E08-J01 | Chabad.org page is accessible under the title “Are There Jewish Customs for Pregnancy and Birth?”; the body identifies Chabad and uses “some” / “certain communities”; the fifth-month secrecy footnote identifies a Chabad-Lubavitch custom. No visible publication date/version was confirmed in this check. | Report as Chabad-hosted guidance and preserve the named footnote context. Do not generalise to every Jewish family or infer medical effects. | LOCATED-ONLINE |
+| E08-J04 | Anash.org page identifies Rabbi Chaim Hillel Raskin as author and displays 11 January 2026 as publication date. The answer distinguishes selected individual/community practices and includes a limitation on treating one custom as a general-public directive. | Use as a named Chabad/Anash community Q&A; the cited source PDF/responsum and wider reach still require review. | LOCATED-ONLINE |
+| E08-S02 | PubMed record gives publication date October 2026, article date 22 August 2026, *Acta Psychologica* volume 270, article 107626, DOI 10.1016/j.actpsy.2026.107626, and publication status “ppublish”. The abstract states 25 articles were included. | Describe as a 2026 systematic review of prenatal speech exposure and language-related perceptual/neural abilities. Preserve small-sample, heterogeneity and limited-replication caveats. Full methods/results appraisal remains pending. | LOCATED-ONLINE |
+| E08-S05 | NICHD page was accessible and states some stress during pregnancy is normal; it distinguishes high-stress/PTSD-related concerns and encourages discussion with a healthcare provider. No visible page-review date was confirmed in this check. | Use only for bounded US public-health information and non-blaming communication; not as an India-specific clinical protocol. | LOCATED-ONLINE |
+| E08-S06 | NHS page was accessible and states some worry/stress in pregnancy is common and support is available when anxiety affects daily life. No visible page-review date was confirmed in this check. | Use for general communication framing only; service navigation and clinical guidance remain UK-specific. | LOCATED-ONLINE |
+| E08-M01 | UNESCO's handbook page records publication in 2018 and last update 23 April 2024. | Retain as a general fact-checking/online-verification method resource, not Jewish-studies or clinical evidence. | LOCATED-ONLINE |
+
+### Required claim-to-source calibration
+
+- **Community custom:** E08-J01 and E08-J04 can support only named page/community descriptions and exact wording visible in those sources.
+- **Universal prevalence:** the two community pages are not a representative survey; they cannot establish what all or most Jewish pregnant women do.
+- **Prenatal language learning:** E08-S02 concerns defined auditory/language-related outcomes. It cannot be used as proof of later fluent Hebrew, academic performance or IQ.
+- **Mathematics-to-IQ:** none of E08-J01–J04 or E08-S01–S03 tests the claim that arithmetic exercises during pregnancy raise general fetal intelligence.
+- **Maternal emotional health:** E08-S05 and E08-S06 support careful, non-blaming public communication; they are not personalised clinical assessment or India-specific service directories.
 
 ## Required claim-to-source map
 
@@ -69,6 +90,7 @@ Targeted Chabad.org pregnancy guidance pages and a Chabad-community question-and
 - Review public corrections for stereotyping, reputational fairness and non-blaming pregnancy language.
 
 ## Review status
+- Public metadata check: COMPLETE for the limited fields recorded above (25 December 2026).
 - Chabad text/context collation: PENDING.
 - Qualified Jewish-studies/rabbinic review: UNASSIGNED.
 - Maternal-health/developmental evidence appraisal: PENDING.
@@ -79,3 +101,8 @@ Targeted Chabad.org pregnancy guidance pages and a Chabad-community question-and
 - SVG render/RTL/accessibility QA: PENDING.
 - Source plan acceptance: NOT GRANTED.
 - No source is VERIFIED-FOR-SCOPE.
+
+
+## v0.2 source-register change note — 25 December 2026
+
+No new external source has been promoted to TEXT-COLLATED, SPECIALIST-REVIEW or VERIFIED-FOR-SCOPE. The ten external entries remain LOCATED-ONLINE. The metadata refresh records the visible Ganga et al. publication/article dates and publication status, the Anash.org publication date and named author, and the limits of the current Chabad/NICHD/NHS/UNESCO page checks. The original viral mathematics-claim source remains unlocated; its provenance search cannot be represented as complete.
