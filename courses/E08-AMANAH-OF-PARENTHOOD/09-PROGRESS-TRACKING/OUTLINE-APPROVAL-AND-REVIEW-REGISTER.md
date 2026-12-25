@@ -90,7 +90,7 @@ For each decision, record the decision-maker, role/authority, date, outline vers
 | D07 | Education and Work Transitions: Strengths-Based Family Decision Support | DRAFT-AUTHORIZED (owner direction, 25 Dec 2026; draft only) | School/career counsellor; vocational/skills specialist; higher-education/admissions advisor; disability/employment inclusion reviewer; labour-market/evidence researcher; Urdu/accessibility |
 | D08 | Adolescent Digital Autonomy: Privacy, AI Content and Family Agreements | DRAFT-AUTHORIZED (owner direction, 25 Dec 2026; limited teaching-unit package only) | Digital-safety/AI-literacy specialist; adolescent-development educator; safeguarding; Urdu |
 | D09 | Supported Decision-Making: Autonomy, Money and Family Risk | DRAFT-AUTHORIZED (owner direction, 25 Dec 2026; limited teaching-unit package only) | Financial-capability educator; disability/inclusion specialist; legal reviewer; safeguarding; Urdu |
-| D10 | Parent–Adult Child Partnership: Boundaries, Consultation and Family Transition | PENDING | Family-systems educator; adult-development specialist; qualified Islamic scholar; Urdu |
+| D10 | Parent–Adult Child Partnership: Boundaries, Consultation and Family Transition | DRAFT-AUTHORIZED (owner direction, 25 Dec 2026; limited teaching-unit package only) | Family-systems educator; adult-development specialist; qualified Islamic scholar; Urdu |
 
 ## Course E — Jewish Chinuch: Comparative Study
 
@@ -354,3 +354,14 @@ Following completion of the E03 working package, the curriculum owner directed c
 E04 focuses on selected Jewish household, family, language, ritual and early-childhood learning contexts. It must distinguish primary text, named interpretation, minhag/custom, documented lived practice and empirical research; name geography, community, sample and period; and avoid treating one source, family, denomination, institution or sample as representative of all Jews. Course B provides only a bounded Islamic comparison framework and is not evidence about Jewish practice. E05 retains the separate focus on chinuch and gradual religious learning.
 
 This is a limited working-draft direction, not formal approval of E-OUTLINE v1.1. The source plan is not accepted; no reviewer is appointed by this direction; no source is VERIFIED-FOR-SCOPE; and no scholarly, religious, community-context, research-methods, language, accessibility or publication approval is implied. The required Jewish-studies/textual, Jewish early-childhood education, community-context, research-methods and Urdu/English reviewers remain unappointed. E05–E08 remain PENDING.
+
+
+## D10 owner direction — 25 December 2026
+
+The curriculum owner continued the Course D sequence with “Next” after D09. This explicitly authorises the limited D10 working package: Urdu-first learner manuscript, separate instructor guide, preliminary chapter-specific source register, pending-work record, package README and two original SVG working assets. D10 is recorded as **DRAFT-AUTHORIZED** only. D-OUTLINE v1.1 remains formally unapproved.
+
+The controlling outline's distinct contribution is the adult-family transition and boundary-planning process: adult privacy, consultation, family connection, mutually discussed practical/financial support, living arrangements, disability and ongoing support needs, disagreement and repair, and safe alternatives where contact is unsafe or declined. Marriage preparation and marital rights remain with C01/C02; family separation remains with C04-10; basic financial provision and supported decision-making remain with C04/C05 and D09.
+
+The package must not prescribe marriage, moving out, financial support to parents, one family structure or universal contact rules. No assumption is made that contact is safe where abuse, coercion or protective orders are present. No legal right/duty or religious ruling is to be invented. Qualified Hanafi/Ahl-e-Sunnat scholarship is required only for any specific religious claim retained; the chapter may instead remain a secular family-transition skills unit and cross-reference C01/C02/A08.
+
+No named reviewer is appointed; family-systems, adult-development, disability/supported-living, safeguarding, qualified Islamic scholarship if needed, legal review if legal claims are introduced, Urdu/accessibility review, source certification, platform integration and publication approval remain pending.
