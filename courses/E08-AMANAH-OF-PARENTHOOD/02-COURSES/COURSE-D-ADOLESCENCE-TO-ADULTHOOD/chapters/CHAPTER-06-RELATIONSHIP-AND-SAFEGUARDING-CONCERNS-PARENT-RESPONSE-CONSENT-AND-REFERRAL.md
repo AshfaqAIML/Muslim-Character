@@ -3,7 +3,7 @@
 ## تعلقات اور تحفظ سے متعلق خدشات: والدین کا ردِعمل، رضامندی اور رجوع
 
 **Course:** E08 — Amanah of Parenthood / Course D — Adolescence to Adulthood  
-**Version:** 0.1 owner-directed working draft  
+**Version:** 0.2 — expanded Course C-style teaching-unit working draft  
 **Status:** DRAFT-AUTHORIZED for limited working-package preparation only  
 **Outline:** D-OUTLINE v1.1 — formal approval remains pending  
 **Date:** 25 December 2026  
@@ -62,6 +62,32 @@ D06 ان موضوعات کو دوبارہ نہیں پڑھاتا۔ اس کا خا
 5. رازداری، محدود documentation اور نجی معلومات کے تحفظ کے اصول واضح کر سکے گا؛
 6. خاندانی علیحدگی یا coercive-control کے حالات میں غیر محفوظ رابطے یا mediation سے بچے گا؛
 7. قانونی یا پیشہ ورانہ سوال کو qualified local professional تک پہنچائے گا، خود فیصلہ نہیں کرے گا۔
+
+## سیکھنے کے نتائج اور ثبوت
+
+| قابلِ مشاہدہ نتیجہ | سیکھنے کا ثبوت |
+|---|---|
+| disclosure پر غیر الزامیہ پہلا جواب دینا | مختصر مکالمہ جو سننے، احترام اور فوری حفاظت کو ترجیح دے |
+| کھلے سوال اور تفتیشی سوال میں فرق کرنا | فرضی گفتگو میں صرف ضروری، safety-focused سوالات منتخب کرنا |
+| والدین اور professional کردار الگ رکھنا | یہ واضح کرنا کہ والدین کیا کر سکتے ہیں اور کیا investigator/clinician/legal professional کا کام ہے |
+| فوری خطرہ اور child-protection concern میں فرق سمجھنا | 112، 1098 اور متعلقہ professional route کے مختلف کردار بیان کرنا |
+| privacy اور record minimisation کا اطلاق کرنا | غیر ضروری، قیاسی یا حساس معلومات نکال کر محدود referral brief بنانا |
+| طاقت کے فرق اور coercion کو پہچاننا | observable behaviour اور قانونی نتیجے میں فرق رکھنا |
+| family separation میں محفوظ رابطے کا جائزہ لینا | غیر محفوظ یا مفاد کے ٹکراؤ والے parent contact سے گریز کا منصوبہ |
+| accessibility اور dignity برقرار رکھنا | زبان، معذوری، ترجیحی communication اور retaliation risk کا خیال |
+
+## کیس کو سمجھنے کا چار خانوں والا طریقہ
+
+کسی disclosure یا safeguarding concern کو سنتے وقت یہ چار چیزیں الگ رکھیں:
+
+| خانہ | کیا لکھیں؟ | کیا نہ کریں؟ |
+|---|---|---|
+| نوجوان کے اپنے الفاظ | جو بات نوجوان نے براہِ راست کہی، جہاں درست یاد ہو | اپنی طرف سے الفاظ یا تفصیل شامل نہ کریں |
+| قابلِ مشاہدہ حقیقت | والدین نے خود کیا دیکھا یا سنا | افواہ یا سنی سنائی بات کو observation نہ بنائیں |
+| بالغ کی تشریح | جو خیال یا تشویش پیدا ہوئی، اسے واضح طور پر تشریح کہیں | تشریح کو ثابت شدہ حقیقت نہ لکھیں |
+| نامعلوم بات | جو ابھی معلوم نہیں یا جس کا فیصلہ والدین کے دائرے سے باہر ہے | خود تفتیش کر کے خالی جگہ پُر نہ کریں |
+
+یہ طریقہ کوئی قانونی evidence form یا official investigation record نہیں۔ اس کا مقصد بالغ کو fact، report، interpretation اور uncertainty خلط ملط کرنے سے روکنا ہے۔
 
 ## بنیادی اصطلاحات
 
@@ -150,6 +176,18 @@ D06 ان موضوعات کو دوبارہ نہیں پڑھاتا۔ اس کا خا
 - “کیا کوئی ایسا محفوظ بالغ ہے جسے تم اپنے ساتھ چاہتے ہو؟”
 
 اگر فوری safety معلوم کرنے کے لیے سوال ضروری ہو تو مختصر اور غیر جانب دار رہیں۔ واقعے کی تفصیل، تاریخ، جسمانی جزئیات یا ممکنہ offender کے motives خود دریافت کرنے کی کوشش نہ کریں۔ سوالات کا مقصد ثبوت اکٹھا کرنا نہیں بلکہ حفاظت اور referral کی ضرورت سمجھنا ہے۔
+
+### پہلا جواب — ایک مختصر نمونہ
+
+**نوجوان:** “مجھے ایک شخص کے رابطے سے خوف محسوس ہو رہا ہے، لیکن میں نہیں جانتا/جانتی کہ یہ بات کیسے بتاؤں۔”
+
+**والدین:** “تم نے مجھے بتایا، شکریہ۔ میں تمہاری بات سن رہا/رہی ہوں۔ تمہیں قصوروار ٹھہرانے یا ابھی پورا واقعہ دہرانے کی ضرورت نہیں۔ پہلے یہ دیکھتے ہیں کہ تم اس وقت محفوظ ہو یا نہیں۔”
+
+**نوجوان:** “مجھے ڈر ہے کہ آپ سب کو بتا دیں گے۔”
+
+**والدین:** “میں تمہاری privacy کا احترام کروں گا/گی۔ اگر حفاظت کے لیے کسی ذمہ دار professional کو شامل کرنا ضروری ہوا تو میں تمہیں بتاؤں گا/گی کہ کس سے اور کیوں بات کی جا رہی ہے۔ میں یہ وعدہ نہیں کر سکتا/سکتی کہ کسی کو کبھی نہیں بتاؤں گا/گی۔”
+
+یہ صرف ایک تعلیمی مثال ہے۔ حقیقی حالات میں محفوظ ترین اگلا قدم موجودہ local policy، نوجوان کی حفاظت اور qualified safeguarding guidance کے مطابق طے ہوتا ہے۔ اگر والدین خود concern میں شامل ہوں تو کسی آزاد اور محفوظ designated route سے رجوع کیا جائے۔
 
 ## کیا نہیں کرنا چاہیے؟
 
@@ -243,6 +281,20 @@ D06 ان موضوعات کو دوبارہ نہیں پڑھاتا۔ اس کا خا
 
 کسی digital evidence کی موجودگی، قانونی حیثیت یا handling protocol کا فیصلہ والدین خود نہ کریں۔
 
+## پہلی گفتگو کے بعد — مدد، follow-up اور نوجوان کی شرکت
+
+پہلا ردِعمل اہم ہے، لیکن اس کے بعد کا رویہ بھی اعتماد اور حفاظت پر اثر انداز ہوتا ہے۔ والدین یہ کر سکتے ہیں:
+
+1. **اگلا قدم سمجھائیں:** نوجوان کو بتائیں کہ اب کس professional یا service سے رابطہ کیا جا سکتا ہے، اور اس کی وجہ کیا ہے۔
+2. **غیر ضروری وعدے نہ کریں:** کسی خاص نتیجے، سزا، گرفتاری یا فوری حل کی ضمانت نہ دیں۔
+3. **اس کی رائے شامل کریں:** جہاں اس کی حفاظت اور موجودہ procedure اجازت دے، پوچھیں کہ اسے کس محفوظ بالغ، مترجم یا communication support کی ضرورت ہے۔
+4. **بار بار بیان نہ لیں:** referral کے بعد واقعے کی تفصیل دوبارہ سننے کا کام والدین اپنے ذمے نہ لیں؛ متعلقہ professionals کو اپنا طریقہ اختیار کرنے دیں۔
+5. **محفوظ follow-up طے کریں:** نوجوان سے مناسب وقت اور محفوظ ذریعے سے پوچھیں کہ اسے اگلے قدم میں کیا مدد چاہیے۔ مسلسل نگرانی، تفتیش یا سوالات نہ بنائیں۔
+6. **مدد کا تسلسل رکھیں:** school، health یا safeguarding professional کی referral کے ساتھ روزمرہ تعلق، احترام اور routine support برقرار رکھیں۔
+7. **خطرے میں اضافہ نہ کریں:** اگر رابطہ، پیغام یا کسی فرد کو اطلاع دینا خطرہ بڑھا سکتا ہو تو پہلے qualified safeguarding direction لیں۔
+
+والدین بچے کو فیصلوں کا بوجھ نہیں دیتے؛ وہ اسے عمر، سمجھ، حالات اور حفاظت کے مطابق وضاحت اور شرکت کا موقع دیتے ہیں۔ کسی فوری خطرے یا لازمی professional procedure میں والدین کی ترجیح فیصلہ کن نہیں ہوتی۔
+
 ## خاندان کی علیحدگی، coercive control اور غیر محفوظ رابطہ
 
 طلاق، علیحدگی، custody dispute یا والدین کے اختلاف میں یہ فرض نہیں کیا جا سکتا کہ دونوں والدین سے رابطہ ہمیشہ محفوظ ہے۔ اگر ایک والدین یا خاندان کا کوئی فرد مبینہ طور پر coercion، stalking، violence، intimidation یا abuse سے متعلق ہو تو:
@@ -312,6 +364,58 @@ D06 ان موضوعات کو دوبارہ نہیں پڑھاتا۔ اس کا خا
 - child-protection professional اور qualified local legal adviser سے رہنمائی کا راستہ بنائیں؛
 - نوجوان کو adult conflict کا messenger یا evidence collector نہ بنائیں۔
 
+## سرگرمی اول — جملے کی اصلاح: مددگار یا نقصان دہ؟
+
+نیچے ہر جملے کو “مددگار”، “نقصان دہ” یا “مزید وضاحت درکار” کے طور پر درجہ دیں۔ پھر نقصان دہ جملے کا محفوظ متبادل لکھیں۔
+
+| جملہ | درجہ | بہتر متبادل |
+|---|---|---|
+| “تم نے پہلے کیوں نہیں بتایا؟” |  |  |
+| “تم نے مجھے بتایا، شکریہ؛ کیا تم ابھی محفوظ ہو؟” |  |  |
+| “میں ابھی اس شخص کو فون کر کے پوچھتا ہوں۔” |  |  |
+| “میں تمہاری بات ضرورت کے مطابق محفوظ مددگار افراد سے شیئر کروں گا/گی۔” |  |  |
+| “مجھے تمام تصاویر اور پیغامات بھیجو تاکہ میں فیصلہ کر سکوں۔” |  |  |
+| “ہم موجودہ safeguarding procedure کے مطابق اہل مدد سے رابطہ کریں گے۔” |  |  |
+
+**جواب کی سمت:** وہ جملے منتخب کریں جو غیر الزامیہ ہوں، ثبوت جمع کرنے یا confrontation کی دعوت نہ دیں، اور professional role واضح رکھیں۔ کسی جملے سے واقعے کی سچائی یا legal classification طے نہیں ہوتی۔
+
+## سرگرمی دوم — Safe Response and Referral Brief
+
+ایک فرضی case کے لیے یہ خالی brief مکمل کریں۔ حقیقی نام، فون نمبر، ادارے یا personal information شامل نہ کریں۔ نامعلوم بات کے سامنے “تصدیق باقی” لکھیں۔
+
+| خانہ | مختصر جواب |
+|---|---|
+| نوجوان کی بنیادی بات |  |
+| نوجوان کے اپنے الفاظ (صرف ضروری حصہ) |  |
+| فوری safety کے بارے میں کیا معلوم ہے؟ |  |
+| کیا ابھی معلوم کرنا ضروری ہے؟ |  |
+| کون سی بات مشاہدہ ہے اور کون سی تشریح؟ |  |
+| والدین کا پہلا غیر الزامیہ جواب |  |
+| والدین کون سے کام نہیں کریں گے؟ |  |
+| کیا کوئی parent/contact خود risk یا conflict میں شامل ہے؟ |  |
+| کس qualified safeguarding/health/legal professional سے guidance درکار ہے؟ |  |
+| 112 یا 1098 میں سے کون سا راستہ، اور کس مقصد کے لیے؟ |  |
+| کون سی معلومات شیئر کرنا واقعی ضروری ہے، اور کس کے ساتھ؟ |  |
+| نوجوان کے لیے محفوظ follow-up اور communication support |  |
+
+**اہم حد:** یہ تعلیمی worksheet ہے، statutory report، medical record، police statement یا investigative file نہیں۔ کسی ادارے کی اپنی approved form یا policy ہو تو وہی استعمال کی جائے۔
+
+## خود جائزہ — محفوظ ردِعمل کی جانچ
+
+ہر سوال کا جواب “ہاں”، “جزوی طور پر” یا “ابھی نہیں” میں دیں:
+
+- کیا میں نوجوان کو الزام دیے بغیر سن سکتا/سکتی ہوں؟
+- کیا میں صرف فوری حفاظت کے لیے ضروری سوالات پوچھوں گا/گی؟
+- کیا میں واقعے کی سچائی، جرم یا کسی شخص کی نیت کا فیصلہ کرنے سے بچوں گا/گی؟
+- کیا میں 112 اور 1098 کے مختلف کردار سمجھتا/سمجھتی ہوں؟
+- کیا میں private/intimate material مانگنے، copy کرنے یا forward کرنے سے گریز کروں گا/گی؟
+- کیا میں صرف ضروری معلومات مجاز professional تک پہنچاؤں گا/گی؟
+- کیا میں اس امکان کو دیکھوں گا/گی کہ parent contact یا family meeting محفوظ نہ ہو؟
+- کیا میں نوجوان کی زبان، disability، accessibility اور ترجیحی support کا خیال رکھوں گا/گی؟
+- کیا referral کے بعد بھی میں اسے روزمرہ احترام اور تعلق کا احساس دوں گا/گی؟
+
+یہ خود جائزہ professional competency certification یا قانونی risk assessment نہیں۔
+
 ## مختصر assessment — محفوظ فیصلہ سازی
 
 ایک fictional case منتخب کریں۔ اس کی بنیاد پر ایک صفحے کا plan تیار کریں:
@@ -351,6 +455,8 @@ D06 ان موضوعات کو دوبارہ نہیں پڑھاتا۔ اس کا خا
 - **Trauma-informed support:** ایسا مددگار رویہ جو تحفظ، وقار، اختیار اور مزید نقصان سے بچاؤ کو اہمیت دے۔
 - **Coercive control:** بار بار دباؤ، خوف، نگرانی یا انحصار کے ذریعے دوسرے شخص کی آزادی محدود کرنا؛ اس اصطلاح کا استعمال قانونی finding نہیں۔
 
+**Source register:** اس باب کے تمام sources، claim boundaries، official locators، limitations اور release gates کے لیے [D06 Source Register](source-registers/CHAPTER-06-SOURCE-REGISTER.md) دیکھیں۔
+
 ## حوالہ جات
 
 **[1]** World Health Organization. *Responding to Children and Adolescents Who Have Been Sexually Abused: WHO Clinical Guidelines.* 2017. https://www.who.int/publications/i/item/9789241550147. اس کے بنیادی اصول health-care providers کے لیے ہیں؛ یہاں صرف non-judgmental listening، child-centred support، safety اور autonomy کے محدود تعلیمی اصول کے طور پر استعمال کیے گئے ہیں۔ یہ والدین کے لیے investigation manual یا Indian law نہیں۔
@@ -359,7 +465,7 @@ D06 ان موضوعات کو دوبارہ نہیں پڑھاتا۔ اس کا خا
 
 **[3]** Ministry of Women and Child Development, Government of India. *Annual Report 2025–26*, Child Protection and Welfare section. https://wcd.gov.in/documents/uploaded/231220261136_Rkguye.pdf. وزارت کی رپورٹ POCSO Act 2012 کے 2019 amendment اور POCSO Rules 2020 کی replacement history درج کرتی ہے۔ یہ رپورٹ کسی specific fact pattern کے لیے legal opinion نہیں۔ PDF text was extracted, but page-image screenshot verification was unavailable; this is a dated Ministry summary only, not a provision-level statutory source.
 
-**[4]** Ministry of Women and Child Development, Government of India. “Child Helpline 1098.” https://www.wcd.gov.in/child/child-helpline. Mission Vatsalya، State/UT control rooms، district DCPU helpline units، 24×7 availability اور ERSS-112 integration کے موجودہ سرکاری بیان کے لیے۔ local district service route اشاعت سے پہلے دوبارہ verify ہو۔
+**[4]** Ministry of Women and Child Development, Government of India. “Child Helpline 1098.” https://wcd.gov.in/public/child/child-helpline. Ministry page checked 25 December 2026; describes Mission Vatsalya Child Helpline coordination with State/District functionaries, integration with ERSS-112, 24×7 State/UT control rooms and district DCPU units, and links the Child Helpline SOP. These are national programme descriptions, not a guarantee of a specific local response time or named contact. Verify the relevant district route before publication/use.
 
 **[5]** Ministry of Women and Child Development, Government of India. “Mission Vatsalya Scheme.” https://www.wcd.gov.in/child/mission_vatsalya. Child protection، care and rehabilitation کی national programme context کے لیے۔ scheme summary کو قانونی مشورہ یا local implementation proof نہ سمجھا جائے۔
 
@@ -369,12 +475,21 @@ D06 ان موضوعات کو دوبارہ نہیں پڑھاتا۔ اس کا خا
 
 **[8]** District Administration Srinagar, Government of Jammu and Kashmir. “Helplines.” https://srinagar.nic.in/helpline/. District government directory lists Child Helpline 1098 and other helplines. The page is a district-specific directory, not a substitute for checking the correct district and current live route.
 
-**[9]** e-Nyaya Sarathi, Government of Jammu and Kashmir. “DCPU, CWC & JJB” district directory. https://enyayasarathi.jk.gov.in/list_of_dcpu.php. Institutional locator for district child-protection units, Child Welfare Committees and Juvenile Justice Boards. Individual names and contact details are deliberately not copied into this course; verify the current official directory and duty officer before publication.
+**[9]** e-Nyaya Sarathi, Government of Jammu and Kashmir. “DCPU, CWC & JJB in J&K Districts.” https://enyayasarathi.jk.gov.in/list_of_dcpu.php. Institutional locator for district child-protection units, Child Welfare Committees and Juvenile Justice Boards. The directory is dynamic and may be stale or incomplete; individual names, mobile numbers and personal contact details are deliberately not copied into this course. Reconfirm the correct district, current duty contact and after-hours route before publication/use.
+
+**[10]** Ministry of Home Affairs, Government of India. “Safe City Project/ERSS Section — Emergency Response Support System (ERSS).” https://mha.gov.in/index.php/nirbhayaerss-section. Official page checked 25 December 2026; states 112 is the nationwide unified emergency number for emergencies across India. The page displays a last-updated date of 24 December 2026. 112 is emergency response, not routine counselling or a substitute for the Child Helpline's child-protection role.
+
+**[11]** Ministry of Women and Child Development, Government of India. “Acts, Rules and Notifications / Legislation.” https://www.wcd.gov.in/public/documents/legislations. Official catalogue checked 25 December 2026; lists POCSO Act 2012, POCSO Amendment Act 2019, POCSO Rules 2020, Juvenile Justice Amendment Act 2021 and Model Amendment Rules 2022. Catalogue presence is not a consolidated legal opinion. It does not settle later amendments, rules, J&K territorial/local application or any person's reporting duty.
+
+**[12]** Ministry of Women and Child Development, Government of India. “Mission Vatsalya.” https://www.wcd.gov.in/child/mission_vatsalya. Official programme overview for child care, protection and rehabilitation structures. It is a scheme overview, not an individual referral decision or legal interpretation.
 
 ## ماخذی اور تدریسی احتیاط
 
 - WHO 2017 guidelines clinical providers کے لیے ہیں؛ والدین کو medical assessment، forensic interviewing یا therapy کی تربیت نہیں دی جا رہی۔
 - موجودہ POCSO Act، 2019 amendment، 2020 Rules، JJ Act amendments، jurisdiction اور reporting obligations پر قانونی رائے شامل نہیں کی گئی۔ final text کے لیے qualified Indian/J&K legal reviewer درکار ہے۔
-- Child Helpline 1098 اور ERSS 112 کی قومی معلومات Ministry of WCD سے collate کی گئی ہیں؛ local district contact اور service operation کو publication سے فوراً پہلے verify کرنا ہوگا۔
+- Child Helpline 1098 اور ERSS 112 کے موجودہ قومی تعارف کو الگ الگ official MWCD اور MHA pages سے چیک کیا گیا ہے؛ 1098 Mission Vatsalya child helpline ہے اور 112 nationwide emergency-response number ہے۔ ان کا integration انہیں ایک ہی خدمت نہیں بناتا۔ مقامی district route اور service operation کو use/publication سے پہلے verify کریں۔
+- WCD legislation catalogue POCSO 2019 Amendment اور Rules 2020 کو official locators کے طور پر دکھاتا ہے؛ یہ consolidated statutory interpretation نہیں۔
+- DCPU/CWC/JJB directory صرف institutional locator ہے؛ انفرادی contact details یا کسی district کی live availability کی ضمانت شامل نہیں۔
 - کسی source کو **VERIFIED-FOR-SCOPE** نہیں کہا گیا۔ Claim-level reconciliation اور specialist appraisal باقی ہیں۔
 - کوئی طالب علم حقیقی disclosure دینے یا کسی حقیقی بچے/نوجوان کی شناخت ظاہر کرنے کا پابند نہیں۔
+- یہ chapter، instructor guide اور worksheets کسی formal safeguarding procedure، clinical assessment، legal advice یا professional certification کا متبادل نہیں۔
