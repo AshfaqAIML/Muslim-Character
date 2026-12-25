@@ -126,8 +126,6 @@ IAP کا موجودہ index دونوں documents کو دستیاب دکھاتا 
 
 ### 7. تجارتی مصنوعات اور غیر مصدقہ دعوے
 
-### 7. تجارتی مصنوعات اور غیر مصدقہ دعوے
-
 کسی product advertisement میں ’’longer sleep‘‘، ’’anti-reflux sleep‘‘، ’’position correction‘‘، ’’medical grade’’ یا ’’100% safe‘‘ جیسے الفاظ ہونا اس کی clinical safety ثابت نہیں کرتا۔
 
 طالب علم کو درج ذیل سوالات اٹھانے چاہییں:
