@@ -478,6 +478,11 @@ UNICEF کی رہنمائی یہ تسلیم کرتی ہے کہ ڈیجیٹل ذر�
 - اگر بچے کو آن لائن ہراسانی، دھمکی یا استحصال کا سامنا ہو تو پہلے اسے سنیں، الزام نہ دیں، غیر ضروری مواد آگے نہ پھیلائیں اور متعلقہ safeguarding/سرکاری مدد حاصل کریں۔
 - موجودہ قانون، نافذ ہونے کی تاریخ اور مشاورتی مسودے کو الگ الگ سمجھیں؛ قانونی ماہر کے بغیر قانونی نتیجہ نہ نکالیں۔
 
+## بصری معاون مواد
+
+- [پلیٹ فارم کی جانچ کے سات سوالات](visuals/CHAPTER-07-PLATFORM-LITERACY-SEVEN-POINT-CHECK.svg)
+- [خاندانی میڈیا معاہدہ بنانے اور اس پر نظرثانی کا چکر](visuals/CHAPTER-07-FAMILY-MEDIA-AGREEMENT-CYCLE.svg)
+
 ## تدریسی نوٹ
 
 یہ C07 v0.1 محدود working draft ہے۔ NCPCR کی 18 دسمبر 2026 کی social-media/gaming guidelines کو عوامی مشاورت کے مسودے کے طور پر بیان کیا گیا ہے، حتمی قانون یا نافذ ضابطہ نہیں۔ DPDP Act کی Section 9 کے commencement کی تاریخ کو اصل Gazette notification کے مطابق بیان کیا گیا ہے، اور اکتوبر 2026 کی Removal of Difficulties Order کو الگ درج کیا گیا ہے۔ پلیٹ فارم کی کوئی خاص setting یا feature مستقل نہیں سمجھا گیا۔ ماخذی رجسٹر میں PDF screenshot کی محدودیت، قانونی حیثیت اور مزید نظرثانی کے نکات درج ہیں۔ کوئی ماخذ VERIFIED-FOR-SCOPE نہیں۔ DOCX/PDF exports، platform integration اور publication approval شامل نہیں۔
