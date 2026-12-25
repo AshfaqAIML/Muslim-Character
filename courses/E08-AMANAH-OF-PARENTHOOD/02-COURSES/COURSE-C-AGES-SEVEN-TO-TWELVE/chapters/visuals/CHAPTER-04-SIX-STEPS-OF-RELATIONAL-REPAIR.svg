@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" aria-labelledby="title desc">
+<title id="title">غلطی یا کشیدگی کے بعد تعلق کی مرمت</title>
+<desc id="desc">چھ مراحل: توقف اور خود کو پُرسکون کرنا، اپنے عمل کی ذمہ داری قبول کرنا، اثر کو تسلیم کرنا، بچے کی بات سننا، مناسب اصلاح کرنا، اور آئندہ کے عمل کا واضح منصوبہ بنانا۔</desc>
+<defs>
+ <marker id="arr" markerWidth="12" markerHeight="12" refX="8" refY="6" orient="auto"><path d="M1,1 L10,6 L1,11 Z" fill="#477a8a"/></marker>
+ <style>
+ .u{font-family:"Noto Nastaliq Urdu","Noto Naskh Arabic",serif;fill:#172b4d;direction:rtl;unicode-bidi:plaintext;text-anchor:middle}
+ .title{font-size:44px;font-weight:700}.sub{font-size:25px;fill:#53677c}
+ .head{font-size:34px;font-weight:700}.detail{font-size:24px;fill:#43586c}
+ .num{font-family:Arial,sans-serif;font-size:25px;font-weight:700;fill:#fff;text-anchor:middle}
+ .safe{fill:#fff;font-size:28px;font-weight:700}
+ </style>
+</defs>
+<rect width="1600" height="1100" fill="#f5f8fb"/>
+<rect x="0" y="0" width="1600" height="160" fill="#e7eff5"/>
+<text class="u title" x="800" y="82">غلطی یا کشیدگی کے بعد تعلق کی مرمت</text>
+<text class="u sub" x="800" y="132">پہلے خود کو سنبھالیں، پھر ذمہ داری، سماعت اور اصلاح کی طرف آئیں</text>
+<g>
+ <rect x="1090" y="220" width="420" height="245" rx="26" fill="#fff" stroke="#628ea0" stroke-width="4"/>
+ <circle cx="1457" cy="254" r="28" fill="#315f73"/><text class="num" x="1457" y="263">۱</text>
+ <text class="u head" x="1300" y="315">توقف اور سکون</text><text class="u detail" x="1300" y="375">غصہ کم ہونے دیں</text><text class="u detail" x="1300" y="417">پہلے حفاظت یقینی بنائیں</text>
+</g>
+<g>
+ <rect x="590" y="220" width="420" height="245" rx="26" fill="#fff" stroke="#628ea0" stroke-width="4"/>
+ <circle cx="957" cy="254" r="28" fill="#315f73"/><text class="num" x="957" y="263">۲</text>
+ <text class="u head" x="800" y="315">اپنا عمل واضح کریں</text><text class="u detail" x="800" y="375">میں نے کیا کہا یا کیا؟</text><text class="u detail" x="800" y="417">ذمہ داری اپنی رکھیں</text>
+</g>
+<g>
+ <rect x="90" y="220" width="420" height="245" rx="26" fill="#fff" stroke="#628ea0" stroke-width="4"/>
+ <circle cx="457" cy="254" r="28" fill="#315f73"/><text class="num" x="457" y="263">۳</text>
+ <text class="u head" x="300" y="315">اثر کو تسلیم کریں</text><text class="u detail" x="300" y="375">اس کا بچے پر کیا اثر ہوا؟</text><text class="u detail" x="300" y="417">دفاع کیے بغیر بات کریں</text>
+</g>
+<path d="M1080 342 H1026" stroke="#477a8a" stroke-width="8" fill="none" marker-end="url(#arr)"/>
+<path d="M580 342 H526" stroke="#477a8a" stroke-width="8" fill="none" marker-end="url(#arr)"/>
+<path d="M300 477 V570" stroke="#477a8a" stroke-width="8" fill="none" marker-end="url(#arr)"/>
+<g>
+ <rect x="90" y="610" width="420" height="245" rx="26" fill="#fff" stroke="#c19a52" stroke-width="4"/>
+ <circle cx="457" cy="644" r="28" fill="#9b7130"/><text class="num" x="457" y="653">۴</text>
+ <text class="u head" x="300" y="705">بچے کی بات سنیں</text><text class="u detail" x="300" y="765">اسے اپنا تجربہ بتانے دیں</text><text class="u detail" x="300" y="807">فوری معافی کا مطالبہ نہ کریں</text>
+</g>
+<g>
+ <rect x="590" y="610" width="420" height="245" rx="26" fill="#fff" stroke="#c19a52" stroke-width="4"/>
+ <circle cx="957" cy="644" r="28" fill="#9b7130"/><text class="num" x="957" y="653">۵</text>
+ <text class="u head" x="800" y="705">اصلاح یا تلافی</text><text class="u detail" x="800" y="765">جہاں ممکن ہو نقصان درست کریں</text><text class="u detail" x="800" y="807">بچے کی حدود کا احترام کریں</text>
+</g>
+<g>
+ <rect x="1090" y="610" width="420" height="245" rx="26" fill="#fff" stroke="#7ba293" stroke-width="4"/>
+ <circle cx="1457" cy="644" r="28" fill="#477b6d"/><text class="num" x="1457" y="653">۶</text>
+ <text class="u head" x="1300" y="705">اگلا قدم طے کریں</text><text class="u detail" x="1300" y="765">اگلی بار کیا بدلیں گے؟</text><text class="u detail" x="1300" y="807">اپنے وعدے پر عمل کریں</text>
+</g>
+<path d="M520 732 H578" stroke="#477a8a" stroke-width="8" fill="none" marker-end="url(#arr)"/>
+<path d="M1020 732 H1078" stroke="#477a8a" stroke-width="8" fill="none" marker-end="url(#arr)"/>
+<rect x="90" y="915" width="1420" height="125" rx="22" fill="#172b4d"/>
+<text class="u safe" x="800" y="966">مرمت کا مطلب یہ نہیں:</text>
+<text class="u safe" x="800" y="1010">جبری معافی • فوری گلے لگنا • بنیادی ضرورت روکنا • غلطی کو چھپانا</text>
+</svg>
