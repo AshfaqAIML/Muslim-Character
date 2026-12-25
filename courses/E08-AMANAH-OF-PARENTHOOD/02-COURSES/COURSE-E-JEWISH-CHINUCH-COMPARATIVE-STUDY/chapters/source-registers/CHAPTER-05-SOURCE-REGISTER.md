@@ -1,7 +1,7 @@
 # E05 — Chapter-Specific Source Register
 ## Chinuch and Gradual Religious Learning: Textual Meaning and Interpretive Diversity
 
-**Version:** v0.1 preliminary dossier  
+**Version:** v0.2 preliminary dossier — pedagogically expanded  
 **Status:** LOCATED-ONLINE leads only; source plan not accepted; no source VERIFIED-FOR-SCOPE  
 **Purpose:** distinguish primary rabbinic text, later codification/commentary, educational explanation and contemporary practice evidence.
 
@@ -14,7 +14,7 @@
 - **VERIFIED-FOR-SCOPE:** exact claim passes textual, contextual and specialist checks.
 - **REJECTED:** unsuitable or contradicted for the proposed use.
 
-No entry below is TEXT-COLLATED, SPECIALIST-REVIEW or VERIFIED-FOR-SCOPE.
+No entry below is TEXT-COLLATED, SPECIALIST-REVIEW or VERIFIED-FOR-SCOPE. The newly added Bava Batra 21a locator is also LOCATED-ONLINE only.
 
 ## Primary and rabbinic sources
 
@@ -42,21 +42,21 @@ No entry below is TEXT-COLLATED, SPECIALIST-REVIEW or VERIFIED-FOR-SCOPE.
 
 - **Locator:** Bavli Kiddushin 29a–30a. [Sefaria 29a](https://www.sefaria.org/Kiddushin.29a); [Sefaria 30a](https://www.sefaria.org/Kiddushin.30a).
 - **Type:** Talmudic primary text and legal discussion.
-- **Relevant content:** parental responsibilities including Torah teaching; scriptural derivation; later discussion involving age and education.
-- **Permitted claim:** the passages include specific legal formulations and discussions of teaching responsibilities and stages.
-- **Not permitted:** complete account of all parental/teacher/community roles; universal claim that only one gender or family member educates; contemporary practice without independent evidence.
+- **Relevant content:** 29a includes a baraita listing several father–son responsibilities, among them Torah teaching, teaching a trade and (in one opinion) swimming; the Gemara derives the Torah-teaching duty from Deuteronomy 11:19. 30a continues with a question about the scope of teaching, the example of Zevulun ben Dan and the grandfather-to-grandson issue; its “train a child in the way he should go” discussion is tied to the local question of parental influence and marriage-age discussion.
+- **Permitted claim:** identify the named responsibilities and distinguish the folio-specific questions and scriptural arguments.
+- **Not permitted:** treat the age statements in 30a as early-childhood school-entry ages; infer a complete account of all parental/teacher/community roles; make universal contemporary practice claims.
 - **Status:** LOCATED-ONLINE.
-- **Outstanding:** full sugya collation; distinguish 29a and 30a arguments; map the named scriptural derivations; specialist review.
+- **Outstanding:** collate 29a and 30a separately in a selected edition; check the baraita and surrounding arguments; verify translations and named commentaries; qualified rabbinic/textual review.
 
 ### E05-S04 — Rambam, Mishneh Torah, Talmud Torah 1:2
 
 - **Locator:** Mishneh Torah, Hilchot Talmud Torah 1:2; Sefaria bilingual text. [Sefaria record](https://www.sefaria.org/Mishneh_Torah%2C_Torah_Study.1.2).
 - **Type:** medieval halakhic codification.
-- **Relevant content:** the father's Torah-teaching obligation and the child's beginning of speech in relation to initial instruction, with a gradual process described in the broader chapter.
-- **Permitted claim:** Rambam's codification presents a particular legal formulation concerning the beginning of Torah instruction.
-- **Not permitted:** treat Rambam as the Talmud itself; assume all Jewish communities follow one interpretation; turn a legal text into a contemporary developmental prescription.
+- **Relevant content:** 1:2 describes the teaching relationships involving a father and son, grandfather and grandson, and sages and students; it also addresses precedence and the appointment of a teacher. The speech-onset and gradual-instruction passage is in 1:6, not 1:2.
+- **Permitted claim:** Rambam's 1:2 codifies a particular account of teaching responsibilities and relationships.
+- **Not permitted:** attribute the speech-onset/gradual sequence to 1:2; treat Rambam as the Talmud itself; assume all Jewish communities follow one interpretation.
 - **Status:** LOCATED-ONLINE.
-- **Outstanding:** exact chapter/halakhah verification; compare 1:2 and 1:6; inspect Kesef Mishneh and other selected commentaries only after a reviewer selects them; Hebrew collation and rabbinic review.
+- **Outstanding:** collate 1:2 in the selected Hebrew edition and compare the surrounding halakhot; inspect named commentaries only after a reviewer selects them; Hebrew collation and rabbinic review.
 
 ### E05-S05 — Rambam, Mishneh Torah, Talmud Torah 1:6
 
@@ -110,6 +110,16 @@ No entry below is TEXT-COLLATED, SPECIALIST-REVIEW or VERIFIED-FOR-SCOPE.
 - **Status:** LOCATED-ONLINE.
 - **Outstanding:** identify publication date/editorial authority; label Chabad context clearly; compare with other community sources only when available and appropriately scoped.
 
+### E05-S10 — Babylonian Talmud, Bava Batra 21a
+
+- **Locator:** Bavli Bava Batra 21a. [Sefaria record](https://www.sefaria.org/Bava_Batra.21a).
+- **Type:** Talmudic primary text; historical/legal discussion of teachers for children and public educational provision.
+- **Relevant content:** a tradition attributes to Yehoshua ben Gamla the establishment of teachers in provinces and towns, with discussion of children being brought to learn at around six or seven; Rav's instruction about not accepting pupils before six appears in the same discussion.
+- **Permitted claim:** the passage preserves a rabbinic account of organised teaching provision and age-related admission discussion.
+- **Not permitted:** claim that all Jewish communities historically implemented one uniform school system, or that this ancient discussion establishes current school-entry policy or a universal developmental threshold.
+- **Status:** LOCATED-ONLINE.
+- **Outstanding:** collate the complete sugya, verify the exact wording and chronology, inspect selected commentary and historical scholarship, and obtain qualified Jewish-studies/rabbinic review.
+
 ## Claim-to-source map
 
 | Claim ID | Proposed chapter claim | Source | Boundary |
@@ -121,6 +131,8 @@ No entry below is TEXT-COLLATED, SPECIALIST-REVIEW or VERIFIED-FOR-SCOPE.
 | E05-C05 | Rambam codifies gradual early Torah instruction | S04–S05 | named medieval authority; not Talmudic wording |
 | E05-C06 | Secondary sources offer interpretations and historical framing | S06–S08 | must be checked against primary text |
 | E05-C07 | Chabad resource describes a community-facing educational approach | S09 | Chabad context only |
+| E05-C08 | Bava Batra 21a preserves a rabbinic account of organised teachers for children | S10 | historical/institutional text; not proof of universal or current practice |
+| E05-C09 | Kiddushin 30a includes a bounded discussion of education/parental influence within a marriage-age context | S03 | do not detach the age sayings and convert them into an early-childhood schedule |
 
 ## Evidence gaps and review questions
 
@@ -148,4 +160,4 @@ Two original SVG source assets accompany the chapter:
 - ../visuals/CHAPTER-05-INTERPRETATION-PATHWAY.svg
 - ../visuals/CHAPTER-05-READINESS-AND-LEARNING-STAGES.svg
 
-Local rendering and inspection must be completed and recorded before internal visual QA can be called complete. External accessibility and language review are separate gates.
+**Internal render QA — 25 December 2026:** both SVG files were rendered with Inkscape at 1600 × 1100 and visually inspected. No visible clipping, text overlap or connector collision was found in the previews. The two diagrams are embedded in the v0.2 learner manuscript with relative paths, descriptive alt text and Urdu captions. This is internal visual QA only; independent Urdu/RTL and accessibility review remain separate open gates.
