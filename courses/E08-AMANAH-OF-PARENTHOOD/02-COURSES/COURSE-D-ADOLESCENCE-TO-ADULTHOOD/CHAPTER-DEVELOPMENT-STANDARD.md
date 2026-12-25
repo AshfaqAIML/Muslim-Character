@@ -90,4 +90,6 @@ Parse and render both SVGs with Inkscape at authored dimensions. Inspect the res
 
 ## 8. Retrofit and continuation rule
 
-D05 and D06 completed v0.2 pedagogical retrofits against this standard; D08 has now completed its v0.2 teaching-unit retrofit. D01–D09 are v0.2 teaching-unit packages. D10 remains v0.1 and is the remaining Course D package requiring a full teaching-unit upgrade. Chapter indexes and the dashboard must distinguish a topic draft from a complete teaching-unit package and must not imply formal outline approval, source certification, reviewer appointment or publication approval.
+D01–D10 have completed v0.2 pedagogical retrofits against this standard. D10's retrofit adds decision-type analysis, a care-task map, older-person participation and ageism safeguards, additional fictional cases, review triggers, expanded self-assessment and a criterion-level instructor rubric. Its existing two SVG sources were retained unchanged; the prior internal render/inspection record remains the available QA evidence, and no fresh v0.2 render is claimed.
+
+Chapter indexes and the dashboard must distinguish a complete teaching-unit working package from formal outline approval, source certification, reviewer appointment, external Urdu/accessibility approval, platform integration or publication approval. A pedagogical retrofit does not satisfy these separate gates.
