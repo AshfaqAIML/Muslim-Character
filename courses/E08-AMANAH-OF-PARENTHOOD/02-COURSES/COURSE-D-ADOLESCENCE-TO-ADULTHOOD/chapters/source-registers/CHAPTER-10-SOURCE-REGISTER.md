@@ -2,7 +2,7 @@
 
 **Chapter:** Parent–Adult Child Partnership: Boundaries, Consultation and Family Transition  
 **Urdu:** والدین اور بالغ اولاد کی شراکت: حدود، مشاورت اور خاندانی تبدیلی  
-**Version:** 0.1 limited working package  
+**Version:** 0.2 expanded teaching-unit working package  
 **Access/check date:** 25 December 2026  
 **Status:** Sources located for limited educational claims; claim-level collation and specialist review remain pending. No source is VERIFIED-FOR-SCOPE.
 
@@ -99,6 +99,27 @@ Research is context-dependent. Studies from the United States, Hong Kong, Tamil 
 - **Limit:** Older and limited sample; not a current prevalence estimate or a guide to any individual safeguarding decision. Full-text and methods appraisal pending.
 - **Status:** LOCATED; abstract and bibliographic record reviewed; full-text appraisal pending.
 
+### S09 — Enabling diverse voices and meaningful engagement of older people
+
+- **Issuing body:** World Health Organization.
+- **Programme:** UN Decade of Healthy Ageing (2021–2030).
+- **Official source:** https://www.who.int/initiatives/decade-of-healthy-ageing/enablers
+- **Access/check date:** 25 December 2026.
+- **Relevant content:** Describes older people as diverse in capacities, experiences, interests, needs and resources, and calls for their voices and meaningful engagement to be included.
+- **Permitted use:** Support a non-clinical teaching point that older parents and relatives should not be treated as one homogeneous group or discussed only as recipients of care. Ask each person what participation and support they prefer.
+- **Limit:** Global policy framework, not a family-care protocol, clinical standard, legal right determination or evidence that one living arrangement is best.
+- **Status:** LOCATED; official WHO page reviewed; claim-level and specialist appraisal pending.
+
+### S10 — United Nations Principles for Older Persons
+
+- **Issuing body:** United Nations General Assembly.
+- **Adoption:** Resolution 46/91, 16 December 1991.
+- **Official source:** https://social.un.org/ageing-working-group/documents/fourth/AWAZUNprinciplesforolderpersons.pdf
+- **Relevant principles:** Independence, participation, care, self-fulfilment and dignity.
+- **Permitted use:** A normative reference for including older people's preferences, participation and dignity in family-support conversations.
+- **Limit:** A set of UN principles for policy guidance, not a standalone domestic legal determination, family-law ruling or individual care plan.
+- **Status:** LOCATED; official text located; exact claim-level and specialist review pending.
+
 ## Claim-to-source map
 
 | Chapter claim | Source | Claim boundary |
@@ -107,6 +128,8 @@ Research is context-dependent. Studies from the United States, Hong Kong, Tamil 
 | Joint-family experience may include solidarity and ambivalence | S04 | Ahmedabad sample only |
 | Adult children can value care while experiencing work/time/cost pressures | S05 | 26 qualitative interviews in South India; not a universal rule |
 | Disability-inclusive living requires choice and access to community support | S06, S07 | Rights framework and statutory context; no individual legal conclusion |
+| Older adults are diverse and should participate in decisions about support | S09, S10 | Global policy/normative sources; no assumption that all older people need care or lack autonomy |
+| Care planning should include the recipient's preferences and consider caregiver load | S05, S09, S10 | S05 is a small South India qualitative sample; WHO/UN materials do not prescribe a family rota |
 | Reduced contact can have varied contexts and reasons | S08 | Limited, older cross-cultural study; no prevalence inference |
 
 ## Evidence gaps and review questions
@@ -119,13 +142,15 @@ Research is context-dependent. Studies from the United States, Hong Kong, Tamil 
 6. Do not add Qur'an, Hadith or Hanafi rulings without exact edition, translation, classical source locator and qualified Hanafi/Ahl-e-Sunnat scholarly review.
 7. Check safeguarding and safe-contact language with a specialist; joint meetings are not assumed safe.
 8. Obtain Urdu-language, accessibility and external teaching review.
+9. Keep care-task examples free of gender, birth-order and proximity assumptions; seek review by a family-care or social-work specialist.
+10. Do not add maintenance, inheritance, property, marriage, legal-majority or guardianship claims in D10. These questions are outside the chapter's instructional scope and require current territorial primary law and qualified review if ever introduced.
 
 ## Visual QA
 
 - Visual 1: Adult-Family Transition Map — multiple living/support pathways with shared planning questions; does not rank or prescribe a pathway.
 - Visual 2: Boundary Conversation Cycle — preparation, listening, issue clarification, boundaries/support, unresolved items, next step and review.
-- Both SVG files must be parsed, rendered with Inkscape at 1600 × 1120 and visually inspected before internal visual QA is marked complete.
-- External Urdu and accessibility review remains pending.
+- The two existing SVG sources were not changed in the v0.2 pedagogical retrofit. Their v0.1 Inkscape render and internal inspection record is retained; no fresh v0.2 render is claimed.
+- External Urdu/RTL, screen-reader and accessibility review remains pending.
 
 ## Release status
 
