@@ -98,7 +98,7 @@ The learner chapter teaches family agreement design and information literacy. It
 - Learner manuscript: present on main as C07 v0.1 working draft.
 - Instructor answer key: present on main as C07 v0.1 working draft.
 - Source register: preliminary; claim-by-claim and legal verification pending.
-- SVG visuals: planned for package; render QA to be added after local inspection.
+- SVG visuals: both diagrams rendered locally with Inkscape at 1600 × 1100 and visually inspected; see Visual QA record.
 - NCPCR draft guideline PDF: image QA partly successful; later stakeholder/implementation pages could not be screenshot-verified.
 - DPDP Act commencement Gazette: English text and first page image inspected.
 - DPDP Rules Gazette: first page image inspected; extracted commencement clauses 1–3 collated.
@@ -109,3 +109,11 @@ The learner chapter teaches family agreement design and information literacy. It
 - Platform integration / publication: NOT AUTHORISED.
 
 **No source is currently marked VERIFIED-FOR-SCOPE.**
+
+
+## I. Visual QA record
+
+- Visual 1: PLATFORM-LITERACY-SEVEN-POINT-CHECK.svg — rendered with Inkscape at 1600 × 1100. Urdu headings and prompts were visually inspected; seven cards and footer remained within the canvas. No visible clipping or overlap was found.
+- Visual 2: FAMILY-MEDIA-AGREEMENT-CYCLE.svg — rendered with Inkscape at 1600 × 1100. Six numbered steps, central principle and footer were visually inspected; no visible clipping or overlap was found.
+- Noto Nastaliq Urdu / Noto Naskh Arabic glyph shaping was visible in both inspected PNG previews; card spacing and hierarchy were legible.
+- These checks are internal production QA only. They do not constitute independent Urdu, disability-accessibility, expert content, colour-contrast or formal visual approval.
