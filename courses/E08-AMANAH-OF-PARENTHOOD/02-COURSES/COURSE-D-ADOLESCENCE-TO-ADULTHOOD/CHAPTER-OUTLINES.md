@@ -4,7 +4,7 @@
 **Outline revision:** D-OUTLINE v1.1  
 **State:** REVISED OUTLINE DRAFT — CURRICULUM-OWNER AND SPECIALIST REVIEW REQUIRED  
 **Chapter count:** 10 (sequence retained; scopes and assessments revised)  
-**Production gate:** HOLD — no learner manuscript is authorised by this revision.
+**Production gate:** HOLD on additional chapter production, platform integration or publication pending formal outline and specialist review. D01 and D03–D08 have chapter-specific `DRAFT-AUTHORIZED` working-package exceptions only; this does not approve D-OUTLINE v1.1, accept source plans or permit publication. D02 and D09–D10 remain on hold.
 
 > **Revision purpose:** Convert Course D from a second general adolescence and life-skills course into an advanced parent-support and transition-planning laboratory. C03 and C05 retain foundational adolescent development, puberty, peer, identity, digital-safety and safeguarding instruction; C04 retains foundational parental and family responsibilities; A08 retains detailed Hanafi fiqh teaching. This revision follows the [E08 overlap audit](../../09-PROGRESS-TRACKING/OVERLAP-AUDIT.md). It is a proposed editorial revision, not an approval decision.
 
@@ -321,3 +321,10 @@ No assessment grades a young person's puberty, health, diagnosis, faith, relatio
 **Not authorised:** learner manuscripts, instructor keys, chapter SVGs, clinical/legal advice or publication.
 
 This revision may be superseded after owner and specialist review. The progress dashboard records its status without treating it as an approved course.
+
+
+## D01 limited working-draft direction — 25 December 2026
+
+Following completion of Course C Chapter 08, the curriculum owner directed continuation with “nxt”. This records a limited D01 v0.1 working-package exception only: retrofit the existing Urdu-first learner manuscript, instructor answer key, preliminary source register and two chapter-specific SVG assets to the Course D Chapter Development and Teaching Standard.
+
+This does not approve D-OUTLINE v1.1, the wider Course D architecture, source-plan acceptance, reviewer appointments, clinical/educational/safeguarding/religious sign-off or publication. The D01 contribution remains a parent communication and developmental-context practice laboratory: observation versus inference, youth voice, accessible conversation, realistic expectations, reasonable family adjustments and appropriate consultation. It must not repeat a general adolescent-development or puberty primer, label a young person as normal/abnormal, diagnose or treat, score development, or decide eligibility or legal status. Required adolescent-development, educational/clinical psychology, disability-inclusion/education, family education, safeguarding, Urdu/accessibility and qualified Islamic-ethics review for any Qur'anic interpretation remain unassigned. No source is VERIFIED-FOR-SCOPE.
