@@ -44,7 +44,8 @@
 - Proofread Urdu for terminology consistency, right-to-left layout and punctuation.
 - Check all inline English terms are defined on first use or in the glossary.
 - Confirm SVG source files are valid XML and render at authored dimensions. Both SVGs were rendered with Inkscape at 1600 × 1100.
-- Internal visual inspection found no visible text clipping, overlap or connector collision; independent accessibility and Urdu typography review remain pending.
+- Internal visual inspection of both SVG assets found no visible text clipping, overlap or connector collision; independent accessibility and Urdu typography review remain pending.
+- **Post-audit embedding update — 25 December 2026:** both existing SVGs are now embedded in the learner manuscript at the home-learning ecosystem and contextual evidence-ladder teaching points. Each has a relative asset path, descriptive alt text and Urdu caption. The Markdown references were read back from `main`; no fresh DOCX/PDF export render or full-page inspection is claimed.
 - Conduct an independent screen-reader/text-alternative and accessibility review.
 - Regenerate review DOCX/PDF exports only after text and visual corrections; inspect every rendered page before claiming QA.
 - Ensure no image, family story or participant quotation is used without appropriate copyright and consent review.
@@ -57,7 +58,7 @@
 - No source is VERIFIED-FOR-SCOPE.
 - No scholarly, religious, clinical, safeguarding, accessibility or language approval is implied.
 - Platform integration, DOCX/PDF convenience editions and publication are not authorised by this draft-only direction.
-- E05–E08 remain PENDING.
+- Historical note: E05–E08 had not yet received owner directions at the time of the initial E04 package entry; subsequent limited DRAFT-AUTHORIZED directions are recorded in the live owner register and Course E production index.
 
 ## Next responsible actions
 
