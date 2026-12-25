@@ -39,10 +39,10 @@ Both key questions are addressed: what supports youth capability and what makes 
 
 ## Visual integration
 
-Both original SVGs are stored in the chapter's dedicated `visuals/` folder and embedded in the learner Markdown with relative Markdown image references. Urdu labels are intentionally concise, text is manually line-broken where needed, and panels have generous internal spacing. XML/structural validation does not replace real browser, production-font, RTL, print and assistive-technology inspection.
+Both original SVGs are stored in the chapter's dedicated `visuals/` folder and embedded in the learner Markdown with relative Markdown image references. Urdu labels are concise and panels have generous internal spacing. Both files passed XML parsing and were rendered at native canvas size with Inkscape; the resulting PNGs were visually inspected for clipping, overflow and major alignment defects. This is a static native-size render check only. Responsive browser, production-platform, print and assistive-technology inspection remains pending.
 
 ## Review gates
 
 Qualified Sunni Hanafi/Ahl-e-Sunnat review of religious references and contextual interpretations; youth development/mentoring specialist review; safeguarding and child-protection review; privacy/data-protection review; educational pilot; Urdu/Arabic proofreading; SVG XML validation and RTL browser/print rendering; accessibility inspection; separate learner and instructor DOCX/PDF production and page QA; LMS/CMS integration; independent editorial and publication approval.
 
-**No DOCX/PDF production, browser/print visual QA, safeguarding approval, formal accessibility conformance or LMS/CMS integration is claimed. No manuscript is approved.**
+**Native-size Inkscape render inspection was completed for both SVGs. No responsive browser or print QA, safeguarding approval, formal accessibility conformance, DOCX/PDF production or LMS/CMS integration is claimed. No manuscript is approved.**
