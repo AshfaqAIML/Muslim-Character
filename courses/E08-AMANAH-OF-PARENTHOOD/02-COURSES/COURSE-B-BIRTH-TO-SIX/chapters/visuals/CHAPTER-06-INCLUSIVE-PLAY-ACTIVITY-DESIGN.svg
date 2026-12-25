@@ -22,11 +22,11 @@
 <text x="800" y="568">05 · SAFE MATERIALS</text>
 <text x="1305" y="568">06 · REFLECT</text>
 </g>
-<g font-family="Noto Nastaliq Urdu,Noto Naskh Arabic,sans-serif" font-size="30" fill="#234b64" text-anchor="middle" direction="rtl">
-<text x="295" y="340">بچے کی دلچسپی سے آغاز</text>
+<g font-family="Noto Naskh Arabic,sans-serif" font-size="26" fill="#234b64" text-anchor="middle" direction="rtl">
+<text x="295" y="355">بچے کی دلچسپی سے آغاز</text>
 <text x="800" y="340">ایک واضح مگر غیر مسابقتی مقصد</text>
 <text x="1305" y="340">گھر کی زبانوں کو جگہ</text>
-<text x="295" y="620">رسائی، ابلاغ اور انتخاب</text>
+<text x="295" y="635">رسائی، ابلاغ اور انتخاب</text>
 <text x="800" y="620">محفوظ اور کم خرچ مواد</text>
 <text x="1305" y="620">بغیر امتحان کے جائزہ</text>
 </g>
@@ -42,6 +42,6 @@
 <path d="M788 800 L800 820 L812 800" stroke="#315b78" stroke-width="5" fill="none"/>
 <rect x="100" y="835" width="1400" height="190" rx="26" fill="#16324a"/>
 <text x="800" y="885" text-anchor="middle" font-family="Lato,sans-serif" font-size="27" font-weight="700" fill="#ffffff">CHILD CHOOSES · ADULT SUPPORTS · ACTIVITY ADAPTS</text>
-<text x="800" y="937" text-anchor="middle" font-family="Noto Nastaliq Urdu,Noto Naskh Arabic,sans-serif" font-size="32" fill="#ffffff" direction="rtl">بچہ انتخاب کرے · بالغ مدد دے · سرگرمی حسبِ ضرورت بدلے</text>
+<text x="800" y="942" text-anchor="middle" font-family="Noto Naskh Arabic,sans-serif" font-size="27" fill="#ffffff" direction="rtl">بچہ انتخاب کرے · بالغ مدد دے · سرگرمی حسبِ ضرورت بدلے</text>
 <text x="800" y="984" text-anchor="middle" font-family="Lato,sans-serif" font-size="21" fill="#dce8f0">A play activity is not a language test, milestone test or diagnosis.</text>
 </svg>
