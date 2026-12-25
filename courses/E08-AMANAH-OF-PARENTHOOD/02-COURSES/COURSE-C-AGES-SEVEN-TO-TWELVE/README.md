@@ -5,7 +5,7 @@
 **Proposed size:** 8 chapters · approximately 20 guided hours (planning estimate only).  
 **Outline revision:** C-OUTLINE v1.1.  
 **Status:** revised outline draft; curriculum-owner and specialist approval pending.  
-**Manuscript status:** C01–C08 have separate limited owner-directed v0.1 working packages on main. C02–C08 were authorised by the owner's `nxt` directions on 25 December 2026. DOCX/PDF review exports, source verification and specialist approvals remain pending. Course C outline approval remains pending.
+**Manuscript status:** C01 has a limited owner-directed v0.2 expanded teaching package; C02–C08 remain limited v0.1 working packages on main. C02–C08 were authorised by the owner's `nxt` directions on 25 December 2026. DOCX/PDF review exports, source verification and specialist approvals remain pending. Course C outline approval remains pending.
 
 ## Purpose
 
@@ -27,7 +27,7 @@ See the [E08 cross-course overlap audit](../../09-PROGRESS-TRACKING/OVERLAP-AUDI
 
 | Chapter | Revised title | Distinct E08 contribution |
 |---|---|---|
-| 01 | Strengths-Based Observation: Individual Learning Needs and Support Decisions | Separate observations from assumptions and prepare respectful educational consultation briefs. |
+| 01 | Strengths-Based Observation: Individual Learning Needs and Support Decisions | Separate observations from assumptions and prepare respectful educational consultation briefs; v0.2 adds a worked case, support-trial form and 40-point assessment. |
 | 02 | Difficult Questions and Moral Dialogue: A Parent Facilitation Laboratory | Practise honest, source-aware responses without re-teaching core beliefs or manners. |
 | 03 | Parent–School Partnership: Learning Support, Communication and Follow-Through | Prepare meetings, agree support actions and review school-family follow-through. |
 | 04 | Family Routine Improvement: Boundaries, Repair and Consistent Follow-Through | Apply non-humiliating guidance through practical routine design and repair. |
@@ -142,3 +142,6 @@ The C07 v0.1 working package includes an Urdu-first learner manuscript, instruct
 - [Visual 2 — Adult responsibility and child choice](chapters/visuals/CHAPTER-08-ADULT-RESPONSIBILITY-AND-CHILD-CHOICE.svg)
 
 The C08 v0.1 working package contains an Urdu-first learner manuscript, instructor answer key, preliminary source register and two separate SVG diagrams. Both SVGs were rendered at 1600 × 1100 with Inkscape and visually inspected for Urdu shaping, text fit, card spacing, contrast, connectors and clipping; no visible overlap or clipping remained. The source dossier distinguishes household contribution from family-enterprise work and parentification, records the evidence limits and failed page-image verification for the official 2017 Rules PDF. Child-development/family-systems, safeguarding, qualified Islamic-ethics/Hanafi, India legal (if statutory text remains), Urdu and accessibility reviews remain pending. No source is VERIFIED-FOR-SCOPE. DOCX/PDF review exports, platform integration and publication approval have not been completed or authorised. C08 is DRAFT-AUTHORIZED only; the formal Course C outline remains unapproved.
+
+
+C01 v0.2 expands the existing limited working package with a timed facilitation plan, worked case, school consultation brief, support-trial review, source-type distinctions and a 40-point rubric. The owner authorization remains limited to C01 drafting only; no reviewer is appointed and no source is VERIFIED-FOR-SCOPE.
