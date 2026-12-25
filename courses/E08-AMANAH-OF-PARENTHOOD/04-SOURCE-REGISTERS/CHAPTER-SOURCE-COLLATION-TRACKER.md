@@ -28,7 +28,7 @@ PENDING → LOCATED → COLLATED → APPRAISED → REVIEWED → ACCEPTED-FOR-CHA
 | A02 | Reproductive-health information literacy | WHO; Indian MoHFW/NHM; clinical guidance; peer-reviewed reproductive-health and health-communication research. | LOCATED — preliminary A02 dossier created; clinical/evidence/privacy review pending |
 | A03 | Antenatal information navigation | WHO antenatal guidance; Indian national/local maternal guidance; midwifery standards; shared-decision and health-literacy research. | LOCATED — preliminary A03 dossier created; obstetric/midwifery, public-health, health-literacy, accessibility and Urdu review pending |
 | A04 | Maternal nutrition claims | WHO/Indian nutrition guidance; systematic reviews; food-security; misinformation and commercial-conflict research. | LOCATED — preliminary A04 dossier created; nutrition, obstetric, evidence and accessibility review pending |
-| A05 | Perinatal mental-health literacy | WHO; Indian mental-health/maternal pathways; perinatal research; social-work literature; verified local referral contacts. | PENDING |
+| A05 | Perinatal mental-health literacy | WHO; Indian mental-health/maternal pathways; perinatal research; social-work literature; verified local referral contacts. | LOCATED — preliminary A05 dossier created; perinatal clinical, maternal-health, social-work, safeguarding/privacy, accessibility and Urdu review pending |
 | A06 | Father engagement and shared care | Perinatal father-engagement research; unpaid care; family-support resources; inclusive family-structure research. | PENDING |
 | A07 | Respectful maternity care | WHO intrapartum/respectful-care guidance; Indian maternity quality/patient-rights sources; consent/access research; current law if cited. | PENDING |
 | A08 | Postpartum family systems | WHO postnatal guidance; Indian postnatal pathways; perinatal mental-health; family-support and care-labour evidence. | PENDING |
@@ -114,3 +114,8 @@ A03 has a preliminary chapter-specific dossier at `02-COURSES/COURSE-A-PRECONCEP
 ### A04 status note — 25 December 2026
 
 A04 has a preliminary chapter-specific dossier at `02-COURSES/COURSE-A-PRECONCEPTION-AND-PREGNANCY/chapters/source-registers/CHAPTER-04-SOURCE-REGISTER.md`. The dossier separates TEXT-COLLATED sources from LOCATED-ONLINE sources, records population and geography limitations, and leaves all specialist appraisal open. The ICMR–NIN PDF extraction provided selected text but the web screenshot service returned an internal error, so page-image review of the source itself remains open. Mission POSHAN 2.0 pages were located but direct page access was unavailable; current local facility availability is not asserted. No source is VERIFIED-FOR-SCOPE; registered dietitian/public-health nutrition, obstetric, evidence-methods, accessibility/cultural and Urdu review remain pending.
+
+
+### A05 status note — 25 December 2026
+
+A05 has a preliminary chapter-specific dossier at `02-COURSES/COURSE-A-PRECONCEPTION-AND-PREGNANCY/chapters/source-registers/CHAPTER-05-SOURCE-REGISTER.md`. It records WHO 2022/2025 guidance, NHM SSBSK 2026, national mental-health programme, Tele-MANAS and ERSS 112 sources. Extracted text for the NHM SSBSK PDF and WHO 2017 provider handbook was collated, but page-image screenshot requests failed; page-image review remains open. No local Jammu district service directory is asserted. No source is VERIFIED-FOR-SCOPE; all specialist and language decisions remain open.
