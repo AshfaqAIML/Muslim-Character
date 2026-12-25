@@ -84,3 +84,12 @@ A source may be text-collated without being verified for publication or local le
 - 25 Dec 2026 — WHO “Menstrual health” fact sheet (18 June 2026) opened and text-checked for dignity, age-appropriate education before menarche, stigma reduction and referral for concerns that disrupt ordinary activities. No clinical diagnosis or threshold has been taken from this source.
 
 **No source is marked VERIFIED-FOR-SCOPE. All specialist review and formal source approval remain open.**
+
+
+## Visual QA notes — v0.2
+
+- Both chapter SVG assets were rendered locally with Inkscape at 1600 × 1120 on 25 December 2026.
+- The dignity-first conversation map was inspected for all five steps, Urdu labels, contrast, footer fit and clipping; no visible overlap or clipping remained.
+- The three-track referral map was inspected for route arrows, card spacing, Urdu readability, contrast and footer fit; no visible overlap or clipping remained.
+- The source SVG files were retained; this retrofit changes the learner/instructor/source documentation, not the visual design.
+- Internal rendering is not an external accessibility audit. Independent Urdu/Arabic and accessibility review remains pending.
