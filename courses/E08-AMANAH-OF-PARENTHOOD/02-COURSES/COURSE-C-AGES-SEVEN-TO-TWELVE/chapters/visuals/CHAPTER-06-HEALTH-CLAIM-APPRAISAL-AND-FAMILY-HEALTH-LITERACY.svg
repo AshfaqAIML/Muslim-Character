@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" aria-labelledby="title desc">
+<title id="title">صحت کے دعوے کو جانچنے کے چھ سوالات</title>
+<desc id="desc">An Urdu-first six-step evidence appraisal map: identify the claim, locate its source, check date and age group, inspect evidence and limits, look for commercial interest or exaggeration, and choose a safe next step.</desc>
+<defs>
+ <style>
+  .bg{fill:#f6f8fb}.panel{fill:#ffffff;stroke:#b9c8d8;stroke-width:3}
+  .top{fill:#17324d}.accent{fill:#d8e8f2}.num{fill:#17324d}
+  .h1{font-family:'Noto Nastaliq Urdu','Noto Naskh Arabic',sans-serif;font-size:43px;font-weight:700;fill:#ffffff;text-anchor:middle}
+  .sub{font-family:'Noto Naskh Arabic',sans-serif;font-size:23px;fill:#e5edf5;text-anchor:middle}
+  .step{font-family:'Noto Nastaliq Urdu','Noto Naskh Arabic',sans-serif;font-size:31px;font-weight:700;fill:#17324d;text-anchor:end}
+  .body{font-family:'Noto Naskh Arabic',sans-serif;font-size:23px;fill:#263746;text-anchor:end}
+  .ntext{font-family:Arial,sans-serif;font-size:24px;font-weight:700;fill:#ffffff;text-anchor:middle}
+  .foot{font-family:'Noto Naskh Arabic',sans-serif;font-size:22px;fill:#334e68;text-anchor:middle}
+  .arrow{stroke:#5c7d98;stroke-width:5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+ </style>
+ <marker id="arrow" markerWidth="12" markerHeight="12" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5c7d98"/></marker>
+</defs>
+<rect class="bg" x="0" y="0" width="1600" height="1100"/>
+<rect class="top" x="0" y="0" width="1600" height="155"/>
+<text class="h1" x="800" y="76">صحت کے دعوے کو جانچنے کے چھ سوالات</text>
+<text class="sub" x="800" y="123">صرف مشہور ہونے سے کوئی بات درست ثابت نہیں ہوتی</text>
+
+<!-- first row -->
+<g>
+ <rect class="panel" x="70" y="205" rx="26" ry="26" width="455" height="290"/>
+ <circle class="num" cx="480" cy="245" r="28"/><text class="ntext" x="480" y="253">1</text>
+ <text class="step" x="475" y="315">دعویٰ کیا ہے؟</text>
+ <text class="body" x="475" y="375"><tspan x="475">اصل بات کو ایک جملے میں لکھیں۔</tspan><tspan x="475" dy="40">کیا فوری نتیجے یا ہر بچے کا وعدہ ہے؟</tspan></text>
+</g>
+<g>
+ <rect class="panel" x="572" y="205" rx="26" ry="26" width="455" height="290"/>
+ <circle class="num" cx="982" cy="245" r="28"/><text class="ntext" x="982" y="253">2</text>
+ <text class="step" x="977" y="315">اصل ماخذ کون ہے؟</text>
+ <text class="body" x="977" y="375"><tspan x="977">ادارہ، مصنف یا اہل ماہر کون ہے؟</tspan><tspan x="977" dy="40">کیا اس کا کسی چیز کی فروخت سے مفاد ہے؟</tspan></text>
+</g>
+<g>
+ <rect class="panel" x="1074" y="205" rx="26" ry="26" width="455" height="290"/>
+ <circle class="num" cx="1484" cy="245" r="28"/><text class="ntext" x="1484" y="253">3</text>
+ <text class="step" x="1479" y="315">تاریخ اور عمر؟</text>
+ <text class="body" x="1479" y="375"><tspan x="1479">معلومات کب شائع ہوئیں؟</tspan><tspan x="1479" dy="40">کیا یہ اسی عمر اور صورت کے لیے ہیں؟</tspan></text>
+</g>
+
+<!-- second row -->
+<g>
+ <rect class="panel" x="70" y="565" rx="26" ry="26" width="455" height="290"/>
+ <circle class="num" cx="480" cy="605" r="28"/><text class="ntext" x="480" y="613">4</text>
+ <text class="step" x="475" y="675">شواہد اور حدود؟</text>
+ <text class="body" x="475" y="735"><tspan x="475">تحقیق، رہنمائی یا صرف ذاتی کہانی؟</tspan><tspan x="475" dy="40">ماخذ اپنی حدود بتاتا ہے؟</tspan></text>
+</g>
+<g>
+ <rect class="panel" x="572" y="565" rx="26" ry="26" width="455" height="290"/>
+ <circle class="num" cx="982" cy="605" r="28"/><text class="ntext" x="982" y="613">5</text>
+ <text class="step" x="977" y="675">مبالغہ یا دباؤ؟</text>
+ <text class="body" x="977" y="735"><tspan x="977">کیا خوف، شرمندگی یا فوری خریداری پر زور ہے؟</tspan><tspan x="977" dy="40">کیا دوسری معتبر رہنمائی مختلف ہے؟</tspan></text>
+</g>
+<g>
+ <rect class="panel" x="1074" y="565" rx="26" ry="26" width="455" height="290"/>
+ <circle class="num" cx="1484" cy="605" r="28"/><text class="ntext" x="1484" y="613">6</text>
+ <text class="step" x="1479" y="675">محفوظ اگلا قدم؟</text>
+ <text class="body" x="1479" y="735"><tspan x="1479">عمومی تعلیم یا انفرادی طبی فیصلہ؟</tspan><tspan x="1479" dy="40">ضرورت ہو تو متعلقہ ماہر سے بات کریں۔</tspan></text>
+</g>
+
+<rect x="70" y="905" width="1460" height="105" rx="22" fill="#e8f0f6" stroke="#b9c8d8" stroke-width="2"/>
+<text class="foot" x="800" y="950">اصول: ماخذ + تاریخ + عمر + شواہد + حدود + محفوظ اگلا قدم</text>
+<text class="foot" x="800" y="985">یہ جانچ کا طریقہ ہے، طبی تشخیص یا علاج کا متبادل نہیں۔</text>
+</svg>
