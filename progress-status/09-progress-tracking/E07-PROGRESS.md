@@ -252,3 +252,8 @@ E07 now has **16/16 initial Urdu-first learner packages**, **16/16 separate inst
 - **Pending work:** [Review and production checklist](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/pending-work/CHAPTER-16-PENDING-WORK.md)
 - **Read-back:** All seven Chapter 16 package files and the volume index, course README, architecture and tracker were fetched from main. Both SVGs passed XML parsing, native-size Inkscape rendering and visual inspection. This is a static native-size check, not responsive browser, print or assistive-technology approval.
 - **Review:** All source leads remain UNVERIFIED. No religious quotation, legal/educational certification, safeguarding approval or publication approval is claimed.
+
+
+## Chapter 01 coordinated review — 25 December 2026
+
+Chapter 01 received a first-pass outline-coverage and package review. The learner manuscript covers all three official topics, both key questions and the personal project-charter application. An optional private reflection activity was added. Both SVGs parsed as XML, rendered at native size and were visually inspected; a contrast defect in the Building Duty Poster section headers was corrected and rerendered. Findings are recorded in [Chapter 01 Review and QA](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/reviews/CHAPTER-01-REVIEW-AND-QA.md). Chapter 01 remains an unapproved draft: source collation, qualified religious/Hadith review, final assessment weighting, specialist and educational review, responsive/print/accessibility QA, DOCX/PDF production and LMS/CMS integration remain open.
