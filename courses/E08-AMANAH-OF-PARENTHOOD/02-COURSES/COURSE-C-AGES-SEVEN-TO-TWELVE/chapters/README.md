@@ -2,7 +2,7 @@
 
 **Course:** C — Ages Seven to Twelve  
 **Outline revision:** C-OUTLINE v1.1  
-**Status:** Outline approval pending; C01–C07 have individual owner-directed working-draft authorization only  
+**Status:** Outline approval pending; C01–C08 have individual owner-directed working-draft authorization only  
 **Last updated:** 25 December 2026
 
 ## Chapter status
@@ -16,6 +16,7 @@
 | C05 | Responding to Peer Harm: Parent–School Coordination and Child Inclusion | v0.1 package committed | DRAFT-AUTHORIZED only; review pending |
 | C06 | Family Health Routines: Food Literacy, Movement, Rest and Body Respect | v0.1 package committed | DRAFT-AUTHORIZED only; review pending |
 | C07 | Family Media Agreements: Privacy, Platform Literacy and Growing Autonomy | v0.1 package committed | DRAFT-AUTHORIZED only; review pending |
+| C08 | Fair Household Contribution: Skill-Building Without Parentification | v0.1 package committed | DRAFT-AUTHORIZED only; review pending |
 | C08 | Fair Household Contribution: Skill-Building Without Parentification | Not started | PENDING |
 
 ## C01 package
@@ -99,3 +100,15 @@ No named reviewer or approval is implied by the presence of these files. Owner d
 - [Visual 2 — Family media agreement cycle](visuals/CHAPTER-07-FAMILY-MEDIA-AGREEMENT-CYCLE.svg)
 
 **Production check:** Both SVGs rendered locally at 1600 × 1100 with Inkscape and were visually inspected for Urdu shaping, text fit, contrast, card hierarchy, spacing and clipping; no visible overlap or clipping was found. The source register records failed screenshot checks for later NCPCR draft-guideline pages and failed automated access to the e-Gazette Removal of Difficulties Order. DOCX/PDF review exports have not been generated. Child online-safety, digital/media-literacy, privacy/data-protection, child-development/family, safeguarding, legal (if statutory claims remain), Urdu and accessibility reviews remain pending. C07 is DRAFT-AUTHORIZED only; no source is VERIFIED-FOR-SCOPE and no publication approval is implied.
+
+
+
+## C08 package
+
+- [Learner manuscript](CHAPTER-08-FAIR-HOUSEHOLD-CONTRIBUTION-SKILL-BUILDING-WITHOUT-PARENTIFICATION.md)
+- [Instructor answer key](answer-keys/CHAPTER-08-INSTRUCTOR-ANSWER-KEY.md)
+- [Preliminary source register](source-registers/CHAPTER-08-SOURCE-REGISTER.md)
+- [Visual 1 — FAIR contribution audit](visuals/CHAPTER-08-FAIR-CONTRIBUTION-AUDIT-MAP.svg)
+- [Visual 2 — Adult responsibility and child choice](visuals/CHAPTER-08-ADULT-RESPONSIBILITY-AND-CHILD-CHOICE.svg)
+
+**Production check:** Both SVGs rendered locally at 1600 × 1100 with Inkscape and were visually inspected for Urdu shaping, text fit, contrast, spacing, connectors and clipping; no visible overlap or clipping was found. The source dossier records an unsuccessful page-image screenshot check for the official 2017 India Rules PDF, so visual verification of that Gazette PDF remains open. DOCX/PDF review exports have not been generated. Child-development/family-systems, safeguarding, qualified Islamic-ethics/Hanafi, India legal (if statutory material remains), Urdu and accessibility reviews remain pending. C08 is DRAFT-AUTHORIZED only; no source is VERIFIED-FOR-SCOPE and no publication approval is implied.
