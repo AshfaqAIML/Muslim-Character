@@ -4,7 +4,7 @@
 **Outline revision:** C-OUTLINE v1.1  
 **State:** REVISED OUTLINE DRAFT — CURRICULUM-OWNER AND SPECIALIST REVIEW REQUIRED  
 **Chapter count:** 8 (sequence retained; scopes and assessments revised)  
-**Production gate:** HOLD — no learner manuscript is authorised by this revision.
+**Production gate:** HOLD for C02–C08. A chapter-specific owner direction authorises a limited C01 draft only; this does not approve C-OUTLINE v1.1.
 
 > **Revision purpose:** Convert Course C from another general middle-childhood parenting guide into an applied school-age family-support and decision-making laboratory. C03 and C05 remain the owners of foundational child development, Islamic parenting, faith/character, discipline, peer relationships, digital risk, responsibility and safeguarding; C04 remains the owner of foundational parental roles and shared educational responsibility. This revision follows the [E08 overlap audit](../../09-PROGRESS-TRACKING/OVERLAP-AUDIT.md) and is a proposed editorial revision, not an approval decision.
 
@@ -266,3 +266,10 @@ No assessment grades a child's marks, diagnosis, disability, body size, behaviou
 **Not authorised:** learner manuscripts, instructor keys, chapter SVGs, clinical/legal advice or publication.
 
 This revision may be superseded after owner and specialist review. The progress dashboard records its status without treating it as an approved course.
+
+
+## Owner decision addendum — 25 December 2026
+
+The curriculum owner issued the direct instruction **“MOVE TO C 01 CH 1”**. This instruction is recorded as **DRAFT-AUTHORIZED for C01 only** under the decision-code rules in the E08 owner register. It authorises source collation and preparation of a working manuscript, instructor key, source register and draft visual assets for Chapter 01 — *Strengths-Based Observation: Individual Learning Needs and Support Decisions*.
+
+This is not formal approval of C-OUTLINE v1.1, the wider Course C architecture, the source plan, any specialist claim, or publication. C02–C08 remain PENDING/HOLD. Required special-education, educational-psychology, safeguarding and Urdu reviews remain unassigned and must be completed before any approval decision.
