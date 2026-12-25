@@ -10,11 +10,12 @@
 |---|---|---|---|---|---|---|
 | B01 | Newborn Transition at Home: Guidance Appraisal and Caregiver Handover | [Learner chapter](CHAPTER-01-NEWBORN-TRANSITION-AT-HOME.md) | [Answer key](answer-keys/CHAPTER-01-INSTRUCTOR-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-01-SOURCE-REGISTER.md) | [Handover chain](visuals/CHAPTER-01-NEWBORN-HANDOVER-CHAIN.svg) · [Source appraisal](visuals/CHAPTER-01-SOURCE-APPRAISAL-FLOW.svg) | v0.1 limited working draft |
 | B02 | Postpartum Follow-Through: Maternal Recovery Support and Service Navigation | [Learner chapter](CHAPTER-02-POSTPARTUM-FOLLOW-THROUGH.md) | [Answer key](answer-keys/CHAPTER-02-INSTRUCTOR-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-02-SOURCE-REGISTER.md) | [Follow-through loop](visuals/CHAPTER-02-POSTPARTUM-FOLLOW-THROUGH-LOOP.svg) · [Service map](visuals/CHAPTER-02-SERVICE-NAVIGATION-MAP.svg) | v0.1 limited working draft |
-| B03–B08 | See [revised Course B outline](../CHAPTER-OUTLINES.md) | Not started | Not started | Not started | Not started | Pending owner decisions |
+| B03 | Infant Feeding Information: Responsive, Non-Coercive Family Support | [Learner chapter](CHAPTER-03-INFANT-FEEDING-INFORMATION.md) | [Answer key](answer-keys/CHAPTER-03-INSTRUCTOR-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-03-SOURCE-REGISTER.md) | [Claim appraisal](visuals/CHAPTER-03-INFANT-FEEDING-CLAIM-APPRAISAL.svg) · [Non-coercive support map](visuals/CHAPTER-03-NON-COERCIVE-FAMILY-SUPPORT.svg) | v0.1 limited working draft |
+| B04–B08 | See [revised Course B outline](../CHAPTER-OUTLINES.md) | Not started | Not started | Not started | Not started | Pending owner decisions |
 
 ## Production and review notes
 
-- B01 and B02 are limited working drafts directed by the curriculum owner on 25 December 2026. These do **not** approve B-OUTLINE v1.1 or permit publication.
+- B01, B02 and B03 are limited working drafts directed by the curriculum owner on 25 December 2026. These do **not** approve B-OUTLINE v1.1 or permit publication.
 - No named reviewer appointments or source-plan acceptance are recorded.
 - B01 uses NHM SSBSK 2026 for programme context but excludes exact visit dates pending page-image reconciliation and local confirmation. B02 uses SSBSK 2026 for worker-level support and referral scope, SUMAN/JSSK for public programme routes, and DGHS for Tele-MANAS; none of these sources removes the need to confirm local eligibility and service availability.
 - B01's two SVGs were rendered locally at 1600 × 1120 with Inkscape and visually inspected. B02's two SVGs were rendered at 1600 × 1120 with Inkscape and visually inspected. The handover-loop diagram and service-navigation map showed no visible clipping or overlap in the reviewed render. Urdu-language, independent accessibility and external reviewer approval remain open.
@@ -24,3 +25,5 @@
 ## Release gate
 
 A working draft is not an approved manuscript. Outline approval, source acceptance, specialist review, language review, visual/accessibility review, platform integration and publication approval are separate gates.
+
+- B03's learner manuscript, instructor answer key and preliminary source dossier were added as v0.1 working drafts. The two diagrams were rendered at 1600 × 1120 with Inkscape and visually inspected; the claim-appraisal map and non-coercive support map are embedded in the learner manuscript. The India Code PDF page-image request redirected, so the legal source remains a locator only; no section-level legal interpretation is included. No source is VERIFIED-FOR-SCOPE. Paediatric, lactation, public-health nutrition, evidence-methods, safeguarding/privacy and Urdu review remain open. No DOCX/PDF exports, platform integration or publication approval are claimed.
