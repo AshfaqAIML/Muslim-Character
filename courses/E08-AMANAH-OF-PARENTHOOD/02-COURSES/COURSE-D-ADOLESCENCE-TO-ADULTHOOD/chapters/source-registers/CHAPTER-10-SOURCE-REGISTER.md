@@ -138,12 +138,11 @@ Research is context-dependent. Studies from the United States, Hong Kong, Tamil 
 2. Seek current Indian/Kashmir-focused research on parent–adult child transitions, co-residence, privacy, care responsibilities and migration; do not generalise from one region or community.
 3. Review disability-related living arrangements and support with a qualified disability/supported-living specialist.
 4. Verify current official RPwD Act text and any relevant local rules if statutory claims remain.
-5. Do not add maintenance, inheritance, property, marriage, majority or guardianship claims without exact current legal source and family-law review.
+5. Do not add maintenance, inheritance, property, marriage, legal-majority or guardianship claims in D10; they are outside scope. Any future statutory reference requires exact current territorial primary law, commencement/applicability check and qualified local review.
 6. Do not add Qur'an, Hadith or Hanafi rulings without exact edition, translation, classical source locator and qualified Hanafi/Ahl-e-Sunnat scholarly review.
 7. Check safeguarding and safe-contact language with a specialist; joint meetings are not assumed safe.
 8. Obtain Urdu-language, accessibility and external teaching review.
 9. Keep care-task examples free of gender, birth-order and proximity assumptions; seek review by a family-care or social-work specialist.
-10. Do not add maintenance, inheritance, property, marriage, legal-majority or guardianship claims in D10. These questions are outside the chapter's instructional scope and require current territorial primary law and qualified review if ever introduced.
 
 ## Visual QA
 
