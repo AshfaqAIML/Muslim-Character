@@ -87,13 +87,15 @@ The NCPCR school bullying PDF contains statutory references and procedural summa
 
 No reviewer names, appointments or approvals are recorded.
 
+**Visual production check:** `CHAPTER-05-PARENT-RESPONSE-TO-PEER-HARM.svg` and `CHAPTER-05-CHILD-SUPPORT-AND-INCLUSION-PLAN.svg` were rendered at 1600 × 1100 with Inkscape and visually inspected on 25 December 2026. Both previews show legible Urdu text, consistent spacing and no visible clipping or overlap. The child-support diagram intentionally presents a six-question planning framework rather than an asserted legal or administrative process. This is internal production QA only, not independent accessibility approval.
+
 ## Visual production and approval state
 
 - Learner manuscript: DRAFT.
 - Instructor answer key: DRAFT.
 - Source register: preliminary; source-by-source and specialist verification pending.
 - NCPCR PDF screenshot/page-image check: failed for pages 21, 24 and 27 because the screenshot service could not access the source PDF.
-- SVGs: draft; render QA and independent accessibility/Urdu review to be recorded separately.
+- SVGs: both C05 diagrams were rendered at 1600 × 1100 with Inkscape and visually inspected on 25 December 2026 for Nastaliq Urdu shaping, text contrast, card spacing, footer visibility and clipping. Internal production QA only; independent accessibility and Urdu review remain pending.
 - J&K/local safeguarding route: NOT VERIFIED in this chapter.
 - Reviewer appointments: none recorded.
 - Course C outline: revised draft; formal approval pending.
