@@ -6,6 +6,9 @@
     <marker id="arrow" markerWidth="14" markerHeight="14" refX="10" refY="7" orient="auto" markerUnits="strokeWidth">
       <path d="M0,0 L14,7 L0,14 z" fill="#315b78"/>
     </marker>
+    <marker id="arrowSmall" markerWidth="14" markerHeight="14" refX="12" refY="7" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0 L14,7 L0,14 z" fill="#315b78"/>
+    </marker>
     <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
       <feGaussianBlur in="SourceAlpha" stdDeviation="5"/>
       <feOffset dx="0" dy="4" result="offsetblur"/>
@@ -23,7 +26,7 @@
     <path d="M1025 350 H1095"/>
     <path d="M1325 470 V555"/>
     <path d="M1095 705 H1025"/>
-    <path d="M565 705 H495"/><path d="M275 585 V520 H25 V350 H45"/>
+    <path d="M565 705 H495"/><path d="M275 585 V520 H25 V350 H45" marker-end="url(#arrowSmall)"/>
   </g>
 
   <g filter="url(#shadow)">
