@@ -357,7 +357,7 @@ D06 ان موضوعات کو دوبارہ نہیں پڑھاتا۔ اس کا خا
 
 **[2]** World Health Organization. *Responding to Children and Adolescents Who Have Been Sexually Abused: Clinical Guidelines* (full guideline). https://iris.who.int/handle/10665/259270. First-line support and child/adolescent-centred care؛ provider-specific recommendations کو والدین کے اختیار یا ذمہ داری کے طور پر منتقل نہ کیا جائے۔
 
-**[3]** Ministry of Women and Child Development, Government of India. *Annual Report 2025–26*, Child Protection and Welfare section. https://wcd.gov.in/documents/uploaded/231220261136_Rkguye.pdf. وزارت کی رپورٹ POCSO Act 2012 کے 2019 amendment اور POCSO Rules 2020 کی replacement history درج کرتی ہے۔ یہ رپورٹ کسی specific fact pattern کے لیے legal opinion نہیں۔
+**[3]** Ministry of Women and Child Development, Government of India. *Annual Report 2025–26*, Child Protection and Welfare section. https://wcd.gov.in/documents/uploaded/231220261136_Rkguye.pdf. وزارت کی رپورٹ POCSO Act 2012 کے 2019 amendment اور POCSO Rules 2020 کی replacement history درج کرتی ہے۔ یہ رپورٹ کسی specific fact pattern کے لیے legal opinion نہیں۔ PDF text was extracted, but page-image screenshot verification was unavailable; this is a dated Ministry summary only, not a provision-level statutory source.
 
 **[4]** Ministry of Women and Child Development, Government of India. “Child Helpline 1098.” https://www.wcd.gov.in/child/child-helpline. Mission Vatsalya، State/UT control rooms، district DCPU helpline units، 24×7 availability اور ERSS-112 integration کے موجودہ سرکاری بیان کے لیے۔ local district service route اشاعت سے پہلے دوبارہ verify ہو۔
 
