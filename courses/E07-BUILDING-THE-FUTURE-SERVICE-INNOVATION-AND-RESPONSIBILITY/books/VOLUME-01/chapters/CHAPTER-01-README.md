@@ -32,6 +32,10 @@ Both controlling questions are covered: why building the future is an act of wor
 - Projects require proportionate consent, privacy, safeguarding, permissions and competent supervision.
 - D-03 (chapter-to-volume allocation) and D-04 (parts grouping) remain owner decisions.
 
+## Coordinated review record
+
+- [Chapter 01 — Review and QA record](reviews/CHAPTER-01-REVIEW-AND-QA.md) documents outline coverage, the optional reflection addition, static SVG rendering and the poster contrast correction. The chapter remains an unapproved draft.
+
 ## Review gates
 
 Source collation; qualified religious and Hadith review; development/research review; educational review; safeguarding/privacy review; Urdu/Arabic proofreading; SVG/XML and browser rendering; accessibility and screen-reader inspection; DOCX/PDF production and QA; LMS/CMS integration; editorial and publication approval.
