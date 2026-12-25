@@ -7,11 +7,13 @@
 Depending on chapter scope, review must include:
 - qualified Sunni Hanafi / South Asian Ahl-e-Sunnat scholars for religious texts and legal framing;
 - Qur'an/tafsir and Hadith specialists for textual interpretation and attribution;
+- Sahabah/Tabi'in and Islamic-history expertise for historical reports;
 - obstetrics, midwifery, neonatal or paediatric professionals for relevant health topics;
-- qualified maternal/perinatal mental-health professionals for mental-health content;
+- qualified maternal/perinatal or adolescent mental-health professionals for mental-health content;
 - child/adolescent development and education specialists;
 - safeguarding and child-protection professionals;
-- Jewish-studies specialists, including appropriate community context for Course E;
+- Jewish-studies/rabbinic specialists and community-context reviewers for Course E;
+- jurisdiction-specific legal reviewers where civil law is discussed;
 - Urdu/Arabic language reviewers;
 - editorial, accessibility and visual-production reviewers.
 
@@ -31,9 +33,17 @@ A reviewer must approve only within their competence. A single reviewer cannot c
 | R8 — Visual/accessibility | SVG rendering, RTL, contrast, mobile/print and descriptions | Rendered previews and audit |
 | R9 — Publication | All mandatory gates closed and release verified | Final release approval |
 
+## Reviewer assignment
+
+See the [Reviewer Assignment Matrix](REVIEWER-ASSIGNMENT-MATRIX.md). Roles have been mapped by discipline and course, but **all individual reviewer appointments remain unassigned**. The matrix records competence boundaries and evidence required; it does not imply that reviewers have agreed to serve.
+
+## Outline approval
+
+See the [Outline Approval and Owner Decision Register](../09-PROGRESS-TRACKING/OUTLINE-APPROVAL-AND-REVIEW-REGISTER.md). An owner-approved outline may advance to source collation and specialist review. It is not automatically a scholarly-approved manuscript.
+
 ## No self-approval
 
-The chapter author, editor or coding agent may not declare their own religious or clinical content approved. Any unresolved disagreement must be documented and escalated to the academic owner. No missing review is silently treated as approval.
+The chapter author, editor or coding agent may not declare their own religious, clinical, legal or safeguarding content approved. Any unresolved disagreement must be documented and escalated to the academic owner. No missing review is silently treated as approval.
 
 ## Review status vocabulary
 

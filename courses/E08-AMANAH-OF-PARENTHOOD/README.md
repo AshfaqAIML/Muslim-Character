@@ -28,6 +28,8 @@ This workspace is the controlling academic and editorial plan for the proposed A
 - [Academic progression](01-MASTER-CURRICULUM/ACADEMIC-PROGRESSION.md)
 - [Course architecture](COURSE-ARCHITECTURE_v1.0.md)
 - [Current progress tracker](09-PROGRESS-TRACKING/E08-PROGRESS.md)
+- [Outline approval and owner decision register](09-PROGRESS-TRACKING/OUTLINE-APPROVAL-AND-REVIEW-REGISTER.md)
+- [Reviewer assignment matrix](08-SCHOLARLY-REVIEW/REVIEWER-ASSIGNMENT-MATRIX.md)
 - [C03/C04/C05 cross-course overlap audit](09-PROGRESS-TRACKING/OVERLAP-AUDIT.md) — chapter-by-chapter duplication assessment and required E08 boundaries
 - [Catalogue and overlap decisions](09-PROGRESS-TRACKING/CATALOGUE-AND-OVERLAP-DECISIONS.md)
 
@@ -262,6 +264,6 @@ courses/E08-AMANAH-OF-PARENTHOOD/
 
 This initial workspace commit creates the charter, syllabus, five course overviews, 42 chapter outlines, three specialist pathways, source-register framework, assessment and review infrastructure, and progress records.
 
-A Course A outline revision (A-OUTLINE v1.1) has now been drafted to address the cross-course overlap audit. It remains unapproved. This change does **not** create any learner manuscript, answer key or chapter SVG. The remaining four course outlines are still awaiting their own rework. Religious sources are not certified by the existence of a register. Clinical, developmental, legal, comparative-religion, safeguarding, language and accessibility reviews remain open.
+Courses A–E now have proposed v1.1 outline revisions covering all 42 chapter entries. The revisions address the cross-course overlap audit, but none has been owner-approved. The outline approval register records the required programme-level decisions and all 42 chapter-level decisions; the reviewer assignment matrix maps required disciplines without inventing appointments. No learner manuscript, answer key or chapter SVG has been created in this workspace. Religious sources are not certified by the existence of a register. Clinical, developmental, legal, comparative-religion, safeguarding, language and accessibility reviews remain open.
 
 See [E08 progress](09-PROGRESS-TRACKING/E08-PROGRESS.md) and [pending catalogue decisions](09-PROGRESS-TRACKING/CATALOGUE-AND-OVERLAP-DECISIONS.md).

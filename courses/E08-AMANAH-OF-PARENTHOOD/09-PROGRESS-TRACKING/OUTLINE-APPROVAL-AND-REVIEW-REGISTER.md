@@ -1,0 +1,127 @@
+# E08 Outline Approval and Owner Decision Register
+
+**Revision under review:** A–E chapter outlines v1.1  
+**Current status:** NOT SUBMITTED FOR FORMAL APPROVAL  
+**Decision authority:** Programme/curriculum owner  
+**Rule:** A drafted or internally audited outline is not an approved outline. Do not begin learner-manuscript production from an entry until its owner decision is recorded as APPROVED, the required specialist roles are assigned, and the source-collation plan is accepted.
+
+## Decision codes
+
+- **PENDING** — no owner decision recorded.
+- **APPROVED** — owner accepts the outline for source collation and specialist review; this does not mean scholarly approval or publication approval.
+- **CHANGES-REQUIRED** — revise the outline and record a new version.
+- **HOLD** — unresolved catalogue, scope, evidence or safety issue prevents progression.
+- **WITHDRAWN** — removed from the programme by owner decision.
+
+For each decision, record the decision-maker, role/authority, date, outline version, rationale, required changes and next review. Do not enter an assumed name or approval.
+
+## Programme-level decisions
+
+| Decision | Current state | Owner decision required |
+|---|---|---|
+| Permanent catalogue ID and school placement | PENDING | Confirm whether E08 is a permanent E-series course, a School C extension, a certificate or another award |
+| Programme title and Urdu title | PENDING | Approve or revise the working titles |
+| Five-course architecture and 42-chapter scope | PENDING | Approve, amend or reduce the architecture |
+| Nine-month / 120 guided + 60 independent hours | PENDING | Confirm feasibility and institutional credit assumptions |
+| C03/C04/C05 prerequisite and non-duplication boundaries | PENDING | Accept the overlap audit and the revised E08 differentiation |
+| D08 prerequisite for Course E | PENDING | Confirm mandatory prerequisite and its delivery/assessment implications |
+| Proposed assessment weighting | PENDING | Approve or revise; all percentages remain proposals |
+| Reviewer appointment and conflict-of-interest process | PENDING | Name qualified reviewers and confirm review authority |
+| Manuscript production gate | PENDING | Confirm that no manuscript starts before outline approval and source-plan acceptance |
+
+## Course A — Preconception and Pregnancy
+
+**Outline:** [CHAPTER-OUTLINES.md](../02-COURSES/COURSE-A-PRECONCEPTION-AND-PREGNANCY/CHAPTER-OUTLINES.md)
+
+| Chapter | Proposed subject | Owner decision | Specialist roles required before manuscript |
+|---|---|---|---|
+| A01 | Family-Systems Readiness: Expectations, Support and Care-Work Mapping | PENDING | Family-systems/education; Islamic ethics; safeguarding; Urdu |
+| A02 | Reproductive-Health Information Literacy: Fertility, Uncertainty and Compassionate Referral | PENDING | Reproductive-health clinician; health-literacy educator; Islamic ethics; Urdu |
+| A03 | Antenatal Information Navigation: Appointments, Questions and Referral Boundaries | PENDING | Obstetric/midwifery professional; health-literacy educator; safeguarding; Urdu |
+| A04 | Maternal Nutrition Claims: Evidence, Access and Individualised Advice | PENDING | Dietitian/qualified nutrition professional; obstetric professional; evidence reviewer; Urdu |
+| A05 | Perinatal Mental-Health Literacy: Dignity, Agency and Supportive Response | PENDING | Perinatal mental-health professional; safeguarding; Islamic ethics; Urdu |
+| A06 | Father Engagement in the Perinatal Period: A Measurable Shared-Care Plan | PENDING | Family-systems/parenting educator; maternal-health professional; Islamic ethics; Urdu |
+| A07 | Respectful Maternity Care: Consent, Communication and Flexible Birth Preferences | PENDING | Obstetric/midwifery professional; patient-rights/ethics specialist; safeguarding; Urdu |
+| A08 | Postpartum Family Systems: Recovery Support, Care Rotas and Adaptive Planning | PENDING | Postpartum/maternal-health professional; family-systems educator; perinatal mental-health professional; Urdu |
+
+## Course B — Birth to Six Years
+
+**Outline:** [CHAPTER-OUTLINES.md](../02-COURSES/COURSE-B-BIRTH-TO-SIX/CHAPTER-OUTLINES.md)
+
+| Chapter | Proposed subject | Owner decision | Specialist roles required before manuscript |
+|---|---|---|---|
+| B01 | Newborn Transition at Home: Guidance Appraisal and Caregiver Handover | PENDING | Neonatal/paediatric professional; health-literacy educator; safeguarding; Urdu |
+| B02 | Postpartum Follow-Through: Maternal Recovery Support and Service Navigation | PENDING | Maternal-health professional; perinatal mental-health professional; safeguarding; Urdu |
+| B03 | Infant Feeding Information: Responsive, Non-Coercive Family Support | PENDING | Infant-feeding/lactation professional; paediatric professional; safeguarding; Urdu |
+| B04 | Responsive Interaction in Practice: Evidence, Inclusion and Caregiver Adaptation | PENDING | Early-childhood development specialist; inclusive-education specialist; evidence reviewer; Urdu |
+| B05 | Infant Sleep and Crying: Safety Information and Caregiver Fatigue | PENDING | Paediatric/neonatal professional; safe-sleep specialist; safeguarding; Urdu |
+| B06 | Multilingual Play and Early Learning: Inclusive Home-Learning Design | PENDING | Early-childhood educator; language/multilingualism specialist; inclusion reviewer; Urdu |
+| B07 | Early Spiritual Nurture: Questions, Modelling and Non-Coercive Practice | PENDING | Qualified Sunni Hanafi/Ahl-e-Sunnat scholar; child-development educator; safeguarding; Urdu/Arabic |
+| B08 | Preventive Health and Developmental Support: Observation, Access and Referral | PENDING | Paediatric/developmental professional; safeguarding; health-literacy educator; Urdu |
+
+## Course C — Ages Seven to Twelve
+
+**Outline:** [CHAPTER-OUTLINES.md](../02-COURSES/COURSE-C-AGES-SEVEN-TO-TWELVE/CHAPTER-OUTLINES.md)
+
+| Chapter | Proposed subject | Owner decision | Specialist roles required before manuscript |
+|---|---|---|---|
+| C01 | Strengths-Based Observation: Individual Learning Needs and Support Decisions | PENDING | Child-development/education specialist; inclusion specialist; safeguarding; Urdu |
+| C02 | Difficult Questions and Moral Dialogue: A Parent Facilitation Laboratory | PENDING | Child-development educator; qualified Islamic scholar for religious content; safeguarding; Urdu |
+| C03 | Parent–School Partnership: Learning Support, Communication and Follow-Through | PENDING | School/education specialist; inclusion specialist; safeguarding; Urdu |
+| C04 | Family Routine Improvement: Boundaries, Repair and Consistent Follow-Through | PENDING | Family-systems/parenting educator; child-development specialist; safeguarding; Urdu |
+| C05 | Responding to Peer Harm: Parent–School Coordination and Child Inclusion | PENDING | Safeguarding/child-protection professional; school specialist; inclusion specialist; Urdu |
+| C06 | Family Health Routines: Food Literacy, Movement, Rest and Body Respect | PENDING | Paediatric/public-health professional; dietitian; body-respect/inclusion reviewer; Urdu |
+| C07 | Family Media Agreements: Privacy, Platform Literacy and Growing Autonomy | PENDING | Child online-safety specialist; digital-literacy educator; safeguarding; Urdu |
+| C08 | Fair Household Contribution: Skill-Building Without Parentification | PENDING | Child-development/family-systems specialist; safeguarding; Islamic ethics; Urdu |
+
+## Course D — Adolescence to Adulthood
+
+**Outline:** [CHAPTER-OUTLINES.md](../02-COURSES/COURSE-D-ADOLESCENCE-TO-ADULTHOOD/CHAPTER-OUTLINES.md)
+
+| Chapter | Proposed subject | Owner decision | Specialist roles required before manuscript |
+|---|---|---|---|
+| D01 | Supporting Developmental Variation: Parent Communication and Autonomy | PENDING | Adolescent-development specialist; education specialist; safeguarding; Urdu |
+| D02 | Biological Puberty, Fiqh Bulūgh and Civil Status: A Parent-Communication Boundary Lab | PENDING | Qualified Hanafi mufti/scholar; adolescent-health professional; jurisdiction-specific legal reviewer; Urdu/Arabic |
+| D03 | Reproductive-Health Conversations: Privacy, Dignity and Professional Referral | PENDING | Adolescent-health professional; safeguarding; qualified Islamic scholar for religious framing; Urdu |
+| D04 | Adolescent Distress: Supportive Conversation and Referral Navigation | PENDING | Qualified adolescent mental-health professional; safeguarding; Islamic ethics; Urdu |
+| D05 | Sustaining Belonging: Parent Support for Identity, Faith and Mentorship | PENDING | Adolescent-development educator; qualified Islamic scholar; safeguarding; Urdu |
+| D06 | Relationship and Safeguarding Concerns: Parent Response, Consent and Referral | PENDING | Safeguarding/child-protection professional; adolescent-health professional; qualified legal reviewer; Urdu |
+| D07 | Education and Work Transitions: Strengths-Based Family Decision Support | PENDING | Career/education specialist; adolescent-development educator; inclusion reviewer; Urdu |
+| D08 | Adolescent Digital Autonomy: Privacy, AI Content and Family Agreements | PENDING | Digital-safety/AI-literacy specialist; adolescent-development educator; safeguarding; Urdu |
+| D09 | Supported Decision-Making: Autonomy, Money and Family Risk | PENDING | Financial-capability educator; disability/inclusion specialist; legal reviewer; safeguarding; Urdu |
+| D10 | Parent–Adult Child Partnership: Boundaries, Consultation and Family Transition | PENDING | Family-systems educator; adult-development specialist; qualified Islamic scholar; Urdu |
+
+## Course E — Jewish Chinuch: Comparative Study
+
+**Outline:** [CHAPTER-OUTLINES.md](../02-COURSES/COURSE-E-JEWISH-CHINUCH-COMPARATIVE-STUDY/CHAPTER-OUTLINES.md)
+
+| Chapter | Proposed subject | Owner decision | Specialist roles required before manuscript |
+|---|---|---|---|
+| E01 | Researching Jewish Family Education: Text, Interpretation, Practice and Evidence | PENDING | Jewish-studies method specialist; comparative-religion educator; Islamic comparative-method reviewer; Urdu |
+| E02 | Jewish Texts and Community Diversity in Family Education | PENDING | Jewish textual/rabbinic studies specialist; community-context reviewer; comparative-method reviewer; Urdu |
+| E03 | Pregnancy and Birth in Selected Jewish Sources and Communities | PENDING | Jewish-studies/rabbinic specialist; maternal-health professional; community-context reviewer; Urdu |
+| E04 | Home, Ritual and Early Childhood Learning in Selected Jewish Contexts | PENDING | Jewish-studies specialist; early-childhood educator; community-context reviewer; Urdu |
+| E05 | Chinuch and Gradual Religious Learning: Textual Meaning and Interpretive Diversity | PENDING | Jewish textual/rabbinic specialist; comparative-religion method reviewer; Urdu |
+| E06 | Parental Education, Gender and Family Roles: Texts, Interpretations and Lived Context | PENDING | Jewish-studies specialist; gender/family-sociology researcher; community-context reviewer; Urdu |
+| E07 | A Bounded Comparison: Selected Jewish Chinuch and Islamic Tarbiyah | PENDING | Jewish-studies specialist; qualified Sunni Hanafi/Ahl-e-Sunnat scholar; comparative-method specialist; Urdu |
+| E08 | Fact-Checking Jewish Parenting Claims and Communicating Findings Responsibly | PENDING | Jewish-studies specialist; research-method/evidence reviewer; comparative-method specialist; Urdu |
+
+## Decision record template
+
+Copy one record per chapter or programme-level decision:
+
+- **Item ID:**
+- **Outline version:** v1.1
+- **Decision:** PENDING / APPROVED / CHANGES-REQUIRED / HOLD / WITHDRAWN
+- **Decision-maker and authority:**
+- **Decision date:**
+- **Rationale:**
+- **Required amendments:**
+- **Reviewer roles/names assigned (with consent):**
+- **Source plan accepted:** YES / NO / PENDING
+- **Next action and responsible person:**
+- **Next review date:**
+
+## Release gate
+
+No chapter may be marked outline-approved merely because its row exists in this register. No named reviewer may be invented. No manuscript may be started from a PENDING, HOLD or CHANGES-REQUIRED outline. APPROVED means only that the outline may advance to source collation and specialist review; scholarly, clinical, safeguarding, language, accessibility and publication gates remain separate.
