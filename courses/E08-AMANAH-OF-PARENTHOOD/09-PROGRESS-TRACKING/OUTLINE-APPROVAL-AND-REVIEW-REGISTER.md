@@ -42,7 +42,7 @@ For each decision, record the decision-maker, role/authority, date, outline vers
 | A04 | Maternal Nutrition Claims: Evidence, Access and Individualised Advice | DRAFT-AUTHORIZED (owner direction, 25 Dec 2026; draft only) | Registered dietitian/public-health nutritionist; obstetric professional; evidence reviewer; accessibility/cultural reviewer; Urdu |
 | A05 | Perinatal Mental-Health Literacy: Dignity, Agency and Supportive Response | DRAFT-AUTHORIZED (owner direction, 25 Dec 2026; draft only) | Perinatal psychiatrist/clinical psychologist; maternal-health clinician; social worker/community mental-health practitioner; safeguarding/privacy; accessibility; Urdu; qualified scholar only if specific religious-text/fiqh content is added |
 | A06 | Father Engagement in the Perinatal Period: A Measurable Shared-Care Plan | DRAFT-AUTHORIZED (owner direction, 25 Dec 2026; draft only) | Family psychologist/family-systems specialist; perinatal care practitioner; gender/equity or unpaid-care researcher; safeguarding; Urdu; qualified scholar only for new textual/fiqh claims |
-| A07 | Respectful Maternity Care: Consent, Communication and Flexible Birth Preferences | PENDING | Obstetric/midwifery professional; patient-rights/ethics specialist; safeguarding; Urdu |
+| A07 | Respectful Maternity Care: Consent, Communication and Flexible Birth Preferences | DRAFT-AUTHORIZED (owner direction, 25 Dec 2026; draft only) | Obstetrician and registered midwife; patient-rights/health-advocacy specialist; disability-access reviewer; safeguarding; Urdu; legal reviewer only if jurisdiction-specific law is described; qualified scholar only for specific religious questions |
 | A08 | Postpartum Family Systems: Recovery Support, Care Rotas and Adaptive Planning | PENDING | Postpartum/maternal-health professional; family-systems educator; perinatal mental-health professional; Urdu |
 
 ## Course B — Birth to Six Years
@@ -188,3 +188,8 @@ The curriculum owner directed continuation to A06 through the instruction “nxt
 ## B01 limited working-draft direction — 25 December 2026
 
 The curriculum owner directed “move to B CH 1”. This authorises preparation of the B01 v0.1 learner manuscript, instructor answer key, preliminary source register and two SVG working assets only. It is not formal outline approval, source-plan acceptance, reviewer appointment, clinical sign-off or publication permission. The required paediatric/neonatal, maternal-newborn, health-literacy, safeguarding/privacy, accessibility and Urdu reviewers remain unassigned. The SSBSK 2026 PDF schedule inconsistencies and inaccessible page-image review are documented in the source register; no exact local visit timetable is taught. No source is VERIFIED-FOR-SCOPE.
+
+
+## A07 limited working-draft direction — 25 December 2026
+
+The curriculum owner directed the next chapter by the instruction “nxt” after A06. This authorises preparation of the A07 v0.1 learner manuscript, instructor answer key, preliminary source dossier and two SVG working assets only. It is not formal outline approval, source-plan acceptance, reviewer appointment, clinical/legal/religious sign-off or publication permission. Required obstetric, midwifery, patient-rights/health-advocacy, disability-access, safeguarding and Urdu reviewers remain unassigned. The chapter will avoid jurisdiction-specific legal conclusions and new religious rulings; a legal or scholarly review is required if either scope is added. No source is VERIFIED-FOR-SCOPE.
