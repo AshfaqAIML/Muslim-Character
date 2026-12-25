@@ -5,7 +5,7 @@
 **Proposed size:** 8 chapters · approximately 20 guided hours (planning estimate only).  
 **Outline revision:** C-OUTLINE v1.1.  
 **Status:** revised outline draft; curriculum-owner and specialist approval pending.  
-**Manuscript status:** C01, C02, C03 and C04 have separate limited owner-directed v0.1 working packages on main. C02, C03 and C04 were authorised by the owner's `nxt` directions on 25 December 2026. DOCX/PDF review exports and specialist approvals remain pending. C05–C08 remain on production hold; Course C outline approval remains pending.
+**Manuscript status:** C01, C02, C03, C04 and C05 have separate limited owner-directed v0.1 working packages on main. C02–C05 were authorised by the owner's `nxt` directions on 25 December 2026. DOCX/PDF review exports and specialist approvals remain pending. C06–C08 remain on production hold; Course C outline approval remains pending.
 
 ## Purpose
 
@@ -52,7 +52,7 @@ Required review includes inclusive education, educational psychology, school lea
 
 ## Production gate
 
-C-OUTLINE v1.1 is not approved. The curriculum owner must approve the scope, prerequisites, title, outcomes and assessments, and named reviewers must be assigned before source collation and learner-manuscript production. C01, C02, C03 and C04 have limited draft packages only; none is approved or publishable. DOCX/PDF exports, source verification, specialist review and accessibility sign-off remain outstanding. No C05–C08 manuscript, instructor key or visual is authorised.
+C-OUTLINE v1.1 is not approved. The curriculum owner must approve the scope, prerequisites, title, outcomes and assessments, and named reviewers must be assigned before source collation and learner-manuscript production. C01, C02, C03, C04 and C05 have limited draft packages only; none is approved or publishable. DOCX/PDF exports, source verification, specialist review and accessibility sign-off remain outstanding. No C06–C08 manuscript, instructor key or visual is authorised.
 
 
 ## C01 working-package index
@@ -91,3 +91,11 @@ The v0.1 package includes the Urdu-first learner manuscript, instructor answer k
 *خاندانی معمولات میں بہتری: حدود، اصلاح اور مستقل مگر لچکدار عمل*
 
 The v0.1 package includes the Urdu-first learner manuscript, instructor answer key, preliminary source register and two separate SVG diagrams. Both diagrams were rendered at 1600 × 1100 with Inkscape and visually inspected on 25 December 2026. DOCX/PDF review exports have not been created. Family/parenting, child-development, safeguarding and Urdu reviews remain pending. C04 is DRAFT-AUTHORIZED only; the formal Course C outline and publication remain unapproved.
+
+
+## C05 working package index
+
+**Responding to Peer Harm: Parent–School Coordination and Child Inclusion**  
+*ہم جماعتوں کی اذیت رسانی کا جواب: والدین، اسکول اور بچے کی شمولیت*
+
+The v0.1 package includes the Urdu-first learner manuscript, instructor answer key, preliminary source register and two separate SVG diagrams. Both diagrams were rendered at 1600 × 1100 with Inkscape and visually inspected on 25 December 2026. The NCPCR PDF screenshot check was inaccessible and is explicitly held open in the source register. DOCX/PDF review exports have not been created. School safeguarding, child-protection, educational-psychology, disability-inclusion, legal (if statutory procedures are added) and Urdu reviews remain pending. C05 is DRAFT-AUTHORIZED only; formal Course C outline approval and publication remain pending.
