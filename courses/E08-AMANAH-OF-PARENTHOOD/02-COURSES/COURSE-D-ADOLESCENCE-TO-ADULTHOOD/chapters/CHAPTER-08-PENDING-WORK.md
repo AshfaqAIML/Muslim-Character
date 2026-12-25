@@ -6,7 +6,7 @@
 
 ## Completed in v0.2
 
-- Expanded Urdu-first learner manuscript to a full teaching-unit depth (approximately 5,800 whitespace-separated tokens/words; automated count is indicative, not an editorial quality measure).
+- Expanded Urdu-first learner manuscript to a full teaching-unit depth (approximately 5,800 whitespace-separated items including headings and worksheet labels (a mechanical count, not an editorial word-count certification)).
 - Preserved the seven-stage AI-content verification sequence and both existing chapter-specific SVG embeds.
 - Added a dated platform/AI claim verification method, including original policy/help pages, age, region, account type, version and access date.
 - Added AI chatbot/AI companion boundaries and human help-seeking guidance.
