@@ -4,7 +4,7 @@
 **Outline revision:** C-OUTLINE v1.1  
 **State:** REVISED OUTLINE DRAFT — CURRICULUM-OWNER AND SPECIALIST REVIEW REQUIRED  
 **Chapter count:** 8 (sequence retained; scopes and assessments revised)  
-**Production gate:** HOLD for C06–C08. C01–C05 have chapter-specific `DRAFT-AUTHORIZED` working-draft exceptions only; this does not approve C-OUTLINE v1.1 or permit publication.
+**Production gate:** HOLD for C07–C08. C01–C06 have chapter-specific `DRAFT-AUTHORIZED` working-draft exceptions only; this does not approve C-OUTLINE v1.1, accept source plans or permit publication.
 
 > **Revision purpose:** Convert Course C from another general middle-childhood parenting guide into an applied school-age family-support and decision-making laboratory. C03 and C05 remain the owners of foundational child development, Islamic parenting, faith/character, discipline, peer relationships, digital risk, responsibility and safeguarding; C04 remains the owner of foundational parental roles and shared educational responsibility. This revision follows the [E08 overlap audit](../../09-PROGRESS-TRACKING/OVERLAP-AUDIT.md) and is a proposed editorial revision, not an approval decision.
 
@@ -319,3 +319,8 @@ This does not approve C-OUTLINE v1.1, the programme architecture, any legal inte
 ## Production update — C05, 25 December 2026
 
 C05 v0.1 working package has been committed to `main` following the chapter-specific owner direction. The package includes the Urdu-first learner manuscript, instructor answer key, preliminary source register and two SVG diagrams. Both diagrams were rendered at 1600 × 1100 with Inkscape and visually inspected for Nastaliq Urdu shaping, contrast, card spacing, footer visibility and clipping. The source dossier includes NCPCR's *Preventing Bullying and Cyberbullying: Guidelines for Schools*, the Ministry's 2021 School Safety and Security Guidelines with 2024 PIB clarification, UNICEF parent guidance, the MHA/I4C National Cyber Crime Reporting Portal and peer-reviewed systematic-review evidence. NCPCR PDF screenshot requests for printed pages 21, 24 and 27 returned access errors; page-image verification remains pending and statutory tables are not reproduced as current law. DOCX/PDF exports, local J&K safeguarding-route verification, source claim verification, school safeguarding/child-protection/educational-psychology/disability-inclusion/legal-if-needed/Urdu review, platform integration and publication approval remain pending. C05 is DRAFT-AUTHORIZED only; no source is marked VERIFIED-FOR-SCOPE.
+
+
+## C06 limited working-draft production addendum — 25 December 2026
+
+The curriculum owner directed continuation to C06 through the instruction “nxt” after C05. This records a limited C06 v0.1 working-package exception only: Urdu-first learner manuscript, instructor answer key, preliminary source register and two separate SVG working assets. It does not approve C-OUTLINE v1.1, the source plan, any clinical claim, reviewer appointment, platform integration or publication. C07–C08 remain on hold. Required paediatric/public-health, registered dietitian/public-health nutrition, physical/adapted-activity, disability-inclusion/body-respect, evidence-methods and Urdu reviewers remain unassigned. All source verification and independent Urdu/accessibility review remain pending. No source is VERIFIED-FOR-SCOPE.
