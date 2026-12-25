@@ -14,7 +14,7 @@ approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogu
 - **Target age:** 16–30
 - **Prerequisites:** School A foundations, B01, D01, D02 and E06
 - **Primary discipline:** Leadership, social development and applied ethics
-- **Course status:** Initial Urdu-first editorial draft packages for Chapters 01–12; all review gates open; 4 outlines remain
+- **Course status:** Initial Urdu-first editorial draft packages for Chapters 01–13; all review gates open; 3 outlines remain
 
 ## Course Description
 
@@ -122,3 +122,8 @@ An initial Urdu-first package for Research and Evidence-Based Decision-Making is
 ## Chapter 12 production note — 25 December 2026
 
 An initial Urdu-first working package for Youth Leadership and Mentorship is committed. It covers meaningful youth participation, cautious use of historical examples, the mentor–mentee covenant, progressive responsibility, feedback and sponsorship, and elder-supported youth-led projects. Two original SVG assets are embedded through relative Markdown references. The cited Bukhari reports concerning Usama ibn Zayd are not used to assert a specific age. Religious source locators remain UNVERIFIED pending printed-source collation and qualified review. Safeguarding, youth-development, educational, language, visual, accessibility and publication gates remain open. The manuscript is not approved teaching material.
+
+
+## Chapter 13 production note — 25 December 2026
+
+An initial Urdu-first working package for Collaboration Across Communities is committed. It follows the official three-topic and nine-subtopic outline: partnership disciplines; interfaith service, public–private–community and global Ummah partnership models; and a one-page agreement, values screen and early win. D08 remains the owner of comparative religion and interfaith methodology; E07 treats operational collaboration for shared civic service only. Two original SVGs are embedded through relative Markdown references. Religious and modern research source leads remain UNVERIFIED. No legal sufficiency, partnership approval, funding, safeguarding approval, scholarly endorsement or publication approval is claimed. Legal/financial, governance, educational, safeguarding, language, visual/accessibility and publication gates remain open.
