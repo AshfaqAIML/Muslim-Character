@@ -16,8 +16,8 @@
 | Specialist pathway READMEs | 3 | 3 | Draft |
 | Source-register categories | 7 | 7 | Research leads only; verification pending |
 | Assessment/worksheet templates | 5 | 5 | Draft |
-| Visual standards | 1 | 1 | Draft; A01–A08, B01–B06, C01–C07 and D01–D07 each have two separate SVG sources; A08, B03, C04, C06, C07, D01, D02, D03, D04, D05, D06 and D07 rendered at 1600 × 1120 or chapter-specific dimensions and visually inspected; external review pending |
-| Instructor resource framework | 1 | 1 | Draft; A01–A08, B01–B06, C01–C07 and D01–D07 instructor answer keys created, review pending |
+| Visual standards | 1 | 1 | Draft; A01–A08, B01–B07, C01–C07 and D01–D07 each have two separate SVG sources; A08, B03, B07, C04, C06, C07, D01, D02, D03, D04, D05, D06 and D07 rendered at 1600 × 1120 or chapter-specific dimensions and visually inspected; external review pending |
+| Instructor resource framework | 1 | 1 | Draft; A01–A08, B01–B07, C01–C07 and D01–D07 instructor answer keys created, review pending |
 | Scholarly review framework | 2 | 2 | Framework and reviewer matrix present; appointments pending |
 | Progress / decision records | 4 | 6 | Includes approval and reviewer-assignment registers |
 
@@ -52,7 +52,7 @@ A revised outline draft is not formal approval. The live owner register records 
 | Educational assessment review | OPEN |
 | Urdu/Arabic language review | OPEN |
 | Visual/accessibility review | OPEN |
-| 30 learner/instructor chapter packages/artifact sets (A01–A08, B01–B06, C01–C07, D01–D07, E01–E02) | Present; D01–D02 artifacts remain PENDING in the owner register |
+| 31 learner/instructor chapter packages/artifact sets (A01–A08, B01–B07, C01–C07, D01–D07, E01–E02) | Present; D01–D02 artifacts remain PENDING in the owner register |
 | Platform/CMS integration | NOT STARTED |
 | Publication | NOT STARTED |
 
@@ -198,3 +198,6 @@ The curriculum owner directed continuation to Course D Chapter 07 after D06. D07
 
 
 B05, B06 and B07 learner manuscripts, instructor keys, source registers and two embedded SVGs each are present; B07 is included in the current DRAFT-AUTHORIZED chapter count. B07's two SVGs were rendered at 1600 × 1120 with Inkscape and visually inspected after correcting a text-spacing issue in the source-to-practice diagram. No B07 source is VERIFIED-FOR-SCOPE; qualified religious, early-childhood, safeguarding, Urdu/Arabic and accessibility review remains pending.
+
+
+B07's final source-to-practice diagram label was shortened to “PEDAGOGY” after a render inspection identified text extending beyond its tag; the corrected SVG was re-rendered at 1600 × 1120 and visually reinspected with no overlap. The child-question response diagram was also rendered and visually inspected at 1600 × 1120. Independent Urdu/accessibility and qualified specialist approval remain pending.
