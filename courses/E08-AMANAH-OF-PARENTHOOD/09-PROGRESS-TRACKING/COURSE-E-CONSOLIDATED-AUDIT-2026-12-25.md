@@ -100,6 +100,8 @@ Historical, date-labelled progress notes are retained as historical sequence rec
 
 **E06 internal visual QA completed after the baseline audit.** Both SVGs were rendered with Inkscape at 1600 × 1100 and visually inspected. No visible clipping, text overlap or connector collision was found. The diagrams were already embedded in the learner manuscript. Independent Urdu/RTL and accessibility review remains pending.
 
+**E08 learner-file visual embedding completed after the baseline audit.** Both previously rendered SVGs have now been embedded at the relevant teaching points with relative paths, descriptive Urdu alt text and captions: the claim-audit workflow follows the claim-decomposition lesson; the four-claims/four-evidence-types matrix follows the required-case verdict table. The Markdown file and both image references were read back from `main`. The existing internal render/inspection record predates this embed update; no new DOCX/PDF export render or full-page inspection is claimed. All eight Course E learner manuscripts now contain 2/2 indexed SVGs. Independent Urdu/RTL and accessibility review remains pending.
+
 ## Current status after post-audit remediation
 
 | Chapter | Current learner manuscript | External locators | Current SVG embeds | Internal render/inspection |
@@ -111,15 +113,14 @@ Historical, date-labelled progress notes are retained as historical sequence rec
 | E05 | ~5,078 words (v0.2) | 10 | 2/2 | Complete |
 | E06 | ~5,454 words | 11 | 2/2 | Complete |
 | E07 | ~5,443 words | 10 | 2/2 | Complete |
-| E08 | ~6,026 words | 10 | 0/2 | Complete; embeds outstanding |
+| E08 | ~6,226 words | 10 | 2/2 | Complete |
 
 E05's ten external locators remain LOCATED-ONLINE only. E06's eleven external locators remain LOCATED-ONLINE only. Internal diagram rendering does not confer source, scholarly, language or accessibility approval. All chapters still require independent Urdu/RTL and accessibility review.
 
 ## Recommended remediation order
 
-1. **E08:** embed its two already-rendered SVGs in the learner manuscript, check relative paths and alt text, then inspect an updated rendered learner edition if an export is produced.
-2. **E02/E03:** perform a focused editorial de-duplication review only where genuine repetition is found; preserve important source/context distinctions.
-3. **All chapters:** complete exact text/translation collation, claim-level research appraisal, qualified Jewish-studies/rabbinic and other discipline-specific review, comparative-method review where relevant, Urdu/English editing and independent accessibility review before any approval or release decision.
+1. **E02/E03:** perform a focused editorial de-duplication review only where genuine repetition is found; preserve important source/context distinctions.
+2. **All chapters:** complete exact text/translation collation, claim-level research appraisal, qualified Jewish-studies/rabbinic and other discipline-specific review, comparative-method review where relevant, Urdu/English editing and independent accessibility review before any approval or release decision.
 
 ## Release status
 
@@ -130,4 +131,4 @@ E05's ten external locators remain LOCATED-ONLINE only. E06's eleven external lo
 - Publication approvals: **0**
 - Platform integration: not certified by this audit
 
-The next concrete package task is to embed E08's two indexed SVGs in its learner manuscript. E05's depth gap and E05/E06 internal render-QA tasks are complete; the remaining external scholarly, source, Urdu/English and accessibility gates are still open. No chapter should be described as academically approved, publication-ready or a universal account of Jewish practice on the basis of this audit.
+All eight Course E learner manuscripts now embed their two indexed SVGs, and E05's depth gap plus E05/E06 internal render-QA tasks are complete. The next non-blocking editorial task is a focused E02/E03 repetition review, followed by the outstanding source, specialist, Urdu/English and independent accessibility gates. No chapter should be described as academically approved, publication-ready or a universal account of Jewish practice on the basis of this audit.
