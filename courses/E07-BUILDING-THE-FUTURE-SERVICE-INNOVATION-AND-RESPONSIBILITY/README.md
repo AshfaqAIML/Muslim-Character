@@ -2,7 +2,7 @@
 
 **School E — Islamic Civilisation, Leadership and the Future** · Permanent course ID E07
 
-This is the E07 course architecture workspace. Initial Urdu-first editorial draft packages now exist for Chapters 01–11; Chapters 12–16 remain outline-only. These drafts are not scholarly, educational or publication-approved teaching material.
+This is the E07 course architecture workspace. Initial Urdu-first editorial draft packages now exist for Chapters 01–12; Chapters 13–16 remain outline-only. These drafts are not scholarly, educational or publication-approved teaching material.
 
 ## Documents
 
@@ -10,14 +10,14 @@ This is the E07 course architecture workspace. Initial Urdu-first editorial draf
 - [E07 progress tracker](../../progress-status/09-progress-tracking/E07-PROGRESS.md) — chapter frontier, package counts and open review gates
 - Volume specifications and chapter outlines:
 
-- [Volume I — Complete single-volume core textbook](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (16 official chapters; initial working drafts for Chapters 01–11)
+- [Volume I — Complete single-volume core textbook](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (16 official chapters; initial working drafts for Chapters 01–12)
 
 ## Quick facts
 
 - Core textbook: *Building the Muslim Future: Service, Innovation, Knowledge and Human Development*
 - Planned volumes: 1 · Planned chapters: 16
 - Target age: 16–30 · Prerequisites: School A foundations, B01, D01, D02 and E06
-- Status: **Chapters 01–11 drafted for review; 5 outlines remain; no approved manuscripts**
+- Status: **Chapters 01–12 drafted for review; 4 outlines remain; no approved manuscripts**
 
 ## How to write a chapter here
 
@@ -56,3 +56,8 @@ This is the E07 course architecture workspace. Initial Urdu-first editorial draf
 ## Chapter 11 package update
 
 - [Chapter 11 — Research and Evidence-Based Decision-Making](books/VOLUME-01/chapters/CHAPTER-11-README.md) — Urdu-first learner manuscript, separate instructor key, preliminary source register, two original SVG assets embedded in Markdown and pending-work checklist. All scholarly, M&E/statistical, research-ethics, privacy, educational and publication gates remain open.
+
+
+## Chapter 12 package update
+
+- [Chapter 12 — Youth Leadership and Mentorship](books/VOLUME-01/chapters/CHAPTER-12-README.md) — Urdu-first learner manuscript, separate instructor key, preliminary source register, two original SVG assets embedded in Markdown and pending-work checklist. Youth participation, mentoring covenant, progressive responsibility, safeguarding and elder-supported youth projects are addressed. All scholarly, mentoring, safeguarding, educational, language and publication gates remain open.
