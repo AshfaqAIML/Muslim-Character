@@ -2,7 +2,7 @@
 
 **Course:** E08 — Amanah of Parenthood / Course D — Adolescence to Adulthood  
 **Outline:** D-OUTLINE v1.1  
-**Status:** D01–D08 package artifacts present; D03–D08 are DRAFT-AUTHORIZED working drafts; current owner-decision register shows D01–D02 as PENDING. D07 has been pedagogically expanded to v0.2; D08 is v0.1. Specialist, source, language and publication reviews remain open.
+**Status:** D01–D09 package artifacts present; D03–D09 are DRAFT-AUTHORIZED working drafts; current owner-decision register shows D01–D02 as PENDING. D07 is pedagogically expanded to v0.2; D08 and D09 are v0.1. Specialist, source, language and publication reviews remain open.
 
 | Chapter | Learner manuscript | Instructor key | Source register | Visuals | Status |
 |---|---|---|---|---|---|
@@ -14,7 +14,8 @@
 | D06 | [Relationship and Safeguarding Concerns: Parent Response, Consent and Referral](CHAPTER-06-RELATIONSHIP-AND-SAFEGUARDING-CONCERNS-PARENT-RESPONSE-CONSENT-AND-REFERRAL.md) | [Instructor answer key](answer-keys/CHAPTER-06-INSTRUCTOR-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-06-SOURCE-REGISTER.md) · [Pending-work record](CHAPTER-06-PENDING-WORK.md) | [Safe disclosure response](visuals/CHAPTER-06-SAFE-DISCLOSURE-RESPONSE.svg) · [Safeguarding referral route](visuals/CHAPTER-06-SAFEGUARDING-REFERRAL-ROUTE.svg) | DRAFT-AUTHORIZED v0.1; both SVGs rendered at 1600 × 1120 and visually inspected after label/header corrections; child-protection, legal, adolescent-health, privacy, Urdu/accessibility and publication review pending |
 | D07 | [Education and Work Transitions: Strengths-Based Family Decision Support](CHAPTER-07-EDUCATION-AND-WORK-TRANSITIONS-STRENGTHS-BASED-FAMILY-DECISION-SUPPORT.md) | [Instructor answer key](answer-keys/CHAPTER-07-INSTRUCTOR-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-07-SOURCE-REGISTER.md) · [Pending-work record](CHAPTER-07-PENDING-WORK.md) | [Verify before enrolment](visuals/CHAPTER-07-VERIFY-BEFORE-ENROLMENT.svg) · [Family decision matrix](visuals/CHAPTER-07-FAMILY-DECISION-MATRIX.svg) | DRAFT-AUTHORIZED v0.1; both SVGs rendered at 1600 × 1120 and visually inspected after Urdu label correction; education/vocational, labour-market, disability-inclusion, Urdu/accessibility and publication review pending |
 | D08 | [Adolescent Digital Autonomy: Privacy, AI Content and Family Agreements](CHAPTER-08-ADOLESCENT-DIGITAL-AUTONOMY-PRIVACY-AI-CONTENT-AND-FAMILY-AGREEMENTS.md) | [Instructor answer key](answer-keys/CHAPTER-08-INSTRUCTOR-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-08-SOURCE-REGISTER.md) · [Pending work](CHAPTER-08-PENDING-WORK.md) · [Package README](CHAPTER-08-README.md) | [AI content verification flow](visuals/CHAPTER-08-AI-CONTENT-VERIFICATION-FLOW.svg) · [Digital autonomy agreement](visuals/CHAPTER-08-ADOLESCENT-DIGITAL-AUTONOMY-AGREEMENT.svg) | DRAFT-AUTHORIZED v0.1; SVG render/inspection and specialist/legal/Urdu review pending |
-| D09–D10 | Not started | Not started | Not started | Not started | Remain pending owner decisions and source-plan gates |
+| D09 | [Supported Decision-Making: Autonomy, Money and Family Risk](CHAPTER-09-SUPPORTED-DECISION-MAKING-AUTONOMY-MONEY-AND-FAMILY-RISK.md) | [Instructor answer key](answer-keys/CHAPTER-09-INSTRUCTOR-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-09-SOURCE-REGISTER.md) · [Pending work](CHAPTER-09-PENDING-WORK.md) · [Package README](CHAPTER-09-README.md) | [Supported decision cycle](visuals/CHAPTER-09-SUPPORTED-DECISION-MAKING-CYCLE.svg) · [Money and family risk map](visuals/CHAPTER-09-MONEY-AND-FAMILY-RISK-MAP.svg) | DRAFT-AUTHORIZED v0.1; both SVGs rendered at 1600 × 1120 and internally inspected; source, legal, financial-capability, disability, safeguarding, Urdu/accessibility review pending |
+| D10 | Not started | Not started | Not started | Not started | Remains PENDING owner decision and source-plan gates |
 
 ## D02 control notes
 
@@ -91,3 +92,13 @@ The current owner-decision register records D03–D07 as DRAFT-AUTHORIZED; D01 a
 - D07 learner manuscript and instructor guide are expanded to v0.2 with additional structured teaching, worked reasoning, practical activities, a reusable evidence dossier, self-assessment, a timed 110-minute instructor sequence and a 40-point rubric. Its original two SVGs remain embedded and previously passed internal render QA.
 - D08 is a new v0.1 Urdu-first working package with an instructor guide, preliminary source register, pending-work record and two original SVG sources. D08 SVG rendering/visual inspection remains pending and is not claimed complete.
 - D03–D06 remain v0.1 packages and require a pedagogical retrofit before Course D can be described as uniformly aligned with the Course C standard.
+
+
+## D09 control notes
+
+- D09 is a supported decision-making and family-risk laboratory, not a second budgeting course, investment guide or legal-capacity lesson. C05/C04 retain foundational responsibility and financial provision.
+- It teaches the difference between supported decision-making and legal authority without determining an individual's capacity, guardianship status or right to transact.
+- RBI FAME, the National Strategy for Financial Inclusion 2025–30, SEBI investor-awareness, RBI Sachet and National Consumer Helpline material are used for limited financial-literacy and risk-awareness claims only.
+- CRPD Article 12 and RPwD Act 2016 Sections 13–14 are bounded rights/statutory references. Qualified legal review is mandatory; this chapter gives no legal opinion.
+- Both D09 SVGs were parsed, rendered at 1600 × 1120 with Inkscape and visually inspected after Urdu label refinements. No visible clipping or overlap was found. External Urdu/accessibility approval remains pending.
+- Seven preliminary source entries are located; no source is VERIFIED-FOR-SCOPE. Financial-capability, disability/inclusion, legal, safeguarding and language reviewers remain unassigned.
