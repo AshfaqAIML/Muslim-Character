@@ -90,6 +90,10 @@ The owner register correctly records E01–E08 as DRAFT-AUTHORIZED for limited w
 
 Historical, date-labelled progress notes are retained as historical sequence records; only their current-state summaries should be harmonised.
 
+## Post-audit remediation log — 25 December 2026
+
+**E04 visual embedding completed after the baseline audit.** The two existing chapter-specific SVGs are now embedded in the learner manuscript with relative paths, descriptive alt text and Urdu captions: the Home-Learning Ecosystem appears after the four-level home/institution map, and the Contextual Practice Evidence Ladder appears in the bounded-comparison section. The learner Markdown was read back from the repository and the two image references were confirmed. The pre-remediation count in the baseline table above remains as an audit snapshot; the current E04 embed count is 2/2. No fresh DOCX/PDF render or full-page export inspection is claimed.
+
 ## Recommended remediation order
 
 1. **E04:** embed its two existing SVGs at the appropriate teaching points; inspect the rendered learner chapter.
