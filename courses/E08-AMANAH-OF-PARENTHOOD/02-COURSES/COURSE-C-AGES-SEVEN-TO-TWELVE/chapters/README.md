@@ -10,7 +10,7 @@
 | Chapter | Revised title | Working status | Approval state |
 |---|---|---|---|
 | C01 | Strengths-Based Observation: Individual Learning Needs and Support Decisions | v0.1 package committed | DRAFT-AUTHORIZED only; review pending |
-| C02 | Difficult Questions and Moral Dialogue: A Parent Facilitation Laboratory | Not started | PENDING |
+| C02 | Difficult Questions and Moral Dialogue: A Parent Facilitation Laboratory | v0.1 package committed | DRAFT-AUTHORIZED only; review pending |
 | C03 | Parent–School Partnership: Learning Support, Communication and Follow-Through | Not started | PENDING |
 | C04 | Family Routine Improvement: Boundaries, Repair and Consistent Follow-Through | Not started | PENDING |
 | C05 | Responding to Peer Harm: Parent–School Coordination and Child Inclusion | Not started | PENDING |
@@ -33,3 +33,14 @@
 **Still open:** DOCX/PDF review exports; source-by-source specialist verification; special/inclusive-education review; educational psychologist review; child safeguarding review; legal/education-policy review; Urdu language review; external accessibility sign-off; formal outline approval; publication approval.
 
 No named reviewer or approval is implied by the presence of these files. The owner direction is limited to C01 and does not approve Course C v1.1 as a whole.
+
+
+## C02 package
+
+- [Learner manuscript](CHAPTER-02-DIFFICULT-QUESTIONS-AND-MORAL-DIALOGUE.md)
+- [Instructor answer key](answer-keys/CHAPTER-02-INSTRUCTOR-ANSWER-KEY.md)
+- [Source register](source-registers/CHAPTER-02-SOURCE-REGISTER.md)
+- [Visual 1 — Six-stage dialogue](visuals/CHAPTER-02-SIX-STAGES-OF-DIFFICULT-QUESTION-DIALOGUE.svg)
+- [Visual 2 — Source and interpretation boundaries](visuals/CHAPTER-02-SOURCE-AND-INTERPRETATION-BOUNDARIES.svg)
+
+**Production check:** Both SVGs rendered at 1600 × 1100 with Inkscape and visually inspected for Nastaliq shaping, text contrast, card spacing, and clipping. Editable DOCX/PDF review exports have not been generated. Qualified religious, child-development, safeguarding and Urdu reviews remain pending.
