@@ -19,4 +19,4 @@ D10 focuses on changing parent–adult child roles, privacy, consultation, mutua
 
 ## Status and remaining gates
 
-DRAFT-AUTHORIZED for D10 only. Research appraisal, Indian/Kashmir-context evidence, legal and disability-rights review where needed, family-systems/adult-development/safeguarding review, Urdu/accessibility review, internal SVG render QA, DOCX/PDF exports, platform integration and publication approval remain pending.
+DRAFT-AUTHORIZED for D10 only. Both SVGs were rendered at 1600 × 1120 with Inkscape and visually inspected after replacing mixed English labels; no visible clipping or overlap remained. Research appraisal, Indian/Kashmir-context evidence, legal and disability-rights review where needed, family-systems/adult-development/safeguarding review, external Urdu/accessibility review, DOCX/PDF exports, platform integration and publication approval remain pending.
