@@ -43,6 +43,9 @@
 5. نوجوان کی رازداری، dignity اور agency محفوظ رکھتے ہوئے family support plan بنا سکے گا؛
 6. ایک supported decision map تیار کرے گا جس میں فیصلے کا دائرہ، اختیار کی تصدیق، نوجوان کی ترجیح، دستیاب مدد، خطرات اور review date درج ہوں؛
 7. غلطی یا غیر متوقع نقصان کی صورت میں شرمندہ کرنے کے بجائے سیکھنے، اصلاح اور مناسب referral کا طریقہ اختیار کرے گا۔
+8. کسی digital lending claim میں lender کی شناخت، KFS، APR، مکمل لاگت، privacy permissions اور grievance route کی تصدیق کے سوالات بنا سکے گا؛
+9. حقیقی transaction-specific conflict of interest اور محض خاندانی رشتے میں فرق بیان کر سکے گا؛
+10. RBI کی financial-literacy policy یا rule of thumb کو ذاتی قرض یا affordability advice میں تبدیل کیے بغیر بیان کر سکے گا۔
 
 ## اصطلاحات
 
@@ -59,6 +62,11 @@
 | Financial capability | روزمرہ مالی معلومات سمجھنے، سوال پوچھنے، خطرات پہچاننے اور مناسب مدد لینے کی عملی صلاحیت۔ |
 | Review date | وہ طے شدہ وقت جب مدد، انتظام یا فیصلے کے نتائج دوبارہ دیکھے جائیں۔ |
 | Safeguard | ایسا حفاظتی قدم جو دھوکے، استحصال، دباؤ یا نقصان کے امکان کو کم کرے۔ |
+| APR | Annual Percentage Rate؛ قرض کی سالانہ لاگت کی شرح کا بیان، جسے متعلقہ fee/شرائط کے ساتھ سمجھنا ضروری ہے۔ |
+| KFS | Key Fact Statement؛ قرض سے متعلق بنیادی لاگت، شرح اور شرائط کا خلاصہ جسے متعلقہ official lender document سے پڑھا جائے۔ |
+| LSP | Lending Service Provider؛ ایسا ادارہ/فراہم کنندہ جو regulated lender کے لیے قرض کی سہولت سے متعلق خدمات انجام دے سکتا ہے۔ |
+| Digital lending app | ایسا app جو digital طریقے سے قرض کی درخواست یا سہولت فراہم کرے؛ app کا اصل regulated lender سے تعلق verify کرنا ضروری ہے۔ |
+| Independent support | ایسا الگ اور مناسب مددگار یا professional جس کی رائے زیرِ بحث transaction سے ذاتی فائدے یا دباؤ سے متاثر نہ ہو۔ |
 
 ---
 
@@ -516,6 +524,10 @@ Independent support کی ضرورت اس وقت ہو سکتی ہے جب supporte
 6. معذوری کو خودکار طور پر قانونی یا فیصلہ سازی کی نااہلی کیوں نہیں سمجھنا چاہیے؟
 7. family support plan میں review date کیوں ضروری ہے؟
 8. اگر نوجوان مالی غلطی کرے تو پہلا ردِعمل شرمندہ کرنا کیوں نہیں ہونا چاہیے؟
+9. KFS اور APR کو پڑھے بغیر صرف ماہانہ قسط دیکھنا کیوں ناکافی ہے؟
+10. ڈیجیٹل lending app کا bank/NBFC سے تعلق کس official source پر verify کرنا چاہیے؟
+11. RPwD Act Section 13(3) کے مطابق حقیقی transaction-specific conflict اور رشتہ داری میں کیا فرق ہے؟
+12. NSFI 2025–30 کے microfinance-linked repayment rule of thumb کو ہر خاندان کے لیے universal limit کیوں نہیں سمجھنا چاہیے؟
 
 ## اصطلاحات کی توسیع
 
