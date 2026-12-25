@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" aria-labelledby="title desc">
+<title id="title">خاندانی معمول میں بہتری کا چکر</title>
+<desc id="desc">چھ مرحلوں کا خاکہ: ایک مسئلہ منتخب کریں، حالات اور رکاوٹیں دیکھیں، بچے اور بالغ کی آواز سنیں، چھوٹا مقصد بنائیں، قابلِ عمل معمول آزمائیں، اور جائزہ لے کر جاری رکھیں یا بدلیں۔</desc>
+<defs>
+ <marker id="arr" markerWidth="12" markerHeight="12" refX="8" refY="6" orient="auto"><path d="M1,1 L10,6 L1,11 Z" fill="#477a8a"/></marker>
+ <style>
+ .u{font-family:"Noto Nastaliq Urdu","Noto Naskh Arabic",serif;fill:#172b4d;direction:rtl;unicode-bidi:plaintext;text-anchor:middle}
+ .title{font-size:44px;font-weight:700}.sub{font-size:25px;fill:#53677c}
+ .head{font-size:34px;font-weight:700}.detail{font-size:24px;fill:#43586c}
+ .num{font-family:Arial,sans-serif;font-size:25px;font-weight:700;fill:#fff;text-anchor:middle}
+ </style>
+</defs>
+<rect width="1600" height="1100" fill="#f5f8fb"/>
+<rect x="0" y="0" width="1600" height="160" fill="#e7eff5"/>
+<text class="u title" x="800" y="82">خاندانی معمول میں بہتری کا چکر</text>
+<text class="u sub" x="800" y="132">بچے کو الزام دینے سے پہلے مسئلہ، ماحول اور بالغوں کے کردار کو سمجھیں</text>
+
+<g>
+ <rect x="1090" y="220" width="420" height="250" rx="26" fill="#fff" stroke="#628ea0" stroke-width="4"/>
+ <circle cx="1457" cy="254" r="28" fill="#315f73"/><text class="num" x="1457" y="263">۱</text>
+ <text class="u head" x="1300" y="320">ایک مسئلہ منتخب کریں</text>
+ <text class="u detail" x="1300" y="380">کون سا مرحلہ بار بار مشکل بنتا ہے؟</text>
+ <text class="u detail" x="1300" y="422">پورے گھر کو ایک ساتھ نہ بدلیں</text>
+</g>
+<g>
+ <rect x="590" y="220" width="420" height="250" rx="26" fill="#fff" stroke="#628ea0" stroke-width="4"/>
+ <circle cx="957" cy="254" r="28" fill="#315f73"/><text class="num" x="957" y="263">۲</text>
+ <text class="u head" x="800" y="320">حالات کا نقشہ بنائیں</text>
+ <text class="u detail" x="800" y="380">وقت، ماحول، ضرورت اور رکاوٹ</text>
+ <text class="u detail" x="800" y="422">مشاہدہ اور اندازہ الگ رکھیں</text>
+</g>
+<g>
+ <rect x="90" y="220" width="420" height="250" rx="26" fill="#fff" stroke="#628ea0" stroke-width="4"/>
+ <circle cx="457" cy="254" r="28" fill="#315f73"/><text class="num" x="457" y="263">۳</text>
+ <text class="u head" x="300" y="320">دونوں کی آواز سنیں</text>
+ <text class="u detail" x="300" y="380">بچہ کیا محسوس کرتا ہے؟</text>
+ <text class="u detail" x="300" y="422">بالغ کا حصہ بھی شامل کریں</text>
+</g>
+<path d="M1080 345 H1026" stroke="#477a8a" stroke-width="8" fill="none" marker-end="url(#arr)"/>
+<path d="M580 345 H526" stroke="#477a8a" stroke-width="8" fill="none" marker-end="url(#arr)"/>
+<path d="M300 482 V580" stroke="#477a8a" stroke-width="8" fill="none" marker-end="url(#arr)"/>
+
+<g>
+ <rect x="90" y="620" width="420" height="250" rx="26" fill="#fff" stroke="#c19a52" stroke-width="4"/>
+ <circle cx="457" cy="654" r="28" fill="#9b7130"/><text class="num" x="457" y="663">۴</text>
+ <text class="u head" x="300" y="720">چھوٹا مقصد بنائیں</text>
+ <text class="u detail" x="300" y="780">کیا بہتر ہونا چاہیے؟</text>
+ <text class="u detail" x="300" y="822">ایسا اشارہ چنیں جو دیکھا جا سکے</text>
+</g>
+<g>
+ <rect x="590" y="620" width="420" height="250" rx="26" fill="#fff" stroke="#c19a52" stroke-width="4"/>
+ <circle cx="957" cy="654" r="28" fill="#9b7130"/><text class="num" x="957" y="663">۵</text>
+ <text class="u head" x="800" y="720">سادہ معمول آزمائیں</text>
+ <text class="u detail" x="800" y="780">چند واضح مراحل اور ایک انتخاب</text>
+ <text class="u detail" x="800" y="822">آرام اور لچک محفوظ رکھیں</text>
+</g>
+<g>
+ <rect x="1090" y="620" width="420" height="250" rx="26" fill="#fff" stroke="#7ba293" stroke-width="4"/>
+ <circle cx="1457" cy="654" r="28" fill="#477b6d"/><text class="num" x="1457" y="663">۶</text>
+ <text class="u head" x="1300" y="720">جائزہ اور تبدیلی</text>
+ <text class="u detail" x="1300" y="780">کیا آسان ہوا؟ کیا مشکل رہا؟</text>
+ <text class="u detail" x="1300" y="822">جاری رکھیں، بدلیں یا مدد لیں</text>
+</g>
+<path d="M520 745 H578" stroke="#477a8a" stroke-width="8" fill="none" marker-end="url(#arr)"/>
+<path d="M1020 745 H1078" stroke="#477a8a" stroke-width="8" fill="none" marker-end="url(#arr)"/>
+<rect x="90" y="930" width="1420" height="105" rx="22" fill="#e4f0ed" stroke="#80a89d" stroke-width="3"/>
+<text class="u" x="800" y="995" font-size="30" font-weight="700">اصل پیمانہ: بچے کی عزت • بالغ کی ذمہ داری • حقیقت پسندانہ معمول • بنیادی ضروریات</text>
+</svg>
