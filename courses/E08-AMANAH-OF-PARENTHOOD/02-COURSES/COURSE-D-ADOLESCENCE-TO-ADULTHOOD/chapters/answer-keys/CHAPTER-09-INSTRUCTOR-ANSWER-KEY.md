@@ -46,6 +46,8 @@ D09 is a supported decision-making laboratory. It helps facilitators guide learn
 | Conflict-of-interest awareness | Identifies possible benefit, undue influence and need for independent support |
 | Supported decision plan | Documents options, support, safeguard and review |
 | Learning after error | Avoids blame; identifies safe corrective next step |
+| Digital-lending claim check | Identifies the claimed lender and verifies the bank/NBFC association, KFS, APR, total charges, permissions and grievance route against current official information |
+| Statutory boundary | Distinguishes the educational summary of RPwD Act Sections 13/14 from an actual legal authority or guardianship determination |
 
 ## 5. Expected answers
 
