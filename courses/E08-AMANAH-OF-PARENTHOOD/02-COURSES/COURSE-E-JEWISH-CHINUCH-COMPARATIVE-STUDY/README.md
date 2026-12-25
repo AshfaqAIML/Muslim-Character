@@ -50,3 +50,10 @@ Required reviewers include Jewish-studies and rabbinic/community specialists, a 
 ## Production gate
 
 E-OUTLINE v1.1 is a proposed revision only. The curriculum owner and named specialists must approve scope, community representation, sources, outcomes and assessments before manuscript production. No learner manuscript, instructor key or chapter visual is claimed as complete.
+
+
+## Chapter 01 pre-production work
+
+A preliminary research and approval package has been started at [Chapter 01 — Research and Approval Package](pre-production/CHAPTER-01-RESEARCH-AND-APPROVAL-PACKAGE.md), with a separate [Chapter 01 — Preliminary Source Register](pre-production/CHAPTER-01-SOURCE-REGISTER.md).
+
+**This is pre-production work only.** E01 remains PENDING in the owner decision register. The new files do not authorise a learner manuscript, instructor key, SVG assets, platform integration or publication. The course-wide production hold remains active.

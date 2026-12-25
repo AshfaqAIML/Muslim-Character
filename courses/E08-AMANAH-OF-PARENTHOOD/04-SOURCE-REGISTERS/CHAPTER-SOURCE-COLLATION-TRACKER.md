@@ -58,7 +58,7 @@ PENDING → LOCATED → COLLATED → APPRAISED → REVIEWED → ACCEPTED-FOR-CHA
 | D08 | Digital autonomy and AI content | UNICEF online safety; Indian primary data/child-safety sources; dated platform docs; independent AI/media literacy; child protection. | PENDING |
 | D09 | Supported decision-making and money | Indian financial literacy/consumer protection; legal capacity sources only if cited; disability-rights/supported decision-making; autonomy research. | PENDING |
 | D10 | Parent–adult child partnership | Adult-development/family-transition research; family systems; supported-living resources; specific legal sources only if cited; Hanafi sources if needed. | PENDING |
-| E01 | Researching Jewish family education | D08 method; exact text locators/editions/translations; academic Jewish studies; context-specific community sources; research-methods. | PENDING |
+| E01 | Researching Jewish family education | D08 method; exact text locators/editions/translations; academic Jewish studies; context-specific community sources; research-methods. | LOCATED — preliminary research/approval package and source register created; owner decision remains PENDING; source plan not accepted |
 | E02 | Jewish texts and community diversity | Exact primary texts/translations; named rabbinic commentaries; Jewish-studies scholarship; provenance-labelled community resources; family diversity research. | PENDING |
 | E03 | Pregnancy and birth in Jewish contexts | Exact Jewish texts/interpretations; Chabad clearly labelled; multiple communities for comparisons; lived-experience research; medical sources for corrections. | PENDING |
 | E04 | Home, ritual and early childhood learning | Jewish primary texts/commentaries; early-childhood research; community education resources; ethnography/family studies; place/time context. | PENDING |
@@ -119,3 +119,12 @@ A04 has a preliminary chapter-specific dossier at `02-COURSES/COURSE-A-PRECONCEP
 ### A05 status note — 25 December 2026
 
 A05 has a preliminary chapter-specific dossier at `02-COURSES/COURSE-A-PRECONCEPTION-AND-PREGNANCY/chapters/source-registers/CHAPTER-05-SOURCE-REGISTER.md`. It records WHO 2022/2025 guidance, NHM SSBSK 2026, national mental-health programme, Tele-MANAS and ERSS 112 sources. Extracted text for the NHM SSBSK PDF and WHO 2017 provider handbook was collated, but page-image screenshot requests failed; page-image review remains open. No local Jammu district service directory is asserted. No source is VERIFIED-FOR-SCOPE; all specialist and language decisions remain open.
+
+
+### E01 pre-production status note — 25 December 2026
+
+A preliminary research/approval package and chapter-specific source register were created at:
+- `02-COURSES/COURSE-E-JEWISH-CHINUCH-COMPARATIVE-STUDY/pre-production/CHAPTER-01-RESEARCH-AND-APPROVAL-PACKAGE.md`
+- `02-COURSES/COURSE-E-JEWISH-CHINUCH-COMPARATIVE-STUDY/pre-production/CHAPTER-01-SOURCE-REGISTER.md`
+
+The package applies D08's comparative-method prerequisites to a bounded Jewish family-education research question. It records preliminary textual, commentary, empirical and research-methods locators, with source and representativeness limits. E01 remains PENDING in the owner approval register. The LOCATED tracker status denotes a preliminary research map only; it is not acceptance of the source plan, manuscript authorisation, reviewer appointment or publication approval. No source is VERIFIED-FOR-SCOPE.
