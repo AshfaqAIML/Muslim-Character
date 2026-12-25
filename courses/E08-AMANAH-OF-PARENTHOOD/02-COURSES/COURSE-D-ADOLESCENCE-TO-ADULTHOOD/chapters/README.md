@@ -24,7 +24,7 @@
 - C05-04's current source register records exact Hanafi age/sign positions as UNVERIFIED. D02 does not repeat or resolve them.
 - Legal illustration is limited to a dated adaptation/case example; official court copy and legal review remain pending.
 - No D02 source is marked VERIFIED-FOR-SCOPE.
-- Both D02 SVGs require local rendering and visual inspection.
+- Both D02 SVGs have internal render QA recorded at 1600 × 1120; external accessibility/Urdu review remains pending.
 - DOCX/PDF review exports have not been generated.
 - No reviewer appointments, platform integration or publication approval are recorded.
 
@@ -48,7 +48,7 @@
 
 ## Course-wide production boundary
 
-The current owner-decision register records D01 and D03–D09 as DRAFT-AUTHORIZED; D02 package artifacts remain present but its current owner-decision row is PENDING. These drafts/artifacts do not formally approve D-OUTLINE v1.1, create reviewer appointments or waive claim-level, scholarly, clinical, legal, safeguarding, language, accessibility or publication review. D10 remains PENDING. No learner should be asked to disclose personal bodily, religious, health, legal or family information in a class or graded assessment.
+The current owner-decision register records D01–D09 as DRAFT-AUTHORIZED for limited working packages only. These drafts/artifacts do not formally approve D-OUTLINE v1.1, create reviewer appointments or waive claim-level, scholarly, clinical, legal, safeguarding, language, accessibility or publication review. D10 remains PENDING. No learner should be asked to disclose personal bodily, religious, health, legal or family information in a class or graded assessment.
 
 
 ## D05 control notes
