@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 900" role="img" aria-labelledby="title desc">
+<title id="title">مکتوبات کے مطالعے کا تحقیقی رہنما</title>
+<desc id="desc">پانچ مرحلوں کا تحقیقی طریقہ: اصل متن، مخاطب و تاریخ، اصطلاح و موضوع، متنی تقابل اور محتاط نتیجہ؛ ساتھ میں بنیادی ماخذی سوالات اور احتیاط۔</desc>
+<rect x="0" y="0" width="1400" height="900" rx="30" fill="#f7f5ef"/>
+<text x="700" y="78" text-anchor="middle" font-size="38" font-family="Noto Sans Arabic, Arial, sans-serif" fill="#182b3a" direction="rtl" unicode-bidi="plaintext">مکتوبات کے مطالعے کا تحقیقی رہنما</text>
+<text x="700" y="125" text-anchor="middle" font-size="22" font-family="Arial, sans-serif" fill="#526575">A source-critical reading pathway for a collection of letters</text>
+<g stroke="#8b9baa" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M255 330 H305"/><path d="M290 312 L307 330 L290 348"/>
+<path d="M520 330 H570"/><path d="M555 312 L572 330 L555 348"/>
+<path d="M785 330 H835"/><path d="M820 312 L837 330 L820 348"/>
+<path d="M1050 330 H1100"/><path d="M1085 312 L1102 330 L1085 348"/>
+</g>
+<g>
+<rect x="45" y="220" width="210" height="220" rx="22" fill="#dce9e8" stroke="#426d70" stroke-width="3"/>
+<circle cx="150" cy="262" r="25" fill="#426d70"/><text x="150" y="271" text-anchor="middle" font-size="26" fill="#fff">1</text>
+<text x="150" y="320" text-anchor="middle" font-size="25" font-family="Noto Sans Arabic, Arial, sans-serif" fill="#17343b" direction="rtl" unicode-bidi="plaintext">اصل خط</text>
+<text x="150" y="365" text-anchor="middle" font-size="18" font-family="Noto Sans Arabic, Arial, sans-serif" fill="#294b52" direction="rtl" unicode-bidi="plaintext">جلد، نسخہ،</text>
+<text x="150" y="393" text-anchor="middle" font-size="18" font-family="Noto Sans Arabic, Arial, sans-serif" fill="#294b52" direction="rtl" unicode-bidi="plaintext">صفحہ اور متن</text>
+</g>
+<g>
+<rect x="310" y="220" width="210" height="220" rx="22" fill="#e9e1f0" stroke="#6a5488" stroke-width="3"/>
+<circle cx="415" cy="262" r="25" fill="#6a5488"/><text x="415" y="271" text-anchor="middle" font-size="26" fill="#fff">2</text>
+<text x="415" y="320" text-anchor="middle" font-size="25" font-family="Noto Sans Arabic, Arial, sans-serif" fill="#322849" direction="rtl" unicode-bidi="plaintext">مخاطب و تاریخ</text>
+<text x="415" y="365" text-anchor="middle" font-size="18" font-family="Noto Sans Arabic, Arial, sans-serif" fill="#4d4260" direction="rtl" unicode-bidi="plaintext">کس کے نام؟</text>
+<text x="415" y="393" text-anchor="middle" font-size="18" font-family="Noto Sans Arabic, Arial, sans-serif" fill="#4d4260" direction="rtl" unicode-bidi="plaintext">کس موقع پر؟</text>
+</g>
+<g>
+<rect x="575" y="220" width="210" height="220" rx="22" fill="#f4e7d7" stroke="#9a6c36" stroke-width="3"/>
+<circle cx="680" cy="262" r="25" fill="#9a6c36"/><text x="680" y="271" text-anchor="middle" font-size="26" fill="#fff">3</text>
+<text x="680" y="320" text-anchor="middle" font-size="25" font-family="Noto Sans Arabic, Arial, sans-serif" fill="#553b1f" direction="rtl" unicode-bidi="plaintext">اصطلاح و موضوع</text>
+<text x="680" y="365" text-anchor="middle" font-size="18" font-family="Noto Sans Arabic, Arial, sans-serif" fill="#6e522f" direction="rtl" unicode-bidi="plaintext">اصل فارسی لفظ،</text>
+<text x="680" y="393" text-anchor="middle" font-size="18" font-family="Noto Sans Arabic, Arial, sans-serif" fill="#6e522f" direction="rtl" unicode-bidi="plaintext">سیاق اور سوال</text>
+</g>
+<g>
+<rect x="840" y="220" width="210" height="220" rx="22" fill="#dfe8f3" stroke="#496e98" stroke-width="3"/>
+<circle cx="945" cy="262" r="25" fill="#496e98"/><text x="945" y="271" text-anchor="middle" font-size="26" fill="#fff">4</text>
+<text x="945" y="320" text-anchor="middle" font-size="25" font-family="Noto Sans Arabic, Arial, sans-serif" fill="#203f61" direction="rtl" unicode-bidi="plaintext">متنی تقابل</text>
+<text x="945" y="365" text-anchor="middle" font-size="18" font-family="Noto Sans Arabic, Arial, sans-serif" fill="#355777" direction="rtl" unicode-bidi="plaintext">نسخے، ترجمے،</text>
+<text x="945" y="393" text-anchor="middle" font-size="18" font-family="Noto Sans Arabic, Arial, sans-serif" fill="#355777" direction="rtl" unicode-bidi="plaintext">جواب یا شرح</text>
+</g>
+<g>
+<rect x="1110" y="220" width="245" height="220" rx="22" fill="#e0eadc" stroke="#56784b" stroke-width="3"/>
+<circle cx="1232" cy="262" r="25" fill="#56784b"/><text x="1232" y="271" text-anchor="middle" font-size="26" fill="#fff">5</text>
+<text x="1232" y="320" text-anchor="middle" font-size="25" font-family="Noto Sans Arabic, Arial, sans-serif" fill="#2d4528" direction="rtl" unicode-bidi="plaintext">محتاط نتیجہ</text>
+<text x="1232" y="365" text-anchor="middle" font-size="18" font-family="Noto Sans Arabic, Arial, sans-serif" fill="#47633e" direction="rtl" unicode-bidi="plaintext">ثابت، ممکنہ،</text>
+<text x="1232" y="393" text-anchor="middle" font-size="18" font-family="Noto Sans Arabic, Arial, sans-serif" fill="#47633e" direction="rtl" unicode-bidi="plaintext">یا غیر معلوم</text>
+</g>
+<rect x="105" y="520" width="1190" height="230" rx="24" fill="#fff" stroke="#a6afb7" stroke-width="2"/>
+<text x="700" y="575" text-anchor="middle" font-size="27" font-family="Noto Sans Arabic, Arial, sans-serif" fill="#273a4a" direction="rtl" unicode-bidi="plaintext">ہر خط کے ساتھ یہ سوالات بھی پوچھیں</text>
+<g font-family="Noto Sans Arabic, Arial, sans-serif" font-size="21" fill="#344b5d" direction="rtl" unicode-bidi="plaintext" text-anchor="middle">
+<text x="355" y="640">کیا مخاطب کی شناخت ثابت ہے؟</text>
+<text x="1040" y="640">کیا اصل فارسی عبارت دستیاب ہے؟</text>
+<text x="355" y="690">کیا خط کا جواب محفوظ ہے؟</text>
+<text x="1040" y="690">کیا بعد کی شرح کو اصل متن سمجھا جا رہا ہے؟</text>
+</g>
+<rect x="165" y="790" width="1070" height="65" rx="16" fill="#f5dfd9" stroke="#ad6d5e" stroke-width="2"/>
+<text x="700" y="832" text-anchor="middle" font-size="23" font-family="Noto Sans Arabic, Arial, sans-serif" fill="#743e35" direction="rtl" unicode-bidi="plaintext">اگر جواب محفوظ نہیں تو مکالمے کا دوسرا رخ نامعلوم رہ سکتا ہے۔</text>
+</svg>

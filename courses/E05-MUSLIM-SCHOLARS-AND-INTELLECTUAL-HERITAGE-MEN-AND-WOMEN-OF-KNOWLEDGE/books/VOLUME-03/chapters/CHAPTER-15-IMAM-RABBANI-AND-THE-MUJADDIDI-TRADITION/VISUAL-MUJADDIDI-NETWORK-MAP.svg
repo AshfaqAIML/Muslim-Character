@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 950" role="img" aria-labelledby="title desc">
+<title id="title">نقشبندی مجددی روایت کے روابط</title>
+<desc id="desc">ایک غیر خطی تاریخی نیٹ ورک: نقشبندی پس منظر، باقی باللہ، احمد سرہندی، ان کے خلفا و خاندان، اور مختلف ادوار میں جنوبی ایشیا، افغانستان، وسطی ایشیا، عثمانی علاقوں اور چین کے بعض مسلم معاشروں تک روابط۔</desc>
+<rect width="1400" height="950" rx="30" fill="#f6f5f0"/>
+<text x="700" y="75" text-anchor="middle" font-size="38" font-family="Noto Sans Arabic, Arial, sans-serif" fill="#1e3040" direction="rtl" unicode-bidi="plaintext">نقشبندی مجددی روایت: تاریخی روابط</text>
+<text x="700" y="120" text-anchor="middle" font-size="21" font-family="Arial, sans-serif" fill="#5b6871">A network over time — not a single centralised institution</text>
+<g fill="none" stroke="#728496" stroke-width="5" stroke-linecap="round">
+<path d="M700 280 V330"/><path d="M700 470 V525"/>
+<path d="M700 675 C700 725 250 700 250 770"/>
+<path d="M700 675 C700 725 520 700 520 770"/>
+<path d="M700 675 C700 725 880 700 880 770"/>
+<path d="M700 675 C700 725 1150 700 1150 770"/>
+<path d="M520 570 C350 580 190 610 190 680"/>
+<path d="M880 570 C1030 580 1210 610 1210 680"/>
+</g>
+<g>
+<rect x="495" y="165" width="410" height="115" rx="22" fill="#e5e9ec" stroke="#5e6e7c" stroke-width="3"/>
+<text x="700" y="212" text-anchor="middle" font-size="27" font-family="Noto Sans Arabic, Arial, sans-serif" fill="#293b49" direction="rtl" unicode-bidi="plaintext">قدیم نقشبندی پس منظر</text>
+<text x="700" y="249" text-anchor="middle" font-size="18" fill="#475866">Bahāʾ al-Dīn Naqshband (d. 1389)</text>
+</g>
+<g>
+<rect x="520" y="330" width="360" height="140" rx="22" fill="#dce9e7" stroke="#3e7770" stroke-width="3"/>
+<text x="700" y="380" text-anchor="middle" font-size="28" font-family="Noto Sans Arabic, Arial, sans-serif" fill="#214840" direction="rtl" unicode-bidi="plaintext">خواجہ باقی باللہ</text>
+<text x="700" y="418" text-anchor="middle" font-size="20" fill="#315e57">Delhi · Naqshbandi teacher</text>
+<text x="700" y="447" text-anchor="middle" font-size="18" fill="#315e57">Initiated Ahmad Sirhindi, c. 1599–1600</text>
+</g>
+<g>
+<rect x="490" y="525" width="420" height="150" rx="22" fill="#e8e0f0" stroke="#6a5488" stroke-width="3"/>
+<text x="700" y="575" text-anchor="middle" font-size="30" font-family="Noto Sans Arabic, Arial, sans-serif" fill="#34284a" direction="rtl" unicode-bidi="plaintext">شیخ احمد سرہندی</text>
+<text x="700" y="615" text-anchor="middle" font-size="20" fill="#4f426a">Sirhind · 1563/64–1624</text>
+<text x="700" y="646" text-anchor="middle" font-size="18" fill="#4f426a">Letters, teaching, disciples and successors</text>
+</g>
+<g>
+<rect x="45" y="680" width="290" height="110" rx="18" fill="#f2e6d5" stroke="#a47a42" stroke-width="2"/>
+<text x="190" y="722" text-anchor="middle" font-size="24" font-family="Noto Sans Arabic, Arial, sans-serif" fill="#60431f" direction="rtl" unicode-bidi="plaintext">خاندان اور خلفا</text>
+<text x="190" y="758" text-anchor="middle" font-size="17" fill="#75552e">e.g. Khwaja Muhammad Maʿsum</text>
+</g>
+<g>
+<rect x="50" y="810" width="250" height="95" rx="18" fill="#e0e9f1" stroke="#53799b" stroke-width="2"/>
+<text x="175" y="850" text-anchor="middle" font-size="22" font-family="Noto Sans Arabic, Arial, sans-serif" fill="#2b4b66" direction="rtl" unicode-bidi="plaintext">جنوب ایشیا</text>
+<text x="175" y="880" text-anchor="middle" font-size="17" fill="#456684">local teachers and centres</text>
+</g>
+<g>
+<rect x="385" y="770" width="270" height="135" rx="18" fill="#f3e6da" stroke="#a57649" stroke-width="2"/>
+<text x="520" y="817" text-anchor="middle" font-size="24" font-family="Noto Sans Arabic, Arial, sans-serif" fill="#624323" direction="rtl" unicode-bidi="plaintext">افغانستان</text>
+<text x="520" y="852" text-anchor="middle" font-size="17" fill="#785a36">Kabul · Qandahar · Durrani era</text>
+<text x="520" y="879" text-anchor="middle" font-size="16" fill="#785a36">networks and manuals</text>
+</g>
+<g>
+<rect x="745" y="770" width="270" height="135" rx="18" fill="#e3e9dc" stroke="#637c50" stroke-width="2"/>
+<text x="880" y="817" text-anchor="middle" font-size="24" font-family="Noto Sans Arabic, Arial, sans-serif" fill="#34492b" direction="rtl" unicode-bidi="plaintext">وسطی ایشیا و عثمانی دنیا</text>
+<text x="880" y="852" text-anchor="middle" font-size="17" fill="#536d45">older Naqshbandi routes</text>
+<text x="880" y="879" text-anchor="middle" font-size="16" fill="#536d45">interacting lineages</text>
+</g>
+<g>
+<rect x="1085" y="770" width="270" height="135" rx="18" fill="#e9e1ec" stroke="#80628b" stroke-width="2"/>
+<text x="1220" y="817" text-anchor="middle" font-size="24" font-family="Noto Sans Arabic, Arial, sans-serif" fill="#4e3b58" direction="rtl" unicode-bidi="plaintext">چین کے بعض مسلم معاشرے</text>
+<text x="1220" y="852" text-anchor="middle" font-size="17" fill="#6a5374">Hui · Uyghur · Salar · Dongxiang</text>
+<text x="1220" y="879" text-anchor="middle" font-size="16" fill="#6a5374">texts and local networks</text>
+</g>
+<rect x="180" y="910" width="1040" height="30" rx="10" fill="#f4ded9"/>
+<text x="700" y="932" text-anchor="middle" font-size="16" font-family="Noto Sans Arabic, Arial, sans-serif" fill="#75453b" direction="rtl" unicode-bidi="plaintext">یہ خاکہ عمومی روابط دکھاتا ہے؛ ہر خطے، شاخ اور دور کی الگ تاریخی تصدیق ضروری ہے۔</text>
+</svg>

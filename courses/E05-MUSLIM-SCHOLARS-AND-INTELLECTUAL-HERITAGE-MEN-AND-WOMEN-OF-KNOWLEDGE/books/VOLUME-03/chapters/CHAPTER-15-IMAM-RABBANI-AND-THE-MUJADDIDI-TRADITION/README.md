@@ -1,59 +1,42 @@
-# Chapter 15 — Imam Rabbani and the Mujaddidi Tradition
-## امام ربانی اور سلسلۂ مجددیہ
+# باب 15 — امام ربانی اور سلسلۂ مجددیہ
 
-**Course:** E05 — Muslim Scholars and Intellectual Heritage: Men and Women of Knowledge  
-**Volume:** III  
-**Status:** Working manuscript and package development  
-**Repository:** `AshfaqAIML/Muslim-Character`  
-**Branch:** `main`
+**Imam Rabbani and the Mujaddidi Tradition**  
+E05 · Volume III · Chapter 15
 
-## Purpose
+## حیثیت
+12 Urdu-first lessons اور supporting manuscript package تیار کیا گیا ہے۔ یہ ابتدائی working package ہے؛ scholarly، educational، editorial، safeguarding یا publication approval حاصل نہیں۔ Source Register کی تمام 30 entries **UNVERIFIED** ہیں۔
 
-This chapter introduces Shaykh Ahmad Sirhindi, commonly known by the honorific Imam Rabbani, and examines the formation, teachings, reception, and later development of the Mujaddidi tradition. It approaches the subject through intellectual history and careful source criticism rather than uncritical praise or polemic.
+## بنیادی deliverables
+- [Expanded reading edition](EXPANDED-READING-EDITION.md)
+- [Book plan and table of contents](BOOK-PLAN-AND-TOC.md)
+- [Instructor guide](INSTRUCTOR-GUIDE.md)
+- [Separate answer key](ANSWER-KEY.md)
+- [Source register](SOURCE-REGISTER.md) — 30 preliminary entries; all UNVERIFIED
+- [Pending work](PENDING-WORK.md)
 
-## Controlling scope
+## 12 Urdu-first lessons
+1. [سرہند اور مغلیہ عہد کا ماحول](LESSON-01-SIRHIND-AND-THE-MUGHAL-WORLD.md)
+2. [خاندانی تعلیم اور ابتدائی علمی تشکیل](LESSON-02-FAMILY-EDUCATION-AND-EARLY-SCHOLARSHIP.md)
+3. [خواجہ باقی باللہ اور نقشبندی نسبت](LESSON-03-BAQI-BILLAH-AND-NAQSHBANDI-AFFILIATION.md)
+4. [تجدید اور مجدد الف ثانی](LESSON-04-TAJDID-AND-THE-SECOND-MILLENNIUM.md)
+5. [شریعت، طریقت اور حقیقت](LESSON-05-SHARIAH-TARIQAH-AND-HAQIQAH.md)
+6. [مکتوبات کا مطالعہ](LESSON-06-MAKTUBAT-GENRE-AND-READING-METHOD.md)
+7. [نبوت، ولایت اور روحانی اتھارٹی](LESSON-07-PROPHETHOOD-SAINTSHIP-AND-SPIRITUAL-AUTHORITY.md)
+8. [وحدت الوجود اور وحدت الشہود](LESSON-08-WAHDAT-AL-WUJUD-AND-WAHDAT-AL-SHUHUD.md)
+9. [جہانگیر کے دربار میں قید](LESSON-09-JAHANGIR-COURT-AND-IMPRISONMENT.md)
+10. [خلفا اور مجددی سلسلے کا تسلسل](LESSON-10-SUCCESSORS-AND-MUJADDIDI-LINEAGES.md)
+11. [خطوں کے درمیان مجددی روابط](LESSON-11-TRANSREGIONAL-SPREAD-AND-INTELLECTUAL-EXCHANGE.md)
+12. [معاصر روایت اور تحقیقی مشق](LESSON-12-CONTEMPORARY-PRESENCE-AND-RESEARCH-PRACTICUM.md)
 
-The chapter follows the Volume III Chapter 15 outline:
+## SVG learning visuals
+- [مکتوبات پڑھنے کا تحقیقی رہنما](VISUAL-MAKTUBAT-RESEARCH-GUIDE.svg)
+- [نقشبندی مجددی روابط کا زمانی و علاقائی خاکہ](VISUAL-MUJADDIDI-NETWORK-MAP.svg)
 
-1. Mughal intellectual and spiritual setting.
-2. Shariah–Tasawwuf relationship and the millennium controversy.
-3. The Maktubat as a genre of spiritual and scholarly guidance.
-4. Renewal, Sunnah, and the interpretation of religious reform.
-5. Networks of reception across South Asia, Central Asia, and the Ottoman world.
-6. Later Mujaddidi masters and contemporary presence.
-7. A guided study of three selected Maktubat letters.
+## تحقیقی اصول
+سرہندی کے اپنے خطوط، مغلیہ دربار کی یادداشتیں، بعد کی نقشبندی مناقب اور جدید academic studies کو الگ رکھا گیا ہے۔ 1619ء کی قید کے واقعے میں متعارض بیانیے دکھائے گئے ہیں؛ مجددی روایت کو ایک مرکزی ادارے کے بجائے متنوع علمی و روحانی نیٹ ورک کے طور پر سمجھایا گیا ہے۔ مکتوبات کی تعداد اور ترتیب کو منتخب edition کے مطابق verify کرنا باقی ہے۔
 
-## Package contents
+## Static SVG checks
+SVG source میں accessible root، title، description، viewBox اور aria-labelledby شامل ہیں؛ no raster image or foreignObject. Browser rendering، Urdu RTL shaping، font fallback، clipping، contrast، mobile اور print QA باقی ہیں۔
 
-| File | Purpose | Current status |
-|---|---|---|
-| `CHAPTER-15-WORKING-MANUSCRIPT.md` | Twelve-section Urdu-first manuscript | Initial draft committed |
-| `BOOK-PLAN-AND-TOC.md` | Reading sequence, structure and outcomes | In development |
-| `INSTRUCTOR-GUIDE.md` | Teaching notes and facilitation | Pending |
-| `ANSWER-KEY.md` | Assessment guidance and model responses | Pending |
-| `SOURCE-REGISTER.md` | Bibliographic leads and verification tracking | Pending |
-| `PENDING-WORK.md` | Outstanding research and production gates | Pending |
-| `EXPANDED-READING-EDITION.md` | Extended learner reading text | Pending |
-| `visuals/` | Accessible diagrams | Pending |
-
-## Academic and editorial safeguards
-
-- Treat dates, titles, institutional affiliations, and historical episodes as claims requiring source checking.
-- Distinguish contemporary evidence from later biographical memory and devotional interpretation.
-- Do not present disputed interpretations of the Mughal court or the millennium controversy as settled facts.
-- Do not reproduce Qur'anic or hadith wording until the Arabic text, source, numbering, and relevant scholarly assessment have been checked against selected editions.
-- Do not invent page numbers, quotations, manuscript details, or chains of influence.
-- Mark all unverified bibliographic entries explicitly as **UNVERIFIED**.
-- Use Urdu as the main instructional language. Retain Arabic for necessary original terms and source texts, with Urdu explanation.
-
-## Approval gates
-
-This package must not be labelled complete or publication-ready until the selected editions are verified, specialist review is recorded, Urdu proofreading is complete, diagrams pass RTL/mobile rendering checks, and DOCX/PDF outputs have been produced and inspected. Platform integration and repository read-back must also be recorded before the course progress status is advanced.
-
-## Suggested learner sequence
-
-Read the historical setting first; then study the relationship between Shariah and Tasawwuf; examine the Maktubat as a source genre; trace reception and later developments; finally complete the three-letter research exercise using verified editions.
-
-## Current limitation
-
-The existence of a working manuscript does not establish scholarly verification, textbook approval, or completion of the full chapter package. See `PENDING-WORK.md` when available for the live outstanding-work register.
+## اگلا مرحلہ
+S01–S30 کی edition/page verification، منتخب فارسی خطوط کی collation، Mughal/Sufi history specialist review، Urdu proofreading، SVG browser QA، DOCX/PDF production، LMS/CMS integration اور تمام formal publication gates۔
