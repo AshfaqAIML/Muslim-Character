@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: First working packages generated for Chapters 14–15; Chapters 16–19 remain outline-only.** No manuscript in this volume has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: First working packages generated for Chapters 14–16; Chapters 17–19 remain outline-only.** No manuscript in this volume has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
 
 ## Book Identity
 
@@ -47,7 +47,8 @@ Chapter titles are carried verbatim from the Master Curriculum Catalogue v1.0 an
 
 - [Chapter 14 — Shah Waliullah and South Asian Intellectual Renewal](chapters/CHAPTER-14-SHAH-WALI-ALLAH-AND-SOUTH-ASIAN-INTELLECTUAL-RENEWAL/README.md): first 12-lesson working package generated; 30 preliminary references all UNVERIFIED; two SVGs embedded in the expanded reading edition. Formal scholarly, editorial, educational, language, visual, document-production and publication review remain pending.
 - [Chapter 15 — Imam Rabbani and the Mujaddidi Tradition](chapters/CHAPTER-15-IMAM-RABBANI-AND-THE-MUJADDIDI-TRADITION/README.md): first 12-lesson working package generated; 30 preliminary references all UNVERIFIED; two accessible SVGs embedded in the expanded reading edition. Formal scholarly, editorial, educational, language, visual, document-production and publication review remain pending.
-- Chapters 16–19 remain at the outline stage.
+- [Chapter 16 — Imam Ahmad Raza Khan and the South Asian Ahl-e-Sunnat Tradition](chapters/CHAPTER-16-IMAM-AHMAD-RAZA-KHAN-AND-THE-SOUTH-ASIAN-AHL-E-SUNNAT-TRADITION/README.md): first 12-lesson working package generated; 30 preliminary references all UNVERIFIED; two accessible SVGs linked in the expanded reading edition. Formal scholarly, editorial, educational, language, visual, document-production and publication review remain pending.
+- Chapters 17–19 remain at the outline stage.
 
 ## Source and Reference Requirements
 

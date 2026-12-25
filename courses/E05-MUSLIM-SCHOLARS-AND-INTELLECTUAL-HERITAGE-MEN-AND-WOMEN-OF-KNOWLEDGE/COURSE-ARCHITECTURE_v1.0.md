@@ -14,7 +14,7 @@ approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogu
 - **Target age:** 13–25
 - **Prerequisites:** A06, E01 and E02
 - **Primary discipline:** Islamic intellectual history and biographies
-- **Course status:** First working manuscript packages generated for Chapters 01–15; scholarly, educational, language and publication reviews remain pending
+- **Course status:** First working manuscript packages generated for Chapters 01–16; scholarly, educational, language and publication reviews remain pending
 
 ## Course Description
 
@@ -88,7 +88,8 @@ Full dependency and overlap register: [MASTER-COURSE-AND-BOOK-ARCHITECTURE_v1.0.
 - Chapter 13 — Women Jurists, Teachers and Educators: working package generated (12 Urdu-first lessons, 16,488-character expanded edition, instructor guide, separate answer key, 30-entry preliminary source register and two SVG diagrams linked in the reading edition).
 - Chapter 14 — Shah Waliullah and South Asian Intellectual Renewal: working package generated (12 Urdu-first lessons, expanded reading edition, instructor guide, separate answer key, 30-entry preliminary source register and two SVGs linked in the expanded edition). Source collation, scholarly/educational review and visual QA remain pending.
 - Chapter 15 — Imam Rabbani and the Mujaddidi Tradition: working package generated (12 Urdu-first lessons, expanded reading edition, instructor guide, separate answer key, 30-entry preliminary source register (all UNVERIFIED) and two accessible SVGs linked in the expanded edition). Source collation, scholarly/educational review and visual QA remain pending.
-- Chapters 16–19: planning outlines only; not generated.
+- Chapter 16 — Imam Ahmad Raza Khan and the South Asian Ahl-e-Sunnat Tradition: working package generated (12 Urdu-first lessons, expanded reading edition, instructor guide, separate answer key, 30 preliminary references (all UNVERIFIED) and two accessible SVGs linked in the expanded edition). Source collation, scholarly/educational review and visual QA remain pending.
+- Chapters 17–19: planning outlines only; not generated.
 - No chapter is approved or publication-ready. See [PROGRESS-AND-MANUSCRIPT-STATUS.md](PROGRESS-AND-MANUSCRIPT-STATUS.md).
 
 ## Review Requirements Before Any Manuscript

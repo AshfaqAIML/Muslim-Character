@@ -2,7 +2,7 @@
 
 **Course:** Muslim Scholars and Intellectual Heritage: Men and Women of Knowledge  
 **As of:** 25 December 2026  
-**Status:** Fifteen working chapter packages generated; no chapter approved.
+**Status:** Sixteen working chapter packages generated; no chapter approved.
 
 ## Chapter frontier
 
@@ -10,8 +10,8 @@
 |---|---:|---:|---:|
 | I — Classical Sunni Scholars and Schools | 1–10 | 10 / 10 | 0 |
 | II — Women Scholars and Islamic Educational Heritage | 11–13 | 3 / 3 | 0 |
-| III — South Asian Scholars, Spiritual Traditions and Modern Scholarship | 14–19 | 2 / 6 | 0 |
-| **Total** | **1–19** | **15 / 19** | **0 / 19** |
+| III — South Asian Scholars, Spiritual Traditions and Modern Scholarship | 14–19 | 3 / 6 | 0 |
+| **Total** | **1–19** | **16 / 19** | **0 / 19** |
 
 ## Generated packages
 
@@ -111,11 +111,18 @@
 - Historical cautions: distinguish Sirhindi’s own letters from later Naqshbandi hagiography and modern scholarship; present the 1619 imprisonment through conflicting accounts; do not reduce wahdat al-wujud/wahdat al-shuhud to slogans; treat Mujaddidi expansion as diverse networks rather than a single central institution.
 - No approval is claimed. Edition/page collation, specialist review, Urdu proofreading, visual QA, DOCX/PDF production, LMS/CMS integration and publication gates remain open.
 
+### Chapter 16 — Imam Ahmad Raza Khan and the South Asian Ahl-e-Sunnat Tradition
+- 12 Urdu-first lessons; expanded reading edition; book plan; instructor guide; separate answer key.
+- Preliminary source register: 30 bibliographic leads, all UNVERIFIED; includes Usha Sanyal, SherAli Tareen, Oxford Bibliographies, primary corpus titles, and studies of Mawlid, translation and diaspora networks.
+- Two original accessible SVGs: works-and-sciences corpus map and global Ahl-e-Sunnat network map; source structure checked, browser RTL/mobile and print QA pending.
+- Historical cautions: distinguish the movement’s own name Ahl-e-Sunnat wa Jama'at from the label Barelwi; distinguish Ahmad Raza’s own work from posthumous compilation of the Fatawa Razawiyya; compare Kanz al-Iman with the Arabic text and tafsir; present intra-Sunni disputes without reducing them to Sufi/anti-Sufi binaries; treat global spread as diverse educational and publishing networks.
+- No approval is claimed. Edition/page collation, specialist review, Urdu proofreading, visual QA, DOCX/PDF production, LMS/CMS integration and publication gates remain open.
+
 ## Open gates
 
 All selected editions/page references, hadith matn/isnad/grading review, kalam/aqida/usul/fiqh specialist review, early Islamic history specialist review, manuscript/textual-history checks, South Asian scholarly-history review, educational pilot, Urdu proofreading, safeguarding review, SVG visual QA, DOCX/PDF production, LMS/CMS integration and publication approval remain open. These are first working drafts only.
 
 ## Continuation rule
 
-Before producing Chapter 16, re-read the live course architecture, Volume III book specification, Chapter 16 outline, this progress file and current repository tree. Do not regenerate completed working packages or mark them approved.
+Before producing Chapter 17, re-read the live course architecture, Volume III book specification, Chapter 17 outline, this progress file and current repository tree. Do not regenerate completed working packages or mark them approved.
 
