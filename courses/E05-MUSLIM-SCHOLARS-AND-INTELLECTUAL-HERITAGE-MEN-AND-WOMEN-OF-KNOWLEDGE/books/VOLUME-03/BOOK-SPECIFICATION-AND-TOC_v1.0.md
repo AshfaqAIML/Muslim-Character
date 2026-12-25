@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: First working package generated for Chapter 14; Chapters 15–19 remain outline-only.** No manuscript in this volume has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
 
 ## Book Identity
 
@@ -43,6 +43,11 @@ Identify prominent scholars and their disciplines; explain the development of sc
 
 Chapter titles are carried verbatim from the Master Curriculum Catalogue v1.0 and must not be renumbered or retitled without a curriculum-owner decision.
 
+## Current manuscript status
+
+- [Chapter 14 — Shah Waliullah and South Asian Intellectual Renewal](chapters/CHAPTER-14-SHAH-WALI-ALLAH-AND-SOUTH-ASIAN-INTELLECTUAL-RENEWAL/README.md): first 12-lesson working package generated; 30 preliminary references all UNVERIFIED; two SVGs embedded in the expanded reading edition. Formal scholarly, editorial, educational, language, visual, document-production and publication review remain pending.
+- Chapters 15–19 remain at the outline stage.
+
 ## Source and Reference Requirements
 
 - **Qur'anic anchors (course level):** 9:122; 16:43; 35:28; 39:9; 58:11; 96:1–5.
@@ -75,3 +80,4 @@ This course plans 3 core volumes. The complete volume architecture is documented
 ## Volume Boundary Proposal
 
 The chapter-to-volume allocation above is a **new editorial proposal** (decision D-03 in the inspection report) requiring curriculum-owner approval before manuscript commissioning. Volume themes are quoted from the Books & Manuscript Catalogue §2.
+

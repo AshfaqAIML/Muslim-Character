@@ -9,9 +9,9 @@
 - **Volume:** III
 - **Chapter Number:** 14
 - **Target Learner:** 13–25
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** First working manuscript package generated — review pending
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial working manuscript package generated.** No scholarly, educational, editorial or publication approval is claimed. The 30-entry source register remains UNVERIFIED; religious quotations are not reproduced in the current manuscript.
 
 ## Chapter Purpose
 
@@ -89,12 +89,14 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
-- Scholarly review: Not started
-- Educational review: Not started
-- Editorial review: Not started
-- Publication: Not started
+- Full manuscript: Initial 12-lesson working package generated
+- Source collation: Pending; 30 preliminary entries remain UNVERIFIED
+- Scholarly review: Pending
+- Educational review: Pending
+- Editorial review and Urdu proofreading: Pending
+- Visual RTL/mobile/print QA: Pending
+- DOCX/PDF and LMS/CMS integration: Pending
+- Publication: Not approved
 
 ## Editorial Notes
 
@@ -102,3 +104,4 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 - This outline is a structural proposal; the manuscript writer may refine subtopic wording but must preserve the chapter's purpose, objectives and boundaries, or document the change.
 - Cross-references to other chapters in this course and to other courses must be preserved (see the course architecture's overlap register).
 - Urdu is the primary manuscript language; Arabic for revealed texts; English supplementary (Master Project Charter language policy).
+

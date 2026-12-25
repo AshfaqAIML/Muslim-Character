@@ -2,7 +2,7 @@
 
 **Course:** Muslim Scholars and Intellectual Heritage: Men and Women of Knowledge  
 **As of:** 25 December 2026  
-**Status:** Thirteen working chapter packages generated; no chapter approved.
+**Status:** Fourteen working chapter packages generated; no chapter approved.
 
 ## Chapter frontier
 
@@ -10,8 +10,8 @@
 |---|---:|---:|---:|
 | I — Classical Sunni Scholars and Schools | 1–10 | 10 / 10 | 0 |
 | II — Women Scholars and Islamic Educational Heritage | 11–13 | 3 / 3 | 0 |
-| III — South Asian Scholars, Spiritual Traditions and Modern Scholarship | 14–19 | 0 / 6 | 0 |
-| **Total** | **1–19** | **13 / 19** | **0 / 19** |
+| III — South Asian Scholars, Spiritual Traditions and Modern Scholarship | 14–19 | 1 / 6 | 0 |
+| **Total** | **1–19** | **14 / 19** | **0 / 19** |
 
 ## Generated packages
 
@@ -97,6 +97,13 @@
 - Historical caution: distinguish jurist, muftiya, qadi, educator, endower and administrator; al-Qarawiyyin's founding narrative and later institutional evolution must be treated separately.
 - No chapter approval is claimed. Source collation, specialist review, Urdu proofreading, visual QA, document production and publication gates remain open.
 
+### Chapter 14 — Shah Waliullah and South Asian Intellectual Renewal
+- 12 Urdu-first lessons; expanded reading edition; book plan; instructor guide; separate answer key.
+- Preliminary source register: 30 bibliographic leads, all UNVERIFIED. Includes the Encyclopaedia Iranica biography, British Library manuscript catalogue for Delhi Persian 25, and specialist studies of Shah Waliullah’s religious and economic thought.
+- Two original accessible SVGs: works-by-science map and Delhi–Rahimiyya scholarly network; source structure checked, browser RTL/mobile and print QA pending.
+- Historical cautions: eighteenth-century India is not reduced to a single decline narrative; Quran translation is distinguished from principles of tafsir; hadith and fiqh are not framed as opposites; al-irtifaqat is not equated with modern social science; later interpretations of the Waliullahi movement are distinguished from Shah Waliullah’s own texts.
+- No approval is claimed. Edition/page collation, specialist review, Urdu proofreading, visual QA, DOCX/PDF production, LMS/CMS integration and publication gates remain open.
+
 ## Open gates
 
 All selected editions/page references, hadith matn/isnad/grading review, kalam/aqida/usul/fiqh specialist review, early Islamic history specialist review, manuscript/textual-history checks, South Asian scholarly-history review, educational pilot, Urdu proofreading, safeguarding review, SVG visual QA, DOCX/PDF production, LMS/CMS integration and publication approval remain open. These are first working drafts only.
@@ -104,3 +111,4 @@ All selected editions/page references, hadith matn/isnad/grading review, kalam/a
 ## Continuation rule
 
 Before producing Chapter 14, re-read the live course architecture, Volume III book specification, Chapter 14 outline, this progress file and current repository tree. Do not regenerate completed working packages or mark them approved.
+

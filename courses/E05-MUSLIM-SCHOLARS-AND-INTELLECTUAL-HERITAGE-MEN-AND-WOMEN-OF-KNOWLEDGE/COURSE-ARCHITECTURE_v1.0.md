@@ -86,7 +86,8 @@ Full dependency and overlap register: [MASTER-COURSE-AND-BOOK-ARCHITECTURE_v1.0.
 - Chapter 11 — Women Companions and Early Knowledge Transmitters: working package generated (12 Urdu-first lessons, 35,448-character expanded edition, instructor guide, separate answer key, 30-entry preliminary source register and two SVGs linked in the reading edition).
 - Chapter 12 — Women Hadith Scholars: working package generated (12 Urdu-first lessons, 13,737-character expanded reading edition, instructor guide, separate answer key, 30-entry preliminary source register and two SVG diagrams linked in the reading edition).
 - Chapter 13 — Women Jurists, Teachers and Educators: working package generated (12 Urdu-first lessons, 16,488-character expanded edition, instructor guide, separate answer key, 30-entry preliminary source register and two SVG diagrams linked in the reading edition).
-- Chapters 14–19: planning outlines only; not generated.
+- Chapter 14 — Shah Waliullah and South Asian Intellectual Renewal: working package generated (12 Urdu-first lessons, expanded reading edition, instructor guide, separate answer key, 30-entry preliminary source register and two SVGs linked in the expanded edition). Source collation, scholarly/educational review and visual QA remain pending.
+- Chapters 15–19: planning outlines only; not generated.
 - No chapter is approved or publication-ready. See [PROGRESS-AND-MANUSCRIPT-STATUS.md](PROGRESS-AND-MANUSCRIPT-STATUS.md).
 
 ## Review Requirements Before Any Manuscript
@@ -94,3 +95,4 @@ Full dependency and overlap register: [MASTER-COURSE-AND-BOOK-ARCHITECTURE_v1.0.
 Educational, editorial and safeguarding review required; specialist scholarly review recommended for the subject matter.
 
 Publication gates follow the Books & Manuscript Catalogue section 8 (nine gates) without exception.
+
