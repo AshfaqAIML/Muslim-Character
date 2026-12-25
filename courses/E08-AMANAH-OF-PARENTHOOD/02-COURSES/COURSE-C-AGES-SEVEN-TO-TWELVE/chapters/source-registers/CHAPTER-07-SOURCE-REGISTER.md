@@ -3,7 +3,7 @@
 **Chapter:** E08 Course C — Chapter 07  
 **Title:** Family Media Agreements: Privacy, Platform Literacy and Growing Autonomy  
 **اردو عنوان:** خاندانی میڈیا معاہدے: رازداری، ڈیجیٹل پلیٹ فارم کی سمجھ اور بڑھتی ہوئی خودمختاری  
-**Register version:** 0.1 — preliminary  
+**Register version:** 0.2 — preliminary  
 **Research check:** 25 December 2026  
 **Branch:** main  
 **Status:** Limited working-draft source register. Claim-level reconciliation, privacy/legal review, child-online-safety, safeguarding, digital-literacy and Urdu review remain pending.
@@ -110,6 +110,18 @@ The learner chapter teaches family agreement design and information literacy. It
 
 **No source is currently marked VERIFIED-FOR-SCOPE.**
 
+
+
+## J. v0.2 source additions and refreshed current locators — checked 25 December 2026
+
+| ID | Source and locator | Date/type | Narrow claim or teaching use | Status and limitation |
+|---|---|---|---|---|
+| C07-S11 | UNICEF Parenting. “What you need to know about ‘sharenting’.” https://www.unicef.org/parenting/child-care/sharenting | UNICEF explainer; live page checked 25 December 2026; page date not visibly stated | Parents should consider audience, amount of identifying information, school/location clues, potential embarrassment/harm and the child's developing views before sharing images or stories. | TEXT-COLLATED — LIMITED ETHICAL/PARENTING CLAIM. Does not establish a universal legal consent rule. UNICEF interview/explainer, not a legal standard. |
+| C07-S12 | UNICEF Parenting. “How to support your child through a negative online experience.” https://www.unicef.org/parenting/child-care/supporting-child-negative-online-experience | UNICEF parenting explainer; live page checked 25 December 2026 | Listen without blame, reassure the child, review relevant privacy settings, support critical thinking and use trusted-adult help. | TEXT-COLLATED — LIMITED PARENTING CLAIM. The article is not an incident-investigation manual or a substitute for child-protection/law-enforcement procedures. |
+| C07-S13 | World Health Organization. *WHO Guidelines on Physical Activity and Sedentary Behaviour* (2020), recommendation for children/adolescents aged 5–17. https://iris.who.int/bitstream/handle/10665/336656/9789240015128-eng.pdf?sequence1= | WHO guideline; 2020 | Recommends limiting sedentary behaviour, particularly recreational screen time, for ages 5–17. The recommendation is labelled strong with low-certainty evidence in the guideline. | TEXT-COLLATED — LIMITED POPULATION GUIDANCE. It does not prescribe one universal daily screen-time cap for every 7–12-year-old, and it does not mean educational, social and recreational use are identical. Adaptation and impact on sleep, activity, learning and wellbeing require family/context judgement. |
+| C07-S14 | Ministry of Women and Child Development / PIB. “Public comments invited on draft child-safety guidelines for social media and gaming platforms.” https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351929&lang=1&reg=3 | PIB release published 19 December 2026; NCPCR draft placed in public domain 18 December 2026 | Confirms consultation status, scope and deadline for comments of 20 January 2027; describes the draft's proposed safety-by-default, parental support and platform accountability themes. | TEXT-COLLATED — LIMITED STATUS CLAIM. Draft only; it is not a final guideline or statute. Confirm whether final publication or a later notice has appeared before publication of this chapter. |
+| C07-S15 | Ministry of Electronics and Information Technology. Digital Personal Data Protection Act, 2023, official India Code PDF. https://www.indiacode.nic.in/bitstream/123456789/22037/1/a2023-22.pdf | Primary Act text; 2023 | Section 9 text relates to processing children's personal data, including verifiable parental consent and limits on tracking/behavioural monitoring/targeted advertising, subject to statutory exceptions and commencement. | TEXT-COLLATED — ACT TEXT ONLY. Read with the staged commencement notification and Rules. Do not teach Section 9 as operative on 25 December 2026; legal interpretation and exemptions require specialist review. |
+| C07-S16 | MeitY. Digital Personal Data Protection Rules, 2025, G.S.R. 846(E), official Gazette PDF, pp. 24 onward in the PDF. https://www.meity.gov.in/static/uploads/2025/11/53450e6e5dc0bfa85ebd78686cadad39.pdf | Primary Gazette rules; 13 November 2025 | Rule 1 establishes staged commencement: rules 1, 2 and 17–21 on publication; rule 4 after one year; rules 3, 5–16, 22 and 23 after eighteen months. | TEXT-COLLATED — LIMITED COMMENCEMENT CLAIM. Rules' commencement must not be conflated with Act Section 9 commencement. Rules 3, 5–16, 22 and 23 are scheduled for 13 May 2027 on the stated timetable; re-check later Gazettes. |
 
 ## I. Visual QA record
 
