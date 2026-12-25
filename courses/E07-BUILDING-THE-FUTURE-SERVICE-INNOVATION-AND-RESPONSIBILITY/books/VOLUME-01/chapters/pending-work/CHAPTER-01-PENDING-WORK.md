@@ -41,14 +41,17 @@
 
 ### Visual and accessibility QA
 
-- [ ] Parse both SVGs with an XML parser.
-- [ ] Confirm viewBox, title, description, aria-labelledby and balanced tags.
-- [ ] Render desktop and mobile; inspect Urdu shaping, RTL flow, font fallback, wrapping and clipping.
-- [ ] Test contrast, alt text, screen-reader order and print legibility.
-- [ ] Verify both inline Markdown paths resolve from the learner manuscript.
+- [x] Parse both SVGs with an XML parser; confirm viewBox, title, description, aria-labelledby and balanced tags.
+- [x] Render both assets at native canvas size with Inkscape and inspect Urdu shaping, wrapping and clipping.
+- [x] Correct the Building Duty Poster header contrast and rerender; corrected header text is legible on all three coloured fills.
+- [x] Verify both inline Markdown paths resolve from the learner manuscript.
+- [ ] Render and inspect responsive browser/mobile, print/PDF and assistive-technology behaviour; complete contrast and accessibility conformance review.
 
 ### Package and publication QA
 
+- [x] Complete first-pass controlling-outline coverage review; record findings and open items in [Chapter 01 Review and QA](../reviews/CHAPTER-01-REVIEW-AND-QA.md).
+- [x] Add a distinct optional private reflection activity, with no compulsory personal disclosure.
+- [ ] Confirm final assessment weighting and rubric against the Master Curriculum Catalogue.
 - [ ] Read all package files back from GitHub main.
 - [ ] Verify package README and volume-index links.
 - [ ] Reconcile the chapter outline, consolidated outline, course README, volume specification and progress tracker.
