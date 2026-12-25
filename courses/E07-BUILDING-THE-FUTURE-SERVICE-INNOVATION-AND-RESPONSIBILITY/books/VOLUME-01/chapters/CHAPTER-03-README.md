@@ -38,3 +38,9 @@ The controlling questions are covered: why research may be a communal obligation
 Source collation; qualified Hanafi/Ahl-e-Sunnat and Hadith review; history-of-science/patronage review; research-methods review; educational review; safeguarding/privacy review; Urdu proofreading; SVG/XML and browser rendering; accessibility inspection; DOCX/PDF production and QA; learning-platform integration; editorial and publication approval.
 
 **No DOCX/PDF, rendered SVG QA or LMS/CMS integration is claimed. No manuscript is approved.**
+
+
+## Coordinated review
+
+- [Chapter 03 review and QA record](reviews/CHAPTER-03-REVIEW-AND-QA.md) — first-pass outline, manuscript and package review; SVG rendering and specialist gates remain open.
+
