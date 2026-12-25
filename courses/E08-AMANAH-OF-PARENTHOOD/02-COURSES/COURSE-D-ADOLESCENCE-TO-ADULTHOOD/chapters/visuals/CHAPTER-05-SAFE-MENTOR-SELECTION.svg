@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1120" viewBox="0 0 1600 1120" role="img" aria-labelledby="title desc">
+<title id="title">Six checks for a safe mentor relationship</title>
+<desc id="desc">Six checks for a mentor relationship: define the role and purpose, check competence and references, include the young person's voluntary choice, set transparent boundaries, provide oversight and a complaint route, and agree review and safe closure.</desc>
+<defs><style>
+.bg{fill:#f5f8fc}.ink{fill:#18324b}.muted{fill:#526b80}.card{fill:#fff;stroke:#d2dee8;stroke-width:2}
+.step{fill:#194f70}.num{font:700 27px sans-serif;fill:#fff}.en{font:700 24px sans-serif;fill:#18324b}
+.ur{font:600 29px 'Noto Naskh Arabic','Noto Sans Arabic','DejaVu Sans',sans-serif;fill:#18324b}
+.small{font:18px sans-serif;fill:#526b80}.smallur{font:22px 'Noto Naskh Arabic','Noto Sans Arabic','DejaVu Sans',sans-serif;fill:#526b80}
+.footer{fill:#e7eff6;stroke:#c8d7e3;stroke-width:2}
+</style></defs>
+<rect class="bg" width="1600" height="1120"/>
+<text x="800" y="60" class="ink" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="40">SAFE MENTOR SELECTION</text>
+<text x="800" y="110" class="ur" text-anchor="middle" font-size="38">محفوظ mentor منتخب کرنے کے چھ جائزے</text>
+<rect class="card" x="150" y="155" width="1300" height="117" rx="20"/><circle class="step" cx="226" cy="213" r="36"/><text class="num" x="226" y="222" text-anchor="middle">1</text><text class="en" x="290" y="195">Role and purpose</text><text class="small" x="290" y="232">What will the mentor help with? What is outside the role?</text><text class="ur" x="1402" y="250" text-anchor="end">کردار اور مقصد</text>
+<rect class="card" x="150" y="295" width="1300" height="117" rx="20"/><circle class="step" cx="226" cy="353" r="36"/><text class="num" x="226" y="362" text-anchor="middle">2</text><text class="en" x="290" y="335">Competence and references</text><text class="small" x="290" y="372">Relevant experience, references and clear limits.</text><text class="ur" x="1402" y="390" text-anchor="end">اہلیت اور ساکھ</text>
+<rect class="card" x="150" y="435" width="1300" height="117" rx="20"/><circle class="step" cx="226" cy="493" r="36"/><text class="num" x="226" y="502" text-anchor="middle">3</text><text class="en" x="290" y="475">Young person's choice</text><text class="small" x="290" y="512">The young person can participate, ask questions or decline.</text><text class="ur" x="1402" y="530" text-anchor="end">نوجوان کی شرکت اور رضامندی</text>
+<rect class="card" x="150" y="575" width="1300" height="117" rx="20"/><circle class="step" cx="226" cy="633" r="36"/><text class="num" x="226" y="642" text-anchor="middle">4</text><text class="en" x="290" y="615">Transparent boundaries</text><text class="small" x="290" y="652">Meetings, messages, travel, gifts and images follow clear rules.</text><text class="ur" x="1402" y="670" text-anchor="end">شفاف حدود</text>
+<rect class="card" x="150" y="715" width="1300" height="117" rx="20"/><circle class="step" cx="226" cy="773" r="36"/><text class="num" x="226" y="782" text-anchor="middle">5</text><text class="en" x="290" y="755">Oversight and complaint route</text><text class="small" x="290" y="792">A responsible contact checks in and receives concerns.</text><text class="ur" x="1402" y="810" text-anchor="end">نگرانی اور شکایت کا راستہ</text>
+<rect class="card" x="150" y="855" width="1300" height="117" rx="20"/><circle class="step" cx="226" cy="913" r="36"/><text class="num" x="226" y="922" text-anchor="middle">6</text><text class="en" x="290" y="895">Review and safe closure</text><text class="small" x="290" y="932">Set a review date, change mentor or end the relationship safely.</text><text class="ur" x="1402" y="950" text-anchor="end">جائزہ اور باوقار اختتام</text>
+<rect class="footer" x="150" y="1018" width="1300" height="75" rx="17"/>
+<text x="800" y="1049" text-anchor="middle" class="en" font-size="21">A mentor is a guide — not an owner, investigator, therapist or secret-keeper.</text>
+<text x="800" y="1080" text-anchor="middle" class="smallur">mentor رہنما ہے — مالک، تفتیش کار، therapist یا رازدارانہ اختیار نہیں۔</text>
+</svg>
