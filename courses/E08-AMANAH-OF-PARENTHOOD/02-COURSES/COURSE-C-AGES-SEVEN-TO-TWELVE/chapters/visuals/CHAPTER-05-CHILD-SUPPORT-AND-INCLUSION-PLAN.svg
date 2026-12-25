@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" aria-labelledby="title desc">
+<title id="title">بچے کی مدد اور شمولیت کا منصوبہ</title>
+<desc id="desc">چھ سوالات: محفوظ بالغ کون ہے، کہاں اور کب مدد چاہیے، بچے کی آواز کیا ہے، سرگرمی کیسے قابل رسائی ہو، رازداری کیسے محفوظ رہے، اور دوبارہ جائزہ کب ہو۔</desc>
+<defs>
+ <style>
+ .u{font-family:"Noto Nastaliq Urdu","Noto Naskh Arabic",serif;fill:#172b4d;direction:rtl;unicode-bidi:plaintext;text-anchor:middle}
+ .title{font-size:44px;font-weight:700}.sub{font-size:25px;fill:#53677c}
+ .head{font-size:34px;font-weight:700}.detail{font-size:24px;fill:#43586c}
+ .num{font-family:Arial,sans-serif;font-size:25px;font-weight:700;fill:#fff;text-anchor:middle}
+ </style>
+</defs>
+<rect width="1600" height="1100" fill="#f5f8fb"/>
+<rect x="0" y="0" width="1600" height="160" fill="#e7eff5"/>
+<text class="u title" x="800" y="82">بچے کی مدد اور شمولیت کا منصوبہ</text>
+<text class="u sub" x="800" y="132">حفاظت کے ساتھ شرکت، اعتماد اور رازداری بھی ضروری ہیں</text>
+
+<g>
+ <rect x="1090" y="225" width="420" height="230" rx="24" fill="#fff" stroke="#628ea0" stroke-width="4"/>
+ <circle cx="1457" cy="259" r="28" fill="#315f73"/><text class="num" x="1457" y="268">۱</text>
+ <text class="u head" x="1300" y="325">محفوظ بالغ کون؟</text>
+ <text class="u detail" x="1300" y="385">بچہ کس سے مدد مانگ سکتا ہے؟</text>
+ <text class="u detail" x="1300" y="425">نام اور رابطہ واضح کریں</text>
+</g>
+<g>
+ <rect x="590" y="225" width="420" height="230" rx="24" fill="#fff" stroke="#628ea0" stroke-width="4"/>
+ <circle cx="957" cy="259" r="28" fill="#315f73"/><text class="num" x="957" y="268">۲</text>
+ <text class="u head" x="800" y="325">کہاں اور کب؟</text>
+ <text class="u detail" x="800" y="385">کس وقت یا جگہ مدد چاہیے؟</text>
+ <text class="u detail" x="800" y="425">حقیقی صورتحال دیکھیں</text>
+</g>
+<g>
+ <rect x="90" y="225" width="420" height="230" rx="24" fill="#fff" stroke="#628ea0" stroke-width="4"/>
+ <circle cx="457" cy="259" r="28" fill="#315f73"/><text class="num" x="457" y="268">۳</text>
+ <text class="u head" x="300" y="325">بچے کی آواز</text>
+ <text class="u detail" x="300" y="385">وہ کس مدد کو مفید سمجھتا ہے؟</text>
+ <text class="u detail" x="300" y="425">اسے منصوبے میں شامل کریں</text>
+</g>
+
+<g>
+ <rect x="1090" y="560" width="420" height="230" rx="24" fill="#fff" stroke="#c19a52" stroke-width="4"/>
+ <circle cx="1457" cy="594" r="28" fill="#9b7130"/><text class="num" x="1457" y="603">۴</text>
+ <text class="u head" x="1300" y="660">رسائی اور شرکت</text>
+ <text class="u detail" x="1300" y="720">سرگرمی قابلِ رسائی کیسے ہوگی؟</text>
+ <text class="u detail" x="1300" y="760">بچے کو الگ نہ کریں</text>
+</g>
+<g>
+ <rect x="590" y="560" width="420" height="230" rx="24" fill="#fff" stroke="#c19a52" stroke-width="4"/>
+ <circle cx="957" cy="594" r="28" fill="#9b7130"/><text class="num" x="957" y="603">۵</text>
+ <text class="u head" x="800" y="660">رازداری</text>
+ <text class="u detail" x="800" y="720">صرف ضروری معلومات دیں</text>
+ <text class="u detail" x="800" y="760">غیر متعلقہ گروپ میں نہیں</text>
+</g>
+<g>
+ <rect x="90" y="560" width="420" height="230" rx="24" fill="#fff" stroke="#7ba293" stroke-width="4"/>
+ <circle cx="457" cy="594" r="28" fill="#477b6d"/><text class="num" x="457" y="603">۶</text>
+ <text class="u head" x="300" y="660">جائزہ کب؟</text>
+ <text class="u detail" x="300" y="720">اگلا رابطہ اور تاریخ طے کریں</text>
+ <text class="u detail" x="300" y="760">بچے سے دوبارہ پوچھیں</text>
+</g>
+
+<rect x="90" y="885" width="1420" height="145" rx="24" fill="#e4f0ed" stroke="#80a89d" stroke-width="3"/>
+<text class="u" x="800" y="943" font-size="32" font-weight="700">اچھی مدد = حفاظت + شرکت + بچے کی آواز + رازداری + پیروی</text>
+<text class="u" x="800" y="994" font-size="25" fill="#43586c">منصوبہ بچے کو الگ یا قصوروار بنانے کے بجائے اس کی باعزت شرکت کو ممکن بنائے</text>
+</svg>
