@@ -8,9 +8,9 @@
 - [x] Create a preliminary source register.
 - [x] Create two original SVG learning visuals and embed them by relative Markdown references.
 - [x] Prepare this pending-work checklist and chapter README.
-- [ ] Verify all SVGs with an XML parser and render them at native size.
-- [ ] Inspect rendered diagrams for Urdu/Arabic shaping, clipping, overlap and legibility; revise as required.
-- [ ] Verify all relative paths and read back all committed files from main.
+- [x] Verify both SVGs with an XML parser and render them at native size using Inkscape.
+- [x] Inspect both rendered diagrams for Urdu/Arabic shaping, clipping, overlap and legibility; revise the sustainability-triangle subtitle overlap and stress-test mixed-direction numbering, then rerender.
+- [x] Verify all relative paths and read back the learner manuscript, README, answer key, source register, pending checklist, both SVGs, volume index, course README, architecture and progress tracker from main.
 
 ## Religious and scholarly review
 
