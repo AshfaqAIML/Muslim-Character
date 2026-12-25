@@ -221,9 +221,4 @@ Source collation; qualified religious/Hadith review; historical and technical ev
 
 ## Updated course-level position — 25 December 2026
 
-E07 now has 13/16 initial Urdu-first learner packages, 13/16 separate instructor answer keys, 13/16 preliminary source registers and 26 standalone SVG source assets. All source-register entries remain UNVERIFIED; approved manuscripts remain 0/16. Learner/instructor DOCX/PDF editions have not been produced. Chapters 12–13 have native-size static SVG render checks only; responsive browser/print/assistive QA and learning-platform integration remain open for all 13 draft packages. Chapter 14 is next. D-03 and D-04 remain OPEN.
-
-
-## Updated course-level position — 25 December 2026
-
-E07 now has 14/16 initial Urdu-first learner packages, 14/16 separate instructor answer keys, 14/16 preliminary source registers and 28 standalone SVG source assets. All source-register entries remain UNVERIFIED; approved manuscripts remain 0/16. Learner/instructor DOCX/PDF editions have not been produced. Native-size static SVG render checks are recorded for Chapters 12–14; responsive browser/print/assistive QA remains open. Responsive browser/print/assistive QA and learning-platform integration remain open for all 14 draft packages. Chapter 15 is next. D-03 and D-04 remain OPEN.
+E07 now has 14/16 initial Urdu-first learner packages, 14/16 separate instructor answer keys, 14/16 preliminary source registers and 28 standalone SVG source assets. All source-register entries remain UNVERIFIED; approved manuscripts remain 0/16. Learner/instructor DOCX/PDF editions have not been produced. Native-size static SVG render checks are recorded for Chapters 12–14; responsive browser/print/assistive QA and learning-platform integration remain open for all 14 draft packages. Chapter 15 is next. D-03 and D-04 remain OPEN.
