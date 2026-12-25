@@ -9,14 +9,15 @@
 | Chapter | Title | Learner manuscript | Instructor key | Source register | Visual assets | Status |
 |---|---|---|---|---|---|---|
 | B01 | Newborn Transition at Home: Guidance Appraisal and Caregiver Handover | [Learner chapter](CHAPTER-01-NEWBORN-TRANSITION-AT-HOME.md) | [Answer key](answer-keys/CHAPTER-01-INSTRUCTOR-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-01-SOURCE-REGISTER.md) | [Handover chain](visuals/CHAPTER-01-NEWBORN-HANDOVER-CHAIN.svg) · [Source appraisal](visuals/CHAPTER-01-SOURCE-APPRAISAL-FLOW.svg) | v0.1 limited working draft |
-| B02–B08 | See [revised Course B outline](../CHAPTER-OUTLINES.md) | Not started | Not started | Not started | Not started | Pending owner decisions |
+| B02 | Postpartum Follow-Through: Maternal Recovery Support and Service Navigation | [Learner chapter](CHAPTER-02-POSTPARTUM-FOLLOW-THROUGH.md) | [Answer key](answer-keys/CHAPTER-02-INSTRUCTOR-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-02-SOURCE-REGISTER.md) | [Follow-through loop](visuals/CHAPTER-02-POSTPARTUM-FOLLOW-THROUGH-LOOP.svg) · [Service map](visuals/CHAPTER-02-SERVICE-NAVIGATION-MAP.svg) | v0.1 limited working draft |
+| B03–B08 | See [revised Course B outline](../CHAPTER-OUTLINES.md) | Not started | Not started | Not started | Not started | Pending owner decisions |
 
 ## Production and review notes
 
-- B01 is a limited working draft directed by the curriculum owner on 25 December 2026. This does **not** approve B-OUTLINE v1.1 or permit publication.
+- B01 and B02 are limited working drafts directed by the curriculum owner on 25 December 2026. These do **not** approve B-OUTLINE v1.1 or permit publication.
 - No named reviewer appointments or source-plan acceptance are recorded.
-- The NHM SSBSK 2026 document was consulted for current national programme context. Its extracted visit-schedule tables contain inconsistencies and the PDF page-image tool was inaccessible during this review; B01 therefore does not reproduce an exact home-visit timetable.
-- Both SVGs were rendered locally at 1600 × 1120 with Inkscape and visually inspected. The handover diagram's numbered markers were moved clear of Nastaliq text and re-rendered. External accessibility review and independent Urdu-language review remain required before production approval.
+- B01 uses NHM SSBSK 2026 for programme context but excludes exact visit dates pending page-image reconciliation and local confirmation. B02 uses SSBSK 2026 for worker-level support and referral scope, SUMAN/JSSK for public programme routes, and DGHS for Tele-MANAS; none of these sources removes the need to confirm local eligibility and service availability.
+- B01's two SVGs were rendered locally at 1600 × 1120 with Inkscape and visually inspected. B02's two SVGs are source assets; render inspection and independent Urdu/accessibility review must be recorded before production approval.
 - Clinical, health-literacy, privacy, safeguarding, accessibility and Urdu reviews remain open.
 - DOCX/PDF convenience editions and platform/CMS integration have not been produced.
 
