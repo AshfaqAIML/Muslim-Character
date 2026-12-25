@@ -2,7 +2,7 @@
 
 **Title:** Education and Work Transitions: Strengths-Based Family Decision Support  
 **Urdu:** تعلیمی اور پیشہ ورانہ راستوں کی طرف منتقلی: صلاحیتوں پر مبنی خاندانی فیصلہ سازی  
-**Version:** 0.1 owner-directed working draft  
+**Version:** 0.2 pedagogically expanded working draft  
 **Outline:** D-OUTLINE v1.1  
 **Status:** DRAFT-AUTHORIZED for D07 working-package preparation only; formal outline approval and publication remain pending.
 
@@ -37,3 +37,10 @@ Both SVGs were rendered at 1600 × 1120 with Inkscape and visually inspected. Th
 ## Release gates
 
 Career/education counselling, vocational, higher-education, disability-inclusion, labour-market/evidence, Urdu and accessibility reviewers remain unassigned. Dynamic portal and local service details require rechecking before each delivery. DOCX/PDF review exports, platform integration, owner approval, specialist source verification and publication remain pending.
+
+
+## Course C teaching-unit alignment retrofit — 25 December 2026
+
+D07 has been expanded to v0.2 under the Course D [Chapter Development and Teaching Standard](../CHAPTER-DEVELOPMENT-STANDARD.md). The learner manuscript now includes additional structured teaching, claim-analysis examples, a fictional case laboratory, two practical activities, a reusable Pathway Evidence Dossier, self-assessment and expanded glossary. The instructor key includes a 110-minute lesson plan, outcome-to-evidence map, model response and 40-point rubric.
+
+The original two SVG assets remain embedded. Their prior Inkscape render/visual inspection record remains valid. The retrofit does not change the source verification state: no source is VERIFIED-FOR-SCOPE, reviewers remain unassigned, and formal approval, DOCX/PDF, platform and publication gates remain open.
