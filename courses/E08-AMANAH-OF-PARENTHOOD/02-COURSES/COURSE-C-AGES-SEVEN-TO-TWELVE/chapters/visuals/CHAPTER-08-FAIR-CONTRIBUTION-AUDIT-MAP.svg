@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100">
+<defs>
+  <style>
+    .bg{fill:#f7f8fa}.title{font-family:'Noto Nastaliq Urdu','Noto Sans Arabic',sans-serif;font-size:48px;font-weight:700;fill:#162235}
+    .sub{font-family:'Noto Sans',sans-serif;font-size:24px;fill:#455468}.head{font-family:'Noto Sans',sans-serif;font-size:28px;font-weight:700;fill:#17253b}
+    .urdu{font-family:'Noto Nastaliq Urdu','Noto Sans Arabic',sans-serif;font-size:30px;fill:#17253b}.body{font-family:'Noto Nastaliq Urdu','Noto Sans Arabic',sans-serif;font-size:24px;fill:#35445a}
+    .small{font-family:'Noto Sans',sans-serif;font-size:20px;fill:#516176}.card{fill:#fff;stroke:#d6dde6;stroke-width:2}.band{fill:#e9eef5}
+    .line{stroke:#8191a6;stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round}.circle{fill:#203b5e}
+  </style>
+</defs>
+<rect class="bg" x="0" y="0" width="1600" height="1100"/>
+<text class="title" x="800" y="90" text-anchor="middle" direction="rtl">گھریلو تعاون کا منصفانہ جائزہ</text>
+<text class="sub" x="800" y="135" text-anchor="middle">THE FAIR CONTRIBUTION AUDIT · C08</text>
+<rect class="band" x="150" y="180" width="1300" height="100" rx="20"/>
+<text class="urdu" x="800" y="222" text-anchor="middle" direction="rtl">پہلا سوال: کیا کام بچے کی تربیت ہے یا بالغ کی ذمہ داری کی منتقلی؟</text>
+<text class="small" x="800" y="257" text-anchor="middle">Clarify the purpose before assigning a task.</text>
+<path class="line" d="M800 280 V330 M800 330 H240 V365 M800 330 V365 M800 330 H1360 V365"/>
+<!-- four pillars -->
+<rect class="card" x="80" y="365" width="340" height="355" rx="22"/>
+<circle class="circle" cx="250" cy="415" r="29"/><text x="250" y="425" text-anchor="middle" font-family="Noto Sans" font-size="27" font-weight="700" fill="#fff">F</text>
+<text class="head" x="250" y="475" text-anchor="middle">FAMILY PURPOSE</text>
+<text class="urdu" x="250" y="535" text-anchor="middle" direction="rtl">خاندانی مقصد</text>
+<text class="body" x="250" y="590" text-anchor="middle" direction="rtl">یہ کام کیوں ضروری ہے؟</text>
+<text class="body" x="250" y="632" text-anchor="middle" direction="rtl">کیا مقصد سیکھنا ہے یا</text>
+<text class="body" x="250" y="674" text-anchor="middle" direction="rtl">بالغ کا بوجھ ہٹانا؟</text>
+<rect class="card" x="460" y="365" width="340" height="355" rx="22"/>
+<circle class="circle" cx="630" cy="415" r="29"/><text x="630" y="425" text-anchor="middle" font-family="Noto Sans" font-size="27" font-weight="700" fill="#fff">A</text>
+<text class="head" x="630" y="475" text-anchor="middle">ABILITY &amp; ACCESS</text>
+<text class="urdu" x="630" y="535" text-anchor="middle" direction="rtl">صلاحیت اور رسائی</text>
+<text class="body" x="630" y="590" text-anchor="middle" direction="rtl">کیا کام محفوظ اور قابلِ</text>
+<text class="body" x="630" y="632" text-anchor="middle" direction="rtl">رسائی ہے؟ تربیت اور</text>
+<text class="body" x="630" y="674" text-anchor="middle" direction="rtl">مدد کس طرح ملے گی؟</text>
+<rect class="card" x="840" y="365" width="340" height="355" rx="22"/>
+<circle class="circle" cx="1010" cy="415" r="29"/><text x="1010" y="425" text-anchor="middle" font-family="Noto Sans" font-size="27" font-weight="700" fill="#fff">I</text>
+<text class="head" x="1010" y="475" text-anchor="middle">IMPACT</text>
+<text class="urdu" x="1010" y="535" text-anchor="middle" direction="rtl">بچے پر اثر</text>
+<text class="body" x="1010" y="590" text-anchor="middle" direction="rtl">تعلیم، نیند، کھیل، آرام</text>
+<text class="body" x="1010" y="632" text-anchor="middle" direction="rtl">اور صحت متاثر تو نہیں؟</text>
+<text class="body" x="1010" y="674" text-anchor="middle" direction="rtl">بوجھ کس پر جمع ہے؟</text>
+<rect class="card" x="1220" y="365" width="300" height="355" rx="22"/>
+<circle class="circle" cx="1370" cy="415" r="29"/><text x="1370" y="425" text-anchor="middle" font-family="Noto Sans" font-size="27" font-weight="700" fill="#fff">R</text>
+<text class="head" x="1370" y="475" text-anchor="middle">ROLES &amp; REVIEW</text>
+<text class="urdu" x="1370" y="535" text-anchor="middle" direction="rtl">کردار اور جائزہ</text>
+<text class="body" x="1370" y="590" text-anchor="middle" direction="rtl">آخری جواب دہی کس بالغ</text>
+<text class="body" x="1370" y="632" text-anchor="middle" direction="rtl">کی ہے؟ بچے کی رائے اور</text>
+<text class="body" x="1370" y="674" text-anchor="middle" direction="rtl">جائزے کی تاریخ کیا ہے؟</text>
+<!-- convergence -->
+<path class="line" d="M250 720 V780 H800 M630 720 V780 M1010 720 V780 M1370 720 V780 H800 V820"/>
+<rect x="300" y="820" width="1000" height="145" rx="24" fill="#203b5e"/>
+<text x="800" y="875" text-anchor="middle" font-family="Noto Nastaliq Urdu,Noto Sans Arabic,sans-serif" font-size="36" font-weight="700" fill="#fff" direction="rtl">منصفانہ منصوبہ = بچے کی مناسب شرکت + بالغ کی واضح ذمہ داری</text>
+<text x="800" y="923" text-anchor="middle" font-family="Noto Sans,sans-serif" font-size="23" fill="#e8eef6">SAFE · SUPPORTED · VOLUNTARY IN VOICE · REVIEWED</text>
+<text class="small" x="800" y="1030" text-anchor="middle">C08 working diagram · not a legal test, clinical screening tool or universal chore chart</text>
+</svg>
