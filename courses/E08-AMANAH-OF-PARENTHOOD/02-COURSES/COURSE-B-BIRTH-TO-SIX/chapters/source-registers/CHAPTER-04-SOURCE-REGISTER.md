@@ -193,7 +193,8 @@
 | C4 | Universal participation and targeted, coordinated family-centred support are complementary for children with developmental delays/disabilities. | B04-S05, B04-S06, B04-S13 | Disability-inclusion specialist and WHO 2026 brief full-text review |
 | C5 | Communication includes more than spoken words | B04-S08, B04-S09 | Speech-language specialist review |
 | C6 | Family-centred and culturally/linguistically responsive support matters | B04-S07, B04-S08 | Urdu and local-context review |
-| C7 | Structured caregiver skills programmes differ from informal activity design | B04-S10 | Full toolkit and local service-route review |\n| C8 | India has distinct national early-years frameworks for birth–3 and 3–6 within the Anganwadi/Poshan Bhi Padhai context. | B04-S14 | Review the full Navchetana/Aadharshila documents and verify local implementation before making service claims |
+| C7 | Structured caregiver skills programmes differ from informal activity design | B04-S10 | Full toolkit and local service-route review |
+| C8 | India has distinct national early-years frameworks for birth–3 and 3–6 within the Anganwadi/Poshan Bhi Padhai context. | B04-S14 | Review the full Navchetana/Aadharshila documents and verify local implementation before making service claims |
 
 ## Review requirements
 
@@ -206,7 +207,9 @@
 
 ## Outstanding verification checklist
 
-- [ ] Retrieve and audit the full WHO 2020 guideline and evidence annex directly.\n- [ ] Read the full WHO/UNICEF 2026 disability-inclusive nurturing-care thematic brief.\n- [ ] Review the full Navchetana (birth–3) and Aadharshila (3–6) frameworks before reproducing any specific activity or sequence.
+- [ ] Retrieve and audit the full WHO 2020 guideline and evidence annex directly.
+- [ ] Read the full WHO/UNICEF 2026 disability-inclusive nurturing-care thematic brief.
+- [ ] Review the full Navchetana (birth–3) and Aadharshila (3–6) frameworks before reproducing any specific activity or sequence.
 - [ ] Read the full 2026 scoping review and assess methods, settings and limitations.
 - [ ] Recheck exact current versions of dynamic ASHA portal pages before publication.
 - [ ] Inspect the full WHO Caregiver Skills Training manual before describing any programme activity.
