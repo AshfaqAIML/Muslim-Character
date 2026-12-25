@@ -100,3 +100,40 @@ No reviewer names, appointments or approvals are recorded.
 - Reviewer appointments: none recorded.
 - Course C outline: revised draft; formal approval pending.
 - Publication: NOT APPROVED.
+
+
+---
+
+## v0.2 — تازہ سرکاری ماخذ، helpline audit اور حدود
+
+**Research check:** 25 دسمبر 2026۔ اس اضافے میں موجودہ official pages کو دوبارہ دیکھا گیا۔ یہ research collation ہے، قانونی رائے یا specialist sign-off نہیں۔
+
+| ID | Source | متعلقہ مواد | استعمال اور حیثیت |
+|---|---|---|---|
+| C05-P06 | National Commission for Protection of Child Rights (NCPCR) / Press Information Bureau, Ministry of Women and Child Development. **Public comments invited on draft child-safety guidelines for social media and gaming platforms**, 19 December 2026. Official release: https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2351929&lang=2&reg=48 | PIB states that the NCPCR draft “Guidelines on the Responsible, Safe and Age-Appropriate Use of Social Media and Gaming Platforms by Children” was placed in the public domain on 18 December 2026; comments invited through 20 January 2027. Release identifies draft themes including cyberbullying, grooming, privacy, reporting, child-friendly tools and parent/school responsibilities. | TEXT-COLLATED from official PIB release, 25 Dec 2026. **Draft/public consultation only**, not final or binding guidelines. Do not state proposed platform settings, timelines or duties as currently enforceable rules. Recheck status after the consultation closes. |
+| C05-P07 | Ministry of Women and Child Development, Government of India. **Child Helpline 1098**, current official page: https://www.wcd.gov.in/child/child-helpline | Ministry describes Child Helpline under Mission Vatsalya, coordinated with State and District functionaries and integrated with ERSS-112; page states 24x7 control-room/unit arrangements and implementation across States/UTs. | TEXT-COLLATED from current Ministry page accessed 25 Dec 2026. This identifies a child-support channel; local response and case suitability should be checked with relevant State/UT or district functionaries. Not every peer disagreement requires a helpline call. |
+| C05-P08 | National Cyber Crime Reporting Portal, Government of India. **Filing a Complaint / portal help and helpline information**: https://cybercrime.gov.in/Webform/crmcondi.aspx and https://cybercrime.gov.in/Webform/FAQ.aspx | Portal says it receives cybercrime complaints, including complaints focused on women and children; identifies 112 for emergencies and states Cyber Crime Helpline 1930 for financial cyber fraud on its current official content. | LOCATED-ONLINE/TEXT-COLLATED from current portal search excerpts, 25 Dec 2026. Categories and contact details may change. Crucial distinction: do not present 1930 as a general bullying/cyberbullying or child-protection helpline. Do not classify the incident as a crime in this chapter. |
+| C05-P09 | Ministry of Education, Department of School Education & Literacy. **Guidelines on School Safety and Security — 2021; PIB clarification**, 23 August 2024: https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=2048042&lang=2&reg=48 | Ministry describes the 2021 guidance as advisory and states States/UTs may adapt or modify it to local requirements; it covers safety accountability, reporting, support/counselling and safe environments. | TEXT-COLLATED against the official PIB release. Retain existing C05-P02 cross-reference; do not call the central guidelines a single uniform notified process for every State/UT and school. |
+
+### Updated claim-to-source mapping
+
+| Claim / teaching boundary | Source | Limitation |
+|---|---|---|
+| NCPCR draft of December 2026 discusses digital safety, cyberbullying and platform responsibilities. | C05-P06 | Draft only; public consultation deadline 20 January 2027 at the time of research. Proposed terms are not final operative law. |
+| Child Helpline 1098 is run under Mission Vatsalya and integrated with ERSS-112. | C05-P07 | Do not infer the correct response for every school-level incident; local/State/UT response remains a verification task. |
+| 112 is the emergency response contact listed by the cybercrime portal. | C05-P08 | Use only for emergency response; the chapter does not give a local police procedure. |
+| 1930 is currently associated with financial cyber fraud on the official portal. | C05-P08 | Do not call it a general peer-harm, bullying or child counselling helpline. |
+| School safety guidance may need State/UT adaptation. | C05-P09 | Any current J&K or school-board-specific route requires separate official verification. |
+
+### Source reconciliation — helpline wording
+
+The 19 December 2026 PIB release about the NCPCR draft mentions Child Helpline 1098 and Cyber Crime Helpline 1930 in its appeal to children. The current National Cyber Crime Reporting Portal describes 1930 specifically as a financial cyber-fraud helpline, while its pages separately list 112 for emergencies and provide online cybercrime complaint channels. Therefore C05 does **not** direct families to call 1930 for every instance of cyberbullying. The applicable portal category or official child-protection/police route must be verified for the actual circumstances.
+
+### Open verification tasks
+
+1. NCPCR bullying-guidelines page-image checks for the previously inaccessible PDF pages 21, 24 and 27 remain open.
+2. NCPCR social-media/gaming draft should be rechecked after the 20 January 2027 consultation deadline; do not pre-empt finalisation.
+3. Current Jammu and Kashmir child-protection and school safeguarding response procedures have not been independently mapped in this chapter.
+4. Exact current platform reporting procedures and National Cyber Crime Reporting Portal categories require a fresh check whenever operational instructions are published.
+5. Statutory references inside the NCPCR 2024 PDF are not carried into this chapter as legal advice; legal review is still required before any statutory process is added.
+6. No source is VERIFIED-FOR-SCOPE. No school safeguarding, child-protection, legal, inclusion or Urdu specialist has been appointed.
