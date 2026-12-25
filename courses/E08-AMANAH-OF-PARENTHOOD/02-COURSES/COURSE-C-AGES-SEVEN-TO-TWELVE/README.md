@@ -5,7 +5,7 @@
 **Proposed size:** 8 chapters · approximately 20 guided hours (planning estimate only).  
 **Outline revision:** C-OUTLINE v1.1.  
 **Status:** revised outline draft; curriculum-owner and specialist approval pending.  
-**Manuscript status:** C01 has a limited owner-directed working-draft authorisation dated 25 December 2026; C02–C08 remain on production hold. Course C outline and specialist approvals remain pending.
+**Manuscript status:** C01 v0.1 learner manuscript, instructor answer key, preliminary source register and two SVG assets are committed on main under the limited owner direction of 25 December 2026. DOCX/PDF review exports have not yet been generated. C02–C08 remain on production hold; Course C outline and specialist approvals remain pending.
 
 ## Purpose
 
@@ -52,4 +52,15 @@ Required review includes inclusive education, educational psychology, school lea
 
 ## Production gate
 
-C-OUTLINE v1.1 is not approved. The curriculum owner must approve the scope, prerequisites, title, outcomes and assessments, and named reviewers must be assigned before source collation and learner-manuscript production. No learner manuscript, instructor key or chapter visual is claimed as complete.
+C-OUTLINE v1.1 is not approved. The curriculum owner must approve the scope, prerequisites, title, outcomes and assessments, and named reviewers must be assigned before source collation and learner-manuscript production. C01 has a limited draft package only; it is not approved or publishable. DOCX/PDF exports, specialist review, source verification and accessibility sign-off remain outstanding. No C02–C08 manuscript, instructor key or visual is authorised.
+
+
+## C01 working-package index
+
+- [Learner manuscript](chapters/CHAPTER-01-STRENGTHS-BASED-OBSERVATION.md)
+- [Instructor answer key](chapters/answer-keys/CHAPTER-01-INSTRUCTOR-ANSWER-KEY.md)
+- [Source register](chapters/source-registers/CHAPTER-01-SOURCE-REGISTER.md)
+- [Visual 1 — Observation cycle](chapters/visuals/CHAPTER-01-STRENGTHS-BASED-OBSERVATION-CYCLE.svg)
+- [Visual 2 — Observation and assessment boundary](chapters/visuals/CHAPTER-01-OBSERVATION-TO-ASSESSMENT-BOUNDARY.svg)
+
+**Production status:** Both SVGs were rendered at 1600 × 1100 using Inkscape and visually inspected for Urdu shaping, contrast, label placement and clipping. DOCX/PDF review exports have not been created. Human specialist and Urdu review remain pending.
