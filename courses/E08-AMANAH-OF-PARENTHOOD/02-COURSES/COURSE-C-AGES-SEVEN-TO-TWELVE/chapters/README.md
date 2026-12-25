@@ -12,7 +12,7 @@
 | C01 | Strengths-Based Observation: Individual Learning Needs and Support Decisions | v0.2 expanded teaching package committed | DRAFT-AUTHORIZED only; review pending |
 | C02 | Difficult Questions and Moral Dialogue: A Parent Facilitation Laboratory | v0.2 expanded teaching package committed | DRAFT-AUTHORIZED only; review pending |
 | C03 | Parent–School Partnership: Learning Support, Communication and Follow-Through | v0.2 expanded teaching package committed | DRAFT-AUTHORIZED only; review pending |
-| C04 | Family Routine Improvement: Boundaries, Repair and Consistent Follow-Through | v0.1 package committed | DRAFT-AUTHORIZED only; review pending |
+| C04 | Family Routine Improvement: Boundaries, Repair and Consistent Follow-Through | v0.2 expanded teaching package committed | DRAFT-AUTHORIZED only; review pending |
 | C05 | Responding to Peer Harm: Parent–School Coordination and Child Inclusion | v0.1 package committed | DRAFT-AUTHORIZED only; review pending |
 | C06 | Family Health Routines: Food Literacy, Movement, Rest and Body Respect | v0.1 package committed | DRAFT-AUTHORIZED only; review pending |
 | C07 | Family Media Agreements: Privacy, Platform Literacy and Growing Autonomy | v0.1 package committed | DRAFT-AUTHORIZED only; review pending |
