@@ -88,7 +88,7 @@ For each decision, record the decision-maker, role/authority, date, outline vers
 | D05 | Sustaining Belonging: Parent Support for Identity, Faith and Mentorship | DRAFT-AUTHORIZED (owner direction, 25 Dec 2026; draft only) | Qualified Sunni Hanafi/Ahl-e-Sunnat scholar; adolescent/family-development psychologist; youth-mentoring specialist; safeguarding; J&K/India legal reviewer; Urdu/Arabic |
 | D06 | Relationship and Safeguarding Concerns: Parent Response, Consent and Referral | DRAFT-AUTHORIZED (owner direction, 25 Dec 2026; draft only) | Safeguarding/child-protection professional; qualified India/J&K legal professional; adolescent-health professional; trauma-informed social worker; privacy reviewer; Urdu/accessibility |
 | D07 | Education and Work Transitions: Strengths-Based Family Decision Support | DRAFT-AUTHORIZED (owner direction, 25 Dec 2026; draft only) | School/career counsellor; vocational/skills specialist; higher-education/admissions advisor; disability/employment inclusion reviewer; labour-market/evidence researcher; Urdu/accessibility |
-| D08 | Adolescent Digital Autonomy: Privacy, AI Content and Family Agreements | PENDING | Digital-safety/AI-literacy specialist; adolescent-development educator; safeguarding; Urdu |
+| D08 | Adolescent Digital Autonomy: Privacy, AI Content and Family Agreements | DRAFT-AUTHORIZED (owner direction, 25 Dec 2026; limited teaching-unit package only) | Digital-safety/AI-literacy specialist; adolescent-development educator; safeguarding; Urdu |
 | D09 | Supported Decision-Making: Autonomy, Money and Family Risk | PENDING | Financial-capability educator; disability/inclusion specialist; legal reviewer; safeguarding; Urdu |
 | D10 | Parent–Adult Child Partnership: Boundaries, Consultation and Family Transition | PENDING | Family-systems educator; adult-development specialist; qualified Islamic scholar; Urdu |
 
@@ -288,3 +288,14 @@ This is **DRAFT-AUTHORIZED**, not formal outline approval. E-OUTLINE v1.1 remain
 ## E03 v0.2 teaching-unit alignment direction — 25 December 2026
 
 The curriculum owner requested that Course E learner content be generated to the instructional depth and architecture used in Course C. E03 was therefore expanded from its initial v0.1 draft to a v0.2 teaching unit using the Course E Chapter Development Standard. The same limited DRAFT-AUTHORIZED scope remains: learner chapter, separate instructor guide, preliminary source dossier, pending-work record and two SVG working assets. This expansion is not formal outline approval, source-plan acceptance, reviewer appointment, source certification, scholarly/clinical approval or publication permission. E01 and E02 remain v0.1 working drafts requiring pedagogical retrofit. E04–E08 must use the standard from their first full drafts.
+
+
+## D08 owner direction — 25 December 2026
+
+The curriculum owner directed that Course D's already-generated chapter be brought into alignment with the teaching-unit architecture used in Course C, and that the next chapter be generated to the same visual and pedagogical standard. This direction authorises a limited D07 pedagogical retrofit and a D08 working package only. D08 is therefore recorded as **DRAFT-AUTHORIZED** for this limited work; it is not formal approval of D-OUTLINE v1.1.
+
+The Course D [Chapter Development and Teaching Standard](../02-COURSES/COURSE-D-ADOLESCENCE-TO-ADULTHOOD/CHAPTER-DEVELOPMENT-STANDARD.md) now controls the structure of these packages. D07 must be expanded with a full teaching sequence, worked examples, case laboratory, learner activities, reusable tools, self-assessment, glossary, paired embedded SVGs and a complete instructor guide/rubric. D08 must be authored to the same standard from its first full draft.
+
+D08 scope remains limited to adolescent digital autonomy, privacy, AI-generated and manipulated content, source verification, consent, proportionate parental oversight and family agreements. It must not repeat C05's foundational digital-risk lesson or D05's broad digital-ethics content. No spyware, covert surveillance, forensic investigation, legal advice or guarantee of harm prevention is authorised. Current legal/platform claims require dated primary sources and qualified review.
+
+This direction does not approve the Course D outline, accept a source plan, appoint named reviewers, certify sources, waive specialist/Urdu/accessibility review or authorise platform integration or publication. D09–D10 remain PENDING.
