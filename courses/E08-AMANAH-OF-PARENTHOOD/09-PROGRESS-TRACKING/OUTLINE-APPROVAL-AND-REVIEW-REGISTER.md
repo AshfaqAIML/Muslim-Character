@@ -98,7 +98,7 @@ For each decision, record the decision-maker, role/authority, date, outline vers
 
 | Chapter | Proposed subject | Owner decision | Specialist roles required before manuscript |
 |---|---|---|---|
-| E01 | Researching Jewish Family Education: Text, Interpretation, Practice and Evidence | PENDING | Jewish-studies method specialist; comparative-religion educator; Islamic comparative-method reviewer; Urdu |
+| E01 | Researching Jewish Family Education: Text, Interpretation, Practice and Evidence | DRAFT-AUTHORIZED (owner direction, 25 Dec 2026; v0.1 working package only) | Jewish-studies/textual method specialist; comparative-religion educator; Islamic comparative-method reviewer; research-methods specialist; Urdu/English |
 | E02 | Jewish Texts and Community Diversity in Family Education | PENDING | Jewish textual/rabbinic studies specialist; community-context reviewer; comparative-method reviewer; Urdu |
 | E03 | Pregnancy and Birth in Selected Jewish Sources and Communities | PENDING | Jewish-studies/rabbinic specialist; maternal-health professional; community-context reviewer; Urdu |
 | E04 | Home, Ritual and Early Childhood Learning in Selected Jewish Contexts | PENDING | Jewish-studies specialist; early-childhood educator; community-context reviewer; Urdu |
@@ -235,3 +235,10 @@ The curriculum owner directed continuation to Course D Chapter 04 through the in
 ## D05 limited working-draft direction — 25 December 2026
 
 The curriculum owner directed continuation to Course D Chapter 05 through the instruction “nxt” after D04. This authorises preparation of the D05 v0.1 Urdu-first learner manuscript, instructor answer key, preliminary source dossier and two SVG working assets only. It does not approve D-OUTLINE v1.1, accept the source plan, appoint reviewers, provide scholarly/legal/safeguarding sign-off or permit publication. D05 is a belonging and mentorship case laboratory, not a repeat identity/peer-pressure lesson. Required qualified Sunni Hanafi/Ahl-e-Sunnat scholarship, adolescent/family-development, youth-mentoring, safeguarding, current J&K/India legal and Urdu/Arabic/accessibility review remains unassigned. No source is VERIFIED-FOR-SCOPE.
+
+
+## E01 limited working-draft direction — 25 December 2026
+
+The curriculum owner directed the start and continuation of Course E Chapter 01 after its initial pre-production research package. This authorises preparation of the E01 v0.1 Urdu-first learner manuscript, separate instructor answer key, preliminary chapter-specific source register and two original SVG working assets only.
+
+This is **DRAFT-AUTHORIZED**, not formal outline approval. E-OUTLINE v1.1 remains unapproved; the source plan is not accepted; no qualified reviewer is appointed by this decision; no source is VERIFIED-FOR-SCOPE; and no scholarly, religious, comparative-method, language, accessibility or publication approval is implied. The required Jewish-studies/textual, comparative-method, research-methods and Urdu/English reviewers remain unassigned. Community-context review is required for every community-specific claim. E02–E08 remain PENDING.
