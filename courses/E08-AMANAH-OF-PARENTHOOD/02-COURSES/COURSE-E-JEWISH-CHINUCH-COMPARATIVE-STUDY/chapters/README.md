@@ -65,7 +65,7 @@ All E chapters follow [CHAPTER-DEVELOPMENT-STANDARD.md](../CHAPTER-DEVELOPMENT-S
 
 E01–E03 are DRAFT-AUTHORIZED v0.2; E04–E08 are DRAFT-AUTHORIZED v0.1. All eight are limited working packages only; none has formal outline, scholarly or publication approval. The owner register records 8/8 limited draft directions, 0/8 formal outline approvals and 0 publication approvals. No chapter source is VERIFIED-FOR-SCOPE; named specialist appointments, accepted source plans, primary-text/translation collation, research appraisal, Urdu/English review, independent accessibility review, platform integration and publication approval remain open.
 
-The [Course E consolidated package audit](`../../../09-PROGRESS-TRACKING/COURSE-E-CONSOLIDATED-AUDIT-2026-12-25.md`) records the cross-chapter findings. In particular, E05 needs a substantial depth retrofit; E04, E05 and E08 need their two indexed SVGs embedded in the learner manuscript; and E05/E06 still require internal SVG rendering and inspection.
+The [Course E consolidated package audit](../../../09-PROGRESS-TRACKING/COURSE-E-CONSOLIDATED-AUDIT-2026-12-25.md) records the cross-chapter findings. E05 needs a substantial depth retrofit; E05 and E08 still need their two indexed SVGs embedded in the learner manuscripts; and E05/E06 still require internal SVG rendering and inspection. Post-audit remediation (25 December 2026): E04's two indexed SVGs have now been embedded in its learner manuscript with alt text and Urdu captions.
 
 
 ## E01 v0.2 teaching-unit retrofit — 25 December 2026
