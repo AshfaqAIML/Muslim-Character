@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1120" viewBox="0 0 1600 1120" role="img" aria-labelledby="title desc">
+<title id="title">حدود پر باہمی گفتگو کا چکر</title>
+<desc id="desc">A seven-step Urdu conversation cycle: prepare, hear both perspectives, clarify the issue, agree boundaries and support, record unresolved issues, decide next steps, and set a review date.</desc>
+<defs><style>
+.bg{fill:#f5f7fa}.navy{fill:#17324d}.card{fill:#fff;stroke:#b8c8d6;stroke-width:3}.soft{fill:#e8f0f6;stroke:#bdccd8;stroke-width:2}
+.h1{font-family:'Noto Nastaliq Urdu','Noto Naskh Arabic',sans-serif;font-size:42px;font-weight:700;fill:#fff;text-anchor:middle}
+.sub{font-family:'Noto Naskh Arabic',sans-serif;font-size:23px;fill:#e6eef5;text-anchor:middle}
+.head{font-family:'Noto Nastaliq Urdu','Noto Naskh Arabic',sans-serif;font-size:28px;font-weight:700;fill:#17324d;text-anchor:end}
+.body{font-family:'Noto Naskh Arabic',sans-serif;font-size:21px;fill:#2b3c4d;text-anchor:end}
+.num{fill:#17324d}.nt{font:700 24px Arial;fill:#fff;text-anchor:middle}
+.foot{font-family:'Noto Naskh Arabic',sans-serif;font-size:23px;fill:#17324d;text-anchor:middle}
+</style></defs>
+<rect class="bg" width="1600" height="1120"/><rect class="navy" width="1600" height="150"/>
+<text class="h1" x="800" y="72">حدود پر باہمی گفتگو کا چکر</text>
+<text class="sub" x="800" y="118">مقصد حکم دینا نہیں — واضح، محفوظ اور قابلِ نظرثانی اتفاق</text>
+<g>
+<rect class="card" x="65" y="205" width="700" height="165" rx="22"/>
+<circle class="num" cx="705" cy="245" r="27"/><text class="nt" x="705" y="253">1</text>
+<text class="head" x="665" y="295">تیاری کریں</text>
+<text class="body" x="665" y="335">ایک موضوع، مناسب وقت اور محفوظ ماحول منتخب کریں۔</text>
+<rect class="card" x="835" y="205" width="700" height="165" rx="22"/>
+<circle class="num" cx="1475" cy="245" r="27"/><text class="nt" x="1475" y="253">2</text>
+<text class="head" x="1435" y="295">دونوں کی بات سنیں</text>
+<text class="body" x="1435" y="335">بالغ اولاد کی ترجیح اور والدین کی ضرورت سمجھیں۔</text>
+<rect class="card" x="65" y="415" width="700" height="165" rx="22"/>
+<circle class="num" cx="705" cy="455" r="27"/><text class="nt" x="705" y="463">3</text>
+<text class="head" x="665" y="505">اصل مسئلہ واضح کریں</text>
+<text class="body" x="665" y="545">ذاتی معاملہ، مشترکہ اثر اور نامعلوم باتیں الگ کریں۔</text>
+<rect class="card" x="835" y="415" width="700" height="165" rx="22"/>
+<circle class="num" cx="1475" cy="455" r="27"/><text class="nt" x="1475" y="463">4</text>
+<text class="head" x="1435" y="505">حدود اور مدد طے کریں</text>
+<text class="body" x="1435" y="545">کیا نجی ہے، کیا مشترک ہے، کس مدد پر اتفاق ہے؟</text>
+<rect class="card" x="65" y="625" width="700" height="165" rx="22"/>
+<circle class="num" cx="705" cy="665" r="27"/><text class="nt" x="705" y="673">5</text>
+<text class="head" x="665" y="715">اختلاف لکھیں</text>
+<text class="body" x="665" y="755">غیر حل شدہ بات کو تسلیم کریں؛ زبردستی اتفاق نہ لیں۔</text>
+<rect class="card" x="835" y="625" width="700" height="165" rx="22"/>
+<circle class="num" cx="1475" cy="665" r="27"/><text class="nt" x="1475" y="673">6</text>
+<text class="head" x="1435" y="715">اگلا قدم طے کریں</text>
+<text class="body" x="1435" y="755">کون کیا کرے گا، کس وقت تک، اور کس مدد کے ساتھ؟</text>
+</g>
+<rect class="soft" x="250" y="850" width="1100" height="165" rx="24"/>
+<circle class="num" cx="1280" cy="890" r="27"/><text class="nt" x="1280" y="898">7</text>
+<text class="head" x="1230" y="945">نظرثانی کی تاریخ طے کریں</text>
+<text class="body" x="1230" y="985">حالات بدلیں تو agreement بھی باہمی گفتگو سے بدل سکتا ہے۔</text>
+<text class="foot" x="800" y="1080">اگر رابطہ غیر محفوظ ہو تو عام مشترکہ meeting لازم نہ بنائیں۔</text>
+</svg>
