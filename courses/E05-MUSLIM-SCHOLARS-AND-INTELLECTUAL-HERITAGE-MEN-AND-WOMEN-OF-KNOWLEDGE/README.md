@@ -2,7 +2,7 @@
 
 **School E — Islamic Civilisation, Leadership and the Future** · Permanent course ID E05
 
-This is the E05 course workspace. First working manuscript packages exist for Chapters 01–18; Chapter 19 remains at the outline stage. No chapter has been approved or published as final teaching material.
+This is the E05 course workspace. First working manuscript packages exist for Chapters 01–19. All course chapters now have a working package; review and approval gates remain open. No chapter has been approved or published as final teaching material.
 
 ## Documents
 - [Manuscript production progress](PROGRESS-AND-MANUSCRIPT-STATUS.md)
@@ -15,7 +15,7 @@ This is the E05 course workspace. First working manuscript packages exist for Ch
 - Core textbook: *The Builders of Muslim Knowledge: Scholars, Educators, Thinkers and Spiritual Authorities*
 - Planned volumes: 3 · Planned chapters: 19
 - Target age: 13–25 · Prerequisites: A06, E01 and E02
-- Status: **Initial manuscript packages generated — Chapters 01–18 of 19; review gates open**
+- Status: **Initial manuscript packages generated — Chapters 01–19 of 19; review gates open**
 
 ## Generated working chapters
 - [Chapter 01 — The Concept of Islamic Scholarship](books/VOLUME-01/chapters/CHAPTER-01-THE-CONCEPT-OF-ISLAMIC-SCHOLARSHIP/README.md)
@@ -42,6 +42,11 @@ This is the E05 course workspace. First working manuscript packages exist for Ch
 - [Chapter 16 — Imam Ahmad Raza Khan and the South Asian Ahl-e-Sunnat Tradition](books/VOLUME-03/chapters/CHAPTER-16-IMAM-AHMAD-RAZA-KHAN-AND-THE-SOUTH-ASIAN-AHL-E-SUNNAT-TRADITION/README.md) — 12 Urdu-first lessons, expanded reading edition, instructor guide, separate answer key, 30 preliminary source leads (all UNVERIFIED) and two accessible SVG diagrams. All review gates remain open.
 - [Chapter 17 — Muslim Scholars and Educational Institutions](books/VOLUME-03/chapters/CHAPTER-17-MUSLIM-SCHOLARS-AND-EDUCATIONAL-INSTITUTIONS/README.md) — 12 Urdu-first lessons, expanded reading edition, instructor guide, separate answer key, 30 preliminary source leads (all UNVERIFIED) and two accessible SVG diagrams. All review gates remain open.
 - [Chapter 18 — Scholarship, Disagreement and Intellectual Humility](books/VOLUME-03/chapters/CHAPTER-18-SCHOLARSHIP-DISAGREEMENT-AND-INTELLECTUAL-HUMILITY/README.md) — 12 Urdu-first lessons, expanded reading edition, instructor guide, separate answer key, 30 preliminary source leads (all UNVERIFIED) and two accessible SVG diagrams. All review gates remain open.
+- [Chapter 19 — The Responsibilities of Contemporary Muslim Scholars](books/VOLUME-03/chapters/CHAPTER-19-RESPONSIBILITIES-OF-CONTEMPORARY-MUSLIM-SCHOLARS/README.md) — 12 Urdu-first lessons, expanded reading edition, instructor guide, separate answer key, 30 preliminary source leads (all UNVERIFIED; selected hadith text pages inspected online, edition/takhrij review pending) and two accessible SVG diagrams. All review gates remain open.
+
+## Manuscript-production status
+
+All 19 chapters now have initial working packages. This does not mean that any chapter is approved, scholarly verified or publication-ready. See [Manuscript production progress](PROGRESS-AND-MANUSCRIPT-STATUS.md) for open review gates.
 
 ## How to write a chapter here
 1. Read the course architecture for boundaries and the overlap register.

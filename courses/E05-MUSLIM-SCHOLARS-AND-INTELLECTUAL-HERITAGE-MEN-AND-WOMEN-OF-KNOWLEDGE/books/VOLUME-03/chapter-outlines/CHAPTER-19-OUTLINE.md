@@ -9,9 +9,9 @@
 - **Volume:** III
 - **Chapter Number:** 19
 - **Target Learner:** 13–25
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Working package generated — review pending
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: Initial working package generated.** The chapter exists as an initial Urdu-first manuscript package and is the final chapter of E05. Nothing has been reviewed or approved by qualified scholars; source verification, hadith takhrij, language review and publication gates remain open.
 
 ## Chapter Purpose
 
@@ -95,6 +95,12 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 - Educational review: Not started
 - Editorial review: Not started
 - Publication: Not started
+
+## Generated Package
+
+- [Chapter README and file inventory](../chapters/CHAPTER-19-RESPONSIBILITIES-OF-CONTEMPORARY-MUSLIM-SCHOLARS/README.md)
+- [Expanded reading edition](../chapters/CHAPTER-19-RESPONSIBILITIES-OF-CONTEMPORARY-MUSLIM-SCHOLARS/EXPANDED-READING-EDITION.md)
+- [Preliminary source register](../chapters/CHAPTER-19-RESPONSIBILITIES-OF-CONTEMPORARY-MUSLIM-SCHOLARS/SOURCE-REGISTER.md) — all 30 entries UNVERIFIED
 
 ## Editorial Notes
 

@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: First working packages generated for Chapters 14–18; Chapter 19 remains outline-only.** No manuscript in this volume has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: First working packages generated for Chapters 14–19; all six Volume III chapters have working packages.** No manuscript in this volume has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
 
 ## Book Identity
 
@@ -50,7 +50,7 @@ Chapter titles are carried verbatim from the Master Curriculum Catalogue v1.0 an
 - [Chapter 16 — Imam Ahmad Raza Khan and the South Asian Ahl-e-Sunnat Tradition](chapters/CHAPTER-16-IMAM-AHMAD-RAZA-KHAN-AND-THE-SOUTH-ASIAN-AHL-E-SUNNAT-TRADITION/README.md): first 12-lesson working package generated; 30 preliminary references all UNVERIFIED; two accessible SVGs linked in the expanded reading edition. Formal scholarly, editorial, educational, language, visual, document-production and publication review remain pending.
 - [Chapter 17 — Muslim Scholars and Educational Institutions](chapters/CHAPTER-17-MUSLIM-SCHOLARS-AND-EDUCATIONAL-INSTITUTIONS/README.md): first 12-lesson working package generated; 30 preliminary references all UNVERIFIED; two accessible SVGs linked in the expanded reading edition. Formal scholarly, editorial, educational, language, visual, document-production and publication review remain pending.
 - [Chapter 18 — Scholarship, Disagreement and Intellectual Humility](chapters/CHAPTER-18-SCHOLARSHIP-DISAGREEMENT-AND-INTELLECTUAL-HUMILITY/README.md): first 12-lesson working package generated; 30 preliminary references all UNVERIFIED; two accessible SVGs linked in the expanded reading edition. Formal scholarly, editorial, educational, language, visual, document-production and publication review remain pending.
-- Chapter 19 remains at the outline stage.
+- [Chapter 19 — The Responsibilities of Contemporary Muslim Scholars](chapters/CHAPTER-19-RESPONSIBILITIES-OF-CONTEMPORARY-MUSLIM-SCHOLARS/README.md): first 12-lesson working package generated; 30 preliminary references all UNVERIFIED (selected hadith text pages inspected online; full takhrij and print-edition verification remain pending); two accessible SVGs linked in the expanded reading edition. Formal scholarly, editorial, educational, language, visual, document-production and publication review remain pending.
 
 ## Source and Reference Requirements
 

@@ -14,7 +14,7 @@ approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogu
 - **Target age:** 13–25
 - **Prerequisites:** A06, E01 and E02
 - **Primary discipline:** Islamic intellectual history and biographies
-- **Course status:** First working manuscript packages generated for Chapters 01–18; scholarly, educational, language and publication reviews remain pending
+- **Course status:** First working manuscript packages generated for Chapters 01–19; scholarly, educational, language and publication reviews remain pending
 
 ## Course Description
 
@@ -91,7 +91,7 @@ Full dependency and overlap register: [MASTER-COURSE-AND-BOOK-ARCHITECTURE_v1.0.
 - Chapter 16 — Imam Ahmad Raza Khan and the South Asian Ahl-e-Sunnat Tradition: working package generated (12 Urdu-first lessons, expanded reading edition, instructor guide, separate answer key, 30 preliminary references (all UNVERIFIED) and two accessible SVGs linked in the expanded edition). Source collation, scholarly/educational review and visual QA remain pending.
 - Chapter 17 — Muslim Scholars and Educational Institutions: working package generated (12 Urdu-first lessons, expanded reading edition, instructor guide, separate answer key, 30 preliminary references (all UNVERIFIED) and two accessible SVGs linked in the expanded edition). Source collation, scholarly/educational review and visual QA remain pending.
 - Chapter 18 — Scholarship, Disagreement and Intellectual Humility: working package generated (12 Urdu-first lessons, expanded reading edition, instructor guide, separate answer key, 30 preliminary references (all UNVERIFIED) and two accessible SVGs linked in the expanded edition). Source collation, scholarly/educational review and visual QA remain pending.
-- Chapter 19: planning outline only; not generated.
+- Chapter 19 — The Responsibilities of Contemporary Muslim Scholars: working package generated (12 Urdu-first lessons, expanded reading edition, instructor guide, separate answer key, 30 preliminary references (all UNVERIFIED; hadith text pages inspected as initial online leads) and two accessible SVGs linked in the expanded reading edition). Source collation, scholarly/educational review, hadith takhrij and visual QA remain pending.
 - No chapter is approved or publication-ready. See [PROGRESS-AND-MANUSCRIPT-STATUS.md](PROGRESS-AND-MANUSCRIPT-STATUS.md).
 
 ## Review Requirements Before Any Manuscript
