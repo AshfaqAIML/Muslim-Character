@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1040" role="img" aria-labelledby="title desc">
+<title id="title">عالم اور کمیونٹی کا باہمی عہد</title>
+<desc id="desc">دو طرفہ عہد کا نقشہ: کمیونٹی علماء کو وسائل، عزت، علمی آزادی اور محفوظ ماحول دے؛ علماء خدمت، درست رہنمائی، رازداری اور جواب دہی دیں۔ درمیان میں شفافیت، safeguarding، منصفانہ شکایت اور نظرثانی کے مشترک اصول؛ نیچے اگلی نسل کے لیے علم کی ترسیل۔</desc>
+<defs><style>
+.h1{font:700 42px "Noto Naskh Arabic","Noto Sans Arabic",sans-serif;fill:#172b4d}
+.sub{font:500 22px "Noto Naskh Arabic","Noto Sans Arabic",sans-serif;fill:#52627a}
+.en{font:700 23px Arial,sans-serif;fill:#17324f}
+.ur{font:600 28px "Noto Naskh Arabic","Noto Sans Arabic",sans-serif;fill:#223b5b}
+.sm{font:500 20px "Noto Naskh Arabic","Noto Sans Arabic",sans-serif;fill:#52627a}
+</style>
+<marker id="arrow" markerWidth="12" markerHeight="12" refX="8" refY="6" orient="auto"><path d="M0 0L10 6L0 12Z" fill="#7188a4"/></marker>
+</defs>
+<rect width="1500" height="1040" fill="#f4f7fb"/>
+<text x="750" y="78" text-anchor="middle" class="h1" direction="rtl" unicode-bidi="plaintext">عالم اور کمیونٹی کا باہمی عہد</text>
+<text x="750" y="120" text-anchor="middle" class="sub" direction="rtl" unicode-bidi="plaintext">احترام اور جواب دہی — دونوں طرف لازم</text>
+<g>
+<rect x="70" y="185" width="590" height="340" rx="28" fill="#fff" stroke="#c7d4e3" stroke-width="3"/>
+<rect x="70" y="185" width="590" height="14" rx="7" fill="#2c638f"/>
+<text x="365" y="255" text-anchor="middle" class="en">Community commitments</text>
+<text x="365" y="315" text-anchor="middle" class="ur" direction="rtl" unicode-bidi="plaintext">کمیونٹی کے فرائض</text>
+<text x="365" y="375" text-anchor="middle" class="sm" direction="rtl" unicode-bidi="plaintext">علماء کے لیے وسائل اور محفوظ ماحول</text>
+<text x="365" y="420" text-anchor="middle" class="sm" direction="rtl" unicode-bidi="plaintext">عزت اور علمی آزادی</text>
+<text x="365" y="465" text-anchor="middle" class="sm" direction="rtl" unicode-bidi="plaintext">سوال اور اختلاف کی گنجائش</text>
+</g>
+<g>
+<rect x="840" y="185" width="590" height="340" rx="28" fill="#fff" stroke="#c7d4e3" stroke-width="3"/>
+<rect x="840" y="185" width="590" height="14" rx="7" fill="#5b806d"/>
+<text x="1135" y="255" text-anchor="middle" class="en">Scholar commitments</text>
+<text x="1135" y="315" text-anchor="middle" class="ur" direction="rtl" unicode-bidi="plaintext">عالم کے فرائض</text>
+<text x="1135" y="375" text-anchor="middle" class="sm" direction="rtl" unicode-bidi="plaintext">درست رہنمائی اور عوامی خدمت</text>
+<text x="1135" y="420" text-anchor="middle" class="sm" direction="rtl" unicode-bidi="plaintext">رازداری اور علمی امانت</text>
+<text x="1135" y="465" text-anchor="middle" class="sm" direction="rtl" unicode-bidi="plaintext">غلطی پر اصلاح اور جواب دہی</text>
+</g>
+<g stroke="#7188a4" stroke-width="5" fill="none" marker-end="url(#arrow)">
+<path d="M660 350H820"/><path d="M840 430H680"/>
+</g>
+<rect x="490" y="555" width="520" height="110" rx="25" fill="#203f63"/>
+<text x="750" y="600" text-anchor="middle" fill="#fff" font-family="Arial" font-size="24" font-weight="700">Shared safeguards</text>
+<text x="750" y="638" text-anchor="middle" fill="#fff" font-family="Noto Naskh Arabic, sans-serif" font-size="26" direction="rtl" unicode-bidi="plaintext">شفافیت · حفاظت · منصفانہ شکایت</text>
+<g stroke="#7188a4" stroke-width="4" fill="none"><path d="M365 525V555H490"/><path d="M1135 525V555H1010"/><path d="M750 665V710"/></g>
+<rect x="110" y="710" width="1280" height="190" rx="28" fill="#e7eef6" stroke="#c7d4e3" stroke-width="2"/>
+<text x="750" y="770" text-anchor="middle" class="h1" direction="rtl" unicode-bidi="plaintext">اگلی نسل کے لیے عہد</text>
+<text x="750" y="825" text-anchor="middle" class="ur" direction="rtl" unicode-bidi="plaintext">علم سیکھیں — تحقیق کریں — امانت سے پہنچائیں — خدمت کریں</text>
+<text x="750" y="865" text-anchor="middle" class="sm" direction="rtl" unicode-bidi="plaintext">استاد کی رہنمائی، طالب علم کی محنت اور محفوظ رسائی</text>
+<rect x="70" y="950" width="1360" height="55" rx="18" fill="#dce7f1"/>
+<text x="750" y="987" text-anchor="middle" class="ur" direction="rtl" unicode-bidi="plaintext">عہد یک طرفہ اطاعت نہیں؛ باہمی امانت اور جواب دہی ہے۔</text>
+</svg>

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1040" role="img" aria-labelledby="title desc">
+<title id="title">معاصر عالم کے فرائض کا چارٹر</title>
+<desc id="desc">پانچ ذمہ داریوں کا نقشہ: روایت میں رسوخ، زمانے کی فہم، فتویٰ و ابلاغ میں امانت، اخلاقی جرأت کے ساتھ حکمت، اور خدمت و جواب دہی۔</desc>
+<defs><style>
+.h1{font:700 42px "Noto Naskh Arabic","Noto Sans Arabic",sans-serif;fill:#172b4d}
+.sub{font:500 22px "Noto Naskh Arabic","Noto Sans Arabic",sans-serif;fill:#52627a}
+.en{font:700 22px Arial,sans-serif;fill:#17324f}
+.ur{font:600 29px "Noto Naskh Arabic","Noto Sans Arabic",sans-serif;fill:#223b5b}
+.sm{font:500 20px "Noto Naskh Arabic","Noto Sans Arabic",sans-serif;fill:#52627a}
+</style></defs>
+<rect width="1500" height="1040" fill="#f4f7fb"/>
+<text x="750" y="78" text-anchor="middle" class="h1" direction="rtl" unicode-bidi="plaintext">معاصر عالم کے فرائض</text>
+<text x="750" y="120" text-anchor="middle" class="sub" direction="rtl" unicode-bidi="plaintext">علم ایک امانت ہے — اختیار کے ساتھ ذمہ داری بھی آتی ہے</text>
+<rect x="475" y="165" width="550" height="88" rx="24" fill="#203f63"/>
+<text x="750" y="220" text-anchor="middle" fill="#fff" font-family="Arial" font-size="26" font-weight="700">Knowledge · Trust · Service</text>
+<g>
+<rect x="55" y="315" width="430" height="255" rx="24" fill="#fff" stroke="#c7d4e3" stroke-width="3"/>
+<rect x="55" y="315" width="430" height="13" rx="6" fill="#2c638f"/>
+<text x="270" y="390" text-anchor="middle" class="en">01 · Tradition</text>
+<text x="270" y="452" text-anchor="middle" class="ur" direction="rtl" unicode-bidi="plaintext">روایت میں رسوخ</text>
+<text x="270" y="505" text-anchor="middle" class="sm" direction="rtl" unicode-bidi="plaintext">متون، اصول اور تاریخ</text>
+<text x="270" y="540" text-anchor="middle" class="sm" direction="rtl" unicode-bidi="plaintext">ماخذی دیانت اور تحقیق</text>
+</g>
+<g>
+<rect x="535" y="315" width="430" height="255" rx="24" fill="#fff" stroke="#c7d4e3" stroke-width="3"/>
+<rect x="535" y="315" width="430" height="13" rx="6" fill="#5b806d"/>
+<text x="750" y="390" text-anchor="middle" class="en">02 · Present realities</text>
+<text x="750" y="452" text-anchor="middle" class="ur" direction="rtl" unicode-bidi="plaintext">زمانے کی فہم</text>
+<text x="750" y="505" text-anchor="middle" class="sm" direction="rtl" unicode-bidi="plaintext">نئے سوال اور حقائق</text>
+<text x="750" y="540" text-anchor="middle" class="sm" direction="rtl" unicode-bidi="plaintext">ماہرین سے مشاورت</text>
+</g>
+<g>
+<rect x="1015" y="315" width="430" height="255" rx="24" fill="#fff" stroke="#c7d4e3" stroke-width="3"/>
+<rect x="1015" y="315" width="430" height="13" rx="6" fill="#9b7b45"/>
+<text x="1230" y="390" text-anchor="middle" class="en">03 · Fatwa & communication</text>
+<text x="1230" y="452" text-anchor="middle" class="ur" direction="rtl" unicode-bidi="plaintext">فتویٰ اور ابلاغ</text>
+<text x="1230" y="505" text-anchor="middle" class="sm" direction="rtl" unicode-bidi="plaintext">اہلیت، سیاق اور رازداری</text>
+<text x="1230" y="540" text-anchor="middle" class="sm" direction="rtl" unicode-bidi="plaintext">درست نسبت اور تصحیح</text>
+</g>
+<g>
+<rect x="295" y="645" width="430" height="255" rx="24" fill="#fff" stroke="#c7d4e3" stroke-width="3"/>
+<rect x="295" y="645" width="430" height="13" rx="6" fill="#755f91"/>
+<text x="510" y="720" text-anchor="middle" class="en">04 · Courage & wisdom</text>
+<text x="510" y="782" text-anchor="middle" class="ur" direction="rtl" unicode-bidi="plaintext">جرأت اور حکمت</text>
+<text x="510" y="835" text-anchor="middle" class="sm" direction="rtl" unicode-bidi="plaintext">حق بات، درست وقت</text>
+<text x="510" y="870" text-anchor="middle" class="sm" direction="rtl" unicode-bidi="plaintext">تناسب اور انصاف</text>
+</g>
+<g>
+<rect x="775" y="645" width="430" height="255" rx="24" fill="#fff" stroke="#c7d4e3" stroke-width="3"/>
+<rect x="775" y="645" width="430" height="13" rx="6" fill="#2c638f"/>
+<text x="990" y="720" text-anchor="middle" class="en">05 · Service & accountability</text>
+<text x="990" y="782" text-anchor="middle" class="ur" direction="rtl" unicode-bidi="plaintext">خدمت اور جواب دہی</text>
+<text x="990" y="835" text-anchor="middle" class="sm" direction="rtl" unicode-bidi="plaintext">رسائی، حفاظت اور شفافیت</text>
+<text x="990" y="870" text-anchor="middle" class="sm" direction="rtl" unicode-bidi="plaintext">غلطی پر اصلاح</text>
+</g>
+<rect x="55" y="950" width="1390" height="55" rx="18" fill="#e2ebf4"/>
+<text x="750" y="987" text-anchor="middle" class="ur" direction="rtl" unicode-bidi="plaintext">علمی منصب: غیر محدود اختیار نہیں، ذمہ دارانہ خدمت۔</text>
+</svg>
