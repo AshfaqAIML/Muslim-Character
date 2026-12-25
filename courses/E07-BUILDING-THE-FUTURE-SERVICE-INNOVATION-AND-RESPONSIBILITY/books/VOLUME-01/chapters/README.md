@@ -242,3 +242,17 @@
 **Chapter status:** Initial Urdu-first editorial working draft. All source-register entries remain UNVERIFIED; scholarly, educational, safeguarding, language, visual, accessibility and publication reviews remain open. Both SVGs are embedded in the learner manuscript; both passed XML parsing, native-size Inkscape rendering and visual inspection. Responsive browser, print and accessibility QA remain open.
 
 The official chapter numbers and titles remain controlled by the Master Curriculum Catalogue v1.0. The three-Part grouping and Volume I allocation remain the D-04 and D-03 proposals respectively; this index does not approve either.
+
+## Chapter 08 — Poverty Reduction and Social Welfare
+
+- [Chapter package README](CHAPTER-08-README.md)
+- [Learner manuscript](CHAPTER-08-POVERTY-REDUCTION-AND-SOCIAL-WELFARE.md)
+- [Instructor answer key](answer-keys/CHAPTER-08-ANSWER-KEY.md)
+- [Preliminary source register](source-registers/CHAPTER-08-SOURCE-REGISTER.md)
+- [Poverty-reduction toolkit map SVG](visuals/CHAPTER-08-POVERTY-REDUCTION-TOOLKIT-MAP.svg)
+- [Programme study sheet SVG](visuals/CHAPTER-08-PROGRAMME-STUDY-SHEET.svg)
+- [Pending-work checklist](pending-work/CHAPTER-08-PENDING-WORK.md)
+- [Controlling chapter outline](../chapter-outlines/CHAPTER-08-OUTLINE.md)
+- [First-pass review and QA record](reviews/CHAPTER-08-REVIEW-AND-QA.md)
+
+**Chapter status:** First-pass outline/package review recorded 25 December 2026; manuscript remains unapproved. All religious and modern source entries remain UNVERIFIED. Financial/fiqh, legal, development, humanitarian, educational, safeguarding, Urdu, SVG rendering, accessibility, DOCX/PDF, LMS/CMS and publication gates remain open. SVG XML/native/browser/print visual QA has not been completed.
