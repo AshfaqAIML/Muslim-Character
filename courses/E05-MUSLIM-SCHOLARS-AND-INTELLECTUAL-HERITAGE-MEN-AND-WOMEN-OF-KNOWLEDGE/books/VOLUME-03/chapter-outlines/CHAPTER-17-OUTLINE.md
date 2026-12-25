@@ -9,9 +9,9 @@
 - **Volume:** III
 - **Chapter Number:** 17
 - **Target Learner:** 13–25
-- **Chapter Status:** Planned — Outline Only
+- **Chapter Status:** Working manuscript package generated
 
-**Status: Planned — architecture and outline only.** No manuscript exists for this book. Nothing on this page has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
+**Status: First working manuscript package generated.** The package contains 12 Urdu-first lessons, an expanded reading edition, teaching materials, a 30-entry preliminary source register (all UNVERIFIED) and two SVG learning diagrams. Nothing on this page or in the package has been reviewed or approved by qualified scholars; religious quotations appear only as references to be researched and verified during manuscript development.
 
 ## Chapter Purpose
 
@@ -89,12 +89,21 @@ All visuals non-depictive of Allah, the Prophets, angels or the unseen; original
 
 ## Future Chapter Development
 
-- Full manuscript: Not started
-- Source collation: Not started
-- Scholarly review: Not started
-- Educational review: Not started
-- Editorial review: Not started
-- Publication: Not started
+- Working manuscript package: Generated (12 lessons and supporting files)
+- Source collation: Pending; all 30 source entries remain UNVERIFIED
+- Scholarly review: Pending
+- Educational review: Pending
+- Editorial review and Urdu proofreading: Pending
+- SVG browser/RTL/mobile/print QA: Pending
+- DOCX/PDF production and LMS/CMS integration: Pending
+- Publication: Not approved
+
+## Generated Manuscript Package
+
+- [Chapter package README](../chapters/CHAPTER-17-MUSLIM-SCHOLARS-AND-EDUCATIONAL-INSTITUTIONS/README.md)
+- [Expanded reading edition](../chapters/CHAPTER-17-MUSLIM-SCHOLARS-AND-EDUCATIONAL-INSTITUTIONS/EXPANDED-READING-EDITION.md)
+- [Instructor guide](../chapters/CHAPTER-17-MUSLIM-SCHOLARS-AND-EDUCATIONAL-INSTITUTIONS/INSTRUCTOR-GUIDE.md)
+- [Source register](../chapters/CHAPTER-17-MUSLIM-SCHOLARS-AND-EDUCATIONAL-INSTITUTIONS/SOURCE-REGISTER.md) — all entries UNVERIFIED
 
 ## Editorial Notes
 
