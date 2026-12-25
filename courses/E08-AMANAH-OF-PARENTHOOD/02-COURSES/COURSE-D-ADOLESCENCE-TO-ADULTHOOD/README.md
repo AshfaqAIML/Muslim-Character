@@ -50,7 +50,7 @@ The D01 working-draft direction is not formal approval of D-OUTLINE v1.1. It doe
 | Chapter | Working package | Status |
 |---|---|---|
 | 01 | [Learner manuscript](chapters/CHAPTER-01-SUPPORTING-DEVELOPMENTAL-VARIATION.md) · [Instructor key](chapters/answer-keys/CHAPTER-01-INSTRUCTOR-ANSWER-KEY.md) · [Source register](chapters/source-registers/CHAPTER-01-SOURCE-REGISTER.md) | v0.1 working draft; internal SVG render QA complete; external review pending |
-| 02 | [Learner manuscript](chapters/CHAPTER-02-BIOLOGICAL-PUBERTY-FIQH-BULUGH-AND-CIVIL-STATUS.md) · [Instructor key](chapters/answer-keys/CHAPTER-02-INSTRUCTOR-ANSWER-KEY.md) · [Source register](chapters/source-registers/CHAPTER-02-SOURCE-REGISTER.md) · [Pending work](chapters/CHAPTER-02-PENDING-WORK.md) | v0.1 working draft; internal SVG render QA pending; legal, fiqh and specialist review pending |
+| 02 | [Learner manuscript](chapters/CHAPTER-02-BIOLOGICAL-PUBERTY-FIQH-BULUGH-AND-CIVIL-STATUS.md) · [Instructor key](chapters/answer-keys/CHAPTER-02-INSTRUCTOR-ANSWER-KEY.md) · [Source register](chapters/source-registers/CHAPTER-02-SOURCE-REGISTER.md) · [Pending work](chapters/CHAPTER-02-PENDING-WORK.md) | v0.1 working draft; both SVGs rendered at 1600 × 1120 and visually inspected; legal, fiqh, external accessibility/Urdu and specialist review pending |
 | 03–10 | No learner packages | Not started; remain on hold |
 
 D02 preserves the existing C05-04 UNVERIFIED status for Hanafi age/sign questions; it contains no threshold, personal calculation or individual ruling. Its legal illustration is limited to a dated Jammu and Kashmir adaptation/case context and requires official-copy and legal review.
@@ -71,4 +71,4 @@ Required review includes qualified Sunni Hanafi/Ahl-e-Sunnat scholarship, adoles
 
 ## Production gate
 
-D-OUTLINE v1.1 remains formally unapproved. D01 and D02 are limited owner-directed working packages only. D02 source verification, official court-copy collation, named reviewer appointments, external accessibility/Urdu review, DOCX/PDF exports, platform integration and publication approval remain pending. Chapters 03–10 remain on hold. The working drafts do not authorise clinical/legal advice, unsupervised religious instruction or public release.
+D-OUTLINE v1.1 remains formally unapproved. D01 and D02 are limited owner-directed working packages only. D02 source verification, official court-copy collation, named reviewer appointments, external accessibility/Urdu review, DOCX/PDF exports, platform integration and publication approval remain pending. Both D02 SVGs passed internal production render QA; this is not external accessibility approval. Chapters 03–10 remain on hold. The working drafts do not authorise clinical/legal advice, unsupervised religious instruction or public release.
