@@ -174,6 +174,6 @@
 - **B01-S02:** WHO, *Essential newborn care* (living topic page; accessed 25 December 2026).
 - **B01-S03:** National Health Mission, *Samagra Shishu Bal Swasthya Karyakram (SSBSK): Operational Guidelines 2026*.
 - **B01-S04:** National Health Mission, SSBSK programme and guidelines listing (accessed 25 December 2026).
-- **B01-S05:** WHO, *Newborns: improving survival and well-being* (living fact sheet; accessed 25 December 2026).
+- **B01-S05:** WHO, *Newborns: improving survival and well-being* (living fact sheet; accessed 25 December 2026).\n- **B01-S08:** National Health Mission, *Samagra Shishu Bal Swasthya Karyakram (SSBSK)* programme page (updated 14 December 2026; accessed 25 December 2026).
 
 **Editorial note:** Sources are preliminary research leads and do not yet carry “VERIFIED-FOR-SCOPE” status. See the chapter source register for exact links, limits, unresolved checks and review requirements.
