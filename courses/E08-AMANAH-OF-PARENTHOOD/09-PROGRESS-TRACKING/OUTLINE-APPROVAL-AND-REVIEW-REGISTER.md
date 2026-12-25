@@ -3,7 +3,7 @@
 **Revision under review:** A–E chapter outlines v1.1  
 **Current status:** NOT SUBMITTED FOR FORMAL APPROVAL  
 **Decision authority:** Programme/curriculum owner  
-**Rule:** A drafted or internally audited outline is not an approved outline. Do not begin learner-manuscript production from an entry until its owner decision is recorded as APPROVED, the required specialist roles are assigned, and the source-collation plan is accepted.
+**Rule:** A drafted or internally audited outline is not an approved outline. The default is no learner-manuscript production while an entry is PENDING, HOLD or CHANGES-REQUIRED. A narrow owner direction may be recorded as DRAFT-AUTHORIZED for a limited v0.1 working package only; this does not approve the outline, accept the source plan, appoint reviewers or permit publication. Full progression beyond that limited draft still requires APPROVED status, assigned specialist roles and an accepted source-collation plan.
 
 ## Decision codes
 
@@ -51,7 +51,7 @@ For each decision, record the decision-maker, role/authority, date, outline vers
 
 | Chapter | Proposed subject | Owner decision | Specialist roles required before manuscript |
 |---|---|---|---|
-| B01 | Newborn Transition at Home: Guidance Appraisal and Caregiver Handover | PENDING | Neonatal/paediatric professional; health-literacy educator; safeguarding; Urdu |
+| B01 | Newborn Transition at Home: Guidance Appraisal and Caregiver Handover | DRAFT-AUTHORIZED (owner direction, 25 Dec 2026; draft only) | Neonatal/paediatric professional; registered midwife/maternal-newborn practitioner; health-literacy educator; safeguarding/privacy; accessibility; Urdu |
 | B02 | Postpartum Follow-Through: Maternal Recovery Support and Service Navigation | PENDING | Maternal-health professional; perinatal mental-health professional; safeguarding; Urdu |
 | B03 | Infant Feeding Information: Responsive, Non-Coercive Family Support | PENDING | Infant-feeding/lactation professional; paediatric professional; safeguarding; Urdu |
 | B04 | Responsive Interaction in Practice: Evidence, Inclusion and Caregiver Adaptation | PENDING | Early-childhood development specialist; inclusive-education specialist; evidence reviewer; Urdu |
@@ -183,3 +183,8 @@ The curriculum owner directed continuation to A06 through the instruction “nxt
 ## Chapter-specific owner decision log
 
 - **25 December 2026 — Course C, C01 only:** The curriculum owner instructed “MOVE TO C 01 CH 1”. Recorded as `DRAFT-AUTHORIZED` for source collation and working-draft preparation of C01 only. This does not approve Course C outline v1.1, the wider programme architecture, any source as `VERIFIED-FOR-SCOPE`, specialist review, or publication. C02–C08 remain `PENDING`. Required reviewers for C01 remain unappointed.
+
+
+## B01 limited working-draft direction — 25 December 2026
+
+The curriculum owner directed “move to B CH 1”. This authorises preparation of the B01 v0.1 learner manuscript, instructor answer key, preliminary source register and two SVG working assets only. It is not formal outline approval, source-plan acceptance, reviewer appointment, clinical sign-off or publication permission. The required paediatric/neonatal, maternal-newborn, health-literacy, safeguarding/privacy, accessibility and Urdu reviewers remain unassigned. The SSBSK 2026 PDF schedule inconsistencies and inaccessible page-image review are documented in the source register; no exact local visit timetable is taught. No source is VERIFIED-FOR-SCOPE.
