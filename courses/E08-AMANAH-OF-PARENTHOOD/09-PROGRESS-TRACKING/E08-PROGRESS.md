@@ -2,7 +2,7 @@
 
 **Last updated:** 25 December 2026  
 **Branch:** main  
-**State:** architecture created; C03/C04/C05 overlap desk audit complete; Courses A–E outline v1.1 revisions drafted (42/42); limited working drafts are owner-authorized for A01–A07, B01–B02, C01 and D01–D02 only; no formal outline approvals or named reviewer appointments recorded.  
+**State:** architecture created; C03/C04/C05 overlap desk audit complete; Courses A–E outline v1.1 revisions drafted (42/42); limited working drafts are owner-authorized for A01–A07, B01–B02, C01–C02 and D01–D02 only; no formal outline approvals or named reviewer appointments recorded.  
 **Permanent catalogue status:** pending owner approval.
 
 ## Architecture inventory
@@ -16,8 +16,8 @@
 | Specialist pathway READMEs | 3 | 3 | Draft |
 | Source-register categories | 7 | 7 | Research leads only; verification pending |
 | Assessment/worksheet templates | 5 | 5 | Draft |
-| Visual standards | 1 | 1 | Draft; A01–A07, B01–B02 and D01 each have two separate SVG sources; D01 rendered at 1600 × 1120 and visually inspected; external review pending |
-| Instructor resource framework | 1 | 1 | Draft; A01–A07, B01–B02, C01 and D01 instructor answer keys created, review pending |
+| Visual standards | 1 | 1 | Draft; A01–A07, B01–B02, C01–C02 and D01 each have two separate SVG sources; D01 rendered at 1600 × 1120 and visually inspected; external review pending |
+| Instructor resource framework | 1 | 1 | Draft; A01–A07, B01–B02, C01–C02 and D01 instructor answer keys created, review pending |
 | Scholarly review framework | 2 | 2 | Framework and reviewer matrix present; appointments pending |
 | Progress / decision records | 4 | 6 | Includes approval and reviewer-assignment registers |
 
@@ -27,12 +27,12 @@
 |---|---:|---:|---:|---:|---:|
 | A — Preconception and Pregnancy | 8 | 8 | 0 | 7 (A01–A07 v0.1) | 0 |
 | B — Birth to Six | 8 | 8 | 0 | 2 (B01–B02 v0.1) | 0 |
-| C — Ages Seven to Twelve | 8 | 8 | 0 | 1 (C01 v0.1) | 0 |
+| C — Ages Seven to Twelve | 8 | 8 | 0 | 2 (C01–C02 v0.1) | 0 |
 | D — Adolescence to Adulthood | 10 | 10 | 0 | 2 (D01–D02 v0.1) | 0 |
 | E — Jewish Chinuch Comparative Study | 8 | 8 | 0 | 0 | 0 |
-| **Total** | **42** | **42** | **0** | **12** | **0** |
+| **Total** | **42** | **42** | **0** | **13** | **0** |
 
-A revised outline draft is not formal approval. A01–A07, B01–B02, C01 and D01–D02 are the only chapters with owner-directed working manuscripts; their formal outline decisions remain DRAFT-AUTHORIZED (not APPROVED). The other 30 chapter-level owner decisions remain PENDING; none of the 42 outlines is formally APPROVED.
+A revised outline draft is not formal approval. A01–A07, B01–B02, C01–C02 and D01–D02 are the only chapters with owner-directed working manuscripts; their formal outline decisions remain DRAFT-AUTHORIZED (not APPROVED). The other 29 chapter-level owner decisions remain PENDING; none of the 42 outlines is formally APPROVED.
 
 ## Review and approval state
 
@@ -42,7 +42,7 @@ A revised outline draft is not formal approval. A01–A07, B01–B02, C01 and D0
 | C03/C04/C05 overlap desk audit | COMPLETE; owner acceptance pending |
 | Course A–E v1.1 outline revisions | DRAFTED; owner approval pending |
 | Programme-level decisions | PENDING |
-| Chapter-level owner decisions | 30 PENDING; 12 DRAFT-AUTHORIZED; 0 APPROVED |
+| Chapter-level owner decisions | 29 PENDING; 13 DRAFT-AUTHORIZED; 0 APPROVED |
 | Named reviewer appointments | UNASSIGNED |
 | Qur'an / tafsir / Hadith / historical source collation | OPEN |
 | Hanafi/Ahl-e-Sunnat scholarly review | OPEN |
@@ -119,3 +119,5 @@ A01–A07, B01–B02, C01 and D01–D02 have specific owner directions to prepar
 - 25 December 2026 — B02 diagram render QA completed. Both SVGs parsed successfully as XML and rendered at 1600 × 1120 with Inkscape; the handover-loop and service-navigation map were visually inspected with no visible clipping or overlap. External Urdu/accessibility review and formal visual approval remain pending.
 
 - 25 December 2026 — B02 source-register update added the WHO 2025 compilation of WHO-approved maternal-health recommendations (postnatal care section), strengthening support for continuity, individualised contact planning and the boundary between screening and referral/diagnosis. No source is VERIFIED-FOR-SCOPE; specialist review and final claim-level reconciliation remain open.
+
+- 25 December 2026 — owner directed the next Course C working package with the instruction “nxt” following C01. C02 v0.1 learner manuscript, instructor answer key, preliminary source register and two SVG assets committed to main under DRAFT-AUTHORIZED status for C02 only. Religious references (Qur'an 16:125, 17:53, 20:44; Sahih al-Bukhari 6038) and UNICEF, UN CRC and peer-reviewed dialogue sources were collated with explicit scope limits. Both SVGs rendered at 1600 × 1100 with Inkscape and visually inspected. DOCX/PDF exports, specialist religious/child-development/safeguarding/Urdu review, source verification and publication approval remain pending.
