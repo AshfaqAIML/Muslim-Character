@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1120" viewBox="0 0 1600 1120" role="img" aria-labelledby="title desc">
+  <title id="title">جسمانی بلوغت، طبی جائزہ، فقہی بلوغ اور شہری قانون کے الگ دائرے</title>
+  <desc id="desc">چار الگ مگر متعلقہ دائرے: جسمانی اور حیاتیاتی نشوونما، طبی جائزہ، فقہی بلوغ، اور شہری قانونی حیثیت۔ ہر دائرے کے لیے متعلقہ ماہر الگ ہے۔ نیچے یاد دہانی: ایک دائرے کا جواب دوسرے کا متبادل نہیں۔</desc>
+  <defs>
+    <style>
+      .bg{fill:#fbfaf6}.ink{fill:#1d2a23}.muted{fill:#55614f}
+      .card{fill:#fff;stroke:#8da696;stroke-width:3}.core{fill:#1f3a30;stroke:#b08a3e;stroke-width:4}
+      .head{font:700 38px 'Noto Nastaliq Urdu','Noto Naskh Arabic',serif;fill:#1d2a23}
+      .sub{font:22px Arial,sans-serif;fill:#55614f}
+      .urdu{font:700 29px 'Noto Nastaliq Urdu','Noto Naskh Arabic',serif;fill:#1d2a23}
+      .small{font:24px 'Noto Nastaliq Urdu','Noto Naskh Arabic',serif;fill:#55614f}
+      .eng{font:18px Arial,sans-serif;fill:#55614f}
+      .coret{font:700 31px 'Noto Nastaliq Urdu','Noto Naskh Arabic',serif;fill:#fff}
+      .coree{font:20px Arial,sans-serif;fill:#e8eee9}
+      .foot{font:700 26px 'Noto Nastaliq Urdu','Noto Naskh Arabic',serif;fill:#1f3a30}
+    </style>
+  </defs>
+  <rect class="bg" width="1600" height="1120"/>
+  <text x="800" y="78" text-anchor="middle" class="head" direction="rtl">ایک سوال، چار الگ علمی دائرے</text>
+  <text x="800" y="119" text-anchor="middle" class="sub">Biological development · Clinical assessment · Fiqh · Civil law</text>
+
+  <rect class="card" x="110" y="205" width="625" height="300" rx="24"/>
+  <text class="urdu" x="422" y="278" text-anchor="middle" direction="rtl">جسمانی / حیاتیاتی بلوغت</text>
+  <text class="eng" x="422" y="315" text-anchor="middle">Biological puberty</text>
+  <text class="small" x="422" y="385" text-anchor="middle" direction="rtl">جسم کی نشوونمائی تبدیلیاں</text>
+  <text class="eng" x="422" y="427" text-anchor="middle">Developmental process; timing varies</text>
+  <text class="small" x="422" y="472" text-anchor="middle" direction="rtl">ماخذ: مستند طبی معلومات</text>
+
+  <rect class="card" x="865" y="205" width="625" height="300" rx="24"/>
+  <text class="urdu" x="1177" y="278" text-anchor="middle" direction="rtl">طبی جائزہ</text>
+  <text class="eng" x="1177" y="315" text-anchor="middle">Clinical assessment</text>
+  <text class="small" x="1177" y="385" text-anchor="middle" direction="rtl">صحت سے متعلق مخصوص سوال</text>
+  <text class="eng" x="1177" y="427" text-anchor="middle">Health concern or clinical question</text>
+  <text class="small" x="1177" y="472" text-anchor="middle" direction="rtl">متعلقہ معالج</text>
+
+  <rect class="card" x="110" y="590" width="625" height="300" rx="24"/>
+  <text class="urdu" x="422" y="665" text-anchor="middle" direction="rtl">فقہی بلوغ</text>
+  <text class="eng" x="422" y="702" text-anchor="middle">Fiqh bulūgh</text>
+  <text class="small" x="422" y="770" text-anchor="middle" direction="rtl">فقہ کی مخصوص اصطلاح اور اصول</text>
+  <text class="eng" x="422" y="812" text-anchor="middle">Text, school, edition and qualified review</text>
+  <text class="small" x="422" y="857" text-anchor="middle" direction="rtl">اہل حنفی عالم / مفتی</text>
+
+  <rect class="card" x="865" y="590" width="625" height="300" rx="24"/>
+  <text class="urdu" x="1177" y="665" text-anchor="middle" direction="rtl">شہری قانونی حیثیت</text>
+  <text class="eng" x="1177" y="702" text-anchor="middle">Civil legal status</text>
+  <text class="small" x="1177" y="770" text-anchor="middle" direction="rtl">قانون، مقام، تاریخ اور مخصوص معاملہ</text>
+  <text class="eng" x="1177" y="812" text-anchor="middle">Jurisdiction · statute · amendments · case law</text>
+  <text class="small" x="1177" y="857" text-anchor="middle" direction="rtl">اہل قانونی پیشہ ور</text>
+
+  <rect x="385" y="935" width="830" height="120" rx="22" class="core"/>
+  <text x="800" y="985" text-anchor="middle" class="coret" direction="rtl">ایک دائرے کا جواب دوسرے کا متبادل نہیں</text>
+  <text x="800" y="1022" text-anchor="middle" class="coree">Keep the question, source and expert in the correct domain</text>
+</svg>
