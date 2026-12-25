@@ -5,7 +5,7 @@
 **Proposed size:** 8 chapters · approximately 20 guided hours (planning estimate only).  
 **Outline revision:** C-OUTLINE v1.1.  
 **Status:** revised outline draft; curriculum-owner and specialist approval pending.  
-**Manuscript status:** C01 v0.1 learner manuscript, instructor answer key, preliminary source register and two SVG assets are committed on main under the limited owner direction of 25 December 2026. DOCX/PDF review exports have not yet been generated. C02–C08 remain on production hold; Course C outline and specialist approvals remain pending.
+**Manuscript status:** C01 and C02 have limited owner-directed v0.1 working packages on main. C02 was authorised by the owner's `nxt` direction on 25 December 2026. DOCX/PDF review exports and specialist approvals remain pending. C03–C08 remain on production hold; Course C outline approval remains pending.
 
 ## Purpose
 
