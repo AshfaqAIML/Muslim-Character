@@ -143,7 +143,7 @@ This section consolidates the 12 chapters of the working chapter sequence record
 - Separate answer key: `courses/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/edition-drafts/answer-keys/CHAPTER-01-ANSWER-KEY.md`.
 - Edition assignment: single-book edition — *میرا پہلا سفر: اللہ تعالیٰ کی معرفت (My First Journey to Knowing Allah)*.
 - Target learner: 7–10 years.
-- Current chapter status: First editorial draft (in `edition-drafts/`) with separate answer key; first whole-book consistency pass recorded; full proofread, printed-source collation, translation collation, age-suitability review and qualified scholarly review pending.
+- Current chapter status: v0.2 editorial refinement of the existing learner draft and separate answer key; two non-depictive SVG visuals added and internally rendered/inspected; final proofread, printed-source and translation collation, age-suitability, Aqeedah/Hadith, safeguarding, Urdu and accessibility review pending.
 
 **Educational purpose**
 
@@ -153,17 +153,18 @@ Why it belongs here: the chapter carries the book's purpose at its own level wit
 
 **Learning objectives (verbatim from the current draft)**
 
-- سمجھ سکیں گے کہ اللہ تعالیٰ ہمارے رب اور خالق ہیں۔
-- جان سکیں گے کہ ہم اللہ تعالیٰ کے بندے ہیں اور صرف اسی کی عبادت کرتے ہیں۔
-- اللہ تعالیٰ کی رحمت کے بارے میں ایک صحیح حدیث کا بنیادی سبق سمجھ سکیں گے۔
-- اچھا کام شروع کرتے وقت اللہ تعالیٰ کا نام لینے کی اہمیت جانیں گے۔
-- سمجھیں گے کہ اللہ تعالیٰ کسی مخلوق جیسے نہیں ہیں۔
+- اپنے الفاظ میں بتا سکیں گے کہ اللہ تعالیٰ ہمارے رب ہیں۔
+- سمجھ سکیں گے کہ ہم اللہ تعالیٰ کے بندے ہیں اور عبادت صرف اسی کے لیے ہے۔
+- ایک حدیث میں بیان ہونے والی اللہ تعالیٰ کی وسیع رحمت کا بنیادی سبق بتا سکیں گے۔
+- بسم اللہ پڑھنے کا مقصد سمجھ سکیں گے۔
+- بیان کر سکیں گے کہ اللہ تعالیٰ کسی مخلوق جیسے نہیں۔
 - سورۃ الاخلاص کا بنیادی پیغام اپنے الفاظ میں بیان کر سکیں گے۔
-- غلطی ہو جانے پر معافی مانگنے اور اپنی اصلاح کرنے کی کوشش کریں گے۔
+- غلطی کے بعد معافی، تلافی اور اصلاح کے چند مناسب طریقے بتا سکیں گے۔
 
 **Content structure (as implemented in the current draft; verbatim section headings)**
 
 - ایک ننھا سا سوال
+- اس باب کی حد
 - اللہ تعالیٰ ہمارے رب ہیں
 - ہمارا تعلق اللہ تعالیٰ کے ساتھ
 - اللہ تعالیٰ بہت رحم فرمانے والے ہیں
@@ -176,6 +177,7 @@ Why it belongs here: the chapter carries the book's purpose at its own level wit
 - باب کا خلاصہ
 - آئیے! اپنی سمجھ کو جانچتے ہیں
 - میری عملی سرگرمی — اللہ تعالیٰ کی نعمتوں کا شکریہ
+- اگلے باب کی جھلک
 - میرے دل کی بات
 - اہم الفاظ
 - مزید سیکھنے کے لیے
@@ -210,7 +212,9 @@ No separate planning-level key-question list is recorded for this chapter in the
 
 **Visual resources**
 
-- No visual exists yet for this chapter. Original non-depictive visuals remain to be commissioned per the standard (non-depictive of Allah, the Prophets, angels or the unseen; original or properly licensed; accessibility-checked with Urdu labels and alt-text).
+- [معرفت سے عمل تک — concept map](edition-drafts/visuals/CHAPTER-01-ALLAH-KNOWING-ALLAH-CONCEPT-MAP.svg): ربوبیت، عبادت و دعا، نعمتوں پر شکر اور مخلوق کے ساتھ اچھا سلوک کا غیر مصور تعلیمی نقشہ۔
+- [قرآنی متن، ترجمہ اور آسان مفہوم کے درجے](edition-drafts/visuals/CHAPTER-01-QURAN-TRANSLATION-EXPLANATION-LAYERS.svg): اصل عبارت، منتخب مطبوعہ ترجمے اور بچوں کی اداریاتی وضاحت میں فرق۔
+- دونوں SVG فائلیں 1600 × 1100 پر Inkscape میں render اور بصری طور پر دیکھی گئیں؛ آزاد Urdu/RTL، screen-reader اور accessibility review باقی ہے۔
 
 **Chapter production requirements**
 
