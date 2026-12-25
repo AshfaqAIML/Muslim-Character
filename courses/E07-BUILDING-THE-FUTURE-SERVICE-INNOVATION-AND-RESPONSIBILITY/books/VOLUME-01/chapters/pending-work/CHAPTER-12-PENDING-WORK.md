@@ -40,8 +40,8 @@
 
 ## SVG and accessibility work
 
-- [ ] Validate both SVGs with a full XML parser.
-- [ ] Render both visuals in a browser using production Urdu fonts; inspect RTL shaping, line wrapping, clipping, spacing and alignment.
+- [x] Validate both SVGs with a full XML parser.
+- [x] Render both visuals at native canvas size with Inkscape and inspect the PNG output for clipping, overflow and major alignment defects.\n- [ ] Render both visuals in a browser using production Urdu fonts; inspect RTL shaping, line wrapping, clipping, spacing and alignment.
 - [ ] Inspect at desktop and narrow widths; ensure diagrams are zoomable/readable rather than reduced below legible size.
 - [ ] Check labels against panel boundaries, connector geometry, contrast and non-colour meaning.
 - [ ] Render/print the visuals and learner manuscript; inspect every page.
