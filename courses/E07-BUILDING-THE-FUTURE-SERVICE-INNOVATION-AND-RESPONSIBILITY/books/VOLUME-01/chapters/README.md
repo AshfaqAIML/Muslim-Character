@@ -31,6 +31,8 @@
 
 **Chapter status:** First Urdu-first editorial draft; all source, scholarly, educational, safeguarding, language, accessibility and publication reviews remain open.
 
+**Chapter 02 coordinated review:** [Review and QA record](reviews/CHAPTER-02-REVIEW-AND-QA.md). The D08/E04 cross-reference section was added to the learner manuscript. Source collation and all specialist gates remain open; SVG rendering was not completed.
+
 ## Chapter 03 — Knowledge, Research and Innovation
 
 - [Chapter package README](CHAPTER-03-README.md)
