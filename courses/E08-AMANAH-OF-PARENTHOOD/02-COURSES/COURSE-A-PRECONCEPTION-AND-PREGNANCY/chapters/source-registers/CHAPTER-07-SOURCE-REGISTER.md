@@ -78,12 +78,15 @@ The birth-conversation sheet and five-step map are pedagogical tools created for
 ## Research access log — 25 December 2026
 
 - WHO 2025 consolidated maternal-health guideline checked for RMC, effective communication and companion-of-choice recommendations.
-- NHM LaQshya SOP (2018) checked for RMC checklist.
-- NHM NSSK Resource Manual (2020) checked for RMC and consent-before-procedure references.
-- Revised CEmONC curriculum Part 2 (2024), Chapter 17, checked for RMC and birth-companion training language; policy limits recorded.
-- SUMAN 2020 Guideline Annexure I checked for the Service Guarantee Charter and grievance redressal description.
-- NHSRC CHO pregnancy/childbirth manual (2021) checked for the RMC Charter.
+- NHM LaQshya SOP (2018) checked for RMC checklist; the relevant printed page 34 was also visually checked from the PDF screenshot.
+- NHM NSSK Resource Manual (2020) checked for RMC and consent-before-procedure references by extracted text; the page-image screenshot request failed.
+- Revised CEmONC curriculum Part 2 (2024), Chapter 17, checked for RMC and birth-companion training language by extracted text; the page-image screenshot request failed and policy limits remain for specialist verification.
+- SUMAN 2020 Guideline Annexure I checked from indexed/extracted text for the Service Guarantee Charter and grievance redressal description; the direct PDF and screenshot utility were unavailable.
+- NHSRC CHO pregnancy/childbirth manual (2021) checked from extracted text for the RMC Charter; the page-image screenshot request failed.
 - UNICEF disability-inclusive health-services guidance (2022) checked for intrapartum/postpartum access considerations.
 - WHO quality-of-care standards checked for communication and respect/dignity standards.
 
 **No source is VERIFIED-FOR-SCOPE. All specialist appointments and decisions remain open.**
+
+
+**PDF visual-source limitation:** Only the LaQshya SOP's RMC checklist page was successfully reviewed as a page image (printed p. 34). Page-image requests failed for the NSSK 2020 manual, the NHSRC CHO manual, the SUMAN guideline and the 2024 CEmONC curriculum. Those entries remain text-collated only and are not `VERIFIED-FOR-SCOPE`.
