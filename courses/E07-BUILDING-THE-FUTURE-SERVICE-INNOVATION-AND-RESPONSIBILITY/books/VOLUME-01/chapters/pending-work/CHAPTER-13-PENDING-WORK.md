@@ -50,7 +50,7 @@
 
 - [x] Validate both SVGs with a full XML parser.
 - [ ] Render both visuals in a browser using production Urdu fonts; inspect RTL shaping, line wrapping, clipping, spacing and alignment.
-- [ ] Render at native canvas size and inspect each PNG for clipping, overflow and major geometry defects.
+- [x] Render both visuals at native canvas size with Inkscape and inspect each PNG for clipping, overflow and major geometry defects; mixed-direction labels found in the first render were corrected and rerendered.
 - [ ] Inspect at desktop and narrow widths; ensure text remains readable and diagrams can be enlarged.
 - [ ] Print/render the visuals and learner manuscript; inspect every page.
 - [ ] Verify title, description, alt text, captions, contrast, keyboard/assistive use and no colour-only meaning.
