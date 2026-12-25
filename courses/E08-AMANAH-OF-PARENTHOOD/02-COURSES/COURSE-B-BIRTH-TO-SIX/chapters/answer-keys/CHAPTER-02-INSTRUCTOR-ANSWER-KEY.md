@@ -81,7 +81,7 @@ Record that the route could not be confirmed, ask the relevant health worker or 
 
 - Use wholly fictional cases. Do not ask learners to disclose their own pregnancy, birth, health or family information.
 - Keep the distinction between Course A and B explicit: Course A introduces the perinatal support plan; B02 tests whether an existing plan is still useful and whether services are reachable.
-- SSBSK 2026 assigns specific activities to ASHAs and trained health workers. Learners must not infer that they can administer PHQ-2/CBAC or perform clinical assessments.
+- SSBSK 2026 assigns specific activities to ASHAs and trained health workers. Learners must not infer that they can administer PHQ-2/CBAC or perform clinical assessments. WHO's 2025 compendium makes clear that validated screening belongs within a system of confirmatory assessment, diagnosis, intervention and follow-up; the course teaches navigation and support, not screening.
 - Tele-MANAS is a general national tele-mental-health service. Do not imply a guaranteed specialist, perinatal-specific or emergency response.
 - SUMAN and JSSK information should be taught as public programme routes whose eligibility and local implementation must be verified. Avoid blanket promises.
 - Instructors should model respectful questions: “What would be most useful now?” rather than “Why did you not follow the plan?”
