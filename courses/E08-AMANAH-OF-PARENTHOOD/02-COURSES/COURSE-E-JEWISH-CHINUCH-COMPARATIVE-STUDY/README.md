@@ -4,7 +4,7 @@
 **Proposed size:** 8 chapters · approximately 18 guided hours (planning estimate).  
 **Outline revision:** E-OUTLINE v1.1.  
 **Status:** revised outline draft; curriculum-owner, Jewish-studies, Islamic-scholarly and comparative-method approval pending.  
-**Manuscript status:** not started; production hold remains active.
+**Manuscript status:** E01 v0.1 limited working package present under DRAFT-AUTHORIZED; independent review and publication hold remain active.
 
 ## Purpose
 
@@ -57,3 +57,12 @@ E-OUTLINE v1.1 is a proposed revision only. The curriculum owner and named speci
 A preliminary research and approval package has been started at [Chapter 01 — Research and Approval Package](pre-production/CHAPTER-01-RESEARCH-AND-APPROVAL-PACKAGE.md), with a separate [Chapter 01 — Preliminary Source Register](pre-production/CHAPTER-01-SOURCE-REGISTER.md).
 
 **This is pre-production work only.** E01 remains PENDING in the owner decision register. The new files do not authorise a learner manuscript, instructor key, SVG assets, platform integration or publication. The course-wide production hold remains active.
+
+
+## E01 limited working package — 25 December 2026
+
+Following the curriculum owner's directions to start and continue E01, the owner register now records **DRAFT-AUTHORIZED for E01 only**. The authorization covers a limited v0.1 learner manuscript, separate instructor key, preliminary source register and two SVG working assets. It is not formal approval of E-OUTLINE v1.1, acceptance of the source plan, appointment of reviewers, scholarly approval or permission to publish.
+
+The [E01 production index](chapters/README.md) records the chapter files, visual assets and pending review gates. The exact parental-obligation passage is located at **Babylonian Talmud, Kiddushin 29a:10**. An earlier E01 pre-production edit that listed 29b:1 was inaccurate and has been corrected in the chapter source records.
+
+E02–E08 remain PENDING. No subsequent chapter is authorised by the E01 direction.
