@@ -11,8 +11,9 @@ Checks (all against https://muslim-character.vercel.app):
   2. Library placeholder scope: "Reading now" / "In preparation" grouping,
      the 95-book / 541-chapter catalogue stats with 4 readable titles,
      links to placeholder pages.
-  3. YE-03 public draft: Urdu title, editorial-draft banner, 6 drafted
-     chapters readable, 6 planned outline rows, A07 course link.
+  3. YE-03 public draft: Urdu title, editorial-draft banner, all twelve
+     drafted chapters readable (chapters 7-12 upgraded from planned rows
+     after the full YE-03 first-draft delivery), A07 course link.
   4. YE-04 public draft: book page with the "Draft chapters" badge and the
      honest scholarly-review banner, all twelve drafted chapters linked
      into the reader, chapter 1 opens with its Urdu title and the
@@ -24,8 +25,9 @@ Checks (all against https://muslim-character.vercel.app):
   7. Pathway pages list their full planned book lists (Young Explorers).
   8. Honesty gates: a planned chapter never opens in the reader (the
      branded not-found body inside the PPR 200 shell), the drafted
-     chapters keep their honest banner, and the planned outline rows stay
-     clearly planned.
+     chapters keep their honest banner, non-drafted chapter slugs never
+     open in the reader, and remaining planned rows (A05) stay clearly
+     planned.
 """
 
 import sys
@@ -117,17 +119,20 @@ def main():
         "under scholarly review" in body,
     )
     check(
-        "YE-03 links its 6 drafted chapters into the reader",
-        body.count(">Editorial draft<") >= 6
+        "YE-03 links all twelve drafted chapters into the reader",
+        body.count(">Editorial draft<") >= 12
         and 'href="/read/ye-03/arab-and-makkah"' in body
         and 'href="/read/ye-03/youth-honesty-and-trust"' in body
         and 'href="/read/ye-03/khadijah-marriage-and-support"' in body
         and 'href="/read/ye-03/cave-hira-first-revelation"' in body
-        and 'href="/read/ye-03/beginning-of-islamic-call"' in body,
+        and 'href="/read/ye-03/beginning-of-islamic-call"' in body
+        and 'href="/read/ye-03/trials-in-makkah-and-migration-to-abyssinia"' in body,
     )
     check(
-        "YE-03 keeps its 6 planned outline rows clearly planned",
-        body.count(">Planned<") >= 6 and "مکہ میں آزمائشیں اور ہجرتِ حبشہ" in body,
+        "YE-03 shows no planned rows left (chapters 7-12 now editorial drafts)",
+        body.count(">Planned<") == 0
+        and body.count(">Editorial draft<") >= 12
+        and "مکہ میں آزمائشیں اور ہجرتِ حبشہ" in body,
     )
     check(
         "YE-03 offers the Start reading button",
@@ -231,7 +236,7 @@ def main():
     # ---- 8. Honesty gates ---------------------------------------------------
     status, body = get("/read/ye-03/trials-in-makkah-and-hijrah-to-abyssinia")
     check(
-        "a planned chapter never opens in the reader (branded not-found body)",
+        "a non-drafted chapter slug never opens in the reader (branded not-found body)",
         status == 200 and "Page not found" in body,  # PPR 200 shell, documented
     )
     status, body = get("/read/ye-03/cave-hira-first-revelation")
@@ -251,6 +256,13 @@ def main():
     check(
         "drafted YE-03 chapter 4 opens and cites its sources",
         status == 200 and "حوالہ: صحیح البخاری" in body and "sunnah.com" in body,
+    )
+    status, body = get("/read/ye-03/trials-in-makkah-and-migration-to-abyssinia")
+    check(
+        "drafted YE-03 chapter 7 opens with the honest editorial-draft banner",
+        status == 200
+        and "Editorial draft" in body
+        and "مکہ میں آزمائشیں اور ہجرتِ حبشہ" in body,
     )
     status, body = get("/library/ye-03")
     check(
