@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1120" viewBox="0 0 1600 1120" role="img" aria-labelledby="title desc">
+<title id="title">B05 Caregiver Fatigue Handover</title>
+<desc id="desc">A supportive handover sequence: notice fatigue, pause the activity, place the infant in an appropriate safe sleep space, identify an alert sober adult, transfer key information, and plan rest and backup. A warning states never shake or hit a baby.</desc>
+<rect width="1600" height="1120" fill="#f3f6fa"/>
+<text x="800" y="78" text-anchor="middle" font-family="Lato,sans-serif" font-size="42" font-weight="700" fill="#16324a">CAREGIVER FATIGUE: SAFE HANDOVER</text>
+<text x="800" y="132" text-anchor="middle" font-family="Noto Nastaliq Urdu,Noto Naskh Arabic,sans-serif" font-size="35" fill="#315b78" direction="rtl">نگہداشت کرنے والے کی تھکن: محفوظ ذمہ داری کی منتقلی</text>
+<text x="800" y="177" text-anchor="middle" font-family="Lato,sans-serif" font-size="22" fill="#465a6b">Plan early, share responsibility and ask for support</text>
+<g stroke="#315b78" stroke-width="7" fill="none">
+<path d="M800 380 V425"/><path d="M790 413 L800 431 L810 413"/>
+<path d="M800 605 V650"/><path d="M790 638 L800 656 L810 638"/>
+</g>
+<g>
+<rect x="260" y="225" width="1080" height="155" rx="26" fill="#e2edf5" stroke="#8eafc5" stroke-width="3"/>
+<rect x="260" y="450" width="1080" height="155" rx="26" fill="#e8f0e9" stroke="#9ab9a1" stroke-width="3"/>
+<rect x="260" y="675" width="1080" height="155" rx="26" fill="#f5eddf" stroke="#c8b18b" stroke-width="3"/>
+</g>
+<g font-family="Lato,sans-serif" font-size="27" font-weight="700" fill="#16324a" text-anchor="middle">
+<text x="800" y="273">01 · NOTICE FATIGUE OR OVERWHELM</text>
+<text x="800" y="499">02 · PAUSE AND MAKE THE INFANT SAFE</text>
+<text x="800" y="724">03 · TRANSFER TO AN ALERT, SOBER ADULT</text>
+</g>
+<g font-family="Noto Nastaliq Urdu,Noto Naskh Arabic,sans-serif" font-size="31" fill="#234b64" text-anchor="middle" direction="rtl">
+<text x="800" y="321">غنودگی، غصہ یا برداشت میں کمی کو پہچانیں</text>
+<text x="800" y="547">بچے کو موجودہ رہنمائی کے مطابق محفوظ جگہ پر رکھیں</text>
+<text x="800" y="772">ذمہ داری ایسے بالغ کو دیں جو بیدار اور مستعد ہو</text>
+</g>
+<g font-family="Lato,sans-serif" font-size="20" fill="#40576a" text-anchor="middle">
+<text x="800" y="355">Do not wait until the caregiver is already falling asleep.</text>
+<text x="800" y="581">Use the infant's appropriate safe sleep space; do not improvise.</text>
+<text x="800" y="806">Confirm that the incoming caregiver can safely take responsibility.</text>
+</g>
+<path d="M800 830 V870" stroke="#315b78" stroke-width="7" fill="none"/>
+<path d="M790 858 L800 876 L810 858" stroke="#315b78" stroke-width="5" fill="none"/>
+<rect x="100" y="890" width="1400" height="160" rx="26" fill="#16324a"/>
+<text x="800" y="936" text-anchor="middle" font-family="Lato,sans-serif" font-size="25" font-weight="700" fill="#ffffff">HAND OVER THE FACTS · PLAN REST · NAME A BACKUP</text>
+<text x="800" y="982" text-anchor="middle" font-family="Noto Nastaliq Urdu,Noto Naskh Arabic,sans-serif" font-size="32" fill="#ffffff" direction="rtl">ضروری معلومات منتقل کریں · آرام طے کریں · متبادل مدد مقرر کریں</text>
+<text x="800" y="1023" text-anchor="middle" font-family="Lato,sans-serif" font-size="22" font-weight="700" fill="#ffdca8">NEVER SHAKE, HIT OR THROW A BABY. SEEK HELP IF SAFETY IS AT RISK.</text>
+</svg>
