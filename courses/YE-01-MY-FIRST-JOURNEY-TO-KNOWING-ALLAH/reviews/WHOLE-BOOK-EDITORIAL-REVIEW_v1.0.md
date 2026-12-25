@@ -34,7 +34,7 @@ The first pass found and corrected several consistency gaps, especially in the l
 | Chapter | Current teaching focus | First-pass observation |
 |---:|---|---|
 | 1 | اللہ تعالیٰ کون ہیں؟ | Introductory chapter with outcomes, story/scenario, core explanation, questions, practical activity, vocabulary and source notes. |
-| 2 | اللہ تعالیٰ ہمارے خالق ہیں | Creation-focused chapter with environmental care, Creator/creation distinction, activities and parent/teacher guidance. Keep its focus distinct from Chapter 6. |
+| 2 | اللہ تعالیٰ ہمارے خالق ہیں | v0.2 refinement makes the Creator/creation and human-manufacture distinction clearer, defines boundaries with Chapters 1, 3 and 6, adds safe and accessible observation guidance, varied family contexts, private reflection and two non-depictive visuals. Independent review remains open. |
 | 3 | اللہ تعالیٰ ایک ہیں | Tawhid and exclusive worship are central; ordinary human help is distinguished from worship. Qualified Aqeedah review remains essential. |
 | 4 | اللہ تعالیٰ ہمارے مالک اور پروردگار ہیں | Rabb, provision, gratitude and tawakkul are connected with lawful means and respect for people's work. |
 | 5 | اللہ تعالیٰ کے خوبصورت نام اور صفات | Selected Names and Attributes are clearly not an exhaustive list; the text warns against likening Divine Attributes to created qualities. |
@@ -127,3 +127,14 @@ The learner manuscript now distinguishes prescribed acts of worship from other g
 Two non-depictive SVG teaching aids are now embedded: a concept map connecting knowledge of Allah with worship, gratitude and good conduct; and a source-layer diagram separating Qur'anic Arabic, a selected printed Urdu translation and a child-friendly editorial explanation. Both SVG files were parsed and rendered at 1600 × 1100 with Inkscape and visually inspected. This is internal visual QA only; independent Urdu/RTL, screen-reader and accessibility review remains open.
 
 No Qur'anic or Hadith source status has been promoted. Online locators were checked for the cited passages, but the selected printed Mushaf, Kanz-ul-Iman edition and Hadith editions/matn/grading have not been collated and approved by qualified reviewers. The book's 12-chapter sequence remains a working editorial proposal, and publication remains on HOLD.
+
+
+## Chapter 02 v0.2 editorial refinement — 25 December 2026
+
+Chapter 02 — **اللہ تعالیٰ ہمارے خالق ہیں** — has been refined in place from its first child-level draft. The revision makes the chapter's purpose observable: identify *Khaliq* and *Makhluq*, give examples of creation, distinguish human manufacture from true creation, state a basic lesson from the cited Qur'anic passages and Hadith locator, and propose safe acts of gratitude and care.
+
+The boundaries are now stated: Chapter 01 introduces Allah as Rabb; Chapter 02 introduces creation and the Creator/creation distinction; Chapter 03 carries the focused Tawhid and worship lesson; Chapter 06 carries the more detailed natural-signs and science treatment. The chapter's plant examples distinguish suitable germination conditions and note that not every seed germinates. Unknown plants, thorns and mushrooms are not to be touched. Animal-care examples require adult guidance and prohibit approaching or handling wildlife/strays. The family section recognises parents, guardians and other caregivers, and the learner activity can be completed indoors or through an appropriate visual resource. The reflection diary is optional/private and is not graded.
+
+The separate answer key has been aligned to the revised lesson. Two original non-depictive SVG diagrams are embedded: (1) human manufacture versus true creation and (2) recognising creation, gratitude and care. Both SVGs were parsed, rendered at 1600 × 1100 and visually inspected with Inkscape. This is internal visual QA only; independent Urdu/RTL, screen-reader and accessibility review remains open.
+
+Reference status has not changed. Qur'anic Arabic and the child-friendly explanatory meanings still require comparison with the selected printed Mushaf and Kanz-ul-Iman edition. Sunan Abi Dawud 2549 remains a research locator requiring full printed-edition and qualified Hadith review; the online page's grading note is qualified and is not treated here as a blanket certification. Sahih al-Bukhari 4569 remains a locator for the Ibn Abbas report concerning the recitation of Qur'an 3:190. No source is promoted to VERIFIED and no scholarly approval or publication clearance is claimed.
