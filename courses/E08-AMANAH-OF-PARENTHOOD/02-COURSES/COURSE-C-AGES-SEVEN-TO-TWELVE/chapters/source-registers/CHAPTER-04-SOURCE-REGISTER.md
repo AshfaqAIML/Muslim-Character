@@ -86,3 +86,36 @@ No reviewer names, appointments or approvals are recorded.
 - Reviewer appointments: none recorded.
 - Course C outline: revised draft; formal owner and specialist approval pending.
 - Publication: NOT APPROVED.
+
+
+---
+
+## v0.2 — اضافی source collation اور دعووں کی حد
+
+**Research check:** 25 دسمبر 2026۔ ذیل کے سرکاری/پیشہ ورانہ مواد کے متعلقہ حصے دیکھے گئے۔ یہ ماخذ عمومی تربیتی اصولوں کو سہارا دیتے ہیں؛ کسی انفرادی خاندان کے لیے تشخیص، علاج یا قانونی نتیجہ نہیں دیتے۔
+
+| ID | Source | متعلقہ مواد | حیثیت / حد |
+|---|---|---|---|
+| C04-P06 | UNICEF Asia-Pacific. **How to stay calm during stressful parenting moments**, 15 May 2026. https://www.unicef.org/asia-pacific/place-for-parents/stay-calm-stressful-parenting-moments | ردِعمل سے پہلے وقفہ، بالغ کے اپنے دباؤ اور تعصب کو پہچاننا، بچے کے نقطۂ نظر پر غور، اور پرسکون مہارتوں کی پہلے سے مشق۔ | LOCATED-ONLINE / TEXT-COLLATED from official UNICEF page. یہ عمومی caregiver guidance ہے، بحران یا غصے کے علاج کا protocol نہیں۔ اس سے کسی فرد کی ذہنی کیفیت کی تشخیص نہیں کی جا سکتی۔ |
+| C04-P07 | American Academy of Pediatrics. **Effective Discipline to Raise Healthy Children**, Pediatrics 142(6), e20183112, 1 December 2018. DOI: 10.1542/peds.2018-3112. https://publications.aap.org/pediatrics/article/142/6/e20183112/37382/Effective-Discipline-to-Raise-Healthy-Children | مثبت reinforcement، واضح حدیں، redirection اور آئندہ توقعات؛ corporal punishment اور شرمندہ/ذلیل کرنے والے طریقوں کے خلاف سفارش۔ پبلشر کے مطابق بیان June 2024 میں reaffirm ہوا۔ | LOCATED-ONLINE / TEXT-COLLATED from publisher abstract and reaffirmation information. مکمل متن اس research pass میں دستیاب نہیں ہوا؛ detailed full-text appraisal pending. امریکی طبی پیشہ ورانہ پالیسی بیان ہے، بھارتی قانون نہیں۔ |
+| C04-P08 | UNICEF Asia-Pacific. **Positive parenting tips for children aged 6–10**, current official page. https://www.unicef.org/asia-pacific/place-for-parents/positive-parenting-tips-6-10 | غلطی کو سیکھنے کا حصہ سمجھنا، بچے کی شخصیت کے بجائے مخصوص عمل پر بات کرنا، غیر تشدد آمیز رہنمائی، اور caregivers کے درمیان تعاون۔ | پہلے سے درج C04-P02 کے لیے تازہ page check؛ نیا عمر-مخصوص دعویٰ نہیں۔ صفحے کی عمر 6–10 ہے؛ اسے 11–12 کے لیے سخت developmental benchmark نہ بنائیں۔ |
+
+### v0.2 claim-to-source additions
+
+| تدریسی اصول | Source | حد |
+|---|---|---|
+| بالغ اپنے ردِعمل سے پہلے وقفہ لے، اپنی کیفیت اور دباؤ پہچانے۔ | C04-P06 | وقفہ محفوظ ہو، بچے کو غیر محفوظ یا بے سہارا نہ چھوڑا جائے؛ بار بار قابو کھونے پر مناسب مدد درکار ہو سکتی ہے۔ |
+| حد واضح، پرسکون، غیر تشدد آمیز اور وجہ/متبادل کے ساتھ ہو۔ | C04-P01, P02, P04, P07 | ان عمومی professional/public guidance سے مقامی قانونی نتیجہ اخذ نہ کریں۔ |
+| اصلاح میں بچے کے عمل پر بات ہو، اس کی شناخت پر حملہ نہ ہو۔ | C04-P02, P08 | ہر واقعے کا سیاق الگ ہے؛ یہ کسی علاجی طریقے یا تشخیص کی جگہ نہیں لیتا۔ |
+| routine review میں بالغ کے عمل اور بچے کے تجربے دونوں کو شامل کریں۔ | C04-P01–P03, R01 | اس باب کے مخصوص worksheets اور چار فیصلے (جاری/تبدیل/روک/رجوع) E08 کے تعلیمی اوزار ہیں، کسی ماخذ کے validated scales نہیں۔ |
+| والدین کی اپنی غلطی کے بعد عملی مرمت ضروری ہے۔ | C04-P04 اور C04-P01 | صفحہ پر مبنی عمومی رہنمائی؛ ہر خاندان کے لیے ایک ہی apology script لازم نہیں۔ |
+
+### Research limitations
+
+1. UNICEF Asia-Pacific کی 15 مئی 2026 والی رہنمائی adult self-regulation اور stress moments پر عمومی مشورہ ہے؛ یہ clinical intervention نہیں۔
+2. AAP کا policy statement June 2024 میں reaffirmed بتایا گیا ہے؛ مکمل متن کی آزاد line-by-line appraisal اور مقامی ماہر کا جائزہ باقی ہے۔
+3. UNICEF 6–10 صفحہ Course C کی پوری 7–12 عمر حد پر یکساں طور پر لاگو نہیں کیا جا سکتا۔
+4. UNICEF India کا tantrum صفحہ بنیادی طور پر 1.5–5 سال کی عمر کے بچوں کے بارے میں ہے؛ اسے C04 کے 7–12 سالہ بچوں کے لیے براہِ راست developmental evidence نہ سمجھیں۔ اگر اس کا کوئی عمومی ذکر کیا جائے تو اسے عمر کی حد کے ساتھ واضح کرنا ہوگا۔ اس v0.2 میں اسے عمر سے متعلق دعوے کے لیے استعمال نہیں کیا گیا۔
+5. اس باب کا pause-and-return، boundary script، routine agreement اور review decision map E08 کے تدریسی اوزار ہیں، UNICEF/AAP کے endorsed clinical protocols نہیں۔
+6. موجودہ safeguarding، مقامی خدمات، clinical care، family-support یا legal process کے بارے میں کوئی نیا jurisdiction-specific دعویٰ نہیں کیا گیا۔
+7. کوئی source VERIFIED-FOR-SCOPE نہیں۔ specialist appointments اور external Urdu/accessibility review باقی ہیں۔
