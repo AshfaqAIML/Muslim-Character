@@ -2,7 +2,7 @@
 
 **Course:** E — Jewish Chinuch: A Comparative Study  
 **Outline:** E-OUTLINE v1.1  
-**Working packages:** E01–E03 v0.2; E04–E07 v0.1 limited teaching-unit packages  
+**Working packages:** E01–E03 v0.2; E04–E08 v0.1 limited teaching-unit packages  
 **Formal outline approvals:** 0/8  
 **Publication approvals:** 0
 
@@ -17,7 +17,7 @@
 | E05 | Chinuch and Gradual Religious Learning: Textual Meaning and Interpretive Diversity | DRAFT-AUTHORIZED v0.1; primary-source collation and specialist review pending |
 | E06 | Parental Education, Gender and Family Roles: Texts, Interpretations and Lived Context | DRAFT-AUTHORIZED v0.1; primary-text and specialist review pending |
 | E07 | A Bounded Comparison: Selected Jewish Chinuch and Islamic Tarbiyah | DRAFT-AUTHORIZED v0.1; comparative-method and specialist review pending |
-| E08 | Fact-Checking Jewish Parenting Claims and Communicating Findings Responsibly | PENDING |
+| E08 | Fact-Checking Jewish Parenting Claims and Communicating Findings Responsibly | DRAFT-AUTHORIZED v0.1; source, research-method and specialist review pending |
 
 ## E01 working package
 
@@ -105,3 +105,12 @@ The learner chapter is approximately 5,400 words and compares selected sources o
 
 
 **E07 visual QA note — 25 December 2026:** Both chapter SVGs were rendered at 1600 × 1100 with Inkscape and visually inspected. No visible clipping, overlap or connector collision was found. External Urdu/RTL and accessibility review remains pending.
+
+
+## E08 final chapter limited working package — 25 December 2026
+
+Following E07, the curriculum owner directed continuation to E08 with “nxt”. E08 is **DRAFT-AUTHORIZED** for a limited v0.1 package only: the [learner manuscript](CHAPTER-08-FACT-CHECKING-JEWISH-PARENTING-CLAIMS.md), [instructor answer key](answer-keys/CHAPTER-08-INSTRUCTOR-ANSWER-KEY.md), [preliminary source register](source-registers/CHAPTER-08-SOURCE-REGISTER.md), [pending-work record](CHAPTER-08-PENDING-WORK.md), [chapter README](CHAPTER-08-README.md) and two original SVGs: [Claim Audit Workflow](visuals/CHAPTER-08-CLAIM-AUDIT-WORKFLOW.svg) and [Four Claims, Four Evidence Types](visuals/CHAPTER-08-FOUR-CLAIMS-FOUR-EVIDENCE-TYPES.svg).
+
+The learner manuscript is approximately 6,000 words. It decomposes the required prenatal-mathematics claim into practice, identity, prevalence and causal-effect sub-claims; records a bounded search; distinguishes Chabad-hosted community guidance from universal Jewish practice; and separates auditory/language-related prenatal learning studies from claims about mathematics or general IQ. It also includes a second audit of a Chabad-specific pregnancy custom, non-blaming pregnancy communication, status labels, reusable audit sheet and a 5–7 minute public-facing assessment. The preliminary register contains ten external source locators plus internal E08 prerequisites; all external sources remain LOCATED-ONLINE and none is VERIFIED-FOR-SCOPE. Primary/community-page collation, full research-method appraisal, Jewish-studies, maternal-health/developmental, media-literacy, Urdu/English and accessibility reviews remain pending.
+
+Both SVGs were rendered at 1600 × 1100 with Inkscape and visually inspected; no visible clipping or overlap was found. This is internal render QA only; independent Urdu/RTL and accessibility review remains pending. E08 completes the eight Course E chapter working packages but does not approve E-OUTLINE v1.1 or authorise publication.

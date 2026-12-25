@@ -4,7 +4,7 @@
 **Proposed size:** 8 chapters · approximately 18 guided hours (planning estimate).  
 **Outline revision:** E-OUTLINE v1.1.  
 **Status:** revised outline draft; curriculum-owner, Jewish-studies, Islamic-scholarly and comparative-method approval pending.  
-**Manuscript status:** E01–E03 v0.2 and E04–E07 v0.1 limited teaching-unit packages. All remain DRAFT-AUTHORIZED working drafts only, with specialist review and publication hold active.
+**Manuscript status:** E01–E03 v0.2 and E04–E08 v0.1 limited teaching-unit packages. All remain DRAFT-AUTHORIZED working drafts only, with specialist review and publication hold active.
 
 ## Purpose
 
@@ -129,3 +129,12 @@ Following E06, the curriculum owner directed continuation to E07 with “nxt”.
 E07 makes a bounded comparison of selected Jewish *chinuch* and Islamic *tarbiyah* sources. It compares Deuteronomy 6:4–9 and *Kiddushin* 29a–29b with Qur'an 31:13–19, Qur'an 66:6 and Sahih al-Bukhari 7138 while keeping text genres, authority and interpretation separate. *Chinuch* and *tarbiyah* are not treated as equivalents, and no contemporary cross-community practice claim is made. The source register contains ten external locators and one internal prerequisite record; no source is VERIFIED-FOR-SCOPE. Both SVGs were rendered at 1600 × 1100 with Inkscape and visually inspected; no visible clipping, overlap or connector collision was found. This is internal render QA only; external Urdu/RTL/accessibility review remains pending.
 
 This is a limited working-draft direction, not formal approval of E-OUTLINE v1.1, source-plan acceptance, reviewer appointment, religious ruling or publication permission. Jewish-studies/rabbinic, qualified Sunni Hanafi/Ahl-e-Sunnat, tafsir/hadith, comparative-method, education, Urdu/Arabic/Hebrew and accessibility reviews remain open. E08 remains PENDING.
+
+
+## E08 final chapter working package — 25 December 2026
+
+Following E07, the curriculum owner directed continuation to E08 with “nxt”. The owner register records **DRAFT-AUTHORIZED for E08 only**, permitting a limited v0.1 teaching unit: learner manuscript, instructor answer key, preliminary source register, pending-work record, package README and two original SVG assets.
+
+E08 teaches a traceable claim-audit method. Its required case examines the claim that Jewish pregnant women solve mathematics problems to increase fetal intelligence. The bounded search did not locate a reliable origin or a source verifying this as a general Jewish practice; reviewed prenatal-learning studies concern auditory/speech-related outcomes and do not establish mathematics exercises as a way to raise general fetal IQ. The chapter distinguishes Chabad-hosted community guidance from universal Jewish practice and scientific efficacy, and avoids blame toward pregnant women for ordinary emotions or distress. It includes a second source-critical audit, an audit sheet and the required 5–7 minute public-facing assessment.
+
+The preliminary register contains ten external source locators plus internal prerequisites. All external sources remain LOCATED-ONLINE; none is VERIFIED-FOR-SCOPE. Full Chabad page/footnote collation, primary/secondary source appraisal, specialist Jewish-studies, maternal-health/developmental, research-methods and media-literacy review, Urdu/English editing, external accessibility review, platform integration and publication approval remain open. Both SVGs have passed internal render/visual inspection at 1600 × 1100 with no visible clipping or overlap; independent Urdu/RTL/accessibility review remains pending. This completes the eight limited Course E working packages, not formal course approval or publication permission.

@@ -2,7 +2,7 @@
 
 **Last updated:** 25 December 2026  
 **Branch:** main  
-**State:** architecture created; C03/C04/C05 overlap desk audit complete; Courses A–E outline v1.1 revisions drafted (42/42); limited working-draft authorization is recorded for A01, A02, A03, A04, A05, A06, A07, A08, B01, B02, B03, B04, B05, B06, B07, B08, C01, C02, C03, C04, C05, C06, C07, C08, D01, D02, D03, D04, D05, D06, D07, D08, D09, D10, E01, E02, E03, E04, E05, E06, E07 only; D02–D04 have limited v0.2 DRAFT-AUTHORIZED teaching-unit packages; no formal outline approvals or named reviewer appointments recorded.  
+**State:** architecture created; C03/C04/C05 overlap desk audit complete; Courses A–E outline v1.1 revisions drafted (42/42); limited working-draft authorization is recorded for A01, A02, A03, A04, A05, A06, A07, A08, B01, B02, B03, B04, B05, B06, B07, B08, C01, C02, C03, C04, C05, C06, C07, C08, D01, D02, D03, D04, D05, D06, D07, D08, D09, D10, E01, E02, E03, E04, E05, E06, E07, E08 only; D02–D04 have limited v0.2 DRAFT-AUTHORIZED teaching-unit packages; no formal outline approvals or named reviewer appointments recorded.  
 **Permanent catalogue status:** pending owner approval.
 
 ## Architecture inventory
@@ -16,8 +16,8 @@
 | Specialist pathway READMEs | 3 | 3 | Draft |
 | Source-register categories | 7 | 7 | Research leads only; verification pending |
 | Assessment/worksheet templates | 5 | 5 | Draft |
-| Visual standards | 1 | 1 | Draft; A01–A08, B01–B08, C01–C08, D01–D10 and E01–E07 each have two separate SVG sources; A08, B03, B07, B08, C01, C04, C06, C07, C08, D01, D02, D03, D04, D05, D06, D07, D09, D10 and E04, E07 rendered at 1600 × 1120 or chapter-specific dimensions and visually inspected; external review pending |
-| Instructor resource framework | 1 | 1 | Draft; A01–A08, B01–B08, C01–C08, D01–D10 and E01–E07 instructor answer keys created, review pending |
+| Visual standards | 1 | 1 | Draft; A01–A08, B01–B08, C01–C08, D01–D10 and E01–E08 each have two separate SVG sources; A08, B03, B07, B08, C01, C04, C06, C07, C08, D01, D02, D03, D04, D05, D06, D07, D09, D10 and E04, E07 rendered at 1600 × 1120 or chapter-specific dimensions and visually inspected; external review pending |
+| Instructor resource framework | 1 | 1 | Draft; A01–A08, B01–B08, C01–C08, D01–D10 and E01–E08 instructor answer keys created, review pending |
 | Scholarly review framework | 2 | 2 | Framework and reviewer matrix present; appointments pending |
 | Progress / decision records | 4 | 6 | Includes approval and reviewer-assignment registers |
 
@@ -29,10 +29,10 @@
 | B — Birth to Six | 8 | 8 | 0 | 8 (B01–B08 v0.1) | 0 |
 | C — Ages Seven to Twelve | 8 | 8 | 0 | 8 (C01–C05 v0.2; C06–C08 v0.1) | 0 |
 | D — Adolescence to Adulthood | 10 | 10 | 0 | 10 (D01–D04 and D07 v0.2; D05–D06 and D08–D10 v0.1) | 0 |
-| E — Jewish Chinuch Comparative Study | 8 | 8 | 0 | 7 (E01–E03 v0.2; E04–E07 v0.1) | 0 |
-| **Total** | **42** | **42** | **0** | **41 DRAFT-AUTHORIZED chapter directions** | **0** |
+| E — Jewish Chinuch Comparative Study | 8 | 8 | 0 | 7 (E01–E03 v0.2; E04–E08 v0.1) | 0 |
+| **Total** | **42** | **42** | **0** | **42 DRAFT-AUTHORIZED chapter directions** | **0** |
 
-A revised outline draft is not formal approval. The live owner register records 41 chapters as DRAFT-AUTHORIZED (A01, A02, A03, A04, A05, A06, A07, A08, B01, B02, B03, B04, B05, B06, B07, B08, C01, C02, C03, C04, C05, C06, C07, C08, D01, D02, D03, D04, D05, D06, D07, D08, D09, D10, E01, E02, E03, E04, E05, E06, E07). These decisions allow limited working packages only; the recorded pedagogical expansions do not constitute formal outline approval. There is 1 pending chapter-level owner decision (E08); none of the 42 outlines is formally APPROVED. D02–D04 are DRAFT-AUTHORIZED for limited v0.2 working packages only; no formal outline approval, source-plan acceptance or publication permission is implied.
+A revised outline draft is not formal approval. The live owner register records 42 chapters as DRAFT-AUTHORIZED (A01, A02, A03, A04, A05, A06, A07, A08, B01, B02, B03, B04, B05, B06, B07, B08, C01, C02, C03, C04, C05, C06, C07, C08, D01, D02, D03, D04, D05, D06, D07, D08, D09, D10, E01, E02, E03, E04, E05, E06, E07, E08). These decisions allow limited working packages only; the recorded pedagogical expansions do not constitute formal outline approval. There are 0 pending chapter-level owner decisions; none of the 42 outlines is formally APPROVED. D02–D04 are DRAFT-AUTHORIZED for limited v0.2 working packages only; no formal outline approval, source-plan acceptance or publication permission is implied.
 
 ## Review and approval state
 
@@ -42,7 +42,7 @@ A revised outline draft is not formal approval. The live owner register records 
 | C03/C04/C05 overlap desk audit | COMPLETE; owner acceptance pending |
 | Course A–E v1.1 outline revisions | DRAFTED; owner approval pending |
 | Programme-level decisions | PENDING |
-| Chapter-level owner decisions | 1 PENDING; 41 DRAFT-AUTHORIZED; 0 APPROVED |
+| Chapter-level owner decisions | 0 PENDING; 42 DRAFT-AUTHORIZED; 0 APPROVED |
 | Named reviewer appointments | UNASSIGNED |
 | Qur'an / tafsir / Hadith / historical source collation | OPEN |
 | Hanafi/Ahl-e-Sunnat scholarly review | OPEN |
@@ -52,7 +52,7 @@ A revised outline draft is not formal approval. The live owner register records 
 | Educational assessment review | OPEN |
 | Urdu/Arabic language review | OPEN |
 | Visual/accessibility review | OPEN |
-| 41 learner/instructor chapter packages/artifact sets (A01–A08, B01–B08, C01–C08, D01–D10, E01–E07) | Present; D02–D04 v0.2 teaching-unit working packages are DRAFT-AUTHORIZED; specialist/legal/clinical review pending |
+| 42 learner/instructor chapter packages/artifact sets (A01–A08, B01–B08, C01–C08, D01–D10, E01–E08) | Present; D02–D04 v0.2 teaching-unit working packages are DRAFT-AUTHORIZED; specialist/legal/clinical review pending |
 | Platform/CMS integration | NOT STARTED |
 | Publication | NOT STARTED |
 
@@ -321,3 +321,8 @@ The curriculum owner directed continuation to E07 with “nxt” after E06. E07 
 
 
 - 25 December 2026 — owner directed continuation to Course C Chapter 05 with “nxt”. The existing C05 v0.1 package was expanded in place to v0.2 on main. The learner manuscript adds a five-step first response, risk-sensitive triage, next-school-day safety/inclusion plan, careful digital-harm evidence boundary, India resource distinctions (1098, 112 and the limited stated scope of 1930), school non-response pathway and a fair-response section when a parent's own child is alleged to have harmed a peer. The instructor answer key adds a 120-minute session plan, triage calibration, cyber-safety safeguards, expanded assessment notes and critical errors. The preliminary source register adds the 19 December 2026 PIB announcement of the NCPCR social-media/gaming draft, current Ministry of Women and Child Development Child Helpline 1098 information and Cyber Crime Reporting Portal helpline details. The NCPCR social-media/gaming guidelines are explicitly recorded as a consultation draft, not final rules. A key reconciliation is preserved: the PIB release mentions 1930 in its appeal, but the current cybercrime portal specifically identifies 1930 for financial cyber fraud; C05 does not describe it as a general cyberbullying helpline. Existing C05 SVGs were retained unchanged; prior internal visual inspection remains the recorded QA and no fresh render is claimed. C05 remains DRAFT-AUTHORIZED only; no source is VERIFIED-FOR-SCOPE, no reviewer is appointed, and local J&K safeguarding route verification, specialist/legal/Urdu review, formal outline approval, DOCX/PDF exports, platform integration and publication approval remain pending.
+
+
+## Course E final chapter — E08 limited working package — 25 December 2026
+
+The curriculum owner directed continuation to E08 with “nxt” after E07. E08 is recorded as DRAFT-AUTHORIZED for a limited v0.1 teaching-unit package. The learner manuscript (~6,000 words), separate instructor answer key (110-minute lesson and 40-point rubric), preliminary source register (ten external locators plus internal prerequisites), pending-work record, package README and two original SVGs are present. The chapter audits the required claim about prenatal mathematics and fetal intelligence, distinguishing community practice, prevalence and scientific efficacy. A bounded search did not locate a reliable source verifying it as general Jewish practice; prenatal auditory/language-learning studies do not substantiate mathematics exercises as a way to raise general IQ. Selected Chabad-hosted customs are kept community-specific; ordinary pregnancy emotions are not blamed. All external sources remain LOCATED-ONLINE; none is VERIFIED-FOR-SCOPE. Jewish-studies, maternal-health/developmental, research-methods, media-literacy, language, and external accessibility review remain open. Both diagrams were rendered at 1600 × 1100 with Inkscape and inspected; no visible clipping or overlap was found. E08 completes the eight limited Course E working packages, not formal outline approval or publication.

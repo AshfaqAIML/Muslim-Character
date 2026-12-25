@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" aria-labelledby="title desc">
+<title id="title">چار الگ دعوے، چار الگ قسم کے ثبوت</title>
+<desc id="desc">ریاضی سے ذہین بچہ claim کو practice, identity, prevalence اور causation/effectiveness میں تقسیم کیا گیا ہے، ہر ایک کے لیے الگ مطلوبہ evidence۔</desc>
+<rect width="1600" height="1100" fill="#f7f8fa"/>
+<text x="800" y="70" text-anchor="middle" font-size="40" font-family="Noto Naskh Arabic,sans-serif" font-weight="700" fill="#1e3045">چار الگ دعوے، چار الگ قسم کے ثبوت</text>
+<text x="800" y="114" text-anchor="middle" font-size="22" font-family="Arial,sans-serif" fill="#64748b">Do not let one source answer four different questions</text>
+<g font-family="Noto Naskh Arabic,sans-serif" text-anchor="middle">
+<rect x="100" y="175" width="660" height="260" rx="24" fill="#e8eff8" stroke="#5d7fa4" stroke-width="3"/>
+<text x="430" y="235" font-size="34" fill="#254d72" font-weight="700">عمل کا دعویٰ</text>
+<text x="430" y="295" font-size="24" fill="#304e6c">کیا یہ practice کسی source میں درج ہے؟</text>
+<text x="430" y="350" font-size="21" fill="#4a617a">اصل عبارت • community document • تاریخ</text>
+<text x="430" y="392" font-size="19" fill="#63778d">ایک فرد کا عمل = رواج کا ثبوت نہیں</text>
+<rect x="840" y="175" width="660" height="260" rx="24" fill="#edf3ea" stroke="#73956c" stroke-width="3"/>
+<text x="1170" y="235" font-size="34" fill="#315c38" font-weight="700">شناخت / دائرے کا دعویٰ</text>
+<text x="1170" y="295" font-size="24" fill="#3d6244">یہ کس community میں ہے؟</text>
+<text x="1170" y="350" font-size="21" fill="#4d6c52">authority • denomination • place • time</text>
+<text x="1170" y="392" font-size="19" fill="#66816b">Chabad page = universal Jewish rule نہیں</text>
+<rect x="100" y="505" width="660" height="260" rx="24" fill="#f7f0e2" stroke="#b18d4b" stroke-width="3"/>
+<text x="430" y="565" font-size="34" fill="#76551e" font-weight="700">عام ہونے کا دعویٰ</text>
+<text x="430" y="625" font-size="24" fill="#735b2f">کتنے افراد/خاندان ایسا کرتے ہیں؟</text>
+<text x="430" y="680" font-size="21" fill="#7b6847">نمونہ • survey • representativeness</text>
+<text x="430" y="722" font-size="19" fill="#88775b">ایک webpage prevalence نہیں بتاتا</text>
+<rect x="840" y="505" width="660" height="260" rx="24" fill="#f3eaf1" stroke="#a16d90" stroke-width="3"/>
+<text x="1170" y="565" font-size="34" fill="#70455f" font-weight="700">سبب / فائدے کا دعویٰ</text>
+<text x="1170" y="625" font-size="24" fill="#714e67">کیا عمل سے IQ بڑھتی ہے؟</text>
+<text x="1170" y="680" font-size="21" fill="#795c70">controlled study • valid outcome • replication</text>
+<text x="1170" y="722" font-size="19" fill="#8b7282">auditory response ≠ general intelligence</text>
+</g>
+<rect x="180" y="835" width="1240" height="150" rx="22" fill="#263d56"/>
+<text x="800" y="895" text-anchor="middle" font-size="30" font-family="Noto Naskh Arabic,sans-serif" fill="#ffffff" font-weight="700">ہر دعوے کو اسی نوعیت کے ثبوت سے جانچیں</text>
+<text x="800" y="942" text-anchor="middle" font-size="22" font-family="Arial,sans-serif" fill="#e4edf5">Practice · Identity · Prevalence · Causation</text>
+</svg>

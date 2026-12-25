@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" aria-labelledby="title desc">
+<title id="title">دعویٰ جانچنے کا آٹھ مرحلوں والا راستہ</title>
+<desc id="desc">آٹھ مرحلے: دعویٰ محفوظ کرنا، sub-claims بنانا، اصل ماخذ trace کرنا، ماخذ کی صنف/context، quote اور ترجمہ، evidence کی جانچ، status مقرر کرنا، correction شائع کرنا۔</desc>
+<defs><marker id="arrow" markerWidth="12" markerHeight="12" refX="8" refY="6" orient="auto"><path d="M0 0 L10 6 L0 12" fill="#4b647d"/></marker></defs>
+<rect width="1600" height="1100" fill="#f7f8fa"/>
+<text x="800" y="65" text-anchor="middle" font-family="Noto Naskh Arabic,sans-serif" font-size="40" font-weight="700" fill="#1c3045">دعویٰ جانچنے کا آٹھ مرحلوں والا راستہ</text>
+<text x="800" y="108" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" fill="#64748b">A claim audit is a traceable process</text>
+<g font-family="Noto Naskh Arabic,sans-serif" text-anchor="middle">
+<rect x="180" y="145" width="1240" height="83" rx="16" fill="#e8eff8" stroke="#5b7ca0" stroke-width="3"/><text x="800" y="198" font-size="28" fill="#23496d" font-weight="700">اصل دعویٰ محفوظ کریں</text>
+<rect x="180" y="260" width="1240" height="83" rx="16" fill="#edf3ea" stroke="#6b9469" stroke-width="3"/><text x="800" y="313" font-size="28" fill="#315c35" font-weight="700">دعویٰ کو چھوٹے سوالوں میں تقسیم کریں</text>
+<rect x="180" y="375" width="1240" height="83" rx="16" fill="#f7f0e2" stroke="#ad8c4a" stroke-width="3"/><text x="800" y="428" font-size="28" fill="#74551f" font-weight="700">earliest reliable source تلاش کریں</text>
+<rect x="180" y="490" width="1240" height="83" rx="16" fill="#f4eaf2" stroke="#a16f91" stroke-width="3"/><text x="800" y="543" font-size="28" fill="#6b4260" font-weight="700">صنف، authority، community اور sample واضح کریں</text>
+<rect x="180" y="605" width="1240" height="83" rx="16" fill="#e7f2f1" stroke="#5b9692" stroke-width="3"/><text x="800" y="658" font-size="28" fill="#28615d" font-weight="700">اصل quote، ترجمہ اور مکمل context جانچیں</text>
+<rect x="180" y="720" width="1240" height="83" rx="16" fill="#f2edf8" stroke="#8a73a9" stroke-width="3"/><text x="800" y="773" font-size="28" fill="#564574" font-weight="700">practice، prevalence اور scientific effect الگ جانچیں</text>
+<rect x="180" y="835" width="1240" height="83" rx="16" fill="#f8ece7" stroke="#bb806b" stroke-width="3"/><text x="800" y="888" font-size="28" fill="#7c493a" font-weight="700">status اور uncertainty متعین کریں</text>
+<rect x="180" y="950" width="1240" height="83" rx="16" fill="#263d56" stroke="#263d56" stroke-width="3"/><text x="800" y="1003" font-size="28" fill="#ffffff" font-weight="700">احترام کے ساتھ evidence-based correction دیں</text>
+</g>
+<g stroke="#4b647d" stroke-width="4" marker-end="url(#arrow)">
+<path d="M800 228 V252"/><path d="M800 343 V367"/><path d="M800 458 V482"/><path d="M800 573 V597"/><path d="M800 688 V712"/><path d="M800 803 V827"/><path d="M800 918 V942"/>
+</g>
+</svg>
