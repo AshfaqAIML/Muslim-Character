@@ -1,7 +1,7 @@
 # E08-D01 — Chapter Source Register
 
 **Chapter:** Supporting Developmental Variation: Parent Communication and Autonomy  
-**Version:** 0.1 — preliminary source dossier  
+**Version:** 0.2 — preliminary source dossier aligned to the Course D teaching-unit retrofit  
 **Research checked:** 25 December 2026  
 **Status:** Selected online sources text-collated for limited claims; independent evidence appraisal and all specialist reviews pending. No source is marked VERIFIED-FOR-SCOPE.
 
@@ -40,6 +40,7 @@ A web link alone never warrants VERIFIED-FOR-SCOPE.
 | Inclusive participation requires accessible formats, flexibility, respect and no forced participation. | D01-S04 | Practical pedagogical guidance; ask each young person what support works rather than assume. |
 | Dignity and consultation are useful Islamic ethical lenses for parent communication. | D01-S05; D01-S06 | Exact text, translation and tafsir must be selected and reviewed. No independent fiqh conclusion is drawn. |
 
+| Listening, acknowledging a young person's feelings and asking how they would like the adult to respond. | D01-S02; D01-S07; D01-S08 | General communication guidance only. S07's examples are explicitly for ages 11–13; do not generalise every prompt to all adolescents or claim a clinical effect. |
 ## Claim-level caution and exclusions
 
 1. The six-context map and five-step process in the learner manuscript are original pedagogical syntheses. They are not validated screening tools, psychometric scales, clinical tests, social-work assessments or legally prescribed procedures.
@@ -79,3 +80,14 @@ A web link alone never warrants VERIFIED-FOR-SCOPE.
 
 - 25 Dec 2026 — UNICEF Parenting “Mental health conversation starters: 11–13 years” opened; age-specific examples checked for listening, acknowledging views and avoiding comparison. No publication date shown in accessible extract; not used as a universal adolescent framework.
 - 25 Dec 2026 — UNICEF Parenting “How to talk to your kids about mental health” opened; transcript checked for calm timing, listening more than speaking, and asking how the young person would like the adult to respond. Used only as communication guidance.
+
+## Visual QA and accessible descriptions
+
+Both chapter-specific SVGs were refreshed for the v0.2 teaching-unit package, parsed and rendered with Inkscape at 1600 × 1120 on 25 December 2026.
+
+| Asset | Learning purpose | Render result | Inspection notes |
+|---|---|---|---|
+| `CHAPTER-01-DEVELOPMENTAL-CONTEXT-MAP.svg` | Maps six context areas around the young person's own voice; reminds learners to ask rather than score. | PNG render completed at 1600 × 1120. | Nastaliq shaping, card fit, centre panel, connectors, contrast and footer inspected. Communication and lower-centre card baselines were adjusted after the first render. No visible clipping or overlap remained in the final render. |
+| `CHAPTER-01-PARENT-CONVERSATION-CYCLE.svg` | Five-step process: observe, listen, map context, co-design, review/refer; guardrails apply throughout. | PNG render completed at 1600 × 1120. | Urdu shaping, step labels, arrows, card spacing, contrast and footer inspected. Footer height and baseline spacing were corrected after the first render. No visible clipping or overlap remained in the final render. |
+
+Internal visual inspection is not external accessibility approval. Screen-reader descriptions, independent Urdu/RTL review and disability-accessibility review remain pending.
