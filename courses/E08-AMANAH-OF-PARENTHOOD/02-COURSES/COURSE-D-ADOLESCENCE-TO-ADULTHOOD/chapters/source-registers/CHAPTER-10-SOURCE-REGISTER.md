@@ -85,7 +85,7 @@ Research is context-dependent. Studies from the United States, Hong Kong, Tamil 
 - **Relevant provision:** Section 5 addresses the right of persons with disabilities to live in the community, not being obliged to live in a particular arrangement, and access to in-home, residential and community support services.
 - **Permitted use:** Narrow statutory context for disability-inclusive living and support.
 - **Limit:** Not legal advice; do not infer a specific entitlement, service availability, guardianship status or outcome for a person. Current official text and local legal review required.
-- **Status:** LOCATED; official India Code text located; current Gazette/version and qualified legal appraisal pending.
+- **Status:** LOCATED; official India Code text extract reviewed. The PDF page-image/screenshot route redirected to the India Code landing page in this review; current Gazette/version and qualified legal appraisal remain pending.
 
 ### S08 — “We're not speaking any more”: a cross-cultural study of intergenerational cut-offs
 
