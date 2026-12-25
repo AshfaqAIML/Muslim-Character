@@ -2,7 +2,7 @@
 
 **Last updated:** 25 December 2026  
 **Branch:** main  
-**State:** architecture created; C03/C04/C05 overlap desk audit complete; Courses A–E outline v1.1 revisions drafted (42/42); limited working-draft authorization is recorded for A01–A08, B01–B05, C01–C05 and D03–D05 only; existing D01–D02 manuscript artifacts remain PENDING in the owner register; no formal outline approvals or named reviewer appointments recorded.  
+**State:** architecture created; C03/C04/C05 overlap desk audit complete; Courses A–E outline v1.1 revisions drafted (42/42); limited working-draft authorization is recorded for A01–A08, B01–B05, C01–C05, D03–D05 and E01 only; existing D01–D02 manuscript artifacts remain PENDING in the owner register; no formal outline approvals or named reviewer appointments recorded.  
 **Permanent catalogue status:** pending owner approval.
 
 ## Architecture inventory
@@ -29,10 +29,10 @@
 | B — Birth to Six | 8 | 8 | 0 | 5 (B01–B05 v0.1) | 0 |
 | C — Ages Seven to Twelve | 8 | 8 | 0 | 5 (C01–C05 v0.1) | 0 |
 | D — Adolescence to Adulthood | 10 | 10 | 0 | 3 (D03–D05 v0.1; D01–D02 artifacts PENDING) | 0 |
-| E — Jewish Chinuch Comparative Study | 8 | 8 | 0 | 0 | 0 |
-| **Total** | **42** | **42** | **0** | **21 current authorized learner drafts; D01–D02 artifacts remain PENDING** | **0** |
+| E — Jewish Chinuch Comparative Study | 8 | 8 | 0 | 1 (E01 v0.1) | 0 |
+| **Total** | **42** | **42** | **0** | **22 current authorized learner drafts; D01–D02 artifacts remain PENDING** | **0** |
 
-A revised outline draft is not formal approval. The live owner register records 21 chapters as DRAFT-AUTHORIZED: A01–A08, B01–B05, C01–C05 and D03–D05. These decisions allow limited v0.1 working packages only; none is formal outline approval. There are 21 current owner-authorized learner manuscripts (A01–A08, B01–B05, C01–C05 and D03–D05). The repository also contains D01–D02 learner/instructor artifacts, but their current owner-decision rows are PENDING. There are 21 pending chapter-level owner decisions (including all eight Course E decisions); none of the 42 outlines is formally APPROVED.
+A revised outline draft is not formal approval. The live owner register records 22 chapters as DRAFT-AUTHORIZED: A01–A08, B01–B05, C01–C05, D03–D05 and E01. These decisions allow limited v0.1 working packages only; none is formal outline approval. There are 22 current owner-authorized learner manuscripts (A01–A08, B01–B05, C01–C05, D03–D05 and E01). The repository also contains D01–D02 learner/instructor artifacts, but their current owner-decision rows are PENDING. There are 20 pending chapter-level owner decisions (including E02–E08); none of the 42 outlines is formally APPROVED.
 
 ## Review and approval state
 
@@ -42,7 +42,7 @@ A revised outline draft is not formal approval. The live owner register records 
 | C03/C04/C05 overlap desk audit | COMPLETE; owner acceptance pending |
 | Course A–E v1.1 outline revisions | DRAFTED; owner approval pending |
 | Programme-level decisions | PENDING |
-| Chapter-level owner decisions | 21 PENDING; 21 DRAFT-AUTHORIZED; 0 APPROVED |
+| Chapter-level owner decisions | 20 PENDING; 22 DRAFT-AUTHORIZED; 0 APPROVED |
 | Named reviewer appointments | UNASSIGNED |
 | Qur'an / tafsir / Hadith / historical source collation | OPEN |
 | Hanafi/Ahl-e-Sunnat scholarly review | OPEN |
@@ -160,3 +160,10 @@ A01–A08, B01–B05, C01–C05 and D03–D05 have current owner directions to p
 
 
 - 25 December 2026 — curriculum owner directed continuation to Course D Chapter 05 after D04. D05 v0.1 Urdu-first learner manuscript, instructor answer key, preliminary source register, pending-work record, chapter README and two SVG assets committed to main. UNICEF *Programming Guidance for Parenting of Adolescents* (February 2021), UNICEF participation tools (including the checklist dated July 2025), Youth.gov and MENTOR mentoring programme resources, Qur'an 3:159 and 16:125, Sahih Muslim 2594a and the original India Code POCSO enactment locator were collated for narrowly defined claims. U.S. mentoring resources are practice-design references only, not Indian law; current J&K legal applicability and reporting duties require local legal review. Both D05 SVGs were rendered at 1600 × 1120 with Inkscape and visually inspected; no visible clipping or overlap remained. D05 is DRAFT-AUTHORIZED only; Urdu Qur'an/Hadith translation collation, qualified scholarly review, mentoring/safeguarding review, local legal verification, external Urdu/accessibility review, DOCX/PDF exports, platform integration and publication approval remain pending. No source is VERIFIED-FOR-SCOPE.
+
+
+## Course E Chapter 01 limited working package — 25 December 2026
+
+The curriculum owner directed the start and continuation of Course E Chapter 01 after the E01 pre-production research package. E01 is DRAFT-AUTHORIZED for a limited v0.1 learner manuscript, instructor answer key, preliminary source register and two SVG working assets only. The E-OUTLINE v1.1 formal approval remains open; the source plan is not accepted; specialist appointments and all scholarly/language/accessibility decisions remain pending. No source is VERIFIED-FOR-SCOPE.
+
+The E01 chapter package is indexed at `02-COURSES/COURSE-E-JEWISH-CHINUCH-COMPARATIVE-STUDY/chapters/README.md`. Both diagrams were rendered locally at 1600 × 1100 with Inkscape and visually inspected; no visible text overlap or clipping was found. The specific parental-obligation locator was corrected to Babylonian Talmud, Kiddushin 29a:10; previous E01 use of 29b:1 was inaccurate.
