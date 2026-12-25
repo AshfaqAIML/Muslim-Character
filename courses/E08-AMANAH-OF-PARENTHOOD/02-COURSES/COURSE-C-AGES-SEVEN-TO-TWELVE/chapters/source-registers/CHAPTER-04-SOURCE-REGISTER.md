@@ -75,12 +75,14 @@ When a source offers general guidance, this register records the age range, issu
 
 No reviewer names, appointments or approvals are recorded.
 
+**Visual production check:** `CHAPTER-04-FAMILY-ROUTINE-IMPROVEMENT-CYCLE.svg` and `CHAPTER-04-SIX-STEPS-OF-RELATIONAL-REPAIR.svg` were rendered at 1600 × 1100 with Inkscape and visually inspected on 25 December 2026. The repair footer and card labels were checked for legibility and clipping. This is internal production QA only, not independent accessibility approval.
+
 ## Production and approval state
 
 - Learner manuscript: DRAFT.
 - Instructor answer key: DRAFT.
 - Source register: preliminary; source-by-source and specialist verification pending.
-- SVGs: draft assets; render QA and independent accessibility/Urdu review to be recorded separately.
+- SVGs: both C04 SVG assets rendered at 1600 × 1100 with Inkscape and visually inspected on 25 December 2026 for Urdu Nastaliq shaping, contrast, spacing, connector flow and clipping. Internal production QA only; independent accessibility and Urdu review remain pending.
 - Reviewer appointments: none recorded.
 - Course C outline: revised draft; formal owner and specialist approval pending.
 - Publication: NOT APPROVED.
