@@ -1,0 +1,97 @@
+# E08 Chapter-Specific Source Collation Tracker
+
+**Scope:** all 42 proposed Course A–E v1.1 chapter outlines.  
+**Status:** planning register only. No chapter-specific source dossier is certified complete.  
+**Production gate:** owner approval of the outline is required before its source plan is accepted for manuscript production.
+
+## How to use this tracker
+
+The source domains below are search and collation requirements extracted from the chapter outlines. They are not evidence that a source has already been located, read, or approved. For every source selected, record:
+
+- Full title, author/institution, publication/update date and stable locator (edition, volume/page/section, DOI/PMID or official URL).
+- Evidence class: primary religious text, interpretation, legal authority, official guidance, systematic review, observational/qualitative study, professional standard or community-specific source.
+- Exact claim supported, exact passage/page and whether the use is quotation or paraphrase.
+- Population, jurisdiction, community, geography, date and setting.
+- Method, limitations, funding/conflicts and contradictory evidence.
+- Currentness check date and whether a superseding edition exists.
+- Reviewer, competence/scope, decision, date and correction notes.
+
+### Status vocabulary
+
+PENDING → LOCATED → COLLATED → APPRAISED → REVIEWED → ACCEPTED-FOR-CHAPTER. Also use REJECTED or SUPERSEDED with a reason. Never advance a source directly from LOCATED to ACCEPTED. A source may support one narrow claim and be unsuitable for another.
+
+## Chapter source plan
+
+| ID | Chapter | Source domains to collate | Status |
+|---|---|---|---|
+| A01 | Family-systems readiness | Family systems; unpaid-care/time-use; disability-inclusive support; social determinants; social work. | PENDING |
+| A02 | Reproductive-health information literacy | WHO; Indian MoHFW/NHM; clinical guidance; peer-reviewed reproductive-health and health-communication research. | PENDING |
+| A03 | Antenatal information navigation | WHO antenatal guidance; Indian national/local maternal guidance; midwifery standards; shared-decision and health-literacy research. | PENDING |
+| A04 | Maternal nutrition claims | WHO/Indian nutrition guidance; systematic reviews; food-security; misinformation and commercial-conflict research. | PENDING |
+| A05 | Perinatal mental-health literacy | WHO; Indian mental-health/maternal pathways; perinatal research; social-work literature; verified local referral contacts. | PENDING |
+| A06 | Father engagement and shared care | Perinatal father-engagement research; unpaid care; family-support resources; inclusive family-structure research. | PENDING |
+| A07 | Respectful maternity care | WHO intrapartum/respectful-care guidance; Indian maternity quality/patient-rights sources; consent/access research; current law if cited. | PENDING |
+| A08 | Postpartum family systems | WHO postnatal guidance; Indian postnatal pathways; perinatal mental-health; family-support and care-labour evidence. | PENDING |
+| B01 | Newborn transition and handover | WHO/UNICEF newborn care; Indian maternal/newborn guidance; paediatric/neonatal resources; discharge continuity research. | PENDING |
+| B02 | Postpartum follow-through | WHO postnatal and mental-health; Indian maternal/mental-health pathways; postpartum support/access research. | PENDING |
+| B03 | Infant feeding information | WHO/UNICEF feeding; Indian paediatric/public-health; lactation sources; feeding-support and stigma research; Hanafi review for Qur'an 2:233. | PENDING |
+| B04 | Responsive interaction and inclusion | UNICEF Nurturing Care; carefully appraised developmental resources; systematic reviews; disability-inclusive early childhood; allied-health sources. | PENDING |
+| B05 | Infant sleep and crying | Current WHO/national safe-sleep; Indian paediatric guidance; professional paediatric sources; sleep and caregiver-fatigue research. | PENDING |
+| B06 | Multilingual play and early learning | UNICEF ECD; Indian ECCE/Foundational Stage frameworks; multilingual/play research; inclusive education; speech/language guidance. | PENDING |
+| B07 | Early spiritual nurture | Verified Qur'an/tafsir; authenticated Hadith; Hanafi/Ahl-e-Sunnat scholarship; early-childhood pedagogy; spiritual-abuse safeguards. | PENDING |
+| B08 | Preventive health and developmental support | WHO child health; Indian/state immunisation and child-health guidance; paediatric/developmental resources; disability-inclusive service research. | PENDING |
+| C01 | Strengths-based observation | Indian inclusion/disability-education frameworks; UNICEF/UNESCO; strengths-based assessment and family-engagement research. | PENDING |
+| C02 | Difficult questions and moral dialogue | Verified Qur'an/tafsir and Hadith; Hanafi/Ahl-e-Sunnat ethics; child moral-reasoning/dialogue research; coercion safeguards. | PENDING |
+| C03 | Parent–school partnership | Indian education/inclusion policy; verified local school procedures; UNICEF/UNESCO family engagement; school-family research. | PENDING |
+| C04 | Family routine improvement | WHO/UNICEF positive parenting; routines/interaction/non-violent discipline research; disability-inclusive practice; Islamic ethics if used. | PENDING |
+| C05 | Responding to peer harm | UNICEF protection/online safety; Indian education/child-protection guidance; verified school policies; bullying and inclusion research. | PENDING |
+| C06 | Family health routines | WHO age-specific health/activity; Indian public-health/paediatric sources; sleep/movement/body-image/weight-stigma research. | PENDING |
+| C07 | Family media agreements | UNICEF online safety; Indian child online/data protection sources; dated platform documentation; child-rights/digital-literacy research. | PENDING |
+| C08 | Household contribution without parentification | C05 cross-reference; child development/rights; UNICEF participation/protection; labour law only if legally reviewed; unpaid-care research. | PENDING |
+| D01 | Developmental variation and autonomy | WHO adolescent health; UNICEF participation/development; developmental/family research; disability-inclusive youth guidance. | PENDING |
+| D02 | Puberty, fiqh bulugh and civil status | Exact Hanafi sources/editions; qualified Hanafi scholarship; Indian legal primary sources if cited; adolescent-health clinical vocabulary. | PENDING |
+| D03 | Reproductive-health conversations | WHO/adolescent-health; Indian adolescent-health programmes; clinical resources; reproductive-health research; privacy/safeguarding; Hanafi sources if needed. | PENDING |
+| D04 | Adolescent distress and referral | WHO adolescent mental health; Indian/state pathways; professional standards; help-seeking research; verified local emergency contacts. | PENDING |
+| D05 | Belonging, faith and mentorship | Verified Qur'an/Hadith; Hanafi/Ahl-e-Sunnat educational scholarship; belonging/mentoring research; youth participation; mentorship safeguards. | PENDING |
+| D06 | Relationship and safeguarding concerns | Indian child-protection law/official guidance; J&K/local pathways; WHO/UNICEF; disclosure-response standards; legal/safeguarding guidance. | PENDING |
+| D07 | Education and work transitions | Indian official education/vocational sources; apprenticeship; admissions; dated labour-market research; disability-inclusive employment; aid. | PENDING |
+| D08 | Digital autonomy and AI content | UNICEF online safety; Indian primary data/child-safety sources; dated platform docs; independent AI/media literacy; child protection. | PENDING |
+| D09 | Supported decision-making and money | Indian financial literacy/consumer protection; legal capacity sources only if cited; disability-rights/supported decision-making; autonomy research. | PENDING |
+| D10 | Parent–adult child partnership | Adult-development/family-transition research; family systems; supported-living resources; specific legal sources only if cited; Hanafi sources if needed. | PENDING |
+| E01 | Researching Jewish family education | D08 method; exact text locators/editions/translations; academic Jewish studies; context-specific community sources; research-methods. | PENDING |
+| E02 | Jewish texts and community diversity | Exact primary texts/translations; named rabbinic commentaries; Jewish-studies scholarship; provenance-labelled community resources; family diversity research. | PENDING |
+| E03 | Pregnancy and birth in Jewish contexts | Exact Jewish texts/interpretations; Chabad clearly labelled; multiple communities for comparisons; lived-experience research; medical sources for corrections. | PENDING |
+| E04 | Home, ritual and early childhood learning | Jewish primary texts/commentaries; early-childhood research; community education resources; ethnography/family studies; place/time context. | PENDING |
+| E05 | Chinuch and gradual religious learning | Exact Mishnah/Talmud texts/translations; named rabbinic commentaries; community-specific education material; Jewish education research. | PENDING |
+| E06 | Parental education, gender and family roles | Primary texts/translations; rabbinic commentaries; denominational sources; Jewish family/education studies; gender/institution/lived-practice research. | PENDING |
+| E07 | Bounded Jewish–Islamic comparison | Verified Jewish texts; verified Qur'an/Hadith/classical/Hanafi sources; comparative education research; D08 fair-representation method. | PENDING |
+| E08 | Fact-checking Jewish parenting claims | Jewish primary/community sources; academic Jewish studies/pregnancy research; medical/developmental evidence; misinformation research; D08 methods. | PENDING |
+
+## Discipline-specific rules
+
+### Qur'an, tafsir and Hadith
+Record exact Arabic from a selected reliable edition; do not reconstruct quotations from memory. For Qur'an, record surah/ayah, selected Urdu translation, named tafsir, context and qualified reviewer. For Hadith, record collection, book/chapter, edition-specific numbering, Arabic matn, Urdu translation, narrator, grading basis, variant wording and commentary. A website locator or familiar number is not proof of wording, authenticity or applicability. Separate report, commentary, fiqh inference and popular paraphrase.
+
+### Hanafi / South Asian Ahl-e-Sunnat sources
+Record exact work, author, edition, volume, chapter/question and page. Distinguish relied-upon fiqh, fatwa, explanatory manual, contemporary answer and local custom. State conditions, scope and disagreement. Qualified Sunni Hanafi/Ahl-e-Sunnat review is required for religious/legal interpretation.
+
+### Health, development and safeguarding
+Prefer current official guidance and high-quality systematic evidence; verify date, population and jurisdiction. Do not turn population recommendations into individual prescriptions. Record whether evidence is causal, correlational, qualitative, theoretical or consensus guidance. Verify India and Jammu & Kashmir service/legal pathways against current primary sources. Recheck contact details, eligibility, schedules and legal thresholds before release. Diagnosis and treatment remain with qualified professionals.
+
+### Jewish comparative sources
+Classify each claim as primary text, interpretation, halakhah, minhag, lived practice or modern research. Name community, authority, geography, date and setting where relevant. Do not generalise from Chabad or any single community to all Jews. Verify Hebrew/Aramaic text, translation, edition and interpretive context with qualified Jewish-studies/rabbinic review. Do not equate *chinuch* and *tarbiyah* by translation alone; identify asymmetry and non-comparability. The prenatal-mathematics claim is a fact-check case, not a teaching fact or established Jewish practice.
+
+## Existing discipline registers
+
+Use these as discovery indexes, then add exact source entries and chapter-specific decisions:
+- [Qur'an](QURAN/README.md)
+- [Hadith](HADITH/README.md)
+- [Sahabah and Tabi'in](SAHABAH-AND-TABIIN/README.md)
+- [Classical Islamic scholarship](CLASSICAL-ISLAMIC-SCHOLARSHIP/README.md)
+- [Hanafi/Barelvi references](HANAFI-BARELVI-REFERENCES/README.md)
+- [Jewish comparative sources](JEWISH-COMPARATIVE-SOURCES/README.md)
+- [Modern research](MODERN-RESEARCH/README.md)
+
+## Release condition
+
+A completed source dossier does not itself approve a chapter. Owner-approved outline, exact source collation, relevant specialist reviews, safeguarding and language checks remain separate gates. No manuscript is authorised by the existence of this tracker.
