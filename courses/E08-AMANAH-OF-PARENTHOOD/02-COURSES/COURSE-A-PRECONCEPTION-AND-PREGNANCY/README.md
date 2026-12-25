@@ -5,7 +5,7 @@
 **Proposed size:** 8 chapters · approximately 22 guided hours (planning estimate only).  
 **Outline revision:** A-OUTLINE v1.1.  
 **Status:** revised outline draft; curriculum-owner and specialist approval pending.  
-**Manuscript status:** not started; production hold remains active.
+**Manuscript status:** A01 working draft v0.1 prepared under a limited owner direction; other chapter manuscripts not started. Specialist and publication review remain pending.
 
 ## Purpose
 
@@ -21,7 +21,7 @@ C03 retains foundational teaching on parenthood, child dignity, preparation, spi
 
 E08 Course A will not repeat those lessons. It instead assesses family-systems mapping, evidence appraisal, information navigation, measurable support agreements, consent-oriented communication and adaptive postpartum planning.
 
-See the [E08 cross-course overlap audit](../../09-PROGRESS-TRACKING/OVERLAP-AUDIT.md) and the [revised chapter outlines](CHAPTER-OUTLINES.md).
+See the [E08 cross-course overlap audit](../../09-PROGRESS-TRACKING/OVERLAP-AUDIT.md), the [revised chapter outlines](CHAPTER-OUTLINES.md), and the [A01 production index](chapters/README.md).
 
 ## Subject sequence
 
@@ -50,4 +50,4 @@ Required specialist review includes obstetrics/midwifery, reproductive health, p
 
 ## Production gate
 
-A-OUTLINE v1.1 is not approved. The curriculum owner must approve the scope, prerequisites, title, outcomes and assessments, and named reviewers must be assigned before source collation and learner-manuscript production. No learner manuscript, instructor key or chapter visual is claimed as complete.
+A-OUTLINE v1.1 remains formally unapproved. The curriculum owner's instruction authorises a limited A01 working draft only; it does not constitute formal outline approval, source-plan acceptance, reviewer appointment, scholarly sign-off or publication permission. A01's manuscript, instructor key and two SVGs are working deliverables with all human review gates open. No other chapter has started.
