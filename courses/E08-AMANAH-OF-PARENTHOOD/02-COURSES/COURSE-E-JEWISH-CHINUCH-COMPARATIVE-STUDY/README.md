@@ -4,7 +4,7 @@
 **Proposed size:** 8 chapters · approximately 18 guided hours (planning estimate).  
 **Outline revision:** E-OUTLINE v1.1.  
 **Status:** revised outline draft; curriculum-owner, Jewish-studies, Islamic-scholarly and comparative-method approval pending.  
-**Manuscript status:** E01–E03 v0.2 expanded teaching units; E04 v0.1 first-draft teaching-unit package. All remain DRAFT-AUTHORIZED limited working drafts only, with independent review and publication hold active.
+**Manuscript status:** E01–E03 v0.2 and E04–E06 v0.1 limited teaching-unit packages. All remain DRAFT-AUTHORIZED working drafts only, with specialist review and publication hold active.
 
 ## Purpose
 
