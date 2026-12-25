@@ -448,4 +448,6 @@ NHM/RKSK کی ویب سائٹ پر AFHC سے متعلق معلومات مل سک
 
 **[4]** Government of India, Ministry of Health and Family Welfare, National Health Mission. *Menstrual Hygiene Policy for School-Going Girls.* سرکاری NHM تعارف کے مطابق نومبر 2024 میں منظور شدہ۔ [NHM policy page](https://www.nhm.gov.in/nhm/nrhm/guidelines/nrhm-guidelines/index1.php?lang=1&level=3&lid=859&sublinkid=1531). اس باب میں صرف وقار، رسائی، اسکول کی سہولیات اور stigma reduction کے وسیع تناظر کے لیے محدود استعمال؛ hygiene instruction یا clinical guidance کے طور پر نہیں۔
 
+**[5]** World Health Organization. “Menstrual health.” Fact sheet, 18 June 2026. [WHO official fact sheet](https://www.who.int/news-room/fact-sheets/detail/menstrual-health). اس باب میں dignity، stigma reduction، عمر کے مطابق معلومات، اسکول کی شرکت پر اثر انداز ہونے والی تشویش اور health worker سے رجوع کے عمومی اصول کے لیے محدود استعمال؛ نہ کہ symptom checklist، diagnosis یا treatment advice۔
+
 **ماخذی احتیاط:** ان حوالوں کو کسی فرد کی تشخیص، علاج، مخصوص قانونی حق، consent age، mandatory-reporting determination یا فقہی حکم کے طور پر نہ پڑھا جائے۔ ماخذوں کی claim-level اور specialist verification الگ باقی ہے۔
