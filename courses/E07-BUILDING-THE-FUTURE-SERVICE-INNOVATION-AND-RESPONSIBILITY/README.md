@@ -2,7 +2,7 @@
 
 **School E — Islamic Civilisation, Leadership and the Future** · Permanent course ID E07
 
-This is the E07 course architecture workspace. Initial Urdu-first editorial draft packages now exist for Chapters 01–13; Chapters 14–16 remain outline-only. These drafts are not scholarly, educational or publication-approved teaching material.
+This is the E07 course architecture workspace. Initial Urdu-first editorial draft packages now exist for Chapters 01–14; Chapters 15–16 remain outline-only. These drafts are not scholarly, educational or publication-approved teaching material.
 
 ## Documents
 
@@ -10,14 +10,14 @@ This is the E07 course architecture workspace. Initial Urdu-first editorial draf
 - [E07 progress tracker](../../progress-status/09-progress-tracking/E07-PROGRESS.md) — chapter frontier, package counts and open review gates
 - Volume specifications and chapter outlines:
 
-- [Volume I — Complete single-volume core textbook](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (16 official chapters; initial working drafts for Chapters 01–13)
+- [Volume I — Complete single-volume core textbook](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (16 official chapters; initial working drafts for Chapters 01–14)
 
 ## Quick facts
 
 - Core textbook: *Building the Muslim Future: Service, Innovation, Knowledge and Human Development*
 - Planned volumes: 1 · Planned chapters: 16
 - Target age: 16–30 · Prerequisites: School A foundations, B01, D01, D02 and E06
-- Status: **Chapters 01–13 drafted for review; 3 outlines remain; no approved manuscripts**
+- Status: **Chapters 01–14 drafted for review; 2 outlines remain; no approved manuscripts**
 
 ## How to write a chapter here
 
@@ -66,3 +66,8 @@ This is the E07 course architecture workspace. Initial Urdu-first editorial draf
 ## Chapter 13 package update
 
 - [Chapter 13 — Collaboration Across Communities](books/VOLUME-01/chapters/CHAPTER-13-README.md) — Urdu-first learner manuscript, separate instructor key, preliminary source register, two original SVG assets embedded in Markdown and pending-work checklist. The package covers partnership disciplines, interfaith service boundaries, the public–private–community model, global partnership logistics, a one-page agreement and an early win. D08 retains comparative-religion methodology; all scholarly, legal/financial, safeguarding, educational, language and publication gates remain open.
+
+
+## Chapter 14 package update
+
+- [Chapter 14 — Building Sustainable Projects](books/VOLUME-01/chapters/CHAPTER-14-README.md) — Urdu-first learner manuscript, separate instructor answer key, preliminary source register, two original SVG assets embedded in Markdown and pending-work checklist. Covers financial, human and mission sustainability; founder exit, operations documentation and leadership succession; stress testing, single points of failure and review-board oversight. All religious source leads remain UNVERIFIED; specialist finance, legal, safeguarding, educational, language, visual and publication gates remain open.
