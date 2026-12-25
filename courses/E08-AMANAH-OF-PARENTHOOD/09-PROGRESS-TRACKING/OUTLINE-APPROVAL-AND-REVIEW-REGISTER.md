@@ -52,7 +52,7 @@ For each decision, record the decision-maker, role/authority, date, outline vers
 | Chapter | Proposed subject | Owner decision | Specialist roles required before manuscript |
 |---|---|---|---|
 | B01 | Newborn Transition at Home: Guidance Appraisal and Caregiver Handover | DRAFT-AUTHORIZED (owner direction, 25 Dec 2026; draft only) | Neonatal/paediatric professional; registered midwife/maternal-newborn practitioner; health-literacy educator; safeguarding/privacy; accessibility; Urdu |
-| B02 | Postpartum Follow-Through: Maternal Recovery Support and Service Navigation | PENDING | Maternal-health professional; perinatal mental-health professional; safeguarding; Urdu |
+| B02 | Postpartum Follow-Through: Maternal Recovery Support and Service Navigation | DRAFT-AUTHORIZED (owner direction, 25 Dec 2026; draft only) | Maternal-health clinician/registered midwife; perinatal mental-health professional; community health/social-work reviewer; safeguarding/privacy; Urdu |
 | B03 | Infant Feeding Information: Responsive, Non-Coercive Family Support | PENDING | Infant-feeding/lactation professional; paediatric professional; safeguarding; Urdu |
 | B04 | Responsive Interaction in Practice: Evidence, Inclusion and Caregiver Adaptation | PENDING | Early-childhood development specialist; inclusive-education specialist; evidence reviewer; Urdu |
 | B05 | Infant Sleep and Crying: Safety Information and Caregiver Fatigue | PENDING | Paediatric/neonatal professional; safe-sleep specialist; safeguarding; Urdu |
@@ -198,3 +198,8 @@ The curriculum owner directed the next chapter by the instruction “nxt” afte
 
 
 - 25 December 2026 — curriculum owner directed a limited A08 working draft. A08 v0.1 learner manuscript, instructor answer key, preliminary source dossier and two SVG assets are being prepared under DRAFT-AUTHORIZED status only. This does not approve A-OUTLINE v1.1, accept the source plan, appoint specialists or permit publication. External maternal-health, family-systems, perinatal mental-health, safeguarding, accessibility and Urdu review remain required.
+
+
+## B02 limited working-draft direction — 25 December 2026
+
+The curriculum owner directed continuation to B02 through the instruction “nxt” following the B01 completion and explicit next-chapter identification. This authorises the B02 v0.1 learner manuscript, instructor answer key, preliminary source register and two SVG working assets only. It does not approve B-OUTLINE v1.1, accept the source plan, appoint reviewers, grant clinical sign-off or permit publication. Required maternal-health/midwifery, perinatal mental-health, community health/social-work, safeguarding/privacy and Urdu reviewers remain unassigned. No source is VERIFIED-FOR-SCOPE.
