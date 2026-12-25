@@ -211,7 +211,7 @@ Both E06 SVG assets were rendered with Inkscape at 1600 × 1100 and visually ins
 
 ### E08 completion and Course E audit status — 25 December 2026
 
-E08's limited v0.1 learner manuscript, instructor key, preliminary source register, pending-work record, README and two SVG assets are present. Its ten external locators remain LOCATED-ONLINE only; none is VERIFIED-FOR-SCOPE. E08 is DRAFT-AUTHORIZED, not outline-approved or publication-approved. The [Course E consolidated package audit](../09-PROGRESS-TRACKING/COURSE-E-CONSOLIDATED-AUDIT-2026-12-25.md) records the eight-package inventory and remaining cross-course work.
+E08's limited v0.1 learner manuscript, instructor key, preliminary source register, pending-work record, README and two SVG assets are present. Its ten external locators remain LOCATED-ONLINE only; none is VERIFIED-FOR-SCOPE. Both SVGs are rendered/visually inspected at 1600 × 1100 and are now embedded in the learner manuscript with relative paths, descriptive Urdu alt text and captions: the claim-audit workflow follows claim decomposition/source provenance, and the four-claims/evidence-types diagram follows the required-case verdict table. No fresh DOCX/PDF render is claimed. E08 remains DRAFT-AUTHORIZED, not outline-approved or publication-approved. The [Course E consolidated package audit](../09-PROGRESS-TRACKING/COURSE-E-CONSOLIDATED-AUDIT-2026-12-25.md) records the eight-package inventory and remaining review gates.
 
 
 ### E05 v0.2 pedagogical and visual update — 25 December 2026
