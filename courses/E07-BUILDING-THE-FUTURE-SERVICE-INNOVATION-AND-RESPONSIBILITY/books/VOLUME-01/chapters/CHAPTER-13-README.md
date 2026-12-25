@@ -38,10 +38,10 @@ Both key questions are addressed: which disciplines make collaboration work and 
 
 ## Visual integration
 
-Both original SVGs are stored in the chapter's dedicated `visuals/` folder and embedded in the learner Markdown through relative Markdown image references. Urdu labels are deliberately concise, with fixed panel geometry and generous line spacing. Structural validation and native-size rendering are not yet completed; browser, production-font, RTL, mobile, print and assistive-technology inspection remain open.
+Both original SVGs are stored in the chapter's dedicated `visuals/` folder and embedded in the learner Markdown through relative Markdown image references. Urdu labels are deliberately concise, with fixed panel geometry and generous line spacing. Both files passed XML parsing, include title/description metadata, and were rendered at native canvas size with Inkscape. The PNGs were visually inspected for clipping, overflow and major alignment defects; mixed-direction labels found in the first render were revised and rerendered. Browser, production-platform, mobile, print and assistive-technology inspection remain open.
 
 ## Review gates
 
 Qualified Sunni Hanafi/Ahl-e-Sunnat review of religious references and practical boundaries; D08 curriculum-owner boundary check; partnership/governance specialist review; legal and financial review of any real agreement or cross-border activity; child protection and safeguarding review; privacy/data protection review; educational pilot; Urdu/Arabic proofreading; SVG XML validation and RTL browser/print rendering; accessibility inspection; separate learner and instructor DOCX/PDF production and page QA; LMS/CMS integration; independent editorial and publication approval.
 
-**No legal sufficiency, safeguarding approval, DOCX/PDF production, browser/print visual QA, formal accessibility conformance or LMS/CMS integration is claimed. No manuscript is approved.**
+**Native-size Inkscape render inspection was completed for both SVGs. No legal sufficiency, safeguarding approval, responsive browser/print QA, formal accessibility conformance, DOCX/PDF production or LMS/CMS integration is claimed. No manuscript is approved.**
