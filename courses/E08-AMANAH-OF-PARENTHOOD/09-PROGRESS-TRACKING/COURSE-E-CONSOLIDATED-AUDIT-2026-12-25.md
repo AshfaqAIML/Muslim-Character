@@ -113,7 +113,7 @@ Historical, date-labelled progress notes are retained as historical sequence rec
 | E05 | ~5,078 words (v0.2) | 10 | 2/2 | Complete |
 | E06 | ~5,454 words | 11 | 2/2 | Complete |
 | E07 | ~6,613 words (v0.2) | 10 | 2/2 | Prior internal render/inspection retained; SVGs unchanged in v0.2 |
-| E08 | ~6,223 words | 10 | 2/2 | Complete |
+| E08 | v0.2 expanded learner manuscript (word count recorded after retrofit) | 10 | 2/2 | Prior internal render/inspection retained; no fresh v0.2 render claimed |
 
 E05's ten external locators remain LOCATED-ONLINE only. E06's eleven external locators remain LOCATED-ONLINE only. Internal diagram rendering does not confer source, scholarly, language or accessibility approval. All chapters still require independent Urdu/RTL and accessibility review.
 
@@ -160,3 +160,12 @@ The two existing E07 SVGs remain embedded and unchanged. Their prior 1600 × 110
 The learner manuscript is slightly above the Course E general 4,500–6,000-word target. This is guidance rather than a quota; editors should trim only genuine repetition without weakening source, genre, authority or community-context distinctions.
 
 Governance remains unchanged: E07 is DRAFT-AUTHORIZED for a limited working package only; E-OUTLINE v1.1 remains formally unapproved; the source plan is unaccepted; reviewers remain unappointed; platform integration and publication remain on HOLD.
+
+
+## E08 v0.2 teaching-unit expansion — 25 December 2026
+
+E08 has been expanded in place from v0.1 to v0.2 under the existing limited DRAFT-AUTHORIZED direction. The learner manuscript adds eight observable outcomes, three source-reading cards (Chabad.org, Anash.org and Ganga et al. 2026), three fictional case-calibration scenarios, a third activity on verdict revision, an expanded audit sheet and twelve self-assessment items. The instructor answer key now has a 120-minute lesson sequence, an eight-outcome evidence map, three source-reading calibrations, three case guides and answer guidance for all twelve self-assessment items.
+
+The source register received a 25 December 2026 public metadata refresh. PubMed confirms Ganga et al. in *Acta Psychologica* 270 (October 2026), article date 22 August 2026, article 107626, DOI 10.1016/j.actpsy.2026.107626; the abstract reports 25 included articles and notes small samples, heterogeneity and limited replication. The Anash.org page identifies Rabbi Chaim Hillel Raskin and displays 11 January 2026 as its date. Chabad.org wording/footnotes, NICHD, NHS and UNESCO public page metadata/context were also checked. These checks do not complete full-text appraisal or specialist review. All ten external E08 source entries remain LOCATED-ONLINE; no source is VERIFIED-FOR-SCOPE.
+
+Both existing E08 SVGs remain embedded and unchanged. Their prior 1600 × 1100 Inkscape render/inspection record is retained; this update does not claim a fresh render, DOCX/PDF export render or independent accessibility approval. E08 remains DRAFT-AUTHORIZED only; formal outline approval, source-plan acceptance, specialist appointments, Urdu/English review, external accessibility review, platform integration and publication remain open.
