@@ -19,7 +19,14 @@
 - [ ] Read UNICEF's *Engaged and Heard!* guidance in full; record exact pages on meaningful participation, inclusion and adolescent safety.
 - [ ] Read the fifth edition of MENTOR's *Elements of Effective Practice for Mentoring*; record applicable standards and limitations.
 - [ ] Review current UN youth-participation principles and Youth2030 context; verify dates and non-binding scope.
+- [ ] Select at least one named, contemporary youth-led initiative for the learning objective; verify its youth decision-making role, outcomes, source date, independent/participant evidence, safeguards and limitations. The current generic examples and case-study method do not yet supply a verified case.
 - [ ] Obtain youth-development and mentoring specialist review of the mentor–mentee covenant and progressive responsibility ladder.
+- [ ] Distinguish procedures for learners aged 16–17 from those aged 18–30 under the applicable jurisdiction and delivery institution.
+- [ ] Approve mentor role descriptions, selection criteria, identity/reference checks where lawful, safeguarding training, code of conduct and continuing supervision.
+- [ ] Define approved meeting venues, visible/monitored contact, institutional messaging, transport/gift/money boundaries and any two-adult rule required by local policy.
+- [ ] Name a safeguarding lead independent of the mentoring relationship; publish accessible reporting, complaint, referral, incident-response and non-retaliation procedures.
+- [ ] Set separate minimum safeguards for peer mentoring; do not permit unsupervised or untrained peer mentors to assume adult safeguarding duties.
+- [ ] Review power imbalance, harassment, conflicts of interest and gender-sensitive arrangements with qualified local religious and safeguarding specialists.
 - [ ] Review child protection, consent/assent, parent/guardian involvement, safe contact, meeting spaces, data protection, complaint routes and referral procedures against applicable local law and institutional policy.
 - [ ] Confirm the covenant does not promise absolute secrecy or permit unsafe one-to-one access.
 - [ ] Ensure examples do not encourage minors to disclose personal, financial, health or family details.
@@ -33,6 +40,7 @@
 - [ ] Confirm every project has a real need, defined beneficiaries, bounded scope, resources, responsible adults and stopping criteria.
 - [ ] Check the progressive responsibility ladder for capability-based rather than age-only delegation.
 - [ ] Check that safe-to-fail is not used to excuse negligence, abuse, discrimination, privacy breach or preventable harm.
+- [ ] Pilot the new case-study task and verify that learners can distinguish publicity claims, outputs, outcomes and evidence limits.
 - [ ] Validate instructor answer key, discussion questions and 100-point practical rubric.
 - [ ] Complete Urdu proofreading, glossary, transliteration and terminology consistency.
 - [ ] Verify no unsubstantiated youth-success statistics or invented historical details remain.
@@ -41,7 +49,8 @@
 ## SVG and accessibility work
 
 - [x] Validate both SVGs with a full XML parser.
-- [x] Render both visuals at native canvas size with Inkscape and inspect the PNG output for clipping, overflow and major alignment defects.\n- [ ] Render both visuals in a browser using production Urdu fonts; inspect RTL shaping, line wrapping, clipping, spacing and alignment.
+- [x] Render both visuals at native canvas size with Inkscape and inspect the PNG output for clipping, overflow and major alignment defects.
+- [ ] Render both visuals in a browser using production Urdu fonts; inspect RTL shaping, line wrapping, clipping, spacing and alignment.
 - [ ] Inspect at desktop and narrow widths; ensure diagrams are zoomable/readable rather than reduced below legible size.
 - [ ] Check labels against panel boundaries, connector geometry, contrast and non-colour meaning.
 - [ ] Render/print the visuals and learner manuscript; inspect every page.
