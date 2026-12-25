@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" aria-labelledby="title desc">
+<title id="title">ہم جماعتوں کی اذیت پر والدین کا ردِعمل</title>
+<desc id="desc">پانچ مرحلے: بچے کی بات سننا، فوری حفاظت دیکھنا، مختصر اور درست معلومات درج کرنا، اسکول کے ذمہ دار فرد سے رابطہ، اور مدد و جائزے کی پیروی۔ والدین تفتیش یا تصادم نہیں کرتے۔</desc>
+<defs>
+ <marker id="arr" markerWidth="12" markerHeight="12" refX="8" refY="6" orient="auto"><path d="M1,1 L10,6 L1,11 Z" fill="#477a8a"/></marker>
+ <style>
+ .u{font-family:"Noto Nastaliq Urdu","Noto Naskh Arabic",serif;fill:#172b4d;direction:rtl;unicode-bidi:plaintext;text-anchor:middle}
+ .title{font-size:44px;font-weight:700}.sub{font-size:25px;fill:#53677c}
+ .head{font-size:34px;font-weight:700}.detail{font-size:24px;fill:#43586c}
+ .num{font-family:Arial,sans-serif;font-size:25px;font-weight:700;fill:#fff;text-anchor:middle}
+ .alert{fill:#fff;font-size:28px;font-weight:700}
+ </style>
+</defs>
+<rect width="1600" height="1100" fill="#f5f8fb"/>
+<rect x="0" y="0" width="1600" height="160" fill="#e7eff5"/>
+<text class="u title" x="800" y="82">ہم جماعتوں کی اذیت پر والدین کا ردِعمل</text>
+<text class="u sub" x="800" y="132">بچے کو سنیں، حفاظت دیکھیں، ذمہ دار بالغ کو شامل کریں</text>
+
+<g>
+ <rect x="1090" y="230" width="420" height="235" rx="26" fill="#fff" stroke="#628ea0" stroke-width="4"/>
+ <circle cx="1457" cy="264" r="28" fill="#315f73"/><text class="num" x="1457" y="273">۱</text>
+ <text class="u head" x="1300" y="330">بچے کی بات سنیں</text>
+ <text class="u detail" x="1300" y="390">سکون سے سنیں، الزام نہ دیں</text>
+ <text class="u detail" x="1300" y="432">بچے کی آواز کو اہمیت دیں</text>
+</g>
+<g>
+ <rect x="590" y="230" width="420" height="235" rx="26" fill="#fff" stroke="#628ea0" stroke-width="4"/>
+ <circle cx="957" cy="264" r="28" fill="#315f73"/><text class="num" x="957" y="273">۲</text>
+ <text class="u head" x="800" y="330">حفاظت کا جائزہ</text>
+ <text class="u detail" x="800" y="390">کیا فوری خطرہ یا چوٹ ہے؟</text>
+ <text class="u detail" x="800" y="432">ضرورت پر فوری مدد لیں</text>
+</g>
+<g>
+ <rect x="90" y="230" width="420" height="235" rx="26" fill="#fff" stroke="#628ea0" stroke-width="4"/>
+ <circle cx="457" cy="264" r="28" fill="#315f73"/><text class="num" x="457" y="273">۳</text>
+ <text class="u head" x="300" y="330">مختصر نوٹ بنائیں</text>
+ <text class="u detail" x="300" y="390">رپورٹ، مشاہدہ، اندازہ الگ</text>
+ <text class="u detail" x="300" y="432">صرف ضروری معلومات رکھیں</text>
+</g>
+<path d="M1080 348 H1026" stroke="#477a8a" stroke-width="8" fill="none" marker-end="url(#arr)"/>
+<path d="M580 348 H526" stroke="#477a8a" stroke-width="8" fill="none" marker-end="url(#arr)"/>
+<path d="M300 477 V565" stroke="#477a8a" stroke-width="8" fill="none" marker-end="url(#arr)"/>
+
+<g>
+ <rect x="300" y="615" width="420" height="235" rx="26" fill="#fff" stroke="#c19a52" stroke-width="4"/>
+ <circle cx="667" cy="649" r="28" fill="#9b7130"/><text class="num" x="667" y="658">۴</text>
+ <text class="u head" x="510" y="715">اسکول سے رابطہ</text>
+ <text class="u detail" x="510" y="775">نامزد ذمہ دار شخص معلوم کریں</text>
+ <text class="u detail" x="510" y="817">حفاظت اور مدد کے بارے میں پوچھیں</text>
+</g>
+<g>
+ <rect x="880" y="615" width="420" height="235" rx="26" fill="#fff" stroke="#7ba293" stroke-width="4"/>
+ <circle cx="1247" cy="649" r="28" fill="#477b6d"/><text class="num" x="1247" y="658">۵</text>
+ <text class="u head" x="1090" y="715">مدد اور جائزہ</text>
+ <text class="u detail" x="1090" y="775">شمولیت اور پیروی طے کریں</text>
+ <text class="u detail" x="1090" y="817">اگلی تاریخ پر پیش رفت دیکھیں</text>
+</g>
+<path d="M730 732 H868" stroke="#477a8a" stroke-width="8" fill="none" marker-end="url(#arr)"/>
+
+<rect x="90" y="925" width="1420" height="115" rx="22" fill="#172b4d"/>
+<text class="u alert" x="800" y="972">والدین کا کردار: سننا • محفوظ رکھنا • رابطہ کرنا • پیروی کرنا</text>
+<text class="u alert" x="800" y="1017">تفتیش نہیں • تصادم نہیں • جبری مصالحت نہیں • عوامی الزام نہیں</text>
+</svg>
