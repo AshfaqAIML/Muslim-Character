@@ -67,3 +67,16 @@
 - [ ] Integrate chapter in the learning platform and verify links and media.
 - [ ] Complete independent scholarly, educational, safeguarding, language and editorial review.
 - [ ] Obtain publication approval through the authorised process; a coding agent must not self-approve religious content.
+
+
+## Coordinated review record — 25 December 2026
+
+- [x] First-pass outline and package review recorded: [CHAPTER-05-REVIEW-AND-QA.md](../reviews/CHAPTER-05-REVIEW-AND-QA.md).
+- [x] Chapter 05 to Chapter 06 boundary confirmed: needs identification and validation precede sustainable social-enterprise response.
+- [ ] Verify ABCD, needs assessment, sampling, participatory methods and priority-setting research.
+- [ ] Complete qualified religious/Hadith review, education/research-ethics, privacy, safeguarding and Urdu proofreading.
+- [ ] Parse both SVGs as XML, render and visually inspect Urdu/RTL, clipping, contrast and layout.
+- [ ] Complete responsive browser, mobile, print and assistive-technology checks.
+- [ ] Produce and inspect learner/instructor DOCX and PDF editions; integrate and verify learning-platform media.
+
+**Decision:** Initial editorial draft only. No source, scholarly, educational, research-ethics, safeguarding, visual or publication gate is closed by this first-pass review.
