@@ -15,8 +15,8 @@
 | Learner manuscript | [CHAPTER-01-SUPPORTING-DEVELOPMENTAL-VARIATION.md](CHAPTER-01-SUPPORTING-DEVELOPMENTAL-VARIATION.md) | Working draft v0.1 |
 | Instructor answer key | [CHAPTER-01-INSTRUCTOR-ANSWER-KEY.md](answer-keys/CHAPTER-01-INSTRUCTOR-ANSWER-KEY.md) | Working draft v0.1 |
 | Source register | [CHAPTER-01-SOURCE-REGISTER.md](source-registers/CHAPTER-01-SOURCE-REGISTER.md) | Preliminary; no source VERIFIED-FOR-SCOPE |
-| Visual 1 | [CHAPTER-01-DEVELOPMENTAL-CONTEXT-MAP.svg](visuals/CHAPTER-01-DEVELOPMENTAL-CONTEXT-MAP.svg) | SVG source created; render QA pending |
-| Visual 2 | [CHAPTER-01-PARENT-CONVERSATION-CYCLE.svg](visuals/CHAPTER-01-PARENT-CONVERSATION-CYCLE.svg) | SVG source created; render QA pending |
+| Visual 1 | [CHAPTER-01-DEVELOPMENTAL-CONTEXT-MAP.svg](visuals/CHAPTER-01-DEVELOPMENTAL-CONTEXT-MAP.svg) | Rendered at 1600 × 1120 and visually inspected; external review pending |
+| Visual 2 | [CHAPTER-01-PARENT-CONVERSATION-CYCLE.svg](visuals/CHAPTER-01-PARENT-CONVERSATION-CYCLE.svg) | Rendered at 1600 × 1120 and visually inspected; external review pending |
 
 ## Scope
 
@@ -30,7 +30,7 @@ It does not re-teach general adolescent development, puberty/taharah, identity, 
 - Qur'anic references D01-S05 and D01-S06 are preliminary ethical leads. Exact Mushaf edition, Urdu translation and tafsir collation remain open.
 - No source is marked VERIFIED-FOR-SCOPE.
 - The five-step process and six-context map are original educational syntheses, not validated assessment tools.
-- SVG source has been created but has not been rendered or visually inspected in this session.
+- Both SVG source files were rendered at 1600 × 1120 with Inkscape and visually inspected. Internal production render QA passed; external accessibility and Urdu reviewer approval remain pending.
 - DOCX/PDF convenience exports have not been generated.
 - Named reviewer appointments have not been made.
 - Platform/CMS integration and publication approval have not occurred.
