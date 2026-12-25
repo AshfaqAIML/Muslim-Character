@@ -29,8 +29,8 @@
 | B — Birth to Six | 8 | 8 | 0 | 5 (B01–B05 v0.1) | 0 |
 | C — Ages Seven to Twelve | 8 | 8 | 0 | 6 (C01–C06 v0.1) | 0 |
 | D — Adolescence to Adulthood | 10 | 10 | 0 | 3 (D03–D05 v0.1; D01–D02 artifacts PENDING) | 0 |
-| E — Jewish Chinuch Comparative Study | 8 | 8 | 0 | 1 (E01 v0.1) | 0 |
-| **Total** | **42** | **42** | **0** | **22 current authorized learner drafts; D01–D02 artifacts remain PENDING** | **0** |
+| E — Jewish Chinuch Comparative Study | 8 | 8 | 0 | 2 (E01–E02 v0.1) | 0 |
+| **Total** | **42** | **42** | **0** | **23 current authorized learner drafts; D01–D02 artifacts remain PENDING** | **0** |
 
 A revised outline draft is not formal approval. The live owner register records 23 chapters as DRAFT-AUTHORIZED: A01–A08, B01–B05, C01–C06, D03–D05 and E01. These decisions allow limited v0.1 working packages only; none is formal outline approval. There are 23 current owner-authorized learner manuscripts (A01–A08, B01–B05, C01–C06, D03–D05 and E01). The repository also contains D01–D02 learner/instructor artifacts, but their current owner-decision rows are PENDING. There are 19 pending chapter-level owner decisions (including E02–E08); none of the 42 outlines is formally APPROVED.
 
@@ -172,3 +172,10 @@ The curriculum owner directed the start and continuation of Course E Chapter 01 
 The E01 chapter package is indexed at `02-COURSES/COURSE-E-JEWISH-CHINUCH-COMPARATIVE-STUDY/chapters/README.md`. Both diagrams were rendered locally at 1600 × 1100 with Inkscape and visually inspected; no visible text overlap or clipping was found. The specific parental-obligation locator was corrected to Babylonian Talmud, Kiddushin 29a:10; previous E01 use of 29b:1 was inaccurate.
 
 - 25 December 2026 — B05 source audit addendum: the IAP current Guidelines for Parents index lists two separate 2020–2021 parent guides with different safe-sleep statements. The newborn-preparation guide includes same-bed wording (extracted text; screenshot failed); the normal-sleep guide recommends room-sharing without bed-sharing and its relevant page image was inspected. The learner chapter, instructor guide and source register now explain the discrepancy and do not present either old passage as a unified 2026 IAP policy. Indian paediatric/safe-sleep specialist reconciliation remains open. No source is VERIFIED-FOR-SCOPE; B05 remains DRAFT-AUTHORIZED only.
+
+
+## Course E Chapter 02 limited working package — 25 December 2026
+
+The curriculum owner directed continuation to E02 after the E01 package. E02 is DRAFT-AUTHORIZED for a limited v0.1 Urdu-first learner manuscript, separate instructor answer key, preliminary chapter source register and two SVG working assets only. E-OUTLINE v1.1 remains formally unapproved; the source plan is not accepted; Jewish textual/rabbinic, community-context, comparative-method, Urdu and accessibility reviews remain pending. No source is VERIFIED-FOR-SCOPE and publication remains on hold.
+
+E02 maps selected source layers for family education: Torah/Tanakh, Mishnah/Talmud, named commentary, legal codification, community guidance and contemporary research. Examples are bounded to their own authority, institutional, geographic and sample contexts. Both SVGs were rendered at 1600 × 1100 and visually inspected; no visible clipping or overlap was found. E03–E08 remain PENDING.
