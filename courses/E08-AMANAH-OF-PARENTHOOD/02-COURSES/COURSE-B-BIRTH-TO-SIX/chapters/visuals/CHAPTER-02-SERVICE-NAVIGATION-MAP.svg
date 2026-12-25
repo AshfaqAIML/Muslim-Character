@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1120" viewBox="0 0 1600 1120">
+<defs>
+<style>
+.bg{fill:#f7f8fb}.card{fill:#fff;stroke:#cbd5e1;stroke-width:2}.blue{fill:#e9eef7;stroke:#a9bad3;stroke-width:2}.gold{fill:#fff3df;stroke:#d6b477;stroke-width:2}
+.urdu{font-family:'Noto Nastaliq Urdu','Noto Naskh Arabic',serif;fill:#18212f;text-anchor:middle;direction:rtl;unicode-bidi:plaintext}
+.en{font-family:Arial,sans-serif;fill:#526174;text-anchor:middle}
+.title{font-size:42px;font-weight:700}.sub{font-size:24px}.head{font-size:29px;font-weight:700}.body{font-size:23px}.small{font-size:20px}
+.line{stroke:#718096;stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round}
+</style>
+<marker id="arr" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#718096"/></marker>
+</defs>
+<rect class="bg" width="1600" height="1120"/>
+<text class="urdu title" x="800" y="78">خدمات تک رسائی: تصدیق شدہ راستہ</text>
+<text class="en sub" x="800" y="118">SERVICE NAVIGATION — MAP THE ROUTE, VERIFY THE DETAILS</text>
+
+<rect class="blue" x="510" y="165" width="580" height="110" rx="24"/>
+<text class="urdu head" x="800" y="211">خاتون کی رضامندی اور موجودہ ترجیح</text>
+<text class="urdu body" x="800" y="250">کس مدد یا خدمت کی ضرورت ہے؟</text>
+
+<path class="line" d="M800 276 V330" marker-end="url(#arr)"/>
+<rect class="card" x="460" y="350" width="680" height="105" rx="20"/>
+<text class="urdu head" x="800" y="394">مقامی رابطہ کی تصدیق</text>
+<text class="urdu body" x="800" y="433">ASHA / ANM / CHO یا متعلقہ مرکزِ صحت</text>
+
+<path class="line" d="M800 455 V505 M800 505 H250 V550 M800 505 V550 M800 505 H1350 V550"/>
+
+<rect class="card" x="70" y="570" width="360" height="185" rx="20"/>
+<text class="urdu head" x="250" y="620">ابتدائی مرکز</text>
+<text class="urdu body" x="250" y="665">AAM / PHC / CHC</text>
+<text class="urdu body" x="250" y="705">خدمت اور وقت کی تصدیق</text>
+<text class="en small" x="250" y="735">Primary care contact</text>
+
+<rect class="card" x="620" y="570" width="360" height="185" rx="20"/>
+<text class="urdu head" x="800" y="620">ذہنی صحت کا راستہ</text>
+<text class="urdu body" x="800" y="665">Tele-MANAS: 14416</text>
+<text class="urdu body" x="800" y="705">ضرورت پر specialist referral</text>
+<text class="en small" x="800" y="735">Not an emergency service</text>
+
+<rect class="card" x="1170" y="570" width="360" height="185" rx="20"/>
+<text class="urdu head" x="1350" y="620">اعلیٰ سطح کی خدمت</text>
+<text class="urdu body" x="1350" y="665">District Hospital / Medical College</text>
+<text class="urdu body" x="1350" y="705">مجاز referral کے مطابق</text>
+<text class="en small" x="1350" y="735">Specialist / in-person care</text>
+
+<path class="line" d="M250 755 V810 H800 M800 755 V810 M1350 755 V810 H800 V830" marker-end="url(#arr)"/>
+<rect class="gold" x="330" y="850" width="940" height="130" rx="22"/>
+<text class="urdu head" x="800" y="900">رابطہ بند نہ کریں: نتیجہ اور اگلا قدم درج کریں</text>
+<text class="urdu body" x="800" y="943">اہلیت، اوقات، خرچ، زبان، سفر، رازداری اور متبادل راستہ verify کریں۔</text>
+
+<text class="en small" x="800" y="1045">SUMAN / JSSK programme entitlements require local eligibility confirmation.</text>
+</svg>
