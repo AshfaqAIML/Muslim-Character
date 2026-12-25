@@ -28,7 +28,7 @@
 | A — Preconception and Pregnancy | 8 | 8 | 0 | 8 (A01–A08 v0.1) | 0 |
 | B — Birth to Six | 8 | 8 | 0 | 8 (B01–B08 v0.1) | 0 |
 | C — Ages Seven to Twelve | 8 | 8 | 0 | 8 (C01–C03 v0.2; C04–C08 v0.1) | 0 |
-| D — Adolescence to Adulthood | 10 | 10 | 0 | 10 (D01–D02 and D07 v0.2; D03–D06 and D08–D10 v0.1) | 0 |
+| D — Adolescence to Adulthood | 10 | 10 | 0 | 10 (D01–D03 and D07 v0.2; D04–D06 and D08–D10 v0.1) | 0 |
 | E — Jewish Chinuch Comparative Study | 8 | 8 | 0 | 6 (E01–E03 v0.2; E04–E06 v0.1) | 0 |
 | **Total** | **42** | **42** | **0** | **40 DRAFT-AUTHORIZED chapter directions** | **0** |
 
@@ -52,7 +52,7 @@ A revised outline draft is not formal approval. The live owner register records 
 | Educational assessment review | OPEN |
 | Urdu/Arabic language review | OPEN |
 | Visual/accessibility review | OPEN |
-| 40 learner/instructor chapter packages/artifact sets (A01–A08, B01–B08, C01–C08, D01–D10, E01–E06) | Present; D02 limited v0.2 working package is DRAFT-AUTHORIZED; specialist/legal review pending |
+| 40 learner/instructor chapter packages/artifact sets (A01–A08, B01–B08, C01–C08, D01–D10, E01–E06) | Present; D02–D03 v0.2 teaching-unit working packages are DRAFT-AUTHORIZED; specialist/legal/clinical review pending |
 | Platform/CMS integration | NOT STARTED |
 | Publication | NOT STARTED |
 
@@ -304,3 +304,6 @@ Both D10 SVGs were parsed, rendered at 1600 × 1120 using Inkscape and visually 
 ## Course E Chapter 06 limited working package — 25 December 2026
 
 The curriculum owner directed continuation to E06 with “nxt” after E05. E06 is DRAFT-AUTHORIZED for a limited v0.1 teaching-unit package only. The learner manuscript, separate instructor answer key, preliminary source register, pending-work record and two original SVG assets are present. The chapter separates the *Kiddushin* 29a–29b textual/legal discussion, later codification, girls' religious-education history and contemporary social research; it does not infer universal Jewish family practice. Eleven source locators are recorded as LOCATED-ONLINE only. No source is VERIFIED-FOR-SCOPE. Primary-text and selected-edition collation, rabbinic/halakhic, Jewish-studies, gender/family-sociology, Jewish-education, Urdu/English, SVG rendering/accessibility and publication gates remain open. E07–E08 remain PENDING.
+
+
+- 25 December 2026 — curriculum owner directed continuation to Course D Chapter 03. The existing D03 package was retrofitted in place from v0.1 to v0.2 under the Course D Chapter Development and Teaching Standard. The Urdu-first learner manuscript now includes a central principle, outcome/evidence map, two additional fictional cases, three practical activities, a reusable Parent Conversation and Referral Brief, a clinician appointment-preparation tool and an eight-question self-assessment. The instructor guide now provides a 110-minute session plan, worked responses, activity guidance, critical-error rules and a 40-point analytic rubric. The source dossier adds WHO's “Menstrual health” fact sheet dated 18 June 2026 for bounded dignity, age-appropriate information and health-worker referral claims; NHM AFHC information remains a programme overview, not evidence of a live local facility. Both original SVGs were re-rendered at 1600 × 1120 with Inkscape and visually inspected; no visible clipping or overlap remained. D03 stays DRAFT-AUTHORIZED for a limited working package only; no source is VERIFIED-FOR-SCOPE, D-OUTLINE v1.1 remains formally unapproved, and named reviewers remain unassigned. Adolescent-health/gynaecology, safeguarding, privacy, qualified Hanafi/Ahl-e-Sunnat religious-boundary, local legal (if statutory wording is added), Urdu/Arabic, accessibility and assessment reviews remain pending. The full NHM Menstrual Hygiene Policy PDF, local AFHC service confirmation, DOCX/PDF review exports, platform integration and publication approval remain open.
