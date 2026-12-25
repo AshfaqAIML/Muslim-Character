@@ -2,7 +2,7 @@
 
 **Chapter:** Fair Household Contribution: Skill-Building Without Parentification  
 **Urdu title:** خاندانی ذمہ داری میں منصفانہ حصہ: مہارت کی تربیت، والدین کا بدل بنائے بغیر  
-**Version:** v0.1 — preliminary source dossier  
+**Version:** v0.2 — refreshed preliminary source dossier  
 **Research checked:** 25 December 2026  
 **Status:** Research locators and limited text passages collated. No source is `VERIFIED-FOR-SCOPE`. Specialist, legal, Islamic-ethics, Urdu and accessibility review remain open.
 
@@ -66,3 +66,49 @@ Evidence is interpreted cautiously: study populations, age ranges, methods and c
 5. **Urdu editor and accessibility reviewer:** review idiom, Nastaliq readability, terminology consistency and visual accessibility.
 6. **Source verification:** check exact edition, page/paragraph and current version for every retained claim. No source currently has `VERIFIED-FOR-SCOPE` status.
 7. **Production:** DOCX/PDF review exports, external SVG/accessibility review, platform integration and publication approval have not been completed or authorised.
+
+
+---
+
+## v0.2 source and visual-verification update — 25 December 2026
+
+### Updated statutory-source review
+
+The source register's earlier note that the Rule 2B PDF page-image check failed is superseded by a successful second visual check on 25 December 2026:
+
+- The Ministry of Labour and Employment's official 2017 Amendment Rules Gazette PDF was opened and the English pages were visually inspected using the PDF page-image view.
+- Zero-based PDF page 9 (printed Gazette page 10) shows Rule 2B(1)(a), including the conditions on hazardous work, remuneration in the manufacturing/production/supply/retail chain, family as occupier, school hours and 7 p.m.–8 a.m., education interference, rest and the three-hour daily limit excluding rest.
+- Zero-based PDF page 10 (printed Gazette page 11) shows the continuation: no substitution of a child for an adult/adolescent, no contravention of other law, the separate family-assistance clause and the rule's limited definition of family.
+- This corrects the previous page-image QA failure for these two pages. It does **not** make the rule legally interpreted for an individual family, nor does it replace a qualified Indian labour-law review.
+
+### C08-S16 — Government of India, Lok Sabha Unstarred Question 2658
+
+**Title:** “Gaps in Child Labour Law Enforcement, Exemptions and Migrant Vulnerabilities.”  
+**Ministry:** Labour and Employment.  
+**Answer date:** 9 March 2026.  
+**Official locator:** https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2658_0kzLij.pdf?source=lsapps
+
+**Narrow use:** The Minister of State's written answer states that the Act prohibits work/employment of children below 14 years in any occupation or process and prohibits adolescents aged 14–18 years in hazardous occupations/processes; it notes that children may help families/family enterprises in non-hazardous occupations/processes only after school hours or during vacations.
+
+**Status:** TEXT-COLLATED and page-image inspected on 25 December 2026. This is an official Parliamentary answer and a dated government summary, not a complete legal opinion. Read it alongside the Act and Rule 2B; it does not reproduce every condition or resolve any individual case. The question itself raises enforcement and misuse concerns, which are not to be simplified into a claim that all family help is prohibited or that all such help is permitted.
+
+### Revised claim map
+
+| Learner claim / teaching point | Source IDs | Boundary |
+|---|---|---|
+| Child voice, rest/play and protection from harmful/economic work | S01, S02, S15 | Treaty principles and child-friendly explanation; domestic legal application needs review. |
+| Parentification is distinct from supervised, age-sensitive household responsibility | S05, S06 | Non-diagnostic; evidence is heterogeneous; no universal chore rule. |
+| Emotional and instrumental parentification may have different patterns/outcomes | S05, S06 | Do not diagnose or infer causation from one behaviour. |
+| Family-enterprise activity is not ordinary household contribution | S09, S10, S11, S12, S16 | Legal status and task classification need current professional review; no automatic exemption. |
+| Rule 2B places specific conditions on the family-enterprise assistance provision | S09 | Gazette text collation and page-image QA succeeded for printed pages 10–11; lawyer review still pending. |
+| Adults should retain basic care, financial/administrative authority and emotional conflict management | S05, S13 | Educational/family-systems framing; not a religious ruling or clinical assessment. |
+
+### Production status
+
+- C08 learner manuscript: expanded from v0.1 to v0.2; both existing SVG diagrams are embedded inline with Urdu alt text and figure captions.
+- C08 instructor answer key: expanded to a 120-minute teaching plan, three case calibrations, facilitator safeguards, critical-error remediation and transfer assignment; the existing 40-point rubric is retained with expanded scoring notes.
+- C08 source register: v0.2; official Rule 2B page-image checks now successful for printed Gazette pages 10–11; official Lok Sabha answer added as C08-S16.
+- Existing SVG files: retained unchanged; their previous 1600 × 1100 Inkscape render and visual inspection remain the current render record. No fresh render is claimed in this textual update.
+- DOCX/PDF review exports: NOT CREATED.
+- No source is VERIFIED-FOR-SCOPE.
+- Specialist, legal, safeguarding, Islamic-ethics, Urdu and accessibility approvals remain open.
