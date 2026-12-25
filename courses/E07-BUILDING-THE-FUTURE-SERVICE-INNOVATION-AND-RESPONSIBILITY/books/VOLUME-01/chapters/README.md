@@ -43,8 +43,9 @@
 - [Small-study design canvas SVG](visuals/CHAPTER-03-SMALL-STUDY-DESIGN-CANVAS.svg)
 - [Pending-work checklist](pending-work/CHAPTER-03-PENDING-WORK.md)
 - [Controlling chapter outline](../chapter-outlines/CHAPTER-03-OUTLINE.md)
+- [Chapter 03 coordinated review and QA](reviews/CHAPTER-03-REVIEW-AND-QA.md)
 
-**Chapter status:** Initial Urdu-first editorial draft; source, scholarly, educational, safeguarding, language, visual, accessibility and publication reviews remain open.
+**Chapter status:** Initial Urdu-first editorial draft; first-pass outline/package review recorded. All source, scholarly, educational, safeguarding, language, visual, accessibility and publication reviews remain open. SVG rendering has not been completed in this review pass.
 
 ## Chapter 04 — Education and Human Development
 
