@@ -1,0 +1,35 @@
+# Course C — Chapter Production Index
+
+**Course:** C — Ages Seven to Twelve  
+**Outline revision:** C-OUTLINE v1.1  
+**Status:** Outline approval pending; C01 limited owner-directed draft only  
+**Last updated:** 25 December 2026
+
+## Chapter status
+
+| Chapter | Revised title | Working status | Approval state |
+|---|---|---|---|
+| C01 | Strengths-Based Observation: Individual Learning Needs and Support Decisions | v0.1 package committed | DRAFT-AUTHORIZED only; review pending |
+| C02 | Difficult Questions and Moral Dialogue: A Parent Facilitation Laboratory | Not started | PENDING |
+| C03 | Parent–School Partnership: Learning Support, Communication and Follow-Through | Not started | PENDING |
+| C04 | Family Routine Improvement: Boundaries, Repair and Consistent Follow-Through | Not started | PENDING |
+| C05 | Responding to Peer Harm: Parent–School Coordination and Child Inclusion | Not started | PENDING |
+| C06 | Family Health Routines: Food Literacy, Movement, Rest and Body Respect | Not started | PENDING |
+| C07 | Family Media Agreements: Privacy, Platform Literacy and Growing Autonomy | Not started | PENDING |
+| C08 | Fair Household Contribution: Skill-Building Without Parentification | Not started | PENDING |
+
+## C01 package
+
+- [Learner manuscript](CHAPTER-01-STRENGTHS-BASED-OBSERVATION.md)
+- [Instructor answer key](answer-keys/CHAPTER-01-INSTRUCTOR-ANSWER-KEY.md)
+- [Source register](source-registers/CHAPTER-01-SOURCE-REGISTER.md)
+- [Visual 1 — Strengths-based observation cycle](visuals/CHAPTER-01-STRENGTHS-BASED-OBSERVATION-CYCLE.svg)
+- [Visual 2 — Observation to professional assessment boundary](visuals/CHAPTER-01-OBSERVATION-TO-ASSESSMENT-BOUNDARY.svg)
+
+## QA and remaining gates
+
+**Completed:** learner manuscript and instructor key committed; preliminary source register prepared; two SVG assets rendered at 1600 × 1100 using Inkscape and visually inspected after text-contrast correction.
+
+**Still open:** DOCX/PDF review exports; source-by-source specialist verification; special/inclusive-education review; educational psychologist review; child safeguarding review; legal/education-policy review; Urdu language review; external accessibility sign-off; formal outline approval; publication approval.
+
+No named reviewer or approval is implied by the presence of these files. The owner direction is limited to C01 and does not approve Course C v1.1 as a whole.
