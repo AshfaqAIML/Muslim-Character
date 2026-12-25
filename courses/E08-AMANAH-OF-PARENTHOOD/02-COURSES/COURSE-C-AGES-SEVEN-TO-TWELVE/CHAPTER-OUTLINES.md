@@ -273,3 +273,8 @@ This revision may be superseded after owner and specialist review. The progress 
 The curriculum owner issued the direct instruction **“MOVE TO C 01 CH 1”**. This instruction is recorded as **DRAFT-AUTHORIZED for C01 only** under the decision-code rules in the E08 owner register. It authorises source collation and preparation of a working manuscript, instructor key, source register and draft visual assets for Chapter 01 — *Strengths-Based Observation: Individual Learning Needs and Support Decisions*.
 
 This is not formal approval of C-OUTLINE v1.1, the wider Course C architecture, the source plan, any specialist claim, or publication. C02–C08 remain PENDING/HOLD. Required special-education, educational-psychology, safeguarding and Urdu reviews remain unassigned and must be completed before any approval decision.
+
+
+## Production update — 25 December 2026
+
+C01 v0.1 working package has been committed to the repository following the chapter-specific owner direction above. The package consists of the learner manuscript, instructor answer key, preliminary source register and two SVG diagrams. Both diagrams were rendered at 1600 × 1100 with Inkscape and visually inspected after a contrast correction. This does not approve C-OUTLINE v1.1 or the chapter for publication. DOCX/PDF exports, specialist review, source verification and final accessibility approval remain pending. C02–C08 remain PENDING/HOLD.
