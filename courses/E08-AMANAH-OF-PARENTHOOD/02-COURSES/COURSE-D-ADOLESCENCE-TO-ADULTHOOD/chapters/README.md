@@ -2,7 +2,7 @@
 
 **Course:** E08 — Amanah of Parenthood / Course D — Adolescence to Adulthood  
 **Outline:** D-OUTLINE v1.1  
-**Status:** D01–D03 owner-directed working drafts created; all specialist, source, language and publication reviews pending.
+**Status:** D01–D04 manuscript package artifacts present; D03–D04 are DRAFT-AUTHORIZED working drafts; current owner-decision register shows D01–D02 as PENDING. All specialist, source, language and publication reviews remain open.
 
 | Chapter | Learner manuscript | Instructor key | Source register | Visuals | Status |
 |---|---|---|---|---|---|
@@ -31,6 +31,15 @@
 - Both D03 SVGs were rendered at 1600 × 1120 and visually inspected after correcting label/arrow issues. External accessibility/Urdu approval remains pending.
 - No D03 source is VERIFIED-FOR-SCOPE; specialist appointments, official policy PDF collation, local service verification, DOCX/PDF, platform and publication work remain open.
 
+## D04 control notes
+
+- D04 is a non-diagnostic parent-support and service-navigation laboratory; it does not teach therapy, screening, risk scores or medication.
+- The chapter separates supportive conversation, timely clinical assessment and immediate emergency response.
+- Tele-MANAS 14416 is presented as mental-health support/referral guidance; 112 is the national emergency-response channel. These services are not interchangeable.
+- WHO/UNICEF's 17 November 2026 caregiver-support facilitator guide, WHO adolescent mental-health guidance, DGHS/NHM programme pages and current government service locators are included with scope limits.
+- Both D04 SVGs were rendered at 1600 × 1120 and visually inspected; external accessibility/Urdu approval remains pending.
+- No D04 source is VERIFIED-FOR-SCOPE. Full WHO guide collation, live contact and district service checks, clinical/safeguarding review, DOCX/PDF, platform and publication work remain open.
+
 ## Course-wide production boundary
 
-D01, D02 and D03 are owner-directed working drafts only. They do not formally approve D-OUTLINE v1.1, create reviewer appointments or waive claim-level, scholarly, medical, legal, safeguarding, language, accessibility or publication review. Chapters D04–D10 remain on hold. No learner should be asked to disclose personal bodily, religious, legal or family information in a class or graded assessment.
+The current owner-decision register records D03 and D04 as DRAFT-AUTHORIZED; D01 and D02 package artifacts remain present but their current owner-decision rows are PENDING. These drafts/artifacts do not formally approve D-OUTLINE v1.1, create reviewer appointments or waive claim-level, scholarly, clinical, legal, safeguarding, language, accessibility or publication review. D05–D10 remain pending owner decisions and source-plan gates. No learner should be asked to disclose personal bodily, religious, health, legal or family information in a class or graded assessment.
