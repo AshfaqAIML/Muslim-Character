@@ -5,7 +5,7 @@
 **Proposed size:** 8 chapters · approximately 24 guided hours (planning estimate only).  
 **Outline revision:** B-OUTLINE v1.1.  
 **Status:** revised outline draft; curriculum-owner and specialist approval pending.  
-**Manuscript status:** not started; production hold remains active.
+**Manuscript status:** B01 v0.1 limited working draft by owner direction; B02–B08 not started. Formal outline and specialist approval remain pending.
 
 ## Purpose
 
@@ -52,4 +52,4 @@ Required specialist review includes paediatrics, neonatology/midwifery, lactatio
 
 ## Production gate
 
-B-OUTLINE v1.1 is not approved. The curriculum owner must approve the scope, prerequisites, title, outcomes and assessments, and named reviewers must be assigned before source collation and learner-manuscript production. No learner manuscript, instructor key or chapter visual is claimed as complete.
+B-OUTLINE v1.1 is not approved. By a specific owner direction dated 25 December 2026, B01 alone has a limited v0.1 working package. This narrow exception does not approve the scope, prerequisites, title, outcomes or assessments; it does not accept the source plan, assign reviewers, verify any source for scope, or authorise publication. B02–B08 remain pending owner decisions. All required specialist, clinical, safeguarding, accessibility and Urdu reviews remain open.
