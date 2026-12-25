@@ -183,7 +183,7 @@ Why it belongs here: the chapter carries the book's purpose at its own level wit
 - مزید سیکھنے کے لیے
 - باب کی تکمیل کا نوٹ
 
-These headings are the current first draft's own structure. They remain subject to editorial, educational and scholarly review; this consolidation records them rather than approving them.
+These headings record the current v0.2 learner draft's structure. They remain subject to editorial, educational and scholarly review; this consolidation records them rather than approving them.
 
 **Key questions**
 
@@ -222,7 +222,7 @@ No separate planning-level key-question list is recorded for this chapter in the
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter references registered with honest evidence-status labels (`UNVERIFIED` until checked); printed-source collation before any quotation.
 - Cross-references to preserve: parent-course alignment (A01 — Knowing Allah (child edition; the A01 architecture records YE-01 as an existing manuscript edition)); Young Explorers neighbours per the specification's relationship table.
-- Current production state: First editorial draft (in `edition-drafts/`) with separate answer key; first whole-book consistency pass recorded; full proofread, printed-source collation, translation collation, age-suitability review and qualified scholarly review pending.
+- Current production state: v0.2 editorial refinement of the learner chapter and separate answer key, with two original non-depictive SVGs rendered and internally inspected. Full Urdu proofread, printed Mushaf and Kanz-ul-Iman collation, Hadith matn/edition/grading review, age-suitability, safeguarding, Aqeedah/Hadith scholarship and independent accessibility review remain pending.
 
 ---
 
