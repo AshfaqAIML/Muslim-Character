@@ -183,7 +183,7 @@ E04 has a preliminary chapter-specific source register at 02-COURSES/COURSE-E-JE
 
 ### E05 status note — 25 December 2026
 
-E05's preliminary chapter-specific source register records nine locators: Mishnah Avot 5:21; Bavli Sukkah 42a; Bavli Kiddushin 29a–30a; Rambam, Hilchot Talmud Torah 1:2 and 1:6; two Torat Har Etzion explanatory essays; a scholarly historical education article; and a Chabad community-facing education resource. Primary texts, later codification, secondary explanation and denominational guidance are separately classified. All entries remain LOCATED-ONLINE only. No source is VERIFIED-FOR-SCOPE. Exact Hebrew/Aramaic collation, surrounding-sugya review, commentary selection, Jewish-studies/rabbinic and Jewish-education review, Urdu/English and accessibility review remain pending.
+E05's v0.2 chapter-specific source register records ten external locators: Mishnah Avot 5:21; Bavli Sukkah 42a; Bavli Kiddushin 29a–30a; Rambam, Hilchot Talmud Torah 1:2 and 1:6; two Torat Har Etzion explanatory essays; a scholarly historical education article; a Chabad community-facing education resource; and Bavli Bava Batra 21a. The learner manuscript is approximately 5,078 words and embeds two rendered/inspected SVG diagrams. Primary texts, later codification, secondary explanation and denominational guidance are separately classified. All ten external entries remain LOCATED-ONLINE only. No source is VERIFIED-FOR-SCOPE. Exact Hebrew/Aramaic collation, surrounding-sugya review, commentary selection, Jewish-studies/rabbinic and Jewish-education review, Urdu/English and accessibility review remain pending.
 
 
 ### D10 — Parent–Adult Child Partnership: Boundaries, Consultation and Family Transition
