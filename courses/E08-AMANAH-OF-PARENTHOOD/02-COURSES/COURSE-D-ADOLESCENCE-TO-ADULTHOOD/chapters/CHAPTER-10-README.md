@@ -28,6 +28,6 @@ Care responsibilities must not be assigned automatically by gender, birth order,
 
 ## Visual and release status
 
-The two SVG sources were retained unchanged during the v0.2 retrofit. Their prior Inkscape render at 1600 × 1120 and internal visual inspection record remains the available QA record; no fresh v0.2 render is claimed. External Urdu/RTL and accessibility review remains pending.
+The two SVG sources were retained unchanged during the v0.2 retrofit. They have now both been freshly rendered with Inkscape at 1600 × 1120 and visually inspected: Urdu shaping, card alignment and text fit are clear, with no visible clipping or overlap. This is internal render QA only; external Urdu/RTL, screen-reader and accessibility review remains pending. External Urdu/RTL and accessibility review remains pending.
 
 Research appraisal, India/Kashmir-context evidence, disability-rights/legal review where relevant, family-systems/adult-development/social-work/safeguarding review, external Urdu/accessibility review, DOCX/PDF exports, platform integration and formal publication approval remain pending. No source is VERIFIED-FOR-SCOPE and no reviewer is appointed.
