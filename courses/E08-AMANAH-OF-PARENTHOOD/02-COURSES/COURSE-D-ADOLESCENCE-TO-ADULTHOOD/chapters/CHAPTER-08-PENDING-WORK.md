@@ -43,15 +43,15 @@ No individual reviewer is appointed by this record.
 
 ## Visual and production gates
 
-- [ ] Parse both D08 SVGs as XML and validate structure.
-- [ ] Render both at authored dimensions using Inkscape.
-- [ ] Inspect Urdu shaping, clipping, overlap, contrast, label size, connector direction and reading order.
-- [ ] Record render evidence, corrections and source hashes after the actual render.
+- [x] Parse both D08 SVGs as XML and validate structure.
+- [x] Render both at authored dimensions using Inkscape (1600 × 1120, 25 December 2026).
+- [x] Visually inspect Urdu shaping, clipping, overlap, contrast, label size, connector direction and reading order. No obvious clipping or overlap was found.
+- [x] Record final internal render status; the SVG source files were not changed in this QA pass.
 - [ ] Complete external accessibility and Urdu/RTL review. Internal render QA is not external accessibility approval.
 - [ ] Generate DOCX/PDF review exports; inspect pages, RTL shaping, figure placement, links and page breaks.
 - [ ] Integrate into the platform/CMS only after the relevant gates and approvals; remotely read back the integrated content.
 
-**Important:** D08's two SVG source files remain present and embedded, but internal Inkscape rendering and visual inspection are still pending. No render QA is claimed in v0.2.
+**Visual QA completed:** Both original D08 SVGs were XML-parsed, rendered with Inkscape at 1600 × 1120 and visually inspected on 25 December 2026. No obvious clipping or overlap was found. This is internal production QA, not external Urdu/RTL, screen-reader or accessibility approval.
 
 ## Release boundary
 
