@@ -6,7 +6,7 @@
 **Course:** D — Adolescence to Adulthood  
 **Chapter ID:** E08-D04  
 **Outline:** D-OUTLINE v1.1  
-**Manuscript version:** 0.1 — owner-directed working draft, 25 December 2026  
+**Manuscript version:** 0.2 — expanded Course C-style teaching-unit working draft, 25 December 2026  
 **Language:** اردو بنیادی زبان؛ English اصطلاحات صرف ضرورت کے مطابق  
 **Review status:** child/adolescent mental-health، clinical، safeguarding، service-navigation، Urdu اور accessibility review زیرِ انتظار  
 **Publication status:** اشاعت کے لیے منظور نہیں
@@ -29,6 +29,27 @@
 4. سمجھ سکے گا کہ رازداری اہم ہے مگر فوری خطرے یا safeguarding ذمہ داری کے وقت اس کی حدود ہو سکتی ہیں۔
 5. معمول کی referral، جلد پیشہ ورانہ مشورے اور فوری emergency مدد کے درمیان عملی فرق بیان کر سکے گا۔
 6. موجودہ سرکاری خدمات، مقامی دستیابی اور رابطہ تفصیلات کو استعمال سے پہلے verify کرنے کا طریقہ اختیار کر سکے گا۔
+
+## مرکزی اصول
+
+**رابطہ قائم رکھیں، فیصلہ نہ سنائیں؛ حفاظت کو ترجیح دیں، اور درست مدد تک ساتھ دیں۔**
+
+والدین کا کردار ہر پریشانی کی وجہ معلوم کرنا یا اسے اپنے طور پر حل کرنا نہیں۔ ان کا کام نوجوان کی بات کو سنجیدگی سے لینا، اس کے الفاظ اور ترجیحات کا احترام کرنا، اپنی حدود پہچاننا اور ضرورت کے مطابق مستند پیشہ ورانہ مدد تک راستہ بنانا ہے۔ اس باب میں “مدد” کا مطلب علاج دینا نہیں، بلکہ نوجوان کو تنہا نہ چھوڑنا اور مناسب service تک پہنچنے میں رکاوٹیں کم کرنا ہے۔
+
+## سیکھنے کے نتائج اور ثبوت
+
+| نتیجہ | قابلِ مشاہدہ ثبوت |
+|---|---|
+| distress اور diagnosis میں فرق کرنا | فرضی کیس میں مشاہدہ، نوجوان کا بیان، نامعلوم بات اور clinical assessment الگ کرنا |
+| ایک معاون پہلا جواب تیار کرنا | ایسا مکالمہ جو الزام، مذہبی ملامت، شرمندگی یا فوری حل مسلط نہ کرے |
+| نوجوان کی agency اور privacy کا احترام کرنا | پوچھنا کہ وہ کس مدد کو ترجیح دیتا ہے؛ صرف ضروری معلومات شیئر کرنے کا منصوبہ |
+| تین خدمت کے راستوں میں فرق کرنا | routine support، timely professional assessment اور immediate emergency میں مناسب فرق |
+| موجودہ سروس کی جانچ کرنا | سرکاری رابطہ، تاریخ، اوقات، زبان اور مقامی دستیابی کی تصدیق کا ریکارڈ |
+| safeguarding اور professional boundaries برقرار رکھنا | تفتیش، risk scoring، diagnosis، therapy یا دواؤں کی ہدایت سے گریز |
+
+## کورس میں اس باب کی جگہ
+
+C05-10 جذباتی تبدیلیوں اور خاندانی گفتگو کی بنیاد فراہم کرتا ہے؛ C04-09 بچوں کی مشکل وقت میں معاونت پر بنیادی مواد دیتا ہے؛ C03 تعلق، تحفظ اور والدین کی ذمہ داری کے عمومی اصول رکھتا ہے۔ D04 ان موضوعات کو دوبارہ نہیں پڑھاتا۔ اس کا مخصوص حصہ یہ ہے کہ والدین پریشانی کے اظہار کے بعد کس طرح **پہلا محفوظ جواب، referral choice، current service verification اور respectful follow-up** ترتیب دیں۔
 
 ## تمہیدی فرضی صورتِ حال
 
@@ -196,7 +217,7 @@ WHO اور UNICEF کی 17 نومبر 2026 کو شائع شدہ *Supporting careg
 - نوجوان کو اکیلا نہ چھوڑیں؛ ایک قابلِ اعتماد بالغ فرد ساتھ رہے۔
 - فوری emergency service **112** سے رابطہ کریں یا قریبی hospital emergency department جائیں۔
 - طویل گفتگو، بحث، سزا، رازداری کا وعدہ یا معمول کی clinic appointment فوری مدد کی جگہ نہ لیں۔
-- Tele-MANAS **14416** اضافی mental-health support اور referral guidance کے لیے دستیاب ہے، مگر فوری جسمانی خطرے میں emergency response کا متبادل نہیں۔
+- Tele-MANAS **14416** ذہنی صحت کے بحران یا شدید distress میں اضافی counselling/support اور referral کے لیے رابطے کا راستہ ہے؛ لیکن فوری جسمانی خطرے، سنگین چوٹ یا فوری emergency dispatch کی ضرورت میں **112** یا قریبی hospital emergency department سے رابطہ کریں۔ جہاں ممکن ہو دونوں نظاموں کے کردار الگ سمجھیں؛ ایک کو دوسرے کا متبادل نہ بنائیں۔
 - safeguarding concern ہو تو موجودہ مقامی child-protection pathway اور تربیت یافتہ professional کو شامل کریں۔
 
 یہ عمومی حفاظتی سمت ہے، جامع crisis protocol یا risk-assessment checklist نہیں۔ ہر حقیقی واقعے میں مقامی emergency responders اور qualified professionals کی ہدایات مقدم ہیں۔
@@ -207,12 +228,12 @@ WHO اور UNICEF کی 17 نومبر 2026 کو شائع شدہ *Supporting careg
 
 ### Tele-MANAS — قومی tele-mental-health خدمت
 
-Ministry of Health and Family Welfare کی موجودہ Tele-MANAS ویب سائٹ کے مطابق:
+Ministry of Health and Family Welfare کی Tele-MANAS ویب سائٹ اور 9 اکتوبر 2026 کی سرکاری وزارتِ صحت کی تازہ کاری کے مطابق:
 
 - **14416** یا **1-800-891-4416** پر رابطہ کیا جا سکتا ہے۔
 - سروس 24 گھنٹے اور ہفتے کے ساتوں دن دستیاب بتائی گئی ہے۔
 - trained counsellor ابتدائی گفتگو کرتا ہے؛ ضرورت کے مطابق mental-health professional یا in-person service تک referral ہو سکتا ہے۔
-- سرکاری پروگرام کی ساخت میں State/UT Tele-MANAS cells اور District Mental Health Programme/medical college کے specialist resources شامل ہیں۔
+- سرکاری پروگرام کی ساخت میں State/UT Tele-MANAS cells اور District Mental Health Programme/medical college کے specialist resources شامل ہیں۔ وزارتِ صحت کی 9 اکتوبر 2026 کی اطلاع کے مطابق اکتوبر 2026 تک 53 cells تمام 36 States/UTs میں کام کر رہے تھے؛ یہ ایک تاریخ سے منسلک قومی snapshot ہے، ہر ضلع میں ہر specialist یا in-person slot کی ضمانت نہیں۔ [10]
 - والدین اور caregivers بھی رہنمائی حاصل کر سکتے ہیں۔
 
 موجودہ دستیابی، زبان، confidentiality کی حدود اور مخصوص کیس کے لیے موزوں ہونے کی تصدیق کال پر کریں۔ Tele-MANAS کو emergency dispatch یا ہر فرد کے لیے مکمل in-person care کا متبادل نہ سمجھیں۔ [3][4]
@@ -228,7 +249,7 @@ Directorate General of Health Services کے National Mental Health Programme ص�
 
 ### فوری emergency service
 
-بھارت کے Ministry of Home Affairs کے مطابق ERSS کا قومی emergency number **112** ملک بھر میں emergency response کے لیے ہے۔ فوری خطرے میں Tele-MANAS پر صرف کال کر کے emergency assistance آنے کا انتظار نہ کریں؛ 112 یا قریبی ہسپتال کے emergency department سے مدد لیں۔ [7]
+بھارت کے Ministry of Home Affairs کے مطابق ERSS-112 ایک ملک گیر مربوط emergency response system ہے۔ سرکاری MHA صفحہ 24 دسمبر 2026 کو updated دکھاتا ہے اور بیان کرتا ہے کہ 112 پر actionable emergency calls متعلقہ police، health، fire، disaster، women/children یا دیگر responding agency تک dispatch کے لیے بھیجی جاتی ہیں۔ [7] فوری خطرے میں 112 یا قریبی hospital emergency department سے رابطہ کریں؛ Tele-MANAS کو emergency dispatch نہ سمجھیں۔
 
 ## 9۔ خاندان کا مختصر support plan
 
@@ -269,7 +290,118 @@ Directorate General of Health Services کے National Mental Health Programme ص�
 - فوری خطرہ سامنے آئے تو نوجوان کو اکیلا نہ چھوڑنا، 112/قریبی emergency service استعمال کرنا اور professional/safeguarding guidance لینا۔
 - referral کے بعد باوقار follow-up رکھنا، نہ کہ نگرانی یا سزا۔
 
-## 11۔ استاد کے لیے حفاظتی تدابیر
+
+## 11۔ اضافی فرضی کیس — نوجوان خاموشی اور مدد کے درمیان انتخاب چاہتا ہے
+
+**صورتِ حال:** ایک فرضی نوجوان کہتا ہے کہ وہ پریشان ہے لیکن ابھی والدین سے پوری بات نہیں کرنا چاہتا۔ وہ کسی دوسرے قابلِ اعتماد بالغ فرد یا professional سے بات کرنے کے امکان پر غور کر رہا ہے۔ فوری خطرے کے بارے میں اس کیس میں کوئی بیان نہیں ہے؛ یہ بات بذاتِ خود حقیقی زندگی میں خطرہ نہ ہونے کا ثبوت نہیں۔
+
+**مطلوبہ والدینی ردِعمل:**
+- نوجوان کے الفاظ قبول کریں؛ اسے “ناشکری”، “ضدی” یا “توجہ طلب” نہ کہیں۔
+- پوچھیں کہ کیا وہ ابھی بات کرنا چاہتا ہے یا کسی مناسب وقت پر؛ اسے خاموش رہنے کی سزا نہ دیں۔
+- ایک محفوظ trusted adult یا professional کے انتخاب میں مدد دیں، بشرطیکہ وہ شخص نوجوان کے لیے محفوظ ہو۔
+- اگر والدین/گھر کا کوئی فرد مسئلے کا حصہ یا ممکنہ خطرہ ہو تو اسی شخص کو خودکار طور پر شامل نہ کریں؛ موجودہ safeguarding guidance لیں۔
+- اگلے چھوٹے قدم کی وضاحت کریں: کس سے رابطہ ہوگا، کب، اور کون سی معلومات شیئر ہوں گی۔
+
+**کیا نتیجہ نہیں نکالا جا سکتا؟** نوجوان کی خاموشی کسی خاص تشخیص، والدین سے بے اعتمادی کی مستقل کیفیت یا فوری خطرے کا خودکار ثبوت نہیں۔ اس کا جواب اس کی اپنی ترجیح اور حالات کے مطابق طے کیا جائے گا۔
+
+**ماڈل جملہ:** “تمہیں ابھی ساری بات بتانے پر مجبور نہیں کیا جائے گا۔ کیا تم چاہتے ہو کہ ہم کسی ایسے بالغ فرد یا professional کے بارے میں سوچیں جس سے بات کرنا تمہارے لیے آسان اور محفوظ ہو؟”
+
+## 12۔ اضافی فرضی کیس — فوری حفاظت کی بات سامنے آتی ہے
+
+**صورتِ حال:** ایک فرضی نوجوان واضح طور پر کہتا ہے کہ وہ خود کو محفوظ نہیں رکھ پا رہا اور آج فوری مدد چاہتا ہے۔ اسے کسی طریقے، واقعے یا جسمانی تفصیل بیان کرنے کے لیے نہیں کہا جاتا۔
+
+**تدریسی جواب:**
+1. بات کو سنجیدگی سے لیں؛ بحث، ملامت، دھمکی یا “تم ایسا نہیں کر سکتے” جیسے جملوں سے بچیں۔
+2. نوجوان کو اکیلا نہ چھوڑیں؛ ایک ذمہ دار بالغ ساتھ رہے اور مدد تک رسائی میں تعاون کرے۔
+3. فوری emergency مدد کے لیے 112 یا قریبی hospital emergency department استعمال کریں۔ اگر دوسرا بالغ موجود ہو تو وہ emergency رابطہ کر سکتا ہے جبکہ پہلا بالغ نوجوان کے ساتھ رہے۔
+4. Tele-MANAS 14416 ذہنی صحت کے بحران میں اضافی professional support/referral دے سکتا ہے، مگر emergency dispatch کا متبادل نہیں۔
+5. کسی clinical assessment، risk score، وعدہ یا خاندانی بحث کے مکمل ہونے کا انتظار نہ کریں۔
+6. اگر safeguarding concern یا گھر کے کسی فرد سے خطرہ ہو تو اسی شخص کو بلا سوچے سمجھے ساتھ شامل نہ کریں؛ trained local safeguarding professional اور responders کی ہدایات پر عمل کریں۔
+7. صرف اتنی معلومات شیئر کریں جو فوری مدد کے لیے ضروری ہوں، اور نوجوان کو بتائیں کہ اگلا قدم کیا ہے۔
+
+**اہم حد:** یہ مختصر تعلیمی boundary ہے، جامع crisis protocol یا suicide-risk assessment نہیں۔ حقیقی واقعے میں emergency responders، clinician اور موجودہ safeguarding procedure کی ہدایات مقدم ہیں۔ کلاس میں اس کیس کی role-play کرتے وقت کسی طریقے، تصویر، ذاتی کہانی یا تفصیلی واقعے کا ذکر نہ کیا جائے۔
+
+## 13۔ عملی سرگرمی اوّل — معاون جملے کی تعمیر
+
+**مقصد:** blame، minimising، religious shaming، forced disclosure اور overpromising کو پہچاننا اور ان کے بجائے محفوظ زبان لکھنا۔
+
+| غیر معاون جملہ | بہتر سمت |
+|---|---|
+| “یہ سب تمہارے خیال میں ہے۔” | “تمہاری پریشانی میرے لیے اہم ہے؛ میں سمجھنا چاہتا ہوں کہ تمہیں کس قسم کی مدد چاہیے۔” |
+| “تم کمزور ایمان کی وجہ سے پریشان ہو۔” | “میں تمہیں الزام نہیں دوں گا؛ ضرورت ہو تو تمہاری پسند کے مطابق روحانی سہارا بھی ہو سکتا ہے اور professional مدد بھی۔” |
+| “میں سب کو بتاؤں گا تاکہ تمہیں شرم آئے۔” | “ہم تمہاری privacy کا احترام کریں گے؛ اگر safety کے لیے مدد درکار ہوئی تو صرف متعلقہ شخص کو ضروری معلومات دیں گے۔” |
+| “مجھے ہر چیز بتاؤ ورنہ میں مدد نہیں کر سکتا۔” | “تم اپنی سہولت کے مطابق بات کرو؛ پہلے یہ طے کریں کہ اگلا محفوظ قدم کیا ہے۔” |
+| “میں وعدہ کرتا ہوں کہ کسی کو کبھی نہیں بتاؤں گا۔” | “میں بات کو غیر ضروری طور پر نہیں پھیلاؤں گا، مگر فوری حفاظت یا لازمی safeguarding مدد کی ضرورت ہو تو متعلقہ مدد لینی پڑ سکتی ہے۔” |
+
+**طالب علم کا کام:** کم از کم پانچ جملوں کی اصلاح کرے اور ہر اصلاح کے ساتھ ایک سطر میں بتائے کہ اس سے نوجوان کی dignity، agency یا safety کیسے محفوظ ہوتی ہے۔
+
+## 14۔ عملی سرگرمی دوم — تین راستوں کی درجہ بندی اور service verification
+
+**مقصد:** تشخیص کیے بغیر یہ پہچاننا کہ کس صورت میں supportive conversation، timely professional assessment یا emergency response کی ضرورت ہے؛ پھر ایک سرکاری service کی معلومات verify کرنا۔
+
+فرضی کارڈز:
+- نوجوان کسی مشکل پر بات کرنا چاہتا ہے، فوری خطرہ بیان نہیں کرتا۔
+- پریشانی برقرار رہتی ہے اور تعلیم/روزمرہ زندگی متاثر ہو رہی ہے۔
+- نوجوان کہتا ہے کہ وہ اس وقت خود کو محفوظ نہیں رکھ پا رہا۔
+- خاندان کو معلوم نہیں کہ ضلع میں DMHP یا adolescent service کہاں دستیاب ہے۔
+
+طالب علم ہر کارڈ کے لیے:
+1. درست راستہ منتخب کرے؛
+2. بتائے کہ کیا نامعلوم ہے؛
+3. متعلقہ professional/service کی نشاندہی کرے؛
+4. اگر service contact ہو تو official source/date کے ساتھ تصدیق کرے؛
+5. کوئی diagnosis، risk score یا clinical decision نہ لکھے۔
+
+### Service verification card
+
+| جانچ | اندراج |
+|---|---|
+| سرکاری ادارہ/ماخذ | |
+| رابطہ نمبر/لنک | |
+| آخری بار چیک کرنے کی تاریخ | |
+| service کی نوعیت: counselling / assessment / emergency response | |
+| اوقات اور زبان کی تصدیق کیسے ہوگی؟ | |
+| مقامی facility، district اور eligibility کی تصدیق | |
+| privacy/confidentiality کے بارے میں کس سے پوچھیں گے؟ | |
+| emergency کی صورت میں الگ راستہ | |
+| کون سی بات ابھی غیر مصدقہ ہے؟ | |
+
+Tele-MANAS کی قومی دستیابی کو کسی مخصوص ضلع میں face-to-face appointment، مخصوص clinician، مخصوص زبان یا کسی clinical نتیجے کی ضمانت نہ سمجھیں۔
+
+## 15۔ قابلِ استعمال آلہ — Family Support and Referral Brief
+
+یہ فارم training یا والدین-نوجوان کی باہمی planning کے لیے ہے؛ clinical record، diagnostic form یا risk assessment tool نہیں۔
+
+- **فرضی کیس/غیر شناختی خلاصہ:** ____________________
+- **نوجوان نے اپنے الفاظ میں کیا مدد مانگی؟** ____________________
+- **اس وقت نوجوان کی ترجیح:** صرف سننا / trusted adult / clinician / service information / دیگر
+- **روزمرہ زندگی پر اثر کا مختصر بیان (صرف نوجوان کے بیان کے مطابق):** ____________________
+- **کیا فوری safety concern بیان ہوئی؟** ہاں / نہیں / نامعلوم — یہ خانہ clinical risk score نہیں۔
+- **مناسب اگلا راستہ:** routine support / timely professional assessment / emergency response
+- **مناسب professional/service اور وجہ:** ____________________
+- **سرکاری contact اور آخری verification date:** ____________________
+- **کون سی معلومات share کرنا ضروری ہے، کس کے ساتھ اور کیوں؟** ____________________
+- **کون سی معلومات share نہیں کی جائیں گی؟** ____________________
+- **نوجوان کو اگلے قدم کی وضاحت کیسے ہوگی؟** ____________________
+- **follow-up کا باوقار وقت/طریقہ:** ____________________
+- **اگر حالات بدلیں تو موجودہ local emergency/safeguarding route:** ____________________
+
+نام، اسکول، شناختی نمبر، تفصیلی health history، ذاتی messages، تصاویر یا غیر متعلقہ family details درج نہ کریں۔ کسی حقیقی فوری خطرے میں یہ فارم پُر کرنے کے لیے مدد میں تاخیر نہ کریں۔
+
+## 16۔ خود جائزہ — ذاتی disclosure کے بغیر
+
+1. Distress اور diagnosis میں کیا فرق ہے؟
+2. والدین کے پہلے جواب میں کون سے تین عناصر ہونے چاہئیں؟
+3. کب routine conversation کے بجائے qualified professional سے timely assessment arrange کرنا چاہیے؟
+4. Tele-MANAS اور ERSS-112 کے کام میں کیا فرق ہے؟
+5. اگر نوجوان والدین کے بجائے کسی trusted adult سے بات کرنا چاہے تو کیا اختیار دیا جا سکتا ہے؟
+6. والدین کو کون سی معلومات غیر ضروری طور پر جمع یا شیئر نہیں کرنی چاہئیں؟
+7. اگر گھر کا کوئی فرد ممکنہ خطرے کا حصہ ہو تو safeguarding referral میں کیا احتیاط ہے؟
+8. service verification card میں آخری check date کیوں ضروری ہے؟
+
+**کامیابی کا معیار:** طالب علم نوجوان کی بات کو سنجیدگی سے لے، اپنی حدود واضح کرے، درست service route منتخب کرے، privacy کا احترام کرے اور emergency حالت میں routine referral پر اصرار نہ کرے۔ ذاتی ذہنی صحت یا خاندانی تجربے کی کوئی disclosure مطلوب نہیں۔
+
+## 17۔ استاد کے لیے حفاظتی تدابیر
 
 - کسی طالب علم سے اس کی ذاتی mental-health history یا خاندان کے حالات بیان کرنے کو نہ کہیں۔
 - self-harm یا suicide سے متعلق تفصیلی واقعات، طریقوں یا تصویری مواد کا classroom role-play نہ کروائیں۔
@@ -279,7 +411,7 @@ Directorate General of Health Services کے National Mental Health Programme ص�
 - مذہبی یا روحانی عمل کو اختیاری سہارا سمجھا جا سکتا ہے، لیکن اسے professional treatment کا بدل یا distress کی اخلاقی ناکامی کا ثبوت نہ بنائیں۔
 - اگر کوئی طالب علم فوراً خطرے میں ہو تو تعلیمی سرگرمی روک کر فوری حفاظت اور emergency assistance کو ترجیح دیں۔
 
-## 12۔ خلاصہ
+## 18۔ خلاصہ
 
 1. پریشانی کو سنجیدگی سے لیں، مگر تشخیص خود نہ کریں۔
 2. نوجوان کو سنیں؛ الزام، شرمندگی، موازنہ اور مذہبی ملامت سے گریز کریں۔
@@ -292,7 +424,7 @@ Directorate General of Health Services کے National Mental Health Programme ص�
 
 **مرکزی اصول:** والدین کا کام نوجوان کی پریشانی کو خاموش کرانا نہیں، بلکہ اسے سننا، اس کی حفاظت کا خیال رکھنا اور مناسب مدد تک پہنچنے میں اس کا ساتھ دینا ہے۔
 
-## اصطلاحات
+## 19۔ اصطلاحات
 
 | اصطلاح | آسان وضاحت |
 |---|---|
@@ -318,10 +450,12 @@ Directorate General of Health Services کے National Mental Health Programme ص�
 
 **[6]** National Health Mission, Government of India. “Adolescent Health” and “Rashtriya Kishor Swasthya Karyakram (RKSK).” [NHM Adolescent Health](https://www.nhm.gov.in/index1.php?lang=1&level=2&lid=221&sublinkid=818) · [RKSK](https://nhm.gov.in/nhm/index4.php?lang=1&level=0&lid=173&linkid=152). استعمال: adolescent counselling، AFHC اور community/service-level pathways۔ پرانے programme pages کو موجودہ مقامی staffing یا schedule کی ضمانت نہ سمجھیں۔
 
-**[7]** Ministry of Home Affairs, Government of India. “Emergency Response Support System (ERSS).” [Official ERSS page](https://www.mha.gov.in/emergency-response-support-system-erss). استعمال: ملک بھر کا emergency number 112۔ اسے mental-health consultation یا diagnosis کے بجائے emergency response کے لیے استعمال کریں۔
+**[7]** Ministry of Home Affairs, Government of India. “Emergency Response Support System (ERSS).” [Official ERSS page](https://www.mha.gov.in/emergency-response-support-system-erss). صفحہ 24 December 2026 کو updated دکھایا گیا۔ استعمال: ملک گیر مربوط 112 emergency response system اور emergency calls کی متعلقہ responding agencies تک ترسیل؛ یہ routine counselling یا diagnosis نہیں۔
 
 **[8]** District Jammu, Government of Jammu and Kashmir. “Government Medical College Jammu.” [Official district directory page](https://jammu.nic.in/public-utility/government-medical-college-jammu/). استعمال: Bakshi Nagar، Jammu کے سرکاری GMC directory contact (0191-2584290) کے لیے۔ یہ نمبر کسی مخصوص child-psychiatry appointment، OPD day یا service availability کی ضمانت نہیں؛ موجودہ تفصیل GMC سے براہِ راست معلوم کریں۔
 
 **[9]** Government Medical College Srinagar. “Department of Psychiatry.” [Official department page](https://www.gmcs.ac.in/InnerPagelevel1.aspx?assid=rQktMwB+dk8%3D&pid=1uT8pw7GsXg%3D) · [Psychiatry Disease Hospital services](https://www.gmcs.ac.in/DetailedView.aspx?id=RM3f%2F8RgswM%3D&pid=XFXxDCHrZD8%3D). استعمال: Srinagar میں child psychiatry OPD اور IMHANS 24×7 emergency کے سرکاری facility listings کے لیے۔ سفر سے پہلے تازہ اوقات اور دستیابی کی تصدیق ضروری ہے؛ یہ Jammu یا پوری UT کی service directory نہیں۔
+
+**[10]** Press Information Bureau, Ministry of Health and Family Welfare, Government of India. “Union Health Ministry to Observe World Mental Health Day 2026, Reaffirming Commitment to Accessible, Inclusive and People-Centred Mental Healthcare.” 9 October 2026. [Official PIB release](https://www.pib.gov.in/newsite/erelcontent.aspx?lang=2&reg=48&relid=296084). استعمال: Tele-MANAS 14416 کی free, confidential, round-the-clock support اور multilingual service؛ 53 cells in 36 States/UTs (Ministry snapshot as of October 2026); referral linkages. اعداد ایک dated national snapshot ہیں، local service quality یا appointment guarantee نہیں۔
 
 **ماخذی احتیاط:** ماخذوں کو کسی فرد کی تشخیص، risk classification، علاج، دوا یا قانونی فیصلہ سمجھ کر استعمال نہ کریں۔ Contact details، service hours، language options اور local pathways publication اور actual use سے پہلے دوبارہ چیک کیے جائیں۔ اس رجسٹر میں کوئی ماخذ VERIFIED-FOR-SCOPE نہیں۔
