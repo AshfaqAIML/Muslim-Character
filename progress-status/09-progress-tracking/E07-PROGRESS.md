@@ -175,14 +175,14 @@
 ### Chapter 13 — Collaboration Across Communities
 
 - **Status:** Initial Urdu-first editorial working package; no scholarly, legal/financial, partnership-governance, safeguarding, educational or publication approval.
-- **Package commit:** [bfdfa1de5a7ca5b99c85f09223254b3425d875ce](https://github.com/AshfaqAIML/Muslim-Character/commit/bfdfa1de5a7ca5b99c85f09223254b3425d875ce)
+- **Package commit:** [9104e652350797a43b6bda284fc03633963d5b7e](https://github.com/AshfaqAIML/Muslim-Character/commit/9104e652350797a43b6bda284fc03633963d5b7e)
 - **Learner manuscript:** [Chapter 13](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/CHAPTER-13-COLLABORATION-ACROSS-COMMUNITIES.md)
 - **Package README:** [Chapter 13 package](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/CHAPTER-13-README.md)
 - **Instructor answer key:** [Separate answer key](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/answer-keys/CHAPTER-13-ANSWER-KEY.md)
 - **Source register:** [Preliminary source register](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/source-registers/CHAPTER-13-SOURCE-REGISTER.md)
 - **Visuals:** [Partnership disciplines](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/visuals/CHAPTER-13-PARTNERSHIP-DISCIPLINES.svg) · [One-page partnership agreement](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/visuals/CHAPTER-13-ONE-PAGE-PARTNERSHIP-AGREEMENT.svg)
 - **Pending work:** [Review and publication checklist](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/pending-work/CHAPTER-13-PENDING-WORK.md)
-- **Read-back:** All eight Chapter 13 package/index/outline files were fetched from main. Both SVGs passed XML parsing, include title/description metadata, were rendered at native canvas size with Inkscape and visually inspected. Mixed-direction labels found in the first render were revised and rerendered. This is a native-size static render check, not responsive browser, print or assistive-technology approval.
+- **Read-back:** All nine Chapter 13 package/index/outline files were fetched from main. Both SVGs passed XML parsing, include title/description metadata, were rendered at native canvas size with Inkscape and visually inspected. Mixed-direction labels found in the first render were revised and rerendered. This is a native-size static render check, not responsive browser, print or assistive-technology approval.
 - **Review:** Religious locators and modern source leads remain UNVERIFIED. D08 retains comparative-religion/interfaith-methodology ownership. Legal/financial, governance, safeguarding, educational, Urdu, responsive browser/print, accessibility, DOCX/PDF and LMS/CMS gates remain open. Approved manuscripts remain 0/16.
 
 ### Chapters 14–16
