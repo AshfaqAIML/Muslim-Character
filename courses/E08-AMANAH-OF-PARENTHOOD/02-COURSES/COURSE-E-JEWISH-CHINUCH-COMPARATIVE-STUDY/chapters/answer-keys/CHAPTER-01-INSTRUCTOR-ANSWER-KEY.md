@@ -1,102 +1,182 @@
-# Chapter 01 — Instructor Answer Key and Teaching Notes
+# E01 — Instructor Answer Key and Teaching Guide
+
+## یہودی خاندانی تعلیم کی تحقیق: نص، تشریح، روایت، عملی زندگی اور شواہد
 
 **Course:** E — Jewish Chinuch: A Comparative Study  
-**Chapter:** E01  
-**Manuscript:** v0.1 — limited working draft  
-**Guided time:** 150 minutes  
-**Status:** Instructor draft; independent review pending
+**Chapter:** E01 · 01 of 08  
+**Manuscript alignment:** learner v0.2  
+**Instructor guide:** v0.2  
+**Level:** Advanced adult learning  
+**Suggested duration:** 110 minutes; optional 20-minute extension  
+**Status:** DRAFT-AUTHORIZED working package; independent review pending  
+**Publication:** NOT APPROVED
 
-> یہ answer key source literacy کی تدریس کے لیے ہے، مذہبی فتویٰ یا کسی یہودی جماعت کی حتمی تشریح نہیں۔ کسی reviewer کی منظوری اس دستاویز سے منسوب نہیں۔
+> یہ guide تدریسی منصوبہ اور assessment instrument ہے۔ اسے مذہبی فتویٰ، halakhic ruling، کسی یہودی جماعت کی نمائندہ تشریح یا scholarly approval نہ سمجھا جائے۔ استاد کسی reviewer کا نام یا منظوری خود سے منسوب نہ کرے۔
 
-## 1. تدریسی مقصد
+## 1. تدریسی مقصد اور مرکزی اصول
 
-طالب علم کو یہودی مذہبی متون یا موجودہ یہودی خاندانوں کے بارے میں وسیع معلومات یاد نہیں کرانی۔ اصل مقصد یہ تحقیقی عادت پیدا کرنا ہے: **ہر دعوے کی بنیاد، ماخذ کی قسم، سیاق، نمونہ اور حد الگ پہچانو۔**
+یہ سبق یہودی خاندانی تعلیم کے بارے میں معلومات رٹوانے کے بجائے source literacy پیدا کرتا ہے۔ طالب علم یہ سمجھے کہ primary text، named interpretation، halakhah، minhag، lived practice اور modern research الگ evidence categories ہیں۔ ایک source صرف اپنے genre، authority، population اور context کی حد میں دعوے کی تائید کر سکتا ہے۔
 
-طالب علم کو سمجھ آنا چاہیے کہ بنیادی متن، بعد کی commentary اور contemporary practice الگ چیزیں ہیں؛ مذہبی/قانونی بحث کو عمومی community advice سے خلط ملط نہیں کرنا؛ ایک جماعت کو پوری یہودی دنیا کی نمائندگی نہیں دینا؛ اور uncertainty کو چھپانے کے بجائے درج کرنا ہے۔
+**مرکزی اصول:** دعوے کی وسعت ثبوت کی وسعت سے زیادہ نہیں ہونی چاہیے۔ طالب علم کو نتیجہ محدود کرنا، unknowns ظاہر کرنا اور کسی مخصوص Jewish learner یا family کو نمائندہ بنانے سے گریز کرنا سکھائیں۔
 
-## 2. مجوزہ تدریسی ترتیب
+## 2. طالب علم کا پس منظر اور prerequisites
 
-| وقت | سرگرمی | استاد کی توجہ |
+متوقع طالب علم D08 کے یہ اسباق مکمل کر چکا ہو: study of religion، approaching other faiths responsibly، Judaism: history and foundational traditions، اور respectful disagreement۔ E01 ان عمومی موضوعات کو دوبارہ نہیں پڑھاتا؛ یہ ان کا اطلاق Jewish family-education claims پر کرتا ہے۔
+
+متوقع سطح advanced adult learner ہے۔ اصطلاحات کو اردو میں سمجھائیں اور Hebrew/Aramaic/English اصطلاحات صرف وہاں رکھیں جہاں علمی شناخت کے لیے ضروری ہوں۔ ہر اصطلاح کا مطلب واضح کریں؛ اصطلاحات کی کثرت کو گہرائی نہ سمجھیں۔
+
+## 3. 110 منٹ کا تدریسی منصوبہ
+
+| وقت | مرحلہ | استاد کا کام | طالب علم کا ثبوت |
+|---|---|---|---|
+| 0–10 | Diagnostic claim | “تمام یہودی خاندان ایک ہی طریقے سے تعلیم دیتے ہیں” لکھیں؛ طلبہ سے پوشیدہ مفروضے شناخت کروائیں | تین subclaims اور دو missing details |
+| 10–25 | Central principle | claim، source، context اور permissible conclusion کا تعلق سمجھائیں | ایک bounded question |
+| 25–40 | Six evidence categories | متن، commentary، halakhah، minhag، lived practice اور research کی درجہ بندی | classification card |
+| 40–55 | Textual worked examples | Deuteronomy اور Kiddushin کے locators، پھر Rashi کو named commentary کے طور پر دکھائیں | source-type اور scope note |
+| 55–70 | Community and context | denomination، culture، geography، place/time، institution اور audience کے فرق کی وضاحت | context record |
+| 70–85 | Research appraisal | Davey et al. اور Hibel & Teff-Seker کے abstract-level/sample details پر مشق | sample-method-limit table |
+| 85–100 | Applied case laboratory | Case A یا B پر claim audit اور bounded conclusion | one-page audit |
+| 100–110 | Exit assessment | ایک source کا claim-fit اور ایک limitation لکھوائیں | exit ticket |
+
+**اختیاری 20 منٹ:** دو-source dossier کی oral presentation یا 80–120 الفاظ کا research conclusion peer review۔
+
+## 4. Learning outcomes اور evidence map
+
+| Outcome | قابلِ جانچ کام | Evidence | قبولیت کا معیار |
+|---|---|---|---|
+| Claim کو محدود کرنا | broad claim کو subclaims میں تقسیم کرنا | claim map | ہر subclaim کے لیے الگ evidence need |
+| Evidence classify کرنا | چھ categories میں source type رکھنا | classification table | classification کی وجہ درست ہو |
+| Provenance لکھنا | author/date/edition/locator درج کرنا | source sheet | دوسرے شخص کو locator دوبارہ مل سکے |
+| Research evaluate کرنا | sample، recruitment، method، limitation درج کرنا | appraisal grid | sample سے آگے generalisation نہ ہو |
+| Bounded conclusion | evidence-fit language میں نتیجہ لکھنا | 80–120 word response | unsupported universal statement نہ ہو |
+| Ethical communication | privacy اور representation safeguards لگانا | case response | کسی فرد/کمیونٹی کو spokesperson نہ بنایا جائے |
+
+## 5. بنیادی وضاحتیں اور متوقع سیکھنے کے نکات
+
+### A. چھ evidence categories
+
+- **Primary text:** اصل متن اور اس کا متعین passage؛ آج کے universal practice کا خودکار ثبوت نہیں۔
+- **Interpretation:** نامزد commentator یا scholar کی تعبیر؛ اسے متن کا لفظی بیان نہ کہیں۔
+- **Halakhah:** مخصوص authority، legal tradition اور reasoning کے سیاق میں مذہبی/قانونی بحث؛ ہر family practice کا یکساں بیان نہیں۔
+- **Minhag:** مخصوص جماعت/علاقے کا customary practice؛ زمانہ اور مقام لکھیں۔
+- **Lived practice:** فرد، خاندان، اسکول یا institution کا بیان کردہ/مشاہدہ شدہ عمل؛ population prevalence نہیں۔
+- **Modern research:** design، sample، recruitment، instrument، analysis، date اور limitations سے مشروط نتیجہ۔
+
+### B. متنی مثالیں
+
+Deuteronomy 6:4–9 اور 11:18–19 کو متن اور ان کے اپنے literary context میں پڑھیں۔ یہ passages children، remembering، teaching اور daily-life context سے متعلق زبان رکھتے ہیں۔ اس سے موجودہ ہر یہودی گھرانے کے یکساں طریقۂ تدریس یا نصاب کا نتیجہ نہ نکالیں۔
+
+Babylonian Talmud, Kiddushin 29a:10 کو ایک مخصوص rabbinic discussion کے طور پر شناخت کریں۔ Rashi on Deuteronomy 11:19 کو بعد کی named commentary کہیں، biblical passage کا متبادل متن نہیں۔ جب تک selected edition اور مکمل folio/context کی qualified collation نہ ہو، exact wording کی تفصیلی تشریح سے گریز کریں۔
+
+### C. Community labels
+
+Orthodox، Conservative/Masorti، Reform اور Reconstructionist جیسی اصطلاحات کو ممالک اور اداروں کے فرق کے ساتھ سمجھائیں۔ Hasidic streams کو بغیر سیاق ایک الگ یکساں denomination نہ کہیں۔ Ashkenazi، Sephardi، Mizrahi اور Ethiopian Jewish تاریخی/ثقافتی labels ہیں، مذہبی denomination کے مترادف نہیں۔ یہ فہرست مکمل نہیں اور کسی شخص کی شناخت پر قیاس کرنے کی اجازت نہیں دیتی۔
+
+### D. Research methods
+
+Davey et al. (2003) کے abstract کے مطابق 14 Jewish families کو 48 Central New York families کے بڑے sample سے non-random purposeful subsample کے طور پر follow-up interview کیا گیا۔ Semi-structured interviews اور grounded-theory/constant-comparative analysis درج ہے۔ یہ qualitative insight ہے؛ آبادی کی شرح یا عالمی representativeness نہیں۔
+
+Hibel & Teff-Seker (2026) کے article metadata/abstract کے مطابق 2–18 سال کے بچے رکھنے والے 218 Jewish parents کے survey responses اور 30 interviews شامل تھے؛ مطالعہ October 7, 2023 کے بعد identity socialisation کے سوالات دیکھتا ہے۔ Abstract-level/sample summary کو مکمل methods appraisal نہ کہیں۔ Article کے sample composition، recruitment، instruments، analysis اور limitations کی جانچ pending ہے۔
+
+Kuper et al. qualitative research appraisal کا عمومی methodological source ہے، Jewish family practice کا ثبوت نہیں۔ TCPS 2 (2022) Canadian research-ethics guidance ہے؛ اسے بھارت کا قانون یا مقامی institutional approval نہ کہیں۔
+
+## 6. Worked case — model reasoning
+
+**Claim:** “ایک توراتی passage ثابت کرتا ہے کہ آج تمام یہودی والدین ایک ہی نصاب استعمال کرتے ہیں۔”
+
+**Model response:**
+
+“یہ دعویٰ کم از کم دو الگ باتوں کو جوڑتا ہے۔ Deuteronomy کے منتخب passages میں بچوں کو تعلیم دینے اور یاد دہانی کا متنی موضوع موجود ہے۔ یہ متن کا claim ہے۔ آج کے تمام یہودی والدین کے یکساں نصاب کا claim الگ contemporary-practice evidence مانگتا ہے۔ محض ایک primary text سے اس موجودہ، universal اور institutional claim کا ثبوت نہیں ملتا۔ درست تحقیق کو جماعت، مقام، زمانہ، home learning اور formal schooling میں فرق کرنا ہوگا۔ جب تک وسیع اور مناسب contemporary evidence نہ ہو، universal statement کو حذف کرنا چاہیے۔”
+
+**مارکنگ:** متن کی درست شناخت، contemporary-practice کی الگ evidence need، اور “تمام” کی غیر ثابت شدہ وسعت کو واضح کرنا لازم ہے۔
+
+## 7. دو-source dossier — expected model
+
+| Field | Source A | Source B |
 |---|---|---|
-| 0–15 منٹ | ابتدائی دعویٰ: “تمام یہودی خاندان ایک ہی طریقے سے تعلیم دیتے ہیں” | جملے کے اندر الگ دعوے شناخت کروائیں۔ |
-| 15–35 منٹ | چھ evidence categories | بنیادی متن، تشریح، halakhah، minhag، lived practice اور research کا فرق۔ |
-| 35–55 منٹ | Deuteronomy اور Kiddushin locators | متن اور موجودہ عمل کے درمیان غیر جائز چھلانگ کی نشاندہی۔ |
-| 55–75 منٹ | Rashi بطور named commentary | اصل متن، commentary اور جدید guideline میں فرق۔ |
-| 75–100 منٹ | دو تحقیقی مطالعات | sample، method اور limitations پڑھیں۔ |
-| 100–125 منٹ | فرضی WhatsApp claim audit | subclaims اور source-tracing sheet۔ |
-| 125–140 منٹ | uncertainty اور representation | bounded conclusion لکھوائیں۔ |
-| 140–150 منٹ | exit ticket | ایک جملے میں بیان کریں کہ ایک متن تمام موجودہ عمل کیوں ثابت نہیں کرتا۔ |
+| Type | Deuteronomy 6:4–9 | Davey et al. (2003) |
+| Period | Biblical text; edition/translation review pending | Published 2003; follow-up interviews |
+| Context | Textual passage; not a present-day sample | 14 selected Jewish families from Central New York |
+| Method | Textual reading and context analysis | Non-random purposeful subsample; semi-structured interviews |
+| Supports | Passage-level themes and wording | Qualitative accounts in the studied sample |
+| Does not support | Uniform present-day household curriculum | Global prevalence or universal Jewish practice |
+| Review gate | Hebrew edition/translation and textual specialist | Full article appraisal and research-method review |
 
-## 3. کلیدی وضاحتیں
+Dossier میں صرف دو citations ہونے سے triangulation ثابت نہیں ہوتا۔ Sources کا سوال سے متعلق، مناسب اور جہاں ممکن ہو ایک دوسرے سے آزاد ہونا ضروری ہے۔
 
-**Primary text:** عبارت اور اس کا متنی سیاق؛ edition اور حوالہ ضروری ہیں۔
+## 8. 40-point analytic rubric
 
-**Interpretation:** کسی نامزد عالم، ادارے یا محقق کی تعبیر؛ اسے اصل متن کے ساتھ خلط نہ کریں۔
+| معیار | 0–2 بنیادی | 3–5 ترقی پذیر | 6–7 مضبوط | 8 مکمل | کل |
+|---|---|---|---|---|---:|
+| Claim decomposition | دعویٰ نہیں سمجھا | کچھ subclaims | زیادہ تر واضح | تمام دعوے الگ اور قابلِ جانچ | 8 |
+| Evidence classification | غلط/غائب | کچھ درست | زیادہ تر درست اور وجہ کے ساتھ | درست category اور genre reasoning | 8 |
+| Provenance/context | حوالہ غائب | جزوی locator | author/date/context mostly present | مکمل قابلِ تکرار locator اور context | 8 |
+| Method and limitation appraisal | method/sample غائب | ایک دو عناصر | sample/method/limits مناسب | design کے مطابق مضبوط appraisal | 8 |
+| Bounded and ethical conclusion | overclaim یا stereotype | کچھ احتیاط، مگر gaps | حدود و privacy زیادہ تر درست | واضح uncertainty، non-stereotyping اور proportional conclusion | 8 |
+| **کل** |  |  |  |  | **40** |
 
-**Halakhah:** متعین یہودی مذہبی/قانونی روایت میں حکم یا بحث؛ متعلقہ authority اور سیاق ضروری ہیں۔
+**Performance guide:** 0–15: بنیادی تصورات دوبارہ پڑھائیں؛ 16–25: guided practice؛ 26–33: قابلِ قبول مگر corrections کے ساتھ؛ 34–40: مضبوط applied reasoning۔ یہ تجویز کردہ formative guide ہے، ادارہ جاتی grading policy نہیں۔
 
-**Minhag:** مخصوص جماعت یا علاقے کا رواج؛ universal rule نہیں۔
+## 9. خود جانچ کے متوقع جوابات
 
-**Lived practice:** کسی خاندان، فرد یا ادارے کا تجربہ؛ پورے گروہ کی نمائندگی نہیں۔
+1. Primary text اصل passage ہے؛ commentary نامزد مصنف کی بعد کی تعبیر۔
+2. Community-specific custom کو universal نہیں کہا جا سکتا؛ مقام، وقت اور authority لازم ہیں۔
+3. 14 خاندانوں کا qualitative study themes اور تجربات دکھا سکتا ہے، population percentage نہیں۔
+4. صرف abstract یا locator دستیاب ہو تو full article appraisal claim نہ کریں؛ status LOCATED-ONLINE رکھیں۔
+5. “نہیں ملا” تلاش کی حد ہے، “کہیں موجود نہیں” ایک الگ اور بڑا دعویٰ ہے۔
+6. Chinuch اور tarbiyah کی اصل زبان، تاریخ، doctrinal context، usage اور authority دیکھیں؛ ترجمے کی مماثلت کافی نہیں۔
 
-**Modern research:** اس کے design، sample، method، recruitment، مقام اور تاریخ کی حدود میں سمجھیں۔
+## 10. Common teaching errors اور لازمی corrections
 
-متنی مثالیں: Deuteronomy 6:4–9 اور 11:18–19؛ Babylonian Talmud, Kiddushin 29a:10؛ Rashi on Deuteronomy 11:19۔ کوئی بھی ایک ماخذ آج تمام یہودی خاندانوں کے طرزِ عمل کا خودکار ثبوت نہیں۔
+- **Error:** آیت کو موجودہ universal custom سمجھنا۔  
+  **Correction:** متن اور contemporary practice کو الگ evidence tracks میں رکھیں۔
+- **Error:** ایک Jewish learner سے پوری کمیونٹی کی وضاحت مانگنا۔  
+  **Correction:** learner کی شناخت غیر متعلق اور غیر لازم ہے؛ documentary sources استعمال کریں۔
+- **Error:** Hasidic، Orthodox اور Ashkenazi کو ایک ہی قسم کا label سمجھنا۔  
+  **Correction:** institutional, religious-stream اور cultural/historical categories الگ کریں۔
+- **Error:** abstract کے sample کو مکمل study appraisal کہنا۔  
+  **Correction:** status اور limitations کھلے رکھیں۔
+- **Error:** citations کی تعداد کو evidence strength سمجھنا۔  
+  **Correction:** provenance، independence، relevance اور claim-fit جانچیں۔
+- **Error:** مذہبی بحث کو superiority debate بنانا۔  
+  **Correction:** descriptive/analytical question پر واپس آئیں۔
 
-## 4. خود جانچ کے مجوزہ جوابات
+## 11. Discussion prompts
 
-1. **بنیادی متن اور commentary:** متن اصل متنی عبارت ہے؛ commentary کسی نامزد مصنف یا authority کی بعد کی تشریح ہے۔ دونوں کے حوالہ الگ ہیں۔
-2. **ایک جماعت کا رواج:** مذہبی، تاریخی، جغرافیائی اور خاندانی سیاق مختلف ہوتے ہیں۔ ایک جماعت کا عمل تمام یہودیوں پر لاگو نہیں کیا جا سکتا۔
-3. **14 خاندانوں کا qualitative مطالعہ:** مخصوص نمونے کے تجربات کی گہری وضاحت ممکن ہے؛ عالمی آبادی کی شرح یا universal rule نہیں۔
-4. **صرف abstract دستیاب:** LOCATED-ONLINE یا abstract-level locator درج کریں؛ مکمل paper appraisal کا دعویٰ نہ کریں۔
-5. **ثبوت نہ ملنا:** یہ تلاش کی حد ہے؛ عدم وجود کا قطعی ثبوت نہیں۔
-6. **Chinuch اور Tarbiyah:** اصل زبان، تاریخی استعمال، مذہبی متن، authority اور context دیکھیں؛ ترجمے کی مماثلت معنوی یا theological equivalence ثابت نہیں کرتی۔
+- کیا ایک primary text اور ایک ethnographic study ایک ہی سوال کا جواب دے سکتے ہیں؟
+- “نمونہ نمائندہ نہیں” کہنے کے بجائے qualitative study کی علمی افادیت کو کیسے بیان کریں گے؟
+- کسی contemporary Jewish family-education claim کے لیے کن community details کی ضرورت ہوگی؟
+- کب دو روایتوں کا براہِ راست comparison غیر مناسب ہو جاتا ہے؟
 
-## 5. فرضی کیس کے لیے رہنمائی
+## 12. Critical errors — response قبول کرنے سے پہلے اصلاح کریں
 
-دعویٰ: “ایک قدیم یہودی متن یہ ثابت کرتا ہے کہ آج ہر یہودی والدین اپنے بچوں کو ایک خاص طریقے سے تعلیم دیتے ہیں۔”
+کسی answer کو درست نہ مانیں اگر وہ:
+1. “تمام یہودی” یا “ہر یہودی خاندان” کا unsupported universal claim دے؛
+2. commentary کو اصل متن کہے؛
+3. halakhah، minhag اور personal preference کو ایک سمجھ لے؛
+4. study sample سے population prevalence اخذ کرے؛
+5. participant privacy یا consent کو نظر انداز کرے؛
+6. کسی learner/interviewee کو پوری کمیونٹی کا spokesperson بنائے؛
+7. source access کی کمی کو source کے عدم وجود کا ثبوت سمجھے۔
 
-تین الگ سوال بنوائیں:
+## 13. Safeguarding and instructor boundaries
 
-1. کیا قدیم متن واقعی کوئی تعلیمی بات کہتا ہے؟
-2. اس کی بعد کی interpretation یا contemporary application کیا ہے؟
-3. کیا تمام یہودی والدین اسی پر عمل کرتے ہیں؟
+- ذاتی مذہبی شناخت، خاندانی عمل، trauma یا خفیہ معلومات ظاہر کرنے کا مطالبہ نہ کریں۔
+- حقیقی خاندانوں سے interviews نہ کروائیں؛ یہ lesson fictional cases اور public sources سے مکمل ہو سکتا ہے۔
+- اگر بیرونی تحقیق مستقبل میں تجویز ہو تو پہلے institutional ethics review، consent، privacy اور safeguarding requirements چیک ہوں۔
+- halakhic ruling یا کسی community کی definitive interpretation نہ دیں۔
+- مذہبی متن سے clinical, psychological یا child-development prescription اخذ نہ کریں۔
+- کسی بھی disputed claim کو specialist review کے لیے نشان زد کریں۔
 
-پہلے دعوے کے لیے primary text، دوسرے کے لیے named interpretation اور community-specific evidence، اور تیسرے کے لیے وسیع و مناسب contemporary data درکار ہوگا۔ ایک ہی متن تینوں سوالوں کا جواب نہیں دیتا۔
+## 14. Completion and review checklist
 
-## 6. formative assessment rubric
-
-| معیار | نمبر | مکمل کارکردگی |
-|---|---:|---|
-| دعویٰ واضح کرنا | 15 | بڑے جملے کو قابلِ جانچ دعووں میں تقسیم کیا۔ |
-| ماخذ کی درجہ بندی | 20 | چھ evidence categories میں درست فرق کیا۔ |
-| حوالہ اور provenance | 15 | مصنف، تاریخ، edition/locator درج کیا۔ |
-| community context | 15 | مقام، جماعت، زمانہ اور audience شناخت کیے۔ |
-| research-method appraisal | 15 | sample، recruitment، method اور limitations نوٹ کیے۔ |
-| bounded conclusion | 10 | نتیجہ شواہد کی حد میں لکھا۔ |
-| uncertainty اور ethics | 10 | نامعلوم بات واضح رکھی، privacy کا لحاظ کیا۔ |
-| **کل** | **100** | |
-
-یہ formative rubric ہے؛ institutional grading policy کی منظوری باقی ہے۔
-
-## 7. استاد کے لیے احتیاط
-
-- طالب علم سے اس کا مذہب، خاندان یا ذاتی عمل ظاہر کرنے کا مطالبہ نہ کریں۔
-- کسی Jewish learner یا interviewee کو تمام یہودیوں کا spokesperson نہ بنائیں۔
-- کلاس کو مذہبی superiority/inferiority کی debate میں تبدیل نہ کریں۔
-- حقیقی خاندانوں کے interviews یا identifiable personal data جمع نہ کروائیں۔
-- متنی عبارت سے طبی یا developmental advice اخذ نہ کریں۔
-- استاد یا AI کی رائے کو scholarly review کا بدل نہ بنائیں۔
-- غلط source locator کو “تقریباً درست” کہہ کر نہ چھوڑیں۔
-
-## 8. completion checklist
-
-- [ ] Jewish-studies/textual reviewer نے locators اور interpretive boundaries دیکھے۔
+- [ ] Jewish-studies/textual-method specialist نے Hebrew/Aramaic locators اور interpretive boundaries دیکھے۔
 - [ ] Comparative-method reviewer نے D08 alignment دیکھی۔
-- [ ] Research-methods reviewer نے studies کے sample/method claims دیکھے۔
-- [ ] Urdu/English editor نے اصطلاحات اور عبارت دیکھی۔
-- [ ] Source register میں claim-to-source limits درج ہیں۔
-- [ ] SVGs کی accessibility اور RTL review ہوئی۔
-- [ ] Limited draft authorization اور formal approval الگ ریکارڈ ہیں۔
+- [ ] Research-methods reviewer نے Davey اور Hibel/Teff-Seker study claims دیکھے۔
+- [ ] Urdu/English editor نے اصطلاحات، transliteration اور RTL language check کیا۔
+- [ ] Source register کا claim-to-source map manuscript سے match کرتا ہے۔
+- [ ] دونوں موجودہ SVGs کی accessibility/RTL review ہوئی۔
+- [ ] reviewer names، qualifications، version، date، scope اور decision ریکارڈ ہوئے۔
+- [ ] formal outline approval اور publication approval الگ status میں درج ہیں۔
 
-**حتمی حیثیت:** Instructor answer key v0.1؛ review اور publication approval باقی۔
+**حتمی حیثیت:** E01 instructor guide v0.2؛ draft package only. Independent review and publication approval remain pending.

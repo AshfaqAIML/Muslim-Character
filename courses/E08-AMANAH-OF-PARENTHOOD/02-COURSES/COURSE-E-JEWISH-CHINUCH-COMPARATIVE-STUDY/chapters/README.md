@@ -2,7 +2,7 @@
 
 **Course:** E — Jewish Chinuch: A Comparative Study  
 **Outline:** E-OUTLINE v1.1  
-**Working packages:** E01–E02 v0.1; E03 v0.2 expanded teaching unit  
+**Working packages:** E01 v0.2 and E03 v0.2 expanded teaching units; E02 v0.1 retrofit pending  
 **Formal outline approvals:** 0/8  
 **Publication approvals:** 0
 
@@ -10,7 +10,7 @@
 
 | Chapter | Working title | State |
 |---|---|---|
-| E01 | Researching Jewish Family Education: Text, Interpretation, Practice and Evidence | DRAFT-AUTHORIZED v0.1; Course C pedagogical retrofit pending; independent review pending |
+| E01 | Researching Jewish Family Education: Text, Interpretation, Practice and Evidence | DRAFT-AUTHORIZED v0.2; Course C teaching-unit structure applied; independent review pending |
 | E02 | Jewish Texts and Community Diversity in Family Education | DRAFT-AUTHORIZED v0.1; Course C pedagogical retrofit pending; independent review pending |
 | E03 | Pregnancy and Birth in Selected Jewish Sources and Communities | DRAFT-AUTHORIZED v0.2; Course C teaching-unit structure applied; independent review pending |
 | E04 | Home, Ritual and Early Childhood Learning in Selected Jewish Contexts | PENDING |
@@ -49,7 +49,7 @@ Both E03 SVGs were rendered at 1600 × 1100 with Inkscape and visually inspected
 
 ## Course E chapter development standard
 
-All E chapters follow [CHAPTER-DEVELOPMENT-STANDARD.md](../CHAPTER-DEVELOPMENT-STANDARD.md), modelled on Course C learner/instructor architecture. E03 is the first v0.2 expanded teaching unit. E01 and E02 remain earlier v0.1 drafts and need retrofit before Course E is described as uniformly aligned. E04–E08 must use the standard in their first complete drafts.
+All E chapters follow [CHAPTER-DEVELOPMENT-STANDARD.md](../CHAPTER-DEVELOPMENT-STANDARD.md), modelled on Course C learner/instructor architecture. E03 is the first v0.2 expanded teaching unit. E01 and E03 are now v0.2 expanded teaching units. E02 remains v0.1 and still requires its own retrofit before Course E is described as uniformly aligned. E04–E08 must use the standard in their first complete drafts.
 
 ## Production rules
 
@@ -58,9 +58,14 @@ All E chapters follow [CHAPTER-DEVELOPMENT-STANDARD.md](../CHAPTER-DEVELOPMENT-S
 3. Keep Torah/Tanakh, rabbinic literature, commentary, halakhic codification, responsa, minhag, community guidance and contemporary research distinct.
 4. Do not generalise from one authority, denomination, community, school, family or study sample to all Jews.
 5. No source is VERIFIED-FOR-SCOPE until claim-level collation and qualified human review are recorded.
-6. DRAFT-AUTHORIZED permits only the named v0.1 working package; it is not formal outline approval or publication approval.
+6. DRAFT-AUTHORIZED permits only the named limited working package and its recorded pedagogical expansion; it is not formal outline approval or publication approval.
 7. Do not begin E04–E08 while their owner decisions remain PENDING.
 
 ## Current review state
 
-E01 and E02 are limited DRAFT-AUTHORIZED v0.1 drafts; E03 is DRAFT-AUTHORIZED v0.2 and pedagogically expanded. None has formal outline, scholarly or publication approval. Formal E-OUTLINE v1.1 approval, accepted source plans, Jewish textual/community-context review, comparative-method review, research-methods appraisal, Urdu/English review, accessibility review, platform integration and publication approval remain open. E01 and E02 pedagogical retrofits remain outstanding. E04–E08 remain PENDING.
+E01 is DRAFT-AUTHORIZED v0.2 and pedagogically expanded; E02 remains DRAFT-AUTHORIZED v0.1 with retrofit pending; E03 is DRAFT-AUTHORIZED v0.2 and pedagogically expanded. None has formal outline, scholarly or publication approval. Formal E-OUTLINE v1.1 approval, accepted source plans, Jewish textual/community-context review, comparative-method review, research-methods appraisal, Urdu/English review, accessibility review, platform integration and publication approval remain open. E02 pedagogical retrofit remains outstanding. E04–E08 remain PENDING.
+
+
+## E01 v0.2 teaching-unit retrofit — 25 December 2026
+
+E01 has been expanded to the Course C learner/instructor architecture without changing its specialist scope or claiming scholarly approval. The learner chapter adds a central principle, outcome-to-evidence map, claim-bounding method, two worked readings, a three-case laboratory, two activities, glossary and transfer assignment. The instructor guide adds a 110-minute lesson sequence, outcome/evidence map, worked model and 40-point analytic rubric. The source register now maps eight external sources to bounded claims, methods, limitations and open review gates. Existing SVG assets were retained; this retrofit does not claim a new SVG render. No source is VERIFIED-FOR-SCOPE, reviewers remain unassigned and publication remains on HOLD.

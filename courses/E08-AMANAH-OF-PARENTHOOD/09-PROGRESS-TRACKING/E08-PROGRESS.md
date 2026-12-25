@@ -29,7 +29,7 @@
 | B — Birth to Six | 8 | 8 | 0 | 7 (B01–B07 v0.1) | 0 |
 | C — Ages Seven to Twelve | 8 | 8 | 0 | 7 (C01–C07 v0.1) | 0 |
 | D — Adolescence to Adulthood | 10 | 10 | 0 | 6 (D03–D08; D07 v0.2, D08 v0.1; D01–D02 artifacts PENDING) | 0 |
-| E — Jewish Chinuch Comparative Study | 8 | 8 | 0 | 3 (E01–E02 v0.1; E03 v0.2) | 0 |
+| E — Jewish Chinuch Comparative Study | 8 | 8 | 0 | 3 (E01 v0.2; E02 v0.1; E03 v0.2) | 0 |
 | **Total** | **42** | **42** | **0** | **31 DRAFT-AUTHORIZED chapter directions; D01–D02 artifacts remain PENDING** | **0** |
 
 A revised outline draft is not formal approval. The live owner register records 31 chapters as DRAFT-AUTHORIZED (A01, A02, A03, A04, A05, A06, A07, A08, B01, B02, B03, B04, B05, B06, B07, C01, C02, C03, C04, C05, C06, C07, D03, D04, D05, D06, D07, D08, E01, E02, E03). These decisions allow limited v0.1 working packages only; none is formal outline approval. There are 11 pending chapter-level owner decisions (B08, C08, D01–D02, D09–D10, E04–E08); none of the 42 outlines is formally APPROVED. Existing D01–D02 learner/instructor artifacts remain present but their owner-decision rows are PENDING.
@@ -212,7 +212,7 @@ The package distinguishes a Chabad-hosted pregnancy/birth guidance page, a named
 
 After comparing the live Course C learner chapters, instructor keys, source registers and visual indexes with Course E, the owner requested that Course E follow the Course C teaching-unit architecture. A course-specific [Chapter Development Standard](../02-COURSES/COURSE-E-JEWISH-CHINUCH-COMPARATIVE-STUDY/CHAPTER-DEVELOPMENT-STANDARD.md) has been added.
 
-E03 is expanded to v0.2 with an introduction, central principle, observable outcomes, prerequisites and boundaries, eight structured teaching parts, worked source examples, applied case laboratory, two activities, reusable dossier and claim-audit forms, self-assessment, glossary, summary, separate instructor guide, timed teaching sequence and 40-point rubric. Its source dossier is expanded to 15 source/locator entries with claim boundaries and review gaps. This is pedagogical expansion only: no source is VERIFIED-FOR-SCOPE, no reviewer is appointed, no outline is formally approved and publication remains on hold. E01 and E02 remain v0.1 working drafts and require the same retrofit. E04–E08 must follow the standard from the first full draft.
+E03 is expanded to v0.2 with an introduction, central principle, observable outcomes, prerequisites and boundaries, eight structured teaching parts, worked source examples, applied case laboratory, two activities, reusable dossier and claim-audit forms, self-assessment, glossary, summary, separate instructor guide, timed teaching sequence and 40-point rubric. Its source dossier is expanded to 15 source/locator entries with claim boundaries and review gaps. This is pedagogical expansion only: no source is VERIFIED-FOR-SCOPE, no reviewer is appointed, no outline is formally approved and publication remains on hold. E01 and E03 are now v0.2 expanded teaching units; E02 remains v0.1 and requires retrofit. E04–E08 must follow the standard from the first full draft.
 
 
 ## Course D pedagogical alignment update — 25 December 2026
@@ -224,3 +224,8 @@ D07 is now expanded to v0.2: the learner manuscript adds worked claim appraisal,
 D08 is DRAFT-AUTHORIZED for a limited v0.1 package. It includes an Urdu-first manuscript, instructor guide, preliminary source register, pending-work record and two SVG source files. The DPDP Act/Rules are described with their phased commencement dates; the December 2026 NCPCR material is identified as a consultation draft, not binding law. D08 SVG rendering and inspection remain pending, and no source is VERIFIED-FOR-SCOPE.
 
 D03–D06 remain v0.1 and require pedagogical retrofit to the new standard. This alignment work does not approve D-OUTLINE v1.1, appoint reviewers or authorise publication.
+
+
+## E01 v0.2 teaching-unit retrofit — 25 December 2026
+
+Following the curriculum owner's instruction to change the already-generated Course E chapter to the Course C teaching-unit standard, E01 was expanded from v0.1 to v0.2. Its existing limited DRAFT-AUTHORIZED scope remains unchanged: learner manuscript, separate instructor guide, preliminary source register, pending-work record and two existing SVG assets. The learner package now has a central principle, outcome/evidence map, worked source readings, three applied cases, two learner activities, worksheet, glossary and transfer assignment. The instructor guide includes a 110-minute lesson sequence and 40-point analytic rubric. The source register maps eight external sources to bounded claims, sample/method details and limitations. No source is VERIFIED-FOR-SCOPE; E01 collation and independent Jewish-studies, comparative-method, research-methods, Urdu and accessibility reviews remain open. E02 remains the outstanding existing Course E chapter retrofit. The expansion does not approve the outline, accept the source plan, appoint reviewers or permit publication.

@@ -4,7 +4,7 @@
 **Proposed size:** 8 chapters · approximately 18 guided hours (planning estimate).  
 **Outline revision:** E-OUTLINE v1.1.  
 **Status:** revised outline draft; curriculum-owner, Jewish-studies, Islamic-scholarly and comparative-method approval pending.  
-**Manuscript status:** E01 and E02 v0.1 working drafts; E03 v0.2 pedagogically expanded to the Course C teaching-unit standard. All remain DRAFT-AUTHORIZED only, with independent review and publication hold active.
+**Manuscript status:** E01 and E03 v0.2 pedagogically expanded working drafts; E02 v0.1 retrofit pending to the Course C teaching-unit standard. All remain DRAFT-AUTHORIZED only, with independent review and publication hold active.
 
 ## Purpose
 
@@ -49,19 +49,19 @@ Required reviewers include Jewish-studies and rabbinic/community specialists, a 
 
 ## Production gate
 
-E-OUTLINE v1.1 is a proposed revision only. The curriculum owner and named specialists must approve scope, community representation, sources, outcomes and assessments before manuscript production. No learner manuscript, instructor key or chapter visual is claimed as complete.
+E-OUTLINE v1.1 is a proposed revision only. The curriculum owner and named specialists must approve scope, community representation, sources, outcomes and assessments before manuscript production. No learner manuscript, instructor key or chapter visual is formally approved. Limited working packages E01–E03 are present; all remain drafts pending independent review and governance gates.
 
 
 ## Chapter 01 pre-production work
 
 A preliminary research and approval package has been started at [Chapter 01 — Research and Approval Package](pre-production/CHAPTER-01-RESEARCH-AND-APPROVAL-PACKAGE.md), with a separate [Chapter 01 — Preliminary Source Register](pre-production/CHAPTER-01-SOURCE-REGISTER.md).
 
-**This is pre-production work only.** E01 remains PENDING in the owner decision register. The new files do not authorise a learner manuscript, instructor key, SVG assets, platform integration or publication. The course-wide production hold remains active.
+**Historical pre-production record:** the initial research/approval package preceded the later owner direction for E01. E01 is now DRAFT-AUTHORIZED for a limited working package and has been pedagogically expanded to v0.2; this does not accept the source plan, appoint reviewers, approve the outline or permit publication.
 
 
 ## E01 limited working package — 25 December 2026
 
-Following the curriculum owner's directions to start and continue E01, the owner register now records **DRAFT-AUTHORIZED for E01 only**. The authorization covers a limited v0.1 learner manuscript, separate instructor key, preliminary source register and two SVG working assets. It is not formal approval of E-OUTLINE v1.1, acceptance of the source plan, appointment of reviewers, scholarly approval or permission to publish.
+Following the curriculum owner's directions to start and continue E01, the owner register now records **DRAFT-AUTHORIZED for E01 only**. The authorization covers a limited working package, now expanded to v0.2 learner manuscript, separate instructor guide, preliminary source register, pending-work record and two existing SVG assets. It is not formal approval of E-OUTLINE v1.1, acceptance of the source plan, appointment of reviewers, scholarly approval or permission to publish.
 
 The [E01 production index](chapters/README.md) records the chapter files, visual assets and pending review gates. The exact parental-obligation passage is located at **Babylonian Talmud, Kiddushin 29a:10**. An earlier E01 pre-production edit that listed 29b:1 was inaccurate and has been corrected in the chapter source records.
 
@@ -84,4 +84,9 @@ The [E03 learner manuscript](chapters/CHAPTER-03-PREGNANCY-AND-BIRTH-IN-SELECTED
 
 Course E follows the learner/instructor design established in Course C — Ages Seven to Twelve. The pedagogical structure is adopted without importing Course C subject matter into Jewish studies. Each E chapter must function as a teachable learning unit: introduction and central principle; observable outcomes; prerequisites and scope boundaries; structured teaching parts; worked examples; applied case laboratory; learner activities; reusable worksheet or dossier; self-assessment; glossary; summary and sources; two chapter-specific SVGs; and a separate instructor key with lesson timing, outcome mapping, model responses, analytic rubric and teaching safeguards.
 
-See [Course E — Chapter Development and Teaching Standard](CHAPTER-DEVELOPMENT-STANDARD.md). E03 v0.2 is the first expanded retrofit. E01 and E02 require the same pedagogical retrofit; E04–E08 must use the standard from the outset. The E08 Academic Standards, E-OUTLINE v1.1 and independent review gates remain controlling.
+See [Course E — Chapter Development and Teaching Standard](CHAPTER-DEVELOPMENT-STANDARD.md). E01 and E03 are v0.2 expanded teaching units. E02 requires the same pedagogical retrofit; E04–E08 must use the standard from the outset. The E08 Academic Standards, E-OUTLINE v1.1 and independent review gates remain controlling.
+
+
+## E01 v0.2 teaching-unit retrofit — 25 December 2026
+
+The existing E01 working package has been expanded against the Course C teaching-unit structure. The learner manuscript now includes a central principle, observable evidence map, two worked source readings, three applied cases, two learner activities, a reusable worksheet, glossary and transfer assignment. The instructor guide includes a 110-minute teaching plan, expected responses, model case and 40-point rubric. The source register contains eight external source/locator entries with claim-to-source boundaries and limitations. E01 remains DRAFT-AUTHORIZED only; no source is VERIFIED-FOR-SCOPE, no specialist reviewer is appointed and publication remains on HOLD. E02 remains the next existing chapter requiring retrofit.
