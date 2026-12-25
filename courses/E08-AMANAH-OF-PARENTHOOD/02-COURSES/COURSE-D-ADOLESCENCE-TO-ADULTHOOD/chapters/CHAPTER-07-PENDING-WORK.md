@@ -1,14 +1,14 @@
 # E08-D07 — Pending Work and Release Gates
 
 **Chapter:** Education and Work Transitions: Strengths-Based Family Decision Support  
-**Version:** 0.1 owner-directed working draft  
+**Version:** 0.2 pedagogically expanded working draft  
 **Created:** 25 December 2026  
 **Status:** Limited working package created; career/education, vocational, labour-market, disability-inclusion, Urdu/accessibility and publication reviews remain open.
 
 ## Completed in this working package
 
-- [x] Urdu-first learner manuscript drafted.
-- [x] Instructor answer key and facilitation guide drafted.
+- [x] Urdu-first learner manuscript drafted and expanded to Course C teaching-unit architecture (v0.2).
+- [x] Instructor answer key expanded with 110-minute teaching sequence, outcome-to-evidence map, model reasoning and 40-point rubric (v0.2).
 - [x] Preliminary source register created with claim-to-source mapping, dates and limitations.
 - [x] Two separate SVG source files created and embedded in the learner manuscript with meaningful alt descriptions.
 - [x] D07/C05-11/C03-09/C03-17/C04-06/C04-07 overlap boundaries preserved.
@@ -80,3 +80,10 @@
 - No disability-based exclusion without checking access and reasonable-accommodation questions.
 - No use of a single survey percentage to predict an individual's employment.
 - No requirement for a learner to disclose real marks, income, disability, family situation or career choice.
+
+
+## Pedagogical retrofit record — 25 December 2026
+
+**Completed:** D07 learner manuscript expanded with structured teaching parts, worked claim-analysis examples, a fictional case laboratory, two learner activities, a reusable evidence dossier, self-assessment and expanded glossary. The instructor guide now has a 110-minute timed sequence, outcome-to-evidence map, model response and 40-point analytic rubric. The original two SVGs remain embedded and their prior internal Inkscape render QA remains recorded in the package README.
+
+**Still open:** source-by-source specialist appraisal; named career/education, vocational, admissions, disability-inclusion and labour-market reviewers; Urdu/accessibility review; current local-service verification; DOCX/PDF exports; platform integration; formal outline approval and publication approval. No source is VERIFIED-FOR-SCOPE.
