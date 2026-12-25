@@ -3,7 +3,7 @@
 **Chapter:** Perinatal Mental-Health Literacy: Dignity, Agency and Supportive Response  
 **Version:** 0.1 — preliminary source dossier  
 **Research checked:** 25 December 2026  
-**Status:** Official WHO and Government of India sources located; selected HTML/text passages collated. Specialist clinical, safeguarding, social-work, accessibility and Urdu review remains pending. No source is marked VERIFIED-FOR-SCOPE.
+**Status:** Official WHO and Government of India sources located; selected HTML/text passages collated. Specialist clinical, safeguarding, social-work, accessibility and Urdu review remains pending. No source is marked VERIFIED-FOR-SCOPE. This register was checked against live web pages on 25 December 2026; source S05 and S11 screenshot/page-image reviews remain open.
 
 ## Status vocabulary
 
