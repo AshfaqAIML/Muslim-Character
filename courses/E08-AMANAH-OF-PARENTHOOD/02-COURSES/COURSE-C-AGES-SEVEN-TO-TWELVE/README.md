@@ -145,3 +145,8 @@ The C08 v0.1 working package contains an Urdu-first learner manuscript, instruct
 
 
 C01 v0.2 expands the existing limited working package with a timed facilitation plan, worked case, school consultation brief, support-trial review, source-type distinctions and a 40-point rubric. The owner authorization remains limited to C01 drafting only; no reviewer is appointed and no source is VERIFIED-FOR-SCOPE.
+
+
+## C02 v0.2 working-package expansion
+
+C02 has been pedagogically expanded in place: fictional cases on fairness, suffering and religious uncertainty; accessible communication options; a safeguarding pivot; a parent conversation record; a 120-minute instructor plan; and a 40-point analytic rubric with critical-fail conditions. The additional UNICEF communication sources are bounded to general listening and child-voice guidance. Existing SVGs are retained; no new visual QA is claimed. C02 remains DRAFT-AUTHORIZED only. Qualified Hanafi/Ahl-e-Sunnat, child-development, safeguarding and Urdu/Arabic review; full source verification; DOCX/PDF exports; formal outline approval and publication approval remain pending.
