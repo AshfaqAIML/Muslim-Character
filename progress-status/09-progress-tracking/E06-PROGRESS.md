@@ -3,7 +3,7 @@
 **Last updated:** 25 December 2026  
 **Canonical repository:** AshfaqAIML/Muslim-Character · branch main  
 **Current draft frontier:** Chapter 14 — Community Leadership and Service  
-**Next in syllabus order:** Chapter 14 — Community Leadership and Service  
+**Next in syllabus order:** Chapter 15 — The Ethics of Authority  
 **Permanent course ID:** E06 · School E
 
 ## Production status
