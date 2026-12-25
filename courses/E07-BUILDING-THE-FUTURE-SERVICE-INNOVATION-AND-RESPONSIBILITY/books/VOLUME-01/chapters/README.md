@@ -210,6 +210,6 @@
 - [Pending-work checklist](pending-work/CHAPTER-16-PENDING-WORK.md)
 - [Controlling chapter outline](../chapter-outlines/CHAPTER-16-OUTLINE.md)
 
-**Chapter status:** Initial Urdu-first editorial working draft. All source-register entries remain UNVERIFIED; scholarly, educational, safeguarding, language, visual, accessibility and publication reviews remain open. Both SVGs are embedded in the learner manuscript; native-size render QA is pending.
+**Chapter status:** Initial Urdu-first editorial working draft. All source-register entries remain UNVERIFIED; scholarly, educational, safeguarding, language, visual, accessibility and publication reviews remain open. Both SVGs are embedded in the learner manuscript; both passed XML parsing, native-size Inkscape rendering and visual inspection. Responsive browser, print and accessibility QA remain open.
 
 The official chapter numbers and titles remain controlled by the Master Curriculum Catalogue v1.0. The three-Part grouping and Volume I allocation remain the D-04 and D-03 proposals respectively; this index does not approve either.
