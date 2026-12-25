@@ -3,23 +3,23 @@
 
 **Last updated:** 25 December 2026  
 **Canonical repository:** AshfaqAIML/Muslim-Character · branch main  
-**Current frontier:** Chapter 15 — Evaluating Social Impact  
-**Next chapter in syllabus order:** Chapter 16 — The Responsibilities of the Next Muslim Generation
+**Coordinated review frontier:** Chapter 04 — Education and Human Development completed; Chapter 05 is next  
+**Drafting status:** All 16 official chapter packages are present; Chapter 16 is the final chapter in the sequence
 
 ## Production status
 
 | Deliverable | Current count | Status |
 |---|---:|---|
 | Official chapter outlines | 16/16 | Preserved; syllabus order unchanged |
-| Initial learner manuscript packages | 15/16 | Chapters 01–15 committed |
-| Separate instructor answer keys | 15/16 | Chapters 01–15 committed |
-| Preliminary source registers | 15/16 | All entries UNVERIFIED |
-| Standalone SVG source assets | 30 | Two per drafted chapter |
+| Initial learner manuscript packages | 16/16 | Chapters 01–16 committed |
+| Separate instructor answer keys | 16/16 | Chapters 01–16 committed |
+| Preliminary source registers | 16/16 | All entries UNVERIFIED |
+| Standalone SVG source assets | 32 | Two per drafted chapter |
 | Approved manuscripts | 0/16 | No approval claimed |
 | DOCX/PDF learner editions | 0 | Not produced |
 | DOCX/PDF instructor editions | 0 | Not produced |
-| Browser/print/assistive visual QA | 0/15 chapters | Native-size static SVG checks recorded for Chapters 12–15; responsive browser/print/assistive QA pending |
-| Learning-platform integration | 0/15 chapters | Not claimed |
+| Browser/print/assistive visual QA | 0/16 chapters | Native-size static SVG checks recorded for Chapters 12–16; responsive browser/print/assistive QA pending |
+| Learning-platform integration | 0/16 chapters | Not claimed |
 
 ## Chapter frontier
 
@@ -276,7 +276,7 @@ These are first-pass editorial records, not scholarly approval or publication cl
 
 ## Coordinated review frontier — 25 December 2026
 
-- **Chapter 04:** First-pass review record added at [CHAPTER-04-REVIEW-AND-QA.md](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/reviews/CHAPTER-04-REVIEW-AND-QA.md). All three outline topics, both key questions and the teaching-commitment application were found substantially covered. Both SVG paths and source metadata were inspected; native/browser/print rendering and accessibility QA remain open. All source entries remain UNVERIFIED.
+- **Chapter 04:** First-pass review record added at [CHAPTER-04-REVIEW-AND-QA.md](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/reviews/CHAPTER-04-REVIEW-AND-QA.md). All three outline topics, both key questions and the teaching-commitment application are covered. A named C03–C05 scope boundary was added to the learner manuscript after the initial review and read back. Both SVG paths and source metadata were inspected; XML parsing, native rendering, browser/print rendering and accessibility QA remain open. All source entries remain UNVERIFIED.
 - **Next review in syllabus order:** Chapter 05 — Identifying Community Needs.
 
 This is a first-pass editorial record, not scholarly approval, educational certification or publication clearance. No DOCX/PDF production or rendered visual QA is claimed.
