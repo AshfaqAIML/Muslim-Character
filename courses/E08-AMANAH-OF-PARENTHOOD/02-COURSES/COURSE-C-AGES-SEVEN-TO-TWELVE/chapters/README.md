@@ -2,7 +2,7 @@
 
 **Course:** C — Ages Seven to Twelve  
 **Outline revision:** C-OUTLINE v1.1  
-**Status:** Outline approval pending; C01 limited owner-directed draft only  
+**Status:** Outline approval pending; C01–C03 have individual owner-directed working-draft authorization only  
 **Last updated:** 25 December 2026
 
 ## Chapter status
@@ -11,7 +11,7 @@
 |---|---|---|---|
 | C01 | Strengths-Based Observation: Individual Learning Needs and Support Decisions | v0.1 package committed | DRAFT-AUTHORIZED only; review pending |
 | C02 | Difficult Questions and Moral Dialogue: A Parent Facilitation Laboratory | v0.1 package committed | DRAFT-AUTHORIZED only; review pending |
-| C03 | Parent–School Partnership: Learning Support, Communication and Follow-Through | Not started | PENDING |
+| C03 | Parent–School Partnership: Learning Support, Communication and Follow-Through | v0.1 package committed | DRAFT-AUTHORIZED only; review pending |
 | C04 | Family Routine Improvement: Boundaries, Repair and Consistent Follow-Through | Not started | PENDING |
 | C05 | Responding to Peer Harm: Parent–School Coordination and Child Inclusion | Not started | PENDING |
 | C06 | Family Health Routines: Food Literacy, Movement, Rest and Body Respect | Not started | PENDING |
@@ -32,7 +32,7 @@
 
 **Still open:** DOCX/PDF review exports; source-by-source specialist verification; special/inclusive-education review; educational psychologist review; child safeguarding review; legal/education-policy review; Urdu language review; external accessibility sign-off; formal outline approval; publication approval.
 
-No named reviewer or approval is implied by the presence of these files. The owner direction is limited to C01 and does not approve Course C v1.1 as a whole.
+No named reviewer or approval is implied by the presence of these files. Owner directions are limited to C01, C02 and C03 separately; they do not approve Course C v1.1 as a whole.
 
 
 ## C02 package
@@ -44,3 +44,14 @@ No named reviewer or approval is implied by the presence of these files. The own
 - [Visual 2 — Source and interpretation boundaries](visuals/CHAPTER-02-SOURCE-AND-INTERPRETATION-BOUNDARIES.svg)
 
 **Production check:** Both SVGs rendered at 1600 × 1100 with Inkscape and visually inspected for Nastaliq shaping, text contrast, card spacing, and clipping. Editable DOCX/PDF review exports have not been generated. Qualified religious, child-development, safeguarding and Urdu reviews remain pending.
+
+
+## C03 package
+
+- [Learner manuscript](CHAPTER-03-PARENT-SCHOOL-PARTNERSHIP-LEARNING-SUPPORT-COMMUNICATION-AND-FOLLOW-THROUGH.md)
+- [Instructor answer key](answer-keys/CHAPTER-03-INSTRUCTOR-ANSWER-KEY.md)
+- [Source register](source-registers/CHAPTER-03-SOURCE-REGISTER.md)
+- [Visual 1 — Parent–school meeting cycle](visuals/CHAPTER-03-PARENT-SCHOOL-MEETING-CYCLE.svg)
+- [Visual 2 — Five-part action log](visuals/CHAPTER-03-FIVE-PART-ACTION-LOG.svg)
+
+**Production check:** Both SVGs rendered at 1600 × 1100 using Inkscape and visually inspected for Urdu Nastaliq shaping, contrast, spacing and clipping. A footer contrast issue in Visual 2 was corrected and re-rendered. DOCX/PDF review exports have not been generated. School/education, inclusion, policy, safeguarding and Urdu review remain pending.
