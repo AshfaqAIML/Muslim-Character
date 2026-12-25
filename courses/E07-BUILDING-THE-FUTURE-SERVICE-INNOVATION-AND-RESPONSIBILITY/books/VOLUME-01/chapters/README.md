@@ -108,6 +108,19 @@
 - [Ethics-screen checklist SVG](visuals/CHAPTER-07-ETHICS-SCREEN-CHECKLIST.svg)
 - [Pending-work checklist](pending-work/CHAPTER-07-PENDING-WORK.md)
 - [Controlling chapter outline](../chapter-outlines/CHAPTER-07-OUTLINE.md)
+- [First-pass review and QA record](reviews/CHAPTER-07-REVIEW-AND-QA.md)
+
+**Chapter status:** First-pass structural/editorial review recorded 25 December 2026; manuscript remains unapproved. All source entries remain UNVERIFIED. SVG XML/render/visual QA, specialist religious and technical review, privacy/legal, security, accessibility, Urdu, educational, safeguarding, responsive/print, DOCX/PDF, platform and publication gates remain open.
+
+
+- [Chapter package README](CHAPTER-07-README.md)
+- [Learner manuscript](CHAPTER-07-ETHICAL-TECHNOLOGY-AND-INNOVATION.md)
+- [Instructor answer key](answer-keys/CHAPTER-07-ANSWER-KEY.md)
+- [Preliminary source register](source-registers/CHAPTER-07-SOURCE-REGISTER.md)
+- [Tech-for-good map SVG](visuals/CHAPTER-07-TECH-FOR-GOOD-MAP.svg)
+- [Ethics-screen checklist SVG](visuals/CHAPTER-07-ETHICS-SCREEN-CHECKLIST.svg)
+- [Pending-work checklist](pending-work/CHAPTER-07-PENDING-WORK.md)
+- [Controlling chapter outline](../chapter-outlines/CHAPTER-07-OUTLINE.md)
 
 **Chapter status:** Initial Urdu-first editorial draft; scholarly, technical, privacy/legal, accessibility, educational, safeguarding and publication review remain open.
 
