@@ -199,6 +199,7 @@ Postpartum follow-through کا مقصد ایک کاغذی منصوبہ برقر�
 - **B02-S03:** Ministry of Health and Family Welfare / National Health Mission, *Samagra Shishu Bal Swasthya Karyakram (SSBSK): Operational Guidelines 2026*, including Annexure 1 on ASHA actions for postnatal mothers.
 - **B02-S04:** National Health Mission, *Maternal Health* programme page — SUMAN and postnatal-care programme context (accessed 25 December 2026).
 - **B02-S05:** National Health Mission, *Maternal Health* programme page — JSSK service entitlements and referral transport (accessed 25 December 2026).
-- **B02-S06:** Directorate General of Health Services, Ministry of Health and Family Welfare, *National Mental Health Programme / Tele MANAS* (accessed 25 December 2026).\n- **B02-S07:** WHO recommendations reproduced in *WHO recommendations on maternal health guidelines approved by the WHO Guidelines Review Committee*, 2nd edition, Part A, section 1.3 Postnatal Care (2025 compilation).
+- **B02-S06:** Directorate General of Health Services, Ministry of Health and Family Welfare, *National Mental Health Programme / Tele MANAS* (accessed 25 December 2026).
+- **B02-S07:** WHO recommendations reproduced in *WHO recommendations on maternal health guidelines approved by the WHO Guidelines Review Committee*, 2nd edition, Part A, section 1.3 Postnatal Care (2025 compilation).
 
 **Editorial note:** These are preliminary source leads. None is marked VERIFIED-FOR-SCOPE. See the source register for exact links, verified claim boundaries, limitations and review tasks.
