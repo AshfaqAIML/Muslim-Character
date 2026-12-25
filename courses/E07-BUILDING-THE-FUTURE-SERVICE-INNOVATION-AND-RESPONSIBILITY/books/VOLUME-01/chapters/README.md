@@ -58,7 +58,7 @@
 - [Pending-work checklist](pending-work/CHAPTER-04-PENDING-WORK.md)
 - [Controlling chapter outline](../chapter-outlines/CHAPTER-04-OUTLINE.md)
 
-**Chapter status:** Initial Urdu-first editorial draft; source, scholarly, educational, safeguarding, language, visual, accessibility and publication reviews remain open.
+**Chapter status:** Initial Urdu-first editorial draft; first-pass outline/package review recorded. Source, scholarly, educational, safeguarding, language, visual, accessibility and publication reviews remain open. See [Chapter 04 coordinated review and QA](reviews/CHAPTER-04-REVIEW-AND-QA.md). The C03–C05 scope boundary is explicit in the learner manuscript; SVG XML/render/visual QA has not been completed.
 
 ## Chapter 05 — Identifying Community Needs
 
