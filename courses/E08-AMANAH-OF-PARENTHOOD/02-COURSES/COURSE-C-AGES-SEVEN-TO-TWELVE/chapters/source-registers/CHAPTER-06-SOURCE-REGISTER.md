@@ -79,7 +79,7 @@ The learner manuscript is an educational family health-literacy exercise, not me
 - Learner manuscript: present on main as v0.1 working draft.
 - Instructor answer key: present on main as v0.1 working draft.
 - Source register: preliminary; claim-by-claim clinical/evidence verification pending.
-- SVG visual assets: planned for this package; render verification to be added after local QA is completed.
+- SVG visual assets: both committed SVGs rendered locally with Inkscape at 1600 × 1100 and visually inspected for Urdu shaping, legibility, contrast, card spacing, connector placement, footer fit and visible clipping. No visible overlap or clipping was observed in the inspected PNGs. This is an internal production render check only; independent Urdu/accessibility and visual reviewer sign-off remain pending.
 - PDF page-image QA for RBSK 2.0: FAILED due inaccessible screenshot operation; this limitation is retained.
 - DOCX/PDF learner exports: NOT CREATED.
 - Formal C-OUTLINE v1.1 approval: PENDING.
@@ -87,3 +87,11 @@ The learner manuscript is an educational family health-literacy exercise, not me
 - Platform integration / publication: NOT AUTHORISED.
 
 **No source is currently marked VERIFIED-FOR-SCOPE.**
+
+## H. Visual QA record
+
+- Visual 1: HEALTH-CLAIM-APPRAISAL-AND-FAMILY-HEALTH-LITERACY.svg — Inkscape render inspected at 1600 × 1100; six Urdu claim-appraisal prompts were legible; no visible clipping or overlap found.
+- Visual 2: FLEXIBLE-FAMILY-HEALTH-ROUTINE-DESIGN.svg — Inkscape render inspected at 1600 × 1100; four health-support domains and four routine-design steps were legible; arrows, card spacing and footer remained inside the canvas; no visible clipping or overlap found.
+- Noto Nastaliq Urdu / Noto Naskh Arabic rendering was visually present in the inspected preview images.
+- These checks do not constitute independent accessibility review, colour-contrast certification, expert content review or formal visual approval.
+
