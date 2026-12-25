@@ -1,3 +1,14 @@
+## 25 December 2026 — YE-01 Chapter 02 v0.2 editorial refinement
+
+- Refined **اللہ تعالیٰ ہمارے خالق ہیں** in place from its first child-level editorial draft to v0.2. The learner manuscript now makes the chapter boundary explicit (Chapter 01: knowing Allah as Rabb; Chapter 02: creation and Creator/creation distinction; Chapter 03: focused Tawhid; Chapter 06: extended natural-signs/science study), and clarifies human manufacture using child-level examples.
+- Improved learning outcomes, the seed/germination explanation, safe plant observation, supervised animal care, family/caregiver inclusion, disability-aware language and accessible practical activity choices. Personal reflection is now explicitly optional/private and is not graded.
+- Updated the separate answer key with activity guidance, safe alternatives, source/translation limits and private-reflection safeguards.
+- Added and embedded two original non-depictive SVG teaching aids: **Making and Creating Distinction** and **Creation, Gift and Care Map**. Both were parsed, rendered at 1600 × 1100 with Inkscape and visually inspected. This is internal visual QA only; independent Urdu/RTL, screen-reader and accessibility review remains open.
+- Updated the consolidated chapter outline, edition-draft index, completion record, whole-book editorial review, Qur'an/Hadith reference review, root course directory, progress dashboard and chapter-by-chapter course-status ledger.
+- Reference status remains unchanged. Qur'anic Arabic and child-friendly meanings still require printed Mushaf and Kanz-ul-Iman collation. Sunan Abi Dawud 2549 requires complete printed-edition and qualified Hadith review; its online grading note is qualified/limited and is not treated as blanket certification. Sahih al-Bukhari 4569 remains an online locator for the Ibn Abbas report concerning Qur'an 3:190. No source is marked VERIFIED; no scholarly approval or publication clearance is claimed.
+
+---
+
 ## 25 December 2026 — E06 Chapter 10 initial Urdu-first working package
 
 - Added **Financial Accountability and Public Resources (مالی جواب دہی اور عوامی وسائل)** as an initial Urdu-first learner manuscript, separate instructor answer key, preliminary source register, package README, pending-work checklist and two original non-depictive SVG working assets: **Treasury Categories Chart** and **Governance Audit Checklist**. Both SVGs are stored under `visuals/` and embedded in the learner manuscript with relative paths, descriptive alt text and captions.
