@@ -16,11 +16,11 @@
 
 <g>
 <rect class="card" x="130" y="305" width="400" height="210" rx="24"/>
-<circle cx="330" cy="348" r="25" fill="#243b63"/>
-<text x="330" y="357" class="en" fill="#fff" font-size="24" font-weight="700">1</text>
-<text class="urdu head" x="330" y="410">ماخذ محفوظ کریں</text>
-<text class="urdu body" x="330" y="456">کس نے ہدایت دی؟</text>
-<text class="urdu body" x="330" y="493">کب اور کس دستاویز میں؟</text>
+<circle cx="330" cy="325" r="20" fill="#243b63"/>
+<text x="330" y="333" class="en" fill="#fff" font-size="24" font-weight="700">1</text>
+<text class="urdu head" x="330" y="425">ماخذ محفوظ کریں</text>
+<text class="urdu body" x="330" y="469">کس نے ہدایت دی؟</text>
+<text class="urdu body" x="330" y="503">کب اور کس دستاویز میں؟</text>
 
 <rect class="card" x="600" y="305" width="400" height="210" rx="24"/>
 <circle cx="800" cy="348" r="25" fill="#243b63"/>
@@ -41,11 +41,11 @@
 
 <g>
 <rect class="card" x="130" y="590" width="400" height="210" rx="24"/>
-<circle cx="330" cy="633" r="25" fill="#536f9a"/>
-<text x="330" y="642" class="en" fill="#fff" font-size="24" font-weight="700">4</text>
-<text class="urdu head" x="330" y="695">ذمہ داری بانٹیں</text>
-<text class="urdu body" x="330" y="741">کون سا انتظامی کام</text>
-<text class="urdu body" x="330" y="778">کس کے سپرد ہے؟</text>
+<circle cx="330" cy="615" r="20" fill="#536f9a"/>
+<text x="330" y="623" class="en" fill="#fff" font-size="24" font-weight="700">4</text>
+<text class="urdu head" x="330" y="708">ذمہ داری بانٹیں</text>
+<text class="urdu body" x="330" y="750">کون سا انتظامی کام</text>
+<text class="urdu body" x="330" y="785">کس کے سپرد ہے؟</text>
 
 <rect class="card" x="600" y="590" width="400" height="210" rx="24"/>
 <circle cx="800" cy="633" r="25" fill="#536f9a"/>
