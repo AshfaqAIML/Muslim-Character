@@ -37,7 +37,7 @@ For each decision, record the decision-maker, role/authority, date, outline vers
 | Chapter | Proposed subject | Owner decision | Specialist roles required before manuscript |
 |---|---|---|---|
 | A01 | Family-Systems Readiness: Expectations, Support and Care-Work Mapping | DRAFT-AUTHORIZED (owner direction, 25 Dec 2026; draft only) | Family-systems/education; Islamic ethics; safeguarding; Urdu |
-| A02 | Reproductive-Health Information Literacy: Fertility, Uncertainty and Compassionate Referral | PENDING | Reproductive-health clinician; health-literacy educator; Islamic ethics; Urdu |
+| A02 | Reproductive-Health Information Literacy: Fertility, Uncertainty and Compassionate Referral | DRAFT-AUTHORIZED (owner direction, 25 Dec 2026; draft only) | Reproductive-health clinician; health-literacy educator; Islamic ethics; Urdu |
 | A03 | Antenatal Information Navigation: Appointments, Questions and Referral Boundaries | PENDING | Obstetric/midwifery professional; health-literacy educator; safeguarding; Urdu |
 | A04 | Maternal Nutrition Claims: Evidence, Access and Individualised Advice | PENDING | Dietitian/qualified nutrition professional; obstetric professional; evidence reviewer; Urdu |
 | A05 | Perinatal Mental-Health Literacy: Dignity, Agency and Supportive Response | PENDING | Perinatal mental-health professional; safeguarding; Islamic ethics; Urdu |
@@ -142,3 +142,19 @@ No chapter may be marked outline-approved merely because its row exists in this 
 - **Publication / platform release:** not authorised.
 
 This entry records the narrow owner instruction without converting it into a formal APPROVED decision.
+
+
+## Additive decision record — A02
+
+- **Decision:** DRAFT-AUTHORIZED; permission to prepare a limited working manuscript only.
+- **Authority:** Curriculum owner, through the continuation instruction “nxt” after completion of A01.
+- **Date:** 25 December 2026.
+- **Outline:** A-OUTLINE v1.1.
+- **Scope:** Course A, Chapter A02 only.
+- **Formal outline approval:** still PENDING.
+- **Source-plan acceptance:** not granted; a preliminary source register is prepared only.
+- **Reviewer appointments:** none; required roles remain unassigned.
+- **Specialist decisions:** pending.
+- **Publication / platform release:** not authorised.
+
+This entry records a narrow owner direction for a working draft. It does not convert A02 into a formally approved outline.
