@@ -2,7 +2,7 @@
 
 **Chapter:** Education and Work Transitions: Strengths-Based Family Decision Support  
 **Urdu:** تعلیمی اور پیشہ ورانہ راستوں کی طرف منتقلی: صلاحیتوں پر مبنی خاندانی فیصلہ سازی  
-**Version:** 0.1 owner-directed working draft  
+**Version:** 0.2 pedagogically expanded working draft  
 **Status:** DRAFT-AUTHORIZED only; not a career-counselling certification  
 **Audience:** Course facilitators and specialist reviewers
 
@@ -273,3 +273,60 @@ Before release:
 ## 14. Instructor answer-key status
 
 This is a working answer key, not an approved career counselling standard, admissions guide, financial plan or employment guarantee. No reviewer is appointed; no source is VERIFIED-FOR-SCOPE; current portal details require rechecking before teaching; publication and platform integration remain pending.
+
+
+## 15. Course C-aligned teaching sequence (110 minutes)
+
+| وقت | تدریسی مرحلہ | طریقۂ تدریس | متوقع ثبوت |
+|---|---|---|---|
+| 0–10 min | مرکزی اصول اور حدود | مختصر گفتگو؛ decision support بمقابلہ career prescription | learner scope بیان کرے |
+| 10–25 min | نوجوان کی آواز | fictional strengths/interests/values profile | ترجیح اور observed evidence الگ ہوں |
+| 25–40 min | راستوں کی اقسام | academic، vocational، apprenticeship اور work exposure card sort | کوئی route خودکار طور پر برتر نہ ہو |
+| 40–55 min | ادارہ اور programme verification | Visual 1 اور فرضی advert audit | ادارہ، programme، mode/location اور approval الگ verify ہوں |
+| 55–70 min | مکمل لاگت اور accessibility | cost/access worksheet | direct/indirect costs اور unknowns واضح ہوں |
+| 70–85 min | outcomes اور labour-market evidence | claim audit | cohort، denominator، period اور outcome definition پہچانے |
+| 85–100 min | تین-option decision matrix | Visual 2 پر case exercise | sources، youth preference، Plan B اور review date درج ہوں |
+| 100–110 min | self-assessment اور debrief | individual reflection | scope limits اور next verification step واضح ہو |
+
+## 16. Outcome-to-evidence map
+
+| Outcome | Evidence in learner work |
+|---|---|
+| Strengths-based conversation | open questions; youth voice accurately paraphrased |
+| Current option research | dated official sources and traceable locators |
+| Provider/programme verification | separate legal entity, qualification, approval, mode and location checks |
+| Total-cost analysis | one-time, recurring, indirect and unknown costs |
+| Inclusion/access planning | specific questions for the provider; no deficit assumptions |
+| Outcomes-claim appraisal | cohort, denominator, period, definition and source |
+| Agency-preserving decision | youth preference, next step, Plan B and review date |
+
+## 17. Model response — fictional pathway dossier
+
+**Case:** A fictional learner is considering a local degree, a skills qualification and an apprenticeship. A private provider advertises guaranteed employment.
+
+**Acceptable model reasoning:** Do not select a route from the advertisement. First verify each provider and exact programme using the relevant official authority. Record the qualification and delivery mode. Obtain a written, current fee schedule and calculate travel, tools, accommodation and time costs. Check access support directly with the institution. For the apprenticeship, confirm vacancy, eligibility, training duration, stipend conditions, employer and assessment terms; do not describe it as a permanent job. For the placement claim, request the cohort, denominator, outcome definition, period and independent evidence. Mark missing data as unknown. Ask the young person which option they want to investigate first and set a review date.
+
+**Why this is strong:** It avoids premature recommendation, distinguishes claims from evidence, includes cost and access, respects agency and identifies the next verifiable action.
+
+## 18. Revised analytic rubric — 40 points
+
+| Criterion | 0 points | 1–2 points | 3–4 points | 5 points |
+|---|---|---|---|---|
+| Youth voice and agency | preference ignored/coerced | preference mentioned but not integrated | preference represented fairly | youth voice leads the process; no imposed route |
+| Source quality and currency | no traceable sources | weak or undated sources | relevant dated sources | primary, current and claim-matched sources with limits |
+| Provider/programme verification | recognition assumed | partial checks | most checks separated | legal status, qualification, approval, mode/location all distinguished |
+| Total cost and access | major costs/access ignored | partial list | realistic cost/access review | full cost, unknowns and specific accommodation questions |
+| Outcomes and uncertainty | guarantees repeated | claims weakly questioned | evidence and uncertainty mostly clear | cohort, denominator, period, outcome and limitations analysed |
+| Decision and review plan | no next step | vague next step | feasible step and review date | youth-led next step, Plan B, responsible person and review date |
+| **Total** | **/40** |  |  |  |
+
+**Interpretation:** 32–40 = strong applied reasoning; 24–31 = competent with revisions; 16–23 = substantial gaps; 0–15 = resubmit after guided teaching. Any critical error in Section 11 requires correction regardless of total score. Do not penalise a learner for preferring academic, vocational, apprenticeship, work or self-employment routes.
+
+## 19. Instructor practice activities
+
+1. **Advert audit:** learners classify each statement as a provider claim, official fact, independently supported outcome or unknown. They must not infer that a claim is false solely because evidence is absent.
+2. **Family conversation role-play:** one learner plays a fictional young person; the facilitator checks whether the parent listens, paraphrases, identifies constraints without shame and asks permission before offering advice.
+
+## 20. Updated guide status
+
+This v0.2 guide adds a timed 110-minute teaching plan, outcome-to-evidence map, complete model reasoning path and a 40-point rubric. It remains a draft facilitation instrument; career-counselling, admissions, disability, legal, financial and labour-market specialist review is not implied.
