@@ -37,6 +37,8 @@ Time is adjustable. Do not convert it into a prescribed daily play duration for 
 
 The instructor should ensure learners do not use the 3–8 NCF-FS as though it were a birth-to-three curriculum. Nor should a national Anganwadi activity calendar be presented as a mandatory home timetable. [B06-S01] [B06-S02] [B06-S03]
 
+**Important distinction within NCF-FS:** It encourages meaningful oral exposure to multiple languages and welcomes home-language use. It separately explains that initial reading/writing concepts and script–sound learning are best introduced first through one language, ideally the home language where possible, with additional scripts introduced over time. Do not turn multilingual respect into a demand for simultaneous formal literacy instruction in several scripts, and do not collapse oral language exposure into a literacy timetable. [B06-S01] [B06-S03]
+
 **Source-page caution:** the WCD ECCE page's main overview distinguishes Navchetana (birth–3) from Aadharshila (3–6), but one FAQ question heading appears to attach “three to six years” to Navchetana. Do not quote that ambiguous heading as an authoritative age label. Check the full named framework documents before final approval; this draft uses the main overview and framework titles only, and does not claim page-by-page review of the underlying PDFs.
 
 ### Multilingual development
