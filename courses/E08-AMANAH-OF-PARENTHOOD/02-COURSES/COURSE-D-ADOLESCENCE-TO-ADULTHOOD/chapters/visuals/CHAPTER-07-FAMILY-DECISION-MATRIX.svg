@@ -6,7 +6,7 @@
 <style>
 .bg{fill:#f4f7fb}.navy{fill:#142b4a}.panel{fill:#fff;stroke:#d3deea;stroke-width:2}.head{fill:#e7f0f7}.cell{fill:#fff}.left{fill:#edf2f6}
 .title{font:700 41px 'Inter',Arial,sans-serif;fill:#fff}.sub{font:500 24px 'Noto Naskh Arabic','Noto Sans Arabic',serif;fill:#eaf1f8}
-.eng{font:700 21px 'Inter',Arial,sans-serif;fill:#18324d}.urdu{font:500 21px 'Noto Naskh Arabic','Noto Sans Arabic',serif;fill:#18324d}
+.eng{font:700 21px 'Inter',Arial,sans-serif;fill:#18324d}.urdu{font:500 18px 'Noto Naskh Arabic','Noto Sans Arabic',serif;fill:#18324d}
 .small{font:500 17px 'Inter',Arial,sans-serif;fill:#52677e}.colhead{font:700 22px 'Inter',Arial,sans-serif;fill:#18324d}
 .step{font:700 20px 'Inter',Arial,sans-serif;fill:#fff}.stepurdu{font:500 20px 'Noto Naskh Arabic','Noto Sans Arabic',serif;fill:#eaf1f8}
 </style>
@@ -32,27 +32,27 @@
 <g>
 <rect class="left" x="75" y="360" width="345" height="88"/>
 <text class="eng" x="105" y="397">Recognition + entry</text>
-<text class="urdu" x="390" y="430" text-anchor="end" direction="rtl" unicode-bidi="plaintext">منظوری اور داخلے کی شرط</text>
+<text class="urdu" x="247" y="430" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">منظوری اور داخلے کی شرط</text>
 
 <rect class="left" x="75" y="448" width="345" height="88"/>
 <text class="eng" x="105" y="485">Total cost + funding</text>
-<text class="urdu" x="390" y="518" text-anchor="end" direction="rtl" unicode-bidi="plaintext">مکمل خرچ اور مالی مدد</text>
+<text class="urdu" x="247" y="518" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">مکمل خرچ اور مالی مدد</text>
 
 <rect class="left" x="75" y="536" width="345" height="88"/>
 <text class="eng" x="105" y="573">Access + location</text>
-<text class="urdu" x="390" y="606" text-anchor="end" direction="rtl" unicode-bidi="plaintext">رسائی، سفر اور مقام</text>
+<text class="urdu" x="247" y="606" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">رسائی، سفر اور مقام</text>
 
 <rect class="left" x="75" y="624" width="345" height="88"/>
 <text class="eng" x="105" y="661">Learning + experience</text>
-<text class="urdu" x="390" y="694" text-anchor="end" direction="rtl" unicode-bidi="plaintext">سیکھنے اور عملی تجربے کا موقع</text>
+<text class="urdu" x="247" y="694" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">سیکھنے اور عملی تجربے کا موقع</text>
 
 <rect class="left" x="75" y="712" width="345" height="88"/>
 <text class="eng" x="105" y="749">Outcomes + uncertainty</text>
-<text class="urdu" x="390" y="782" text-anchor="end" direction="rtl" unicode-bidi="plaintext">نتائج اور غیر یقینی باتیں</text>
+<text class="urdu" x="247" y="782" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">نتائج اور غیر یقینی باتیں</text>
 
 <rect class="left" x="75" y="800" width="345" height="90"/>
 <text class="eng" x="105" y="837">Youth preference + Plan B</text>
-<text class="urdu" x="390" y="872" text-anchor="end" direction="rtl" unicode-bidi="plaintext">نوجوان کی ترجیح اور متبادل منصوبہ</text>
+<text class="urdu" x="247" y="872" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">نوجوان کی ترجیح اور متبادل منصوبہ</text>
 </g>
 
 <g class="small">
