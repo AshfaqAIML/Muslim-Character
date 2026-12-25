@@ -4,7 +4,7 @@
 **Proposed size:** 8 chapters · approximately 18 guided hours (planning estimate).  
 **Outline revision:** E-OUTLINE v1.1.  
 **Status:** revised outline draft; curriculum-owner, Jewish-studies, Islamic-scholarly and comparative-method approval pending.  
-**Manuscript status:** E01–E03 and E05 v0.2; E04 and E06–E08 v0.1 limited teaching-unit packages. All remain DRAFT-AUTHORIZED working drafts only, with specialist review and publication hold active.
+**Manuscript status:** E01–E05 v0.2; E06–E08 v0.1 limited teaching-unit packages. All remain DRAFT-AUTHORIZED working drafts only, with specialist review and publication hold active.
 
 ## Purpose
 
@@ -86,7 +86,7 @@ The [E03 learner manuscript](chapters/CHAPTER-03-PREGNANCY-AND-BIRTH-IN-SELECTED
 
 Course E follows the learner/instructor design established in Course C — Ages Seven to Twelve. The pedagogical structure is adopted without importing Course C subject matter into Jewish studies. Each E chapter must function as a teachable learning unit: introduction and central principle; observable outcomes; prerequisites and scope boundaries; structured teaching parts; worked examples; applied case laboratory; learner activities; reusable worksheet or dossier; self-assessment; glossary; summary and sources; two chapter-specific SVGs; and a separate instructor key with lesson timing, outcome mapping, model responses, analytic rubric and teaching safeguards.
 
-See [Course E — Chapter Development and Teaching Standard](CHAPTER-DEVELOPMENT-STANDARD.md). E01–E03 and E05 are v0.2 expanded teaching units; E04 and E06–E08 are v0.1 first-draft teaching units. The E08 Academic Standards, E-OUTLINE v1.1 and independent review gates remain controlling.
+See [Course E — Chapter Development and Teaching Standard](CHAPTER-DEVELOPMENT-STANDARD.md). E01–E05 are v0.2 expanded teaching units; E06–E08 are v0.1 first-draft teaching units. The E08 Academic Standards, E-OUTLINE v1.1 and independent review gates remain controlling.
 
 
 ## E01 v0.2 teaching-unit retrofit — 25 December 2026
@@ -106,6 +106,14 @@ Following the completion of E03, the curriculum owner directed continuation to t
 The [E04 learner manuscript](chapters/CHAPTER-04-HOME-RITUAL-AND-EARLY-CHILDHOOD-LEARNING.md) studies selected household, family, language, ritual and institutional learning contexts. It keeps E05's close study of chinuch and gradual religious learning separate. The [instructor key](chapters/answer-keys/CHAPTER-04-INSTRUCTOR-ANSWER-KEY.md) includes a 110-minute teaching sequence, outcome-to-evidence map, model responses and 40-point analytic rubric. The [preliminary source register](chapters/source-registers/CHAPTER-04-SOURCE-REGISTER.md) records eight source locators and claim boundaries; all remain LOCATED-ONLINE only and none is VERIFIED-FOR-SCOPE. The [pending-work record](chapters/CHAPTER-04-PENDING-WORK.md) identifies the remaining collation, full-text, specialist, Urdu, accessibility and release work.
 
 The two SVG source assets are [Home-Learning Ecosystem](chapters/visuals/CHAPTER-04-HOME-LEARNING-ECOSYSTEM.svg) and [Contextual Practice Evidence Ladder](chapters/visuals/CHAPTER-04-CONTEXTUAL-PRACTICE-EVIDENCE-LADDER.svg). Both were rendered at 1600 × 1100 with Inkscape and visually inspected; no visible text clipping, overlap or connector collision was found. External accessibility and Urdu typography review, formal outline approval, source-plan acceptance, specialist review, platform integration and publication approval remain open. E05–E08 remain PENDING.
+
+### E04 v0.2 teaching-unit retrofit — 25 December 2026
+
+E04 has been expanded from its initial v0.1 full teaching-unit draft to v0.2 under the Course E teaching standard. The learner chapter adds a source-fit check (age group, unit, sample, method and permissible claim), a third worked example on CASJE's Jewish ECE research, two additional fictional composite cases about institutional access and accessible child participation, an optional engagement-measure audit activity, an expanded Contextual Practice Dossier, twelve self-assessment questions and an expanded glossary.
+
+The instructor key now contains an eight-outcome evidence map, 110-minute teaching sequence, case guidance for all three worked sources and three fictional cases, model responses, self-assessment answers, optional CASJE activity guidance, a criterion-level 40-point rubric and critical-error reassessment rules. The preliminary source dossier was updated with public metadata checks for the CASJE final-report page, CASJE Research Brief 2 and the University of Haifa record for the 2026 Bnei Menashe preschool article. All eight entries remain LOCATED-ONLINE; no source is VERIFIED-FOR-SCOPE.
+
+Both existing SVGs remain embedded and unchanged. Their prior Inkscape render at 1600 × 1100 and internal inspection record is retained; no fresh v0.2 render is claimed. Hebrew/Aramaic collation, full-text research appraisal, Jewish-studies, early-childhood, community-context, research-methods, Urdu/English and independent accessibility review remain open.
 
 
 ## E05 limited working package — 25 December 2026
