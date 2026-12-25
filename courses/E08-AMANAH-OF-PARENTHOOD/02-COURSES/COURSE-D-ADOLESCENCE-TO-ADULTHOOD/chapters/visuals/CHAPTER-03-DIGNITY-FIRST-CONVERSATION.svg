@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1120" viewBox="0 0 1600 1120" role="img" aria-labelledby="title desc">
+<title id="title">Dignity-first conversation: five stages</title>
+<desc id="desc">A five-step Urdu and English conversation framework for parents: make privacy and ask permission, listen without interrogation, separate the subject, agree on support and referral, and explain follow-up and confidentiality limits.</desc>
+<defs>
+  <style>
+    .bg{fill:#f5f8fc}.ink{fill:#18324b}.muted{fill:#52677d}.card{fill:#fff;stroke:#d7e1eb;stroke-width:2}
+    .step{fill:#153e63}.num{fill:#fff;font:700 28px sans-serif}.en{fill:#18324b;font:700 26px sans-serif}
+    .ur{fill:#18324b;font:600 32px 'Noto Naskh Arabic','Noto Sans Arabic','DejaVu Sans',sans-serif}
+    .small{fill:#52677d;font:20px sans-serif}.smallur{fill:#52677d;font:24px 'Noto Naskh Arabic','Noto Sans Arabic','DejaVu Sans',sans-serif}
+    .tag{fill:#e7f0f7}.line{stroke:#8da8bf;stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round}
+    .foot{fill:#eaf1f7;stroke:#c8d8e6;stroke-width:2}
+  </style>
+  <marker id="arrow" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M0,0 L10,6 L0,12" fill="#8da8bf"/></marker>
+</defs>
+<rect class="bg" x="0" y="0" width="1600" height="1120"/>
+<text x="800" y="66" text-anchor="middle" class="en" font-size="40">DIGNITY-FIRST CONVERSATION</text>
+<text x="800" y="116" text-anchor="middle" class="ur" font-size="38">باوقار گفتگو کے پانچ مراحل</text>
+<text x="800" y="158" text-anchor="middle" class="small">A parent support framework — not a clinical assessment or religious ruling</text>
+<rect class="card" x="170" y="190" width="1260" height="132" rx="22"/><circle class="step" cx="245" cy="256" r="40"/><text class="num" x="245" y="266" text-anchor="middle">1</text><text class="en" x="320" y="238">Prepare a private setting and ask permission</text><text class="ur" x="1370" y="281" text-anchor="end">نجی ماحول بنائیں اور اجازت لیں</text><text class="small" x="320" y="280">No audience, no pressure, no forced disclosure.</text><rect class="card" x="170" y="348" width="1260" height="132" rx="22"/><circle class="step" cx="245" cy="414" r="40"/><text class="num" x="245" y="424" text-anchor="middle">2</text><text class="en" x="320" y="396">Listen without interrogation or assumptions</text><text class="ur" x="1370" y="439" text-anchor="end">بغیر تفتیش اور مفروضے کے سنیں</text><text class="small" x="320" y="438">Ask only what is needed; do not request images or private records.</text><rect class="card" x="170" y="506" width="1260" height="132" rx="22"/><circle class="step" cx="245" cy="572" r="40"/><text class="num" x="245" y="582" text-anchor="middle">3</text><text class="en" x="320" y="554">Separate the question into the right domain</text><text class="ur" x="1370" y="597" text-anchor="end">سوال کا متعلقہ شعبہ الگ پہچانیں</text><text class="small" x="320" y="596">Clinical health, Hanafi fiqh, safeguarding/legal, or family support.</text><rect class="card" x="170" y="664" width="1260" height="132" rx="22"/><circle class="step" cx="245" cy="730" r="40"/><text class="num" x="245" y="740" text-anchor="middle">4</text><text class="en" x="320" y="712">Agree on support and the next referral step</text><text class="ur" x="1370" y="755" text-anchor="end">مدد اور اگلا رجوع مل کر طے کریں</text><text class="small" x="320" y="754">Respect the young person's preference where safe and appropriate.</text><rect class="card" x="170" y="822" width="1260" height="132" rx="22"/><circle class="step" cx="245" cy="888" r="40"/><text class="num" x="245" y="898" text-anchor="middle">5</text><text class="en" x="320" y="870">Summarise, clarify limits and plan follow-up</text><text class="ur" x="1370" y="913" text-anchor="end">خلاصہ، حدود اور follow-up واضح کریں</text><text class="small" x="320" y="912">Do not promise absolute secrecy; explain when safe escalation is needed.</text>
+<rect class="foot" x="170" y="1005" width="1260" height="76" rx="18"/>
+<text x="800" y="1036" text-anchor="middle" class="en" font-size="22">Respect • minimum necessary information • correct professional referral</text>
+<text x="800" y="1068" text-anchor="middle" class="ur" font-size="27">احترام • صرف ضروری معلومات • درست ماہر تک رجوع</text>
+</svg>
