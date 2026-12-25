@@ -208,7 +208,7 @@
 - **Source register:** [Preliminary source register](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/source-registers/CHAPTER-15-SOURCE-REGISTER.md)
 - **Visuals:** [Impact results chain](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/visuals/CHAPTER-15-IMPACT-RESULTS-CHAIN.svg) · [Honest report template](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/visuals/CHAPTER-15-HONEST-REPORT-TEMPLATE.svg)
 - **Pending work:** [Review and publication checklist](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/pending-work/CHAPTER-15-PENDING-WORK.md)
-- **Read-back:** Pending; verify all seven package files and both relative SVG references after commit. XML parsing, native-size render, visual, browser/print and assistive QA remain pending.
+- **Read-back:** All seven package files were fetched from main. The learner Markdown contains exactly two relative SVG references, and both target files exist in the repository. XML parsing, native-size render and visual inspection are still pending; browser/print and assistive QA remain open.
 - **Review:** Religious locators and evaluation research leads remain UNVERIFIED. No causal attribution, evaluation certification, legal compliance, safeguarding approval or publication approval is claimed.
 
 ### Chapter 16 — The Responsibilities of the Next Muslim Generation
