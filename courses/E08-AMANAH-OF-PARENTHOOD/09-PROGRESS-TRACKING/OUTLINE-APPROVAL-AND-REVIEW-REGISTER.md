@@ -66,7 +66,7 @@ For each decision, record the decision-maker, role/authority, date, outline vers
 
 | Chapter | Proposed subject | Owner decision | Specialist roles required before manuscript |
 |---|---|---|---|
-| C01 | Strengths-Based Observation: Individual Learning Needs and Support Decisions | PENDING | Child-development/education specialist; inclusion specialist; safeguarding; Urdu |
+| C01 | Strengths-Based Observation: Individual Learning Needs and Support Decisions | DRAFT-AUTHORIZED (owner direction, 25 Dec 2026; C01 working draft only) | Child-development/education specialist; inclusive/special education specialist; educational psychologist; safeguarding; Urdu |
 | C02 | Difficult Questions and Moral Dialogue: A Parent Facilitation Laboratory | PENDING | Child-development educator; qualified Islamic scholar for religious content; safeguarding; Urdu |
 | C03 | Parent–School Partnership: Learning Support, Communication and Follow-Through | PENDING | School/education specialist; inclusion specialist; safeguarding; Urdu |
 | C04 | Family Routine Improvement: Boundaries, Repair and Consistent Follow-Through | PENDING | Family-systems/parenting educator; child-development specialist; safeguarding; Urdu |
@@ -178,3 +178,8 @@ The curriculum owner directed continuation to A05 after A04. This authorises pre
 ## A06 limited working-draft direction — 25 December 2026
 
 The curriculum owner directed continuation to A06 through the instruction “nxt” after A05 and the next-chapter gate was stated explicitly. This authorises preparation of the A06 v0.1 learner manuscript, instructor answer key, preliminary source dossier and two SVG working assets only. It is not formal outline approval, source-plan acceptance, reviewer appointment, clinical or scholarly sign-off, or publication permission. Required family-systems, perinatal-care, gender/equity or unpaid-care, and Urdu reviewers remain unassigned. If specific Hanafi/Ahl-e-Sunnat legal or textual claims are added, qualified scholarly review is required; this draft cross-references C04 and does not issue a new ruling. No source is VERIFIED-FOR-SCOPE.
+
+
+## Chapter-specific owner decision log
+
+- **25 December 2026 — Course C, C01 only:** The curriculum owner instructed “MOVE TO C 01 CH 1”. Recorded as `DRAFT-AUTHORIZED` for source collation and working-draft preparation of C01 only. This does not approve Course C outline v1.1, the wider programme architecture, any source as `VERIFIED-FOR-SCOPE`, specialist review, or publication. C02–C08 remain `PENDING`. Required reviewers for C01 remain unappointed.
