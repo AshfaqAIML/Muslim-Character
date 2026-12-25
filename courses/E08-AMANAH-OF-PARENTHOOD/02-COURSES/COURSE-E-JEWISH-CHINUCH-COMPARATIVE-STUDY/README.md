@@ -72,7 +72,7 @@ E02 was subsequently directed as the next limited working package and is now DRA
 
 Following completion of E01, the curriculum owner directed the next syllabus chapter with “nxt”. The owner register records **DRAFT-AUTHORIZED for E02 only**. This permits the limited v0.1 Urdu-first learner manuscript, instructor answer key, preliminary source register and two SVG assets. It does not formally approve E-OUTLINE v1.1, accept the source plan, appoint reviewers, certify any source or permit publication.
 
-The [E02 production package](chapters/README.md) includes the learner chapter, instructor key, source dossier, pending-work record and two rendered/inspected SVGs. E03–E08 remain PENDING.
+The [E02 production package](chapters/README.md) includes the learner chapter, instructor key, source dossier, pending-work record and two rendered/inspected SVGs. E04–E08 remain PENDING.
 
 ## E03 limited working package — 25 December 2026
 
