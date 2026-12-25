@@ -16,8 +16,8 @@
 | Specialist pathway READMEs | 3 | 3 | Draft |
 | Source-register categories | 7 | 7 | Research leads only; verification pending |
 | Assessment/worksheet templates | 5 | 5 | Draft |
-| Visual standards | 1 | 1 | Draft; A01 has two separate SVGs, visual approval pending |
-| Instructor resource framework | 1 | 1 | Draft; A01 instructor answer key created, review pending |
+| Visual standards | 1 | 1 | Draft; A01 and A02 each have two separate SVGs, visual approval pending |
+| Instructor resource framework | 1 | 1 | Draft; A01 and A02 instructor answer keys created, review pending |
 | Scholarly review framework | 2 | 2 | Framework and reviewer matrix present; appointments pending |
 | Progress / decision records | 4 | 6 | Includes approval and reviewer-assignment registers |
 
@@ -72,7 +72,7 @@ A revised outline draft is not formal approval. A01 and A02 are the only chapter
 
 ## Production rule
 
-A01 and A02 have specific owner directions to prepare working manuscripts and instructor keys as working drafts; these do not change their formal outline-approval states or waive any source, specialist, language, safeguarding or production review. Each has two separate SVG assets; visual approval is pending. No other learner chapter may be drafted from a PENDING, HOLD or CHANGES-REQUIRED outline. APPROVED is permission to advance into source collation and specialist review, not permission to publish. Manuscript, clinical, religious, safeguarding, language, visual, platform and publication approvals remain separate.
+A01 and A02 have specific owner directions to prepare working manuscripts and instructor keys as working drafts; these do not change their formal outline-approval states or waive any source, specialist, language, safeguarding or production review. Each has two separate SVG source assets; visual approval is pending. A02's 19-page DOCX and PDF convenience editions were rendered and visually inspected; its DOCX accessibility audit had zero findings. These local exports are not yet committed to the repository. No other learner chapter may be drafted from a PENDING, HOLD or CHANGES-REQUIRED outline. APPROVED is permission to advance into source collation and specialist review, not permission to publish. Manuscript, clinical, religious, safeguarding, language, visual, platform and publication approvals remain separate.
 
 ## Changelog
 
@@ -81,4 +81,4 @@ A01 and A02 have specific owner directions to prepare working manuscripts and in
 - 25 December 2026 — Course E revised to v1.1 with D08 comparative-method safeguards and Jewish source/community-context distinctions.
 - 25 December 2026 — created a 42-chapter owner-decision register and a discipline-specific reviewer assignment matrix; no reviewer appointments were fabricated.
 - 25 December 2026 — curriculum owner directed work to begin on A01 only. A01 v0.1 learner manuscript, instructor key, preliminary source register and two SVG assets created; 42 formal outline approvals remain pending, A01 specialist reviewers remain unassigned, and no publication approval is recorded.
-- 25 December 2026 — owner directed continuation to A02. A02 v0.1 learner manuscript, instructor key, preliminary source register and two SVG assets created; formal outline approval, source verification, specialist appointments and publication approval remain pending.
+- 25 December 2026 — owner directed continuation to A02. A02 v0.1 learner manuscript, instructor key, preliminary source register and two SVG assets created; 19-page DOCX/PDF review exports rendered and inspected; DOCX accessibility audit zero findings. Formal outline approval, source verification, specialist appointments and publication approval remain pending.
