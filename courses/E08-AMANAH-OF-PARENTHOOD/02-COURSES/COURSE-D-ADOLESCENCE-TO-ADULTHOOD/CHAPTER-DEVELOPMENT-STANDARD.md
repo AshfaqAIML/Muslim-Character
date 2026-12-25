@@ -90,4 +90,4 @@ Parse and render both SVGs with Inkscape at authored dimensions. Inspect the res
 
 ## 8. Retrofit and continuation rule
 
-D05–D06 remain existing v0.1 packages and require a pedagogical retrofit against this standard before Course D can be described as consistently C-standard. D01–D04 and D07 have completed v0.2 pedagogical retrofits. D08–D10 must follow this standard from their first full teaching-unit drafts. Chapter indexes and the dashboard must distinguish a topic draft from a complete teaching-unit package and must not imply formal outline approval, source certification, reviewer appointment or publication approval.
+D05 and D06 have completed v0.2 pedagogical retrofits against this standard. D01–D07 are now v0.2 teaching-unit packages; D08–D10 must follow this standard from their first full teaching-unit drafts. D08–D10 must follow this standard from their first full teaching-unit drafts. Chapter indexes and the dashboard must distinguish a topic draft from a complete teaching-unit package and must not imply formal outline approval, source certification, reviewer appointment or publication approval.
