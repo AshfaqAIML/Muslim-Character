@@ -111,16 +111,20 @@ Each course README explains the scope, objectives, subjects and overlap boundari
 
 ### Course C — Ages Seven to Twelve
 
-[Course overview](02-COURSES/COURSE-C-AGES-SEVEN-TO-TWELVE/README.md) · [All eight chapter outlines](02-COURSES/COURSE-C-AGES-SEVEN-TO-TWELVE/CHAPTER-OUTLINES.md)
+[Course overview](02-COURSES/COURSE-C-AGES-SEVEN-TO-TWELVE/README.md) · [All eight revised chapter outlines](02-COURSES/COURSE-C-AGES-SEVEN-TO-TWELVE/CHAPTER-OUTLINES.md)
 
-1. Middle Childhood: Growth, Temperament and Individual Differences
-2. Faith, Moral Reasoning and the Child's Questions
-3. Curiosity, Literacy, Learning and School Partnership
-4. Habits, Boundaries, Discipline and Repair
-5. Friendship, Belonging, Bullying and Social Skills
-6. Physical Wellbeing, Nutrition, Movement and Rest
-7. Digital Literacy, Privacy and Family Media Practices
-8. Responsibility, Household Contribution and Life Skills
+1. Strengths-Based Observation: Individual Learning Needs and Support Decisions
+2. Difficult Questions and Moral Dialogue: A Parent Facilitation Laboratory
+3. Parent–School Partnership: Learning Support, Communication and Follow-Through
+4. Family Routine Improvement: Boundaries, Repair and Consistent Follow-Through
+5. Responding to Peer Harm: Parent–School Coordination and Child Inclusion
+6. Family Health Routines: Food Literacy, Movement, Rest and Body Respect
+7. Family Media Agreements: Privacy, Platform Literacy and Growing Autonomy
+8. Fair Household Contribution: Skill-Building Without Parentification
+
+**Revision state:** C-OUTLINE v1.1 is a proposed revision, not approved. Learner manuscripts remain blocked.
+
+
 
 ### Course D — Adolescence to Adulthood
 

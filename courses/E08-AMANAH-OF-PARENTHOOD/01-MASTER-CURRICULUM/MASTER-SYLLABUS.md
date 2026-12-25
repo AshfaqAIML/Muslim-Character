@@ -17,7 +17,7 @@
 |---|---|---|---:|---:|
 | 1 | A — Preconception and Pregnancy | Family-systems readiness; reproductive-health information literacy; antenatal information navigation; nutrition-claim appraisal; perinatal mental-health literacy; measurable father engagement; respectful maternity communication; postpartum support design | 8 | 22 |
 | 2 | B — Birth to Six Years | Newborn-care information and handover; postpartum support navigation; feeding-information literacy; responsive interaction and inclusion; sleep-safety information and caregiver fatigue; multilingual early learning; non-coercive spiritual nurture; preventive-health and developmental-service navigation | 8 | 24 |
-| 3 | C — Ages Seven to Twelve | Development; faith and character; learning; discipline; peers; health; digital safety; responsibility | 8 | 20 |
+| 3 | C — Ages Seven to Twelve | Strengths-based learning observation; difficult-question facilitation; parent–school support and follow-through; family routine improvement and repair; peer-harm coordination; non-stigmatising health routines; family media agreements; fair household contribution | 8 | 20 |
 | 4 | D — Adolescence to Adulthood | Puberty; fiqh boundaries; reproductive health; mental wellbeing; identity; relationships; careers; digital citizenship; autonomy; adulthood | 10 | 28 |
 | 5 | E — Jewish Chinuch: Comparative Study | Method; Jewish diversity; pregnancy/birth customs; early childhood; chinuch; parental roles; comparative synthesis; research ethics | 8 | 18 |
 | — | Integrative practicum | Family learning plan, evidence appraisal and capstone presentation | — | 8 |
@@ -39,9 +39,9 @@ Controlling outline: [Course B revised chapter outlines](../02-COURSES/COURSE-B-
 
 ## Course C — Ages Seven to Twelve
 
-Subject areas: middle-childhood development; faith and moral learning; intellectual curiosity; habits and guidance; peer relationships; physical wellbeing; digital literacy; responsibility and independence.
+**Advanced focus:** applied school-age family support, school partnership and practical decision-making. Course C extends C03/C04/C05 foundations. Its eight chapters focus on strengths-based learning observations; respectful facilitation of difficult questions; parent–school action planning; family routine improvement and repair; parent–school coordination after peer harm; non-stigmatising health-routine design; co-created media agreements; and fair household participation without parentification.
 
-Controlling outline: [Course C chapter outlines](../02-COURSES/COURSE-C-AGES-SEVEN-TO-TWELVE/CHAPTER-OUTLINES.md)
+Controlling outline: [Course C revised chapter outlines](../02-COURSES/COURSE-C-AGES-SEVEN-TO-TWELVE/CHAPTER-OUTLINES.md) — revision C-OUTLINE v1.1, pending owner and specialist approval.
 
 ## Course D — Adolescence to Adulthood
 

@@ -1,32 +1,55 @@
 # Course C — Ages Seven to Twelve
 
-**Lifecycle:** middle childhood / primary-school years.  
-**Proposed size:** 8 chapters · approximately 20 guided hours.  
-**Status:** chapter-outline draft; educational, religious and overlap reviews pending.
+**Advanced focus:** applied school-age family support, school partnership and practical decision-making.  
+**Lifecycle:** broadly ages seven to twelve; individual development varies and age bands are not diagnostic thresholds.  
+**Proposed size:** 8 chapters · approximately 20 guided hours (planning estimate only).  
+**Outline revision:** C-OUTLINE v1.1.  
+**Status:** revised outline draft; curriculum-owner and specialist approval pending.  
+**Manuscript status:** not started; production hold remains active.
 
 ## Purpose
 
-Help parents understand the growing child's learning, moral reasoning, relationships, habits, health, digital life and gradual responsibility while protecting play, dignity and individual differences.
+Course C is an applied parent-support and decision-making laboratory for the school-age years. It helps learners observe individual learning needs without diagnosing, facilitate difficult questions respectfully, coordinate with schools, improve family routines, respond appropriately to peer harm, evaluate health claims, co-design media agreements and distribute household contributions fairly.
 
-## Subjects
+It does not reproduce foundational child-development, Islamic parenting, faith/character, discipline, peer-pressure, safeguarding or responsibility lessons already owned by C03, C04 and C05. It is not a clinical, legal or safeguarding-investigation course.
 
-1. Middle-childhood development and individual differences.
-2. Faith, moral learning and thoughtful questioning.
-3. Intellectual curiosity, literacy and school partnership.
-4. Habits, guidance, boundaries and repair.
-5. Friendship, belonging, bullying and social skills.
-6. Physical wellbeing, nutrition and activity.
-7. Digital literacy, privacy and family media practices.
-8. Responsibility, household contribution and practical life skills.
+## Prerequisites and overlap boundary
+
+Learners should complete relevant C03, C04 and C05 chapters, or demonstrate equivalent knowledge. The exact prerequisites are listed in each chapter outline.
+
+C03 retains foundational parenting, child dignity, education, discipline, communication, safety, special-needs and independence content. C04 retains foundational parental roles, shared educational responsibility, family culture and household duties. C05 retains developmental stages, puberty, peers, identity, digital risks, responsibility and safeguarding foundations.
+
+E08 Course C assesses implementation, evidence appraisal, parent-school coordination, inclusive adaptation and case-based decision-making. Learners must distinguish observation from diagnosis and must not act as investigators, clinicians or legal advisers.
+
+See the [E08 cross-course overlap audit](../../09-PROGRESS-TRACKING/OVERLAP-AUDIT.md) and the [revised chapter outlines](CHAPTER-OUTLINES.md).
+
+## Subject sequence
+
+| Chapter | Revised title | Distinct E08 contribution |
+|---|---|---|
+| 01 | Strengths-Based Observation: Individual Learning Needs and Support Decisions | Separate observations from assumptions and prepare respectful educational consultation briefs. |
+| 02 | Difficult Questions and Moral Dialogue: A Parent Facilitation Laboratory | Practise honest, source-aware responses without re-teaching core beliefs or manners. |
+| 03 | Parent–School Partnership: Learning Support, Communication and Follow-Through | Prepare meetings, agree support actions and review school-family follow-through. |
+| 04 | Family Routine Improvement: Boundaries, Repair and Consistent Follow-Through | Apply non-humiliating guidance through practical routine design and repair. |
+| 05 | Responding to Peer Harm: Parent–School Coordination and Child Inclusion | Support a child, document relevant facts and coordinate with school/safeguarding adults. |
+| 06 | Family Health Routines: Food Literacy, Movement, Rest and Body Respect | Appraise health claims and design flexible, non-stigmatising family environments. |
+| 07 | Family Media Agreements: Privacy, Platform Literacy and Growing Autonomy | Co-design and review age-sensitive media governance and help-seeking agreements. |
+| 08 | Fair Household Contribution: Skill-Building Without Parentification | Audit task fairness, safety, ability, adult accountability and meaningful child choice. |
 
 ## Outcomes
 
-Learners should create an age-sensitive home-learning environment, respond to social difficulties, develop a family digital-safety agreement and teach responsibility without unsafe workloads or gender stereotyping.
+Learners should produce a strengths-based learning-support brief; facilitate a difficult-question dialogue; prepare a parent–school meeting and action log; redesign a family routine; respond to a peer-harm case without investigating it; appraise school-age health claims; create a family media agreement; and audit household task distribution.
 
-## Overlap boundary
+Assessments do not grade a child's marks, diagnosis, disability, body size, behaviour, friendships, faith or digital history. They do not ask learners to diagnose, prescribe, investigate abuse or decide a legal dispute.
 
-C03 and C05 already cover child development, tarbiyah, discipline and adolescent preparation. E08 focuses on applied parent decision-making, evidence appraisal, family systems and comparative discussion rather than reproducing the existing chapters.
+## Source and review requirements
 
-## Controlling outline
+Source leads include current Indian education and inclusion frameworks, UNICEF/UNESCO resources, current WHO and Indian child-health guidance, peer-reviewed learning and family research, current child online-safety and privacy materials, verified Islamic texts and qualified scholarly interpretation.
 
-See [Chapter Outlines](CHAPTER-OUTLINES.md).
+Exact documents, dates, age groups, jurisdiction, population scope and source locations must be recorded before manuscripts are written. Platform features and legal provisions must be checked against current primary sources and reviewed by competent specialists.
+
+Required review includes inclusive education, educational psychology, school leadership/teaching, child safeguarding, paediatrics/public-health nutrition, digital literacy/privacy, qualified Hanafi/Ahl-e-Sunnat scholarship where religious claims are introduced, Urdu/Arabic language and accessibility. Each reviewer must remain within their competence.
+
+## Production gate
+
+C-OUTLINE v1.1 is not approved. The curriculum owner must approve the scope, prerequisites, title, outcomes and assessments, and named reviewers must be assigned before source collation and learner-manuscript production. No learner manuscript, instructor key or chapter visual is claimed as complete.
