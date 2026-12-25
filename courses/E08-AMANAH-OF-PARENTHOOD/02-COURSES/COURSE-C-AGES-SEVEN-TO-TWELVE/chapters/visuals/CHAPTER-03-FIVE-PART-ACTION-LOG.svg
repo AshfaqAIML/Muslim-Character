@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" aria-labelledby="title desc">
+  <title id="title">اسکول اور خاندان کا پانچ حصوں پر مشتمل عمل نامہ</title>
+  <desc id="desc">ہر تعلیمی معاونت کے منصوبے میں واضح عمل، ذمہ دار شخص، وقت، پیش رفت کا اشارہ اور جائزے کی تاریخ درج کریں۔ نیچے گھر، اسکول اور بچے یا متعلقہ ماہر کے کردار دکھائے گئے ہیں۔</desc>
+  <defs>
+    <style>
+      .u { font-family:"Noto Nastaliq Urdu","Noto Naskh Arabic",serif; fill:#172b4d; direction:rtl; unicode-bidi:plaintext; text-anchor:middle; }
+      .title { font-size:44px; font-weight:700; }
+      .sub { font-size:25px; fill:#53677c; }
+      .heading { font-size:35px; font-weight:700; }
+      .question { font-size:28px; fill:#3c5268; }
+      .role { font-size:31px; font-weight:700; }
+      .roletext { font-size:24px; fill:#3f566b; }
+      .num { font-family:Arial,sans-serif; font-size:25px; font-weight:700; fill:#fff; text-anchor:middle; }
+    </style>
+  </defs>
+  <rect width="1600" height="1100" fill="#f5f8fb"/>
+  <rect x="0" y="0" width="1600" height="160" fill="#e7eff5"/>
+  <text class="u title" x="800" y="82">اسکول اور خاندان کا پانچ حصوں پر مشتمل عمل نامہ</text>
+  <text class="u sub" x="800" y="132">مبہم وعدے کو واضح، محدود اور قابلِ جائزہ اقدام میں بدلیں</text>
+
+  <g>
+    <rect x="1260" y="245" width="260" height="330" rx="24" fill="#ffffff" stroke="#5b8c9e" stroke-width="4"/>
+    <circle cx="1470" cy="280" r="27" fill="#315f73"/><text class="num" x="1470" y="289">۱</text>
+    <text class="u heading" x="1390" y="370">کیا؟</text>
+    <text class="u question" x="1390" y="440">کون سا واضح</text>
+    <text class="u question" x="1390" y="490">عمل ہوگا؟</text>
+  </g>
+  <g>
+    <rect x="950" y="245" width="260" height="330" rx="24" fill="#ffffff" stroke="#5b8c9e" stroke-width="4"/>
+    <circle cx="1160" cy="280" r="27" fill="#315f73"/><text class="num" x="1160" y="289">۲</text>
+    <text class="u heading" x="1080" y="370">کون؟</text>
+    <text class="u question" x="1080" y="440">اس قدم کا</text>
+    <text class="u question" x="1080" y="490">ذمہ دار کون؟</text>
+  </g>
+  <g>
+    <rect x="640" y="245" width="260" height="330" rx="24" fill="#ffffff" stroke="#c19a52" stroke-width="4"/>
+    <circle cx="850" cy="280" r="27" fill="#9b7130"/><text class="num" x="850" y="289">۳</text>
+    <text class="u heading" x="770" y="370">کب؟</text>
+    <text class="u question" x="770" y="440">آغاز یا تکمیل</text>
+    <text class="u question" x="770" y="490">کی تاریخ کیا؟</text>
+  </g>
+  <g>
+    <rect x="330" y="245" width="260" height="330" rx="24" fill="#ffffff" stroke="#c19a52" stroke-width="4"/>
+    <circle cx="540" cy="280" r="27" fill="#9b7130"/><text class="num" x="540" y="289">۴</text>
+    <text class="u heading" x="460" y="370">ثبوت؟</text>
+    <text class="u question" x="460" y="440">کیا تبدیلی یا</text>
+    <text class="u question" x="460" y="490">پیش رفت دیکھیں؟</text>
+  </g>
+  <g>
+    <rect x="20" y="245" width="260" height="330" rx="24" fill="#ffffff" stroke="#6d9b8e" stroke-width="4"/>
+    <circle cx="230" cy="280" r="27" fill="#477b6d"/><text class="num" x="230" y="289">۵</text>
+    <text class="u heading" x="150" y="370">جائزہ؟</text>
+    <text class="u question" x="150" y="440">دوبارہ بات</text>
+    <text class="u question" x="150" y="490">کس تاریخ کو؟</text>
+  </g>
+
+  <path d="M1248 410 H1220" stroke="#477a8a" stroke-width="7"/>
+  <path d="M938 410 H910" stroke="#477a8a" stroke-width="7"/>
+  <path d="M628 410 H600" stroke="#477a8a" stroke-width="7"/>
+  <path d="M318 410 H290" stroke="#477a8a" stroke-width="7"/>
+
+  <text class="u sub" x="800" y="650">ذمہ داریاں الگ رکھیں — تعاون کریں، مگر ایک دوسرے کا کردار نہ سنبھالیں</text>
+
+  <g>
+    <rect x="1080" y="700" width="440" height="210" rx="22" fill="#e7eff5" stroke="#8aa5b7" stroke-width="3"/>
+    <text class="u role" x="1300" y="770">اسکول / استاد</text>
+    <text class="u roletext" x="1300" y="830">کلاس کے شواہد، تدریسی قدم</text>
+    <text class="u roletext" x="1300" y="870">اور طے شدہ رابطہ</text>
+  </g>
+  <g>
+    <rect x="580" y="700" width="440" height="210" rx="22" fill="#f5efe2" stroke="#c5a875" stroke-width="3"/>
+    <text class="u role" x="800" y="770">والدین / گھر</text>
+    <text class="u roletext" x="800" y="830">گھر کے متعلقہ مشاہدات،</text>
+    <text class="u roletext" x="800" y="870">مختصر معاونت اور پیروی</text>
+  </g>
+  <g>
+    <rect x="80" y="700" width="440" height="210" rx="22" fill="#e5f1ed" stroke="#80a89d" stroke-width="3"/>
+    <text class="u role" x="300" y="770">بچہ / متعلقہ ماہر</text>
+    <text class="u roletext" x="300" y="830">بچے کی آواز؛ ضرورت پر</text>
+    <text class="u roletext" x="300" y="870">اہل ماہر کا مشورہ</text>
+  </g>
+
+  <rect x="80" y="955" width="1440" height="90" rx="22" fill="#172b4d"/>
+  <text class="u" x="800" y="1015" font-size="31" font-family="Noto Nastaliq Urdu, serif" font-weight="700" fill="#ffffff" direction="rtl" unicode-bidi="plaintext" text-anchor="middle">دو یا تین حقیقت پسندانہ اقدامات کافی ہو سکتے ہیں — بچے کی عزت اور رازداری ہر قدم میں محفوظ رکھیں</text>
+</svg>
