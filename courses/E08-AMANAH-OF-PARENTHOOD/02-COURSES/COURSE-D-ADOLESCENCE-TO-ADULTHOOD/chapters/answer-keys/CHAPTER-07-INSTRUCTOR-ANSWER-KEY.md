@@ -211,7 +211,7 @@ A learner may use qualitative labels such as “better local access,” “highe
 | “This apprenticeship offers a stipend and training contract.” | Programme-specific promise | Verify official portal listing, eligibility and contract. |
 | “There are no accessibility problems; the building has a ramp.” | Incomplete claim | Check the full learning/work journey and individual accommodation needs. |
 
-## 10. Assessment rubric (20 points)
+## 10. Assessment rubric (24 points)
 
 | Criterion | 0 — Unsafe/incomplete | 1 — Developing | 2 — Adequate | 3 — Strong |
 |---|---|---|---|---|
