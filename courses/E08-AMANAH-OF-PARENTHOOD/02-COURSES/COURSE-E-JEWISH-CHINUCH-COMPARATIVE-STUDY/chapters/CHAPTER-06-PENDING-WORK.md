@@ -1,13 +1,13 @@
 # E06 — Pending Work and Review Record
 
-**Status:** limited v0.1 working package; DRAFT-AUTHORIZED only  
+**Status:** v0.2 expanded limited working package; DRAFT-AUTHORIZED only  
 **Outline:** E-OUTLINE v1.1, Chapter 06; formally unapproved  
 **Publication:** HOLD
 
 ## Completed within this draft package
 - Learner teaching-unit manuscript with Urdu-first explanation, scope boundaries, outcomes, structured teaching sections, three worked examples, applied case lab, two activities, reusable worksheet, self-assessment and glossary.
-- Separate instructor answer key with 110-minute lesson, outcome/evidence map, model response, common errors, safeguards and 40-point rubric.
-- Preliminary source register with 11 source locators and claim-to-source map.
+- Separate instructor answer key expanded to a 120-minute lesson sequence, three case calibrations, outcome/evidence map, model responses, safeguards and a retained/calibrated 40-point rubric.
+- Preliminary source register expanded to v0.2 with corrected bibliographic/locator metadata, methods-aware claim map, and a new YIVO historical locator; all entries remain LOCATED-ONLINE.
 - Two original SVG source diagrams embedded in the learner manuscript and indexed.
 - Course E chapter index, course README, owner register, source-collation tracker and E08 dashboard updated to record E06.
 
@@ -41,3 +41,12 @@ This draft does not establish a universal Jewish model of motherhood, fatherhood
 
 ## Release gate
 Do not mark E06 as approved, final, source-verified or published until the outstanding textual, specialist, historical, sociological, language, accessibility and owner decisions are recorded.
+
+
+## v0.2 teaching-unit expansion update — 25 December 2026
+
+The learner manuscript retains its original source-led structure and two embedded SVGs and adds a claim-type framework separating textual obligation, halakhic interpretation, institutionally delivered education, lived practice and measured outcomes. It adds a bounded Rambam worked reading, a Bais Yaakov case using YIVO and Naomi Seidman locators, a methods-aware reading of the Horwitz et al. longitudinal study and the Israeli household-duties study, three fictional case calibrations, a reusable Parent-Role Claim Audit, a two-source dossier, self-assessment and a 600–800 word transfer assignment.
+
+The instructor guide is expanded with a 120-minute sequence, three case calibrations, detailed outcome/evidence checks, 40-point rubric calibration and critical errors requiring remediation. The preliminary source register corrects the *Kiddushin* 29b locator to 29b:9, corrects Ilan Fuchs's author/edition metadata, replaces the incorrect Bais Yaakov chapter locator with Naomi Seidman's 2019 chapter, refreshes Horwitz et al./Israeli survey/Fishman metadata, and adds the YIVO Encyclopedia entry for Sarah Schenirer as a bounded historical locator.
+
+The existing two E06 SVGs remain unchanged and embedded. Their previous internal 1600 × 1100 Inkscape render/visual inspection remains the QA record; no fresh render is claimed during this textual retrofit. No source is VERIFIED-FOR-SCOPE. Primary Hebrew/Aramaic text and translation collation, Rambam edition and commentary review, rabbinic/halakhic review, Jewish-studies and Bais Yaakov historiography, gender/family sociology, community diversity, Urdu/English review, independent accessibility, formal outline/source-plan approval, DOCX/PDF, platform integration and publication review remain outstanding.
