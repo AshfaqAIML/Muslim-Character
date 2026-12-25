@@ -89,8 +89,10 @@ No reviewer names, appointments or approvals are recorded.
 - Learner manuscript: DRAFT.
 - Instructor answer key: DRAFT.
 - Source register: preliminary; claim-level and specialist verification pending.
-- SVGs: draft assets; Inkscape render QA and independent accessibility/Urdu review to be recorded separately.
+- SVGs: both C03 SVG assets rendered at 1600 × 1100 with Inkscape and visually inspected on 25 December 2026. The action-log footer contrast was corrected and re-rendered. Internal production QA only; independent accessibility and Urdu review remain pending.
 - NCF-SE PDF page-image verification: pending; screenshot service returned an access error during this research pass.
+
+**Visual production check:** `CHAPTER-03-PARENT-SCHOOL-MEETING-CYCLE.svg` and `CHAPTER-03-FIVE-PART-ACTION-LOG.svg` were rendered at 1600 × 1100 with Inkscape and visually inspected on 25 December 2026 for Urdu Nastaliq shaping, clipping, card spacing, contrast and footer text. The second diagram's footer text colour was corrected before the final render. This is internal production QA only, not independent accessibility approval.
 - Course C outline: revised draft; formal owner and specialist approval pending.
 - Reviewer appointments: none recorded.
 - Publication: NOT APPROVED.
