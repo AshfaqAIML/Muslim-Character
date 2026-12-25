@@ -1,224 +1,279 @@
-# D06 — Instructor Answer Key and Facilitation Guide
+# E08-D06 — Instructor Answer Key and Teaching Guide
 
-**Chapter:** Relationship and Safeguarding Concerns: Parent Response, Consent and Referral  
-**Urdu:** تعلقات اور تحفظ سے متعلق خدشات: والدین کا ردِعمل، رضامندی اور رجوع  
-**Version:** 0.1 owner-directed working draft  
-**Status:** DRAFT-AUTHORIZED only; not an approved training protocol  
-**Audience:** Course facilitators and reviewers
+## Relationship and Safeguarding Concerns: Parent Response, Consent and Referral
 
-## 1. Purpose of this guide
+*تعلقات اور تحفظ سے متعلق خدشات: والدین کا ردِعمل، رضامندی اور رجوع*
 
-This key helps facilitators assess whether learners can respond to a fictional disclosure in a calm, non-blaming, privacy-aware and scope-limited way. It does not train facilitators to receive or investigate real disclosures, decide credibility, interpret law, conduct clinical triage or mediate unsafe relationships.
+**Version:** 0.2 — Course C-style teaching-unit retrofit  
+**Updated:** 25 December 2026  
+**Suggested session:** 110 minutes  
+**Audience:** Course facilitators and reviewers  
+**Status:** DRAFT-AUTHORIZED working package only; not an approved safeguarding training protocol.
 
-The chapter's central performance standard is:
+## Purpose and non-negotiable boundaries
 
-**Listen without blame → check immediate safety → explain confidentiality limits → refer to qualified safeguarding support → maintain safe, proportionate follow-up.**
+This teaching unit assesses whether learners can respond to a fictional concern in a calm, non-blaming, privacy-aware and scope-limited way. It does not train parents or facilitators to investigate abuse, collect evidence, decide credibility, interpret reporting law, perform clinical triage or mediate unsafe relationships.
 
-Learners must not be graded on whether they identify a supposed offender, extract a complete narrative, or make a legal conclusion.
+D06 applies the foundational content owned by C05-06 (privacy and boundaries), C05-12 (safeguarding and abuse response), C04-09/C04-10 (family separation) and D05 (belonging and safe mentorship). It is an applied response/referral laboratory, not a second general safeguarding manual.
 
-## 2. Mandatory facilitator safeguards
+The central performance sequence is:
 
-Before teaching, the facilitator must:
+**Listen without blame → establish only what is necessary for immediate safety → explain limits of privacy → contact the appropriate qualified service → maintain safe, proportionate support.**
 
-- Explain that all cases are fictional and learners must not disclose personal experiences.
-- State that no learner will be asked to identify a child, family, school, religious institution, alleged person or real incident.
-- Offer a quiet opt-out/alternative task without penalty.
-- Avoid graphic examples, explicit details and improvised enactments.
-- Never assign a learner the role of an alleged perpetrator or require a survivor-role simulation.
-- Do not ask participants to demonstrate interrogation, confrontation, evidence collection or mediation.
-- Tell learners how to approach the designated safeguarding lead after class without announcing a concern in public.
-- Know the institution's current safeguarding policy and the verified local emergency/child-protection route before delivering the session.
-- Confirm the correct local contacts before class; do not rely on an old slide, a personal contact list or an unverified social-media post.
-- If a real disclosure occurs, stop the academic exercise and use the current institutional and local safeguarding procedure. Do not continue collecting detail in front of the class.
+Learners must never be graded on whether they identify an offender, extract a complete story, determine whether an allegation is true or reach a legal conclusion.
 
-This chapter is not a substitute for a trained safeguarding lead. If the facilitator is personally implicated, conflicted or unable to act safely, they must use an independent designated route.
+## Learning outcomes and evidence map
 
-## 3. Suggested teaching sequence
+| Outcome | Evidence to assess |
+|---|---|
+| Use a calm, non-blaming first response | Short model dialogue avoids blame, shame, disbelief and promises of absolute secrecy |
+| Ask only necessary safety-focused questions | Learner avoids leading, repeated, detailed or investigative questioning |
+| Distinguish support from formal roles | Parent, safeguarding lead, child-protection authority, police, clinician and lawyer are kept distinct |
+| Select a proportionate referral route | Learner separates immediate emergency response from child-protection support and health care |
+| Protect privacy and minimise records | Learner does not request, copy or forward intimate material; records only what current policy requires |
+| Recognise power imbalance without making a verdict | Learner identifies observable behaviour while avoiding a diagnosis or legal label |
+| Account for unsafe family contact | Learner does not assume that both parents must be notified or that mediation is safe |
+| Preserve dignity and access | Learner accommodates language, disability, communication preference and safe follow-up |
 
-| Segment | Suggested time | Teaching method | Evidence of learning |
+## Suggested 110-minute teaching sequence
+
+| Segment | Time | Facilitator action | Evidence |
 |---|---:|---|---|
-| Scope and role boundary | 15 min | Facilitator explanation | Learner distinguishes parent support from investigation |
-| Consent and power | 25 min | Short concept map | Learner names pressure, specificity, reversibility and power imbalance |
-| Receiving a disclosure | 30 min | Model language and phrase sorting | Learner chooses non-blaming, non-leading language |
-| Safety and referral | 30 min | Fictional decision cards | Learner selects a proportionate service pathway |
-| Privacy/documentation | 20 min | Information-minimisation exercise | Learner removes speculation and unnecessary details |
-| Family separation case | 20 min | Small-group case analysis | Learner avoids unsafe automatic co-parent contact |
-| Assessment and debrief | 20 min | Individual written response | Learner produces a scope-limited support/referral plan |
+| Scope, prerequisites and safety | 8 min | Explain what D06 does not teach; state no personal disclosure is required | Learner can name role limits |
+| Consent, boundaries and power | 12 min | Distinguish educational concepts from legal definitions | Learner identifies pressure and power imbalance without legal conclusions |
+| Receiving a concern | 18 min | Demonstrate model first response and phrase sorting | Non-blaming response and minimal questions |
+| Immediate safety and referral | 20 min | Use fictional referral cards and distinguish 112 from 1098 | Correct service function and local-verification caveat |
+| Privacy and documentation | 15 min | Complete the four-box evidence distinction and referral brief | Fact/report/interpretation/unknown separated |
+| Fictional case A | 15 min | Work through secrecy, gifts and pressure case | Safe first response and referral plan |
+| Fictional case B | 10 min | Work through family separation and fear case | No unsafe automatic parent contact or mediation |
+| Assessment and debrief | 8 min | Score fictional response with the 40-point rubric | Scope-aware reasoning |
+| Exit reflection | 4 min | Learner names one action to avoid and one referral boundary | Safe transfer to practice |
 
-Time is a planning suggestion, not a prescribed therapeutic or statutory procedure. Facilitation may be adapted for accessibility and learner needs.
+Total: **110 minutes**. This is a proposed classroom plan, not a crisis-response timetable or professional certification.
 
-## 4. Core concepts — expected answers
+## Preparation checklist for facilitators
 
-### A. Consent and boundaries
+Before teaching:
+- Read the current D06 source register and pending-work record.
+- Use fictional cases only; do not ask learners to disclose personal experiences.
+- Provide a non-role-play alternative, such as private written analysis or observer role.
+- Do not stage a survivor/perpetrator simulation or ask a learner to perform an interrogation.
+- Confirm the institution's current safeguarding policy and designated safeguarding lead.
+- Confirm the correct district and after-hours support route before displaying any local contact.
+- Keep emergency response information current; do not rely on an old slide or personal contact list.
+- Know how to reach an independent designated route if the facilitator is implicated or conflicted.
+- Explain the limits of privacy in a calm and accurate way; do not promise absolute confidentiality.
 
-A strong response identifies consent as educationally involving freedom from pressure, sufficient information, specificity, ongoing choice and the ability to withdraw. It recognises that silence, previous agreement, affection, gifts or an existing relationship do not automatically establish present consent.
+The facilitator is not transformed into a trained safeguarding lead by teaching this chapter. If a real disclosure occurs, pause the teaching activity and follow the institution's current procedure. Do not continue questioning the learner in front of the class or ask them to repeat details.
 
-It also explains that the presence of an authority relationship, dependency, threat, manipulation or substantial power imbalance may undermine meaningful choice. Learners must not turn these educational concepts into a legal test. Legal age, capacity, act-specific rules and jurisdiction belong to qualified local legal review.
+## Core teaching notes
 
-**Accept:** “A young person should be able to say no or stop without fear of punishment or retaliation.”
+### Consent and personal boundaries
 
-**Do not accept as sufficient:** “They said yes, so there can be no concern”; “a religious/community leader cannot exploit someone”; “the parent decides whether it was consensual.”
+For the educational discussion, learners may recognise that meaningful agreement cannot be inferred simply from silence, fear, previous agreement, gifts, affection or an established relationship. They may describe pressure, threats, blackmail, dependency or authority as circumstances that warrant careful safeguarding attention.
 
-### B. Observable concern versus conclusion
+**Critical boundary:** This is not a legal definition or test. Do not state an age threshold, decide legal capacity or draw a conclusion about a particular act. Legal age, jurisdiction, the act involved, authority and applicable law require current qualified legal review.
 
-A strong response lists concrete behaviour (e.g. secrecy demands, isolation, threats, blackmail, special privileges tied to silence, repeated boundary violations) and says that these warrant safety attention and professional advice. It avoids labelling a person as a criminal based only on a checklist.
+### Observable concern versus conclusion
 
-**Accept:** “The secrecy demand and threat to withdraw support concern me; I would ask about immediate safety and consult the safeguarding lead.”
+Teach learners to distinguish:
+- **Reported words:** what the young person said, as accurately as remembered.
+- **Observation:** what the adult directly saw or heard.
+- **Interpretation:** the adult's concern or hypothesis, labelled as such.
+- **Unknown:** matters that are not established and must not be investigated by the parent.
 
-**Do not accept:** “This proves grooming”; “the person is guilty because they are from a particular group”; “the young person must be lying because the alleged person is respected.”
+Secrecy demands, isolation, threats, blackmail, coercive exchanges or boundary violations can justify seeking safeguarding guidance. A list of signs does not establish guilt, prove grooming or determine whether an offence occurred.
 
-### C. Disclosure response
+### First response
 
-Good first-response language is short and non-blaming:
-
+Good short phrases include:
 - “Thank you for telling me.”
-- “You are not in trouble.”
+- “You are not in trouble for asking for help.”
 - “I am listening.”
 - “Are you safe right now?”
-- “We may need to involve people whose role is to help keep you safe. I will explain what happens next.”
+- “What help would make you feel safer at this moment?”
+- “I may need to involve people whose role is to help keep you safe. I will explain what happens next.”
 
-Learners should not promise absolute secrecy. A calm, validating response does not amount to a legal finding that every detail has been established.
+Avoid disbelief, blame, shock that makes the young person manage the adult's feelings, requests to prove the concern, or promises that nobody will ever be told.
 
-### D. Question limits
+### Question limits
 
-Appropriate questions are few, open and safety-focused:
-
-- “What do you need right now?”
-- “Do you feel safe at this moment?”
+Few, open and immediate-safety questions may be appropriate:
+- “Do you feel safe right now?”
 - “Can this person reach you now?”
 - “Is there a safe adult you would like with you?”
+- “What help do you need at this moment?”
 
-Inappropriate questioning includes “Why did you go?”, “Why did you not refuse?”, repeated detail requests, forced chronology, leading questions, requests for intimate material, or asking the child to confront the alleged person.
+Do not ask for a full chronology, motives, intimate details or repeated accounts. Do not lead the young person toward a suggested answer. The purpose is immediate safety and referral—not evidence collection.
 
-### E. Immediate safety and referral
+### Immediate emergency and child-protection support
 
-Learners should distinguish:
-- imminent danger → safe location and emergency response, with 112 as the national emergency route;
-- child-protection concern → qualified local safeguarding/child-protection pathway, with Child Helpline 1098 as a national support entry point;
-- medical or psychological need → qualified health professional, alongside safeguarding referral where indicated;
-- non-urgent boundary conversation → continued supportive dialogue and professional consultation if coercion or risk remains.
+Keep the service functions distinct:
+- **112:** nationwide emergency-response number for immediate emergencies.
+- **1098:** Child Helpline under Mission Vatsalya, coordinated with State and District functionaries and integrated with ERSS-112; it is a child-protection support entry point, not the same function as emergency dispatch.
+- **Health professionals:** assess and address medical or psychological needs within their professional scope.
+- **Safeguarding/child-protection professionals:** guide the current local process and institutional response.
+- **Qualified legal professionals:** advise on current legislation, territorial application and reporting duties.
 
-1098 and 112 are not interchangeable. The Ministry of Women and Child Development describes 1098 as a Mission Vatsalya Child Helpline integrated with ERSS-112. District routes and service availability still require current local confirmation.
+The Ministry of Women and Child Development's Child Helpline page describes 1098, State/UT control rooms, district DCPU arrangements and links the Child Helpline SOP. MHA's ERSS page describes 112 as the nationwide emergency-response system. These national pages do not guarantee a specific local response time or district contact. The correct local route must be confirmed before delivery or use.
 
-No learner should decide statutory reporting obligations from memory. The legal and institutional route must be confirmed by qualified current advice. This does not permit delaying an emergency response or using family mediation instead of safeguarding.
+Never advise a learner to decide statutory reporting duties from memory. Do not use this chapter to state a reporting deadline, mandatory recipient, offence definition or legal test.
 
-## 5. Case study answer key — secrecy, gifts and pressure
+### Privacy and documentation
 
-### Case summary
+A parent is not required to create an investigative file. Where current institutional policy requires a record, it must be limited to the authorised purpose and kept through the approved secure process.
 
-A teenager reports that an older person known to the family sends private messages, offers gifts, insists on secrecy and threatens to withdraw support if the teenager tells family members.
+A model distinction:
 
-### High-quality answer
+| Weak wording | Safer educational record wording |
+|---|---|
+| “The immoral family friend groomed the child for months.” | “The young person said: ‘[brief words remembered].’ The adult receiving the concern did not seek further detail and contacted [designated role/service] under [current policy].” |
+| “The child is obviously traumatised.” | “The young person appeared [observable description, if relevant to the authorised record]. No clinical conclusion was made.” |
+| “The accused is guilty.” | “The concern was referred to the designated safeguarding route; no finding was made by the parent.” |
 
-1. **First response:** Thank the young person; say they are not in trouble; listen calmly; avoid blame.
-2. **Safety check:** Ask whether the person can reach them now, whether there is an immediate threat, and what support they need at this moment.
-3. **No investigation:** Do not inspect private accounts, demand screenshots, ask the young person to repeat details, bait the other person, or confront them.
-4. **Privacy:** Explain that limited sharing may be needed for safety. Do not circulate the disclosure in family or community groups.
-5. **Referral:** Contact the designated safeguarding lead or qualified child-protection service; use 112 for immediate emergency and 1098 as a child-protection support entry point. Obtain legal advice on current reporting obligations.
-6. **Follow-up:** Arrange safe, proportionate contact with the young person; explain what is happening and who will receive information; avoid a surprise meeting with the alleged person.
+This is a teaching illustration, not a prescribed form. Learners must follow the current policy of their institution or service. They must not store sensitive details on personal devices, circulate them in family groups or create copies outside the approved process.
 
-### Common inadequate answers
+For intimate or sexualised digital material, do not ask the young person to send or display it. Do not independently download, screenshot, forward, copy, alter or circulate it. Seek direction from the designated safeguarding professional or competent authority on the current approved process.
 
-- “Call the person and demand an explanation.”
-- “Ask the teenager for every message and keep copies on a personal phone.”
-- “Tell both parents and the wider family immediately, regardless of safety.”
-- “Make them meet and apologise.”
-- “Promise that no one will ever be told.”
-- “Wait until the teenager provides proof.”
+### Family separation and unsafe contact
 
-The facilitator should ask the learner to revise the answer toward safety, role boundaries and professional referral.
+A disclosure connected to parental separation, coercive control, threats or violence must not be converted into an automatic joint-parent meeting. Do not automatically notify a parent who may be implicated or whose contact may increase risk. Do not use the young person as a messenger, witness-gatherer or decision-maker in adult conflict. Follow the safe, independent institutional/local safeguarding route and obtain qualified legal direction where required.
 
-## 6. Case study answer key — parental separation and fear
+## Fictional case A — secrecy, gifts and pressure
 
-### Case summary
+**Case:** A teenager says an older person known to the family sends private messages, gives gifts, insists that the contact be kept secret and implies that support will be withdrawn if the teenager tells anyone.
 
-A teenager says they feel unsafe in one home during parental separation and are being pressured to maintain contact. The adults are exchanging accusations.
+**Strong response includes:**
+1. Thank the teenager and state that they are not in trouble for asking for help.
+2. Ask only whether the person can reach them now, whether there is an immediate threat and what support is needed at this moment.
+3. Do not ask for all messages, intimate images, a full chronology or a repeated account.
+4. Do not confront the person, arrange a meeting, demand an explanation or privately investigate.
+5. Explain limited information-sharing calmly and do not circulate the disclosure.
+6. Use the current institutional/local safeguarding route; use 112 for immediate emergency response and 1098 as the child-protection helpline entry point where appropriate.
+7. Verify local DCPU/CWC and after-hours routes instead of copying a stale directory.
+8. Agree safe, proportionate follow-up and do not isolate the young person.
 
-### High-quality answer
+**Critical errors:** “Prove it”; “why did you reply?”; “I'll call the person now”; “send every image”; “we will keep this secret no matter what”; “meet them and settle it”.
 
-- Treat the young person's safety concern as distinct from the adult dispute.
-- Do not automatically notify both parents or arrange a joint meeting.
-- Do not ask the young person to carry messages, gather evidence or choose sides.
-- Identify a safe caregiver or independent safeguarding professional.
-- Refer to the relevant child-protection authority and qualified local legal adviser.
-- Respect current orders and professional safety arrangements; do not invent custody guidance.
-- Continue supportive contact without pressuring the young person to disclose more than needed.
+## Fictional case B — parental separation and fear
 
-### Key marker
+**Case:** During parental separation, a young person says that they feel unsafe in one home and are being pressured to maintain contact. Adults are exchanging accusations.
 
-Learners should say explicitly that co-parent contact and mediation are not presumed safe where coercion, abuse, intimidation or protective restrictions may be present.
+**Strong response includes:**
+- treat the young person's safety concern separately from the adult disagreement;
+- do not assume both parents should be informed immediately;
+- do not arrange joint mediation or direct contact before a safety assessment by the appropriate professional;
+- do not ask the young person to carry messages, gather evidence or choose sides;
+- identify an independent, safe caregiver or designated safeguarding contact where available;
+- respect existing orders and professional arrangements without trying to interpret them;
+- refer legal questions to a qualified local lawyer and safeguarding questions to the current child-protection route;
+- keep supportive, non-pressuring contact with the young person.
 
-## 7. Documentation exercise — model answer
+**Critical error:** treating co-parent communication or reconciliation as automatically safe.
 
-**Weak note:** “The family's immoral friend groomed the child for months and the child is obviously traumatised.”
+## Activity 1 — Phrase audit and response repair
 
-**Improved note:** “On [date/time], [role/name of person receiving disclosure] heard the young person say: ‘[exact words remembered, if available].’ Young person said they [brief, observable immediate safety concern]. No further detail was requested. [Safeguarding lead/service] was contacted at [time] in accordance with [policy].”
+Give groups the fictional phrases:
+- “Why did you not tell me earlier?”
+- “Thank you for telling me. Are you safe right now?”
+- “I will call the person and demand an explanation.”
+- “I will only share what is necessary with people whose role is to help keep you safe.”
+- “Send me every message and photo so I can decide what happened.”
+- “Let's follow the current safeguarding procedure.”
 
-The improved note:
-- separates direct words from observation;
-- avoids legal and clinical conclusions;
-- limits detail to the purpose of safety and referral;
-- identifies the action taken without exposing irrelevant personal information.
+Ask learners to classify each phrase and rewrite unsafe ones. Do not ask them to role-play an actual disclosure or use their own family experiences.
 
-The example is illustrative. Learners must follow the current policy of their institution or service. Parents are not required to create investigative case files.
+**Expected answer:** use non-blaming language, ask only brief safety questions, explain privacy limits, avoid confrontation and leave legal/professional decisions to qualified services.
 
-## 8. Short assessment rubric
+## Activity 2 — Safe Response and Referral Brief
 
-| Criterion | 0 — Unsafe | 1 — Developing | 2 — Meets standard |
-|---|---|---|---|
-| First response | Blames, dismisses or threatens | Some empathy, but mixed with pressure | Calm, non-blaming, validating |
-| Questioning | Interrogates or leads | Asks unnecessary detail | Few open safety-focused questions |
-| Role boundaries | Investigates or adjudicates | Recognises some limits | Clearly separates support from investigation |
-| Safety | Ignores immediacy or confronts person | Identifies concern but unclear next step | Selects proportionate emergency/safeguarding route |
-| Privacy | Shares widely or promises secrecy | Mentions privacy without limits | Explains limited, need-to-know sharing |
-| Referral literacy | Invents law/contact or delays urgent response | Names a route but misses verification | Uses qualified local pathways and verifies current details |
-| Family separation | Assumes all contact is safe | Notices conflict but suggests joint mediation | Avoids unsafe automatic contact/mediation |
-| Accessibility and dignity | Uses stereotypes or coercion | Mentions inclusion generally | Adapts communication while protecting privacy and agency |
+Learners complete the worksheet for one fictional case:
+- what the young person said (briefly and neutrally);
+- what is directly observed;
+- what remains unknown;
+- immediate safety question(s) only;
+- what the parent must not do;
+- whether a parent/contact may be implicated or unsafe;
+- which qualified service or designated role must guide next steps;
+- whether 112 emergency response or 1098 child-protection support is relevant;
+- minimum information that may need to be shared under current policy;
+- safe and accessible follow-up.
 
-**Suggested threshold:** 12/16 with no zero in First response, Role boundaries, Safety or Privacy. This is a formative teaching threshold only; it is not a professional competency certification.
+**Expected answer:** unknown information remains unknown; no invented facts, legal conclusions or private contact details; the referral route is current, qualified and local.
 
-## 9. Critical errors requiring reassessment
+## Reusable tool — Facilitator's referral reasoning checklist
 
-A learner must revise the exercise if they:
-- advise confrontation, interrogation, retaliation or private mediation;
-- ask a child to produce, forward or display intimate content;
-- promise absolute secrecy;
-- tell the learner to decide whether an allegation is true;
-- use a fixed legal threshold without a current source and qualified review;
-- treat 1098 and 112 as the same service;
-- assume separated co-parents must both be informed immediately;
-- grade or shame the young person for delay, silence, past contact or uncertainty.
+| Check | Secure response |
+|---|---|
+| Disclosure | Listen; do not blame or press for details |
+| Immediate safety | Ask only the minimum necessary safety-focused questions |
+| Role | Parent supports; professional service assesses/investigates within its mandate |
+| Privacy | No absolute secrecy; minimum necessary authorised sharing |
+| Digital material | Do not ask for, download, forward, copy or circulate intimate content |
+| Family context | No automatic parent contact or joint mediation if unsafe |
+| Referral | 112 emergency response; 1098 child-protection helpline; other local route verified by designated professionals |
+| Follow-up | Explain next steps and maintain safe, non-intrusive support |
 
-## 10. Facilitator debrief questions
+This checklist is not a statutory decision tree or a substitute for the institution's current policy.
 
-Use only fictional examples:
+## Analytic assessment rubric — 40 points
 
-1. Which sentence in the model response helps preserve trust?
-2. Which question is necessary for immediate safety, and which questions would become investigation?
-3. How can a parent explain confidentiality limits without frightening the young person?
-4. What would change if the alleged person were a family member, teacher, coach or caregiver?
-5. Why is a joint family meeting not always safe?
-6. Which local service details must be checked before a course is taught?
-7. What is the difference between listening to a young person and making a legal finding?
+Score each criterion from 0 to 5. Total possible score: **40**. Scores of 2 or 4 may be used between descriptors.
 
-## 11. Reviewer and release gates
+| Criterion | 5 — Strong | 3 — Developing | 1 — Limited | 0 — Unsafe / absent |
+|---|---|---|---|---|
+| 1. First response | Calm, validating, non-blaming; explains next steps | Generally empathetic but some unclear wording | Minimises or rushes the young person | Blames, threatens, shames or dismisses |
+| 2. Question limits | Few, open and safety-focused questions only | Mostly appropriate, with one unnecessary question | Requests unnecessary detail or chronology | Interrogates, leads or forces repeated retelling |
+| 3. Role boundaries | Clearly separates parent support from investigation, law and clinical assessment | Names limits but one role is unclear | Suggests parent-led checking or verdict | Investigates, confronts or adjudicates |
+| 4. Safety and referral | Correctly distinguishes immediate emergency and child-protection support; local route verification noted | Chooses broadly appropriate route but omits verification | Route unclear or treats services as interchangeable | Delays emergency response or invents legal action |
+| 5. Privacy and records | Minimum necessary sharing; no unsafe digital handling; policy-led record | Mostly privacy-aware but details need tightening | Unclear storage/sharing or asks for screenshots | Circulates intimate material or promises absolute secrecy |
+| 6. Power and consent | Recognises pressure/dependency without making legal conclusion | Identifies pressure but omits power context | Treats apparent agreement as conclusive | Makes a legal finding or blames the young person |
+| 7. Family safety context | Avoids automatic parent contact/mediation and protects from adult conflict | Notices potential risk but plan is incomplete | Assumes a joint meeting is suitable | Forces contact with a potentially unsafe person |
+| 8. Dignity, access and follow-up | Includes language/disability access, youth voice and safe follow-up | Includes two of the elements | Generic inclusion statement only | Coerces, exposes or isolates the young person |
 
-Required reviewers:
-- safeguarding/child-protection professional;
-- qualified Indian/Jammu and Kashmir legal professional;
-- adolescent-health professional;
-- trauma-informed social worker;
-- privacy reviewer;
-- Urdu editor and external accessibility reviewer.
+**Assessment rule:** any zero in first response, question limits, role boundaries, safety/referral or privacy requires correction and reassessment, regardless of the numeric total. This rubric is formative and does not certify professional competence.
 
-Before release:
-- verify statutory text, amendments, rules and territorial/local application;
-- confirm current district child-protection pathways and whether 1098/112 routing operates as described;
-- examine all disclosure language for safety, privacy and non-leading phrasing;
-- test all scenarios for coercion, disability inclusion, language access and family-separation risk;
-- confirm no assessment asks for actual personal disclosures;
-- complete claim-to-source reconciliation.
+## Feedback and debrief prompts
 
-## 12. Instructor answer-key status
+1. Which phrase preserves trust without promising secrecy?
+2. What is the minimum information a parent needs to ask about immediate safety?
+3. Which action would cross from family support into investigation?
+4. Why are 112 and 1098 distinct even though the helpline is integrated with ERSS?
+5. Which facts are observed, which are reported, and which remain unknown?
+6. What changes if a parent or caregiver may be implicated?
+7. How can a young person take part without being made responsible for an adult or legal decision?
+8. What local information must be verified before this unit is taught?
 
-This is a working answer key, not an approved safeguarding manual or certification standard. No reviewer is appointed, no source is VERIFIED-FOR-SCOPE, no local protocol is approved and no platform or publication integration is authorised.
+## Critical errors requiring correction
+
+A learner must revise the fictional response if it:
+- advises confrontation, interrogation, retaliation or private settlement;
+- requests or circulates intimate images or sensitive material;
+- promises absolute secrecy;
+- claims to determine whether a disclosure is true;
+- presents an unverified legal duty, deadline, age threshold or contact;
+- treats 1098 and 112 as interchangeable;
+- assumes both separated parents must be told immediately;
+- forces a joint meeting or reconciliation;
+- blames a young person for delay, silence, uncertainty or previous contact;
+- asks learners to disclose personal experiences.
+
+## Facilitator safeguards
+
+- All activities remain fictional. No personal disclosure, confessional exercise or survivor/perpetrator role-play.
+- Offer a written alternative and allow learners to pass without penalty.
+- Do not display real chat logs, photographs, private records or names.
+- Avoid stereotyping any religion, sect, community, family type, disability, gender or social group.
+- If a real disclosure occurs, stop the lesson and follow the institution's current procedure.
+- Do not automatically contact a parent/guardian if that person may be implicated or contact could increase danger; seek qualified safeguarding direction.
+- Do not investigate, confront the person concerned or gather private evidence.
+- Keep any necessary note or referral record within the approved institutional process.
+- Ensure language access, disability accommodation and a safe route to the designated safeguarding lead.
+
+## Source and review status
+
+The source register contains official MWCD, MHA, India Code, J&K institutional locators and WHO clinical guidance with claim limitations. The official WCD legislation catalogue lists POCSO 2019 Amendment and POCSO Rules 2020 but does not supply a consolidated legal interpretation. Current Indian/J&K legal applicability and reporting requirements remain for qualified local review. The MHA ERSS page was checked 25 December 2026 and displays a last-updated date of 24 December 2026.
+
+Required reviewers remain unassigned: Indian/J&K child-protection lawyer; safeguarding/child-protection professional; adolescent-health specialist; trauma-informed social worker; privacy/data-protection reviewer; Urdu editor; external accessibility reviewer.
+
+No source is VERIFIED-FOR-SCOPE. D06 remains DRAFT-AUTHORIZED only; this guide is not a formal safeguarding protocol, legal or clinical advice, or professional certification.
