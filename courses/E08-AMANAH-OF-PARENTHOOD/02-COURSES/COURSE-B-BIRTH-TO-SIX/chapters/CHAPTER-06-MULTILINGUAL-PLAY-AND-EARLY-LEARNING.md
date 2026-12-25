@@ -56,6 +56,10 @@ E08 Course B کی عمر پیدائش سے چھ سال ہے، مگر ہر framew
 
 ---
 
+### تصوری خاکہ: عمر کے مطابق قومی فریم ورک
+
+![Navchetana، Aadharshila اور NCF Foundational Stage کی عمر کی حدود](visuals/CHAPTER-06-INDIAN-ECCE-FRAMEWORK-AGE-MAP.svg)
+
 ## کھیل: سیکھنے کا ایک راستہ، تعلیمی امتحان نہیں
 
 ### 1. بچے کی دلچسپی سے آغاز
@@ -226,6 +230,10 @@ UNICEF India کے early learning مواد میں مقامی اور کم خرچ �
 کسی بچے کے لیے accessibility adaptation کرنا اس بات کا ثبوت نہیں کہ بچہ سرگرمی میں ناکام ہے۔ ہر بچے کو سیکھنے میں مدد دینے کے لیے ماحول میں تبدیلی کی جا سکتی ہے۔ UNICEF اور بھارتی WCD کے ECCE framework information میں inclusion، عمر کے مطابق سرگرمی اور مختلف بچوں کی شرکت کے تصور کو اہمیت دی گئی ہے۔ ان کا ذکر کسی خاص بچے کی تشخیص یا مقامی service availability کا ثبوت نہیں۔ [B06-S02] [B06-S04]
 
 ---
+
+## تصوری خاکہ: کھیل کی سرگرمی ڈیزائن کرنا
+
+![شمولیتی کھیل کی سرگرمی کے چھ پہلو: دلچسپی، مقصد، زبانیں، رسائی، محفوظ مواد اور reflection](visuals/CHAPTER-06-INCLUSIVE-PLAY-ACTIVITY-DESIGN.svg)
 
 ## گھر کے لیے سرگرمی ڈیزائن شیٹ
 
