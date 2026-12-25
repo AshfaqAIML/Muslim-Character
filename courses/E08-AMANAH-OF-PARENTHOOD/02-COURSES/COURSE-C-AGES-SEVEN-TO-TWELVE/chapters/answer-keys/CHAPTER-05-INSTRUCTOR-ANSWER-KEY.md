@@ -178,3 +178,85 @@ No reviewer names, appointments or approvals are recorded.
 - SVGs: both draft assets rendered at 1600 × 1100 with Inkscape and visually inspected; independent accessibility and Urdu review remain pending.
 - Course C outline: revised draft; formal owner approval pending.
 - Publication: NOT APPROVED.
+
+
+---
+
+## v0.2 — Instructor facilitation, triage and case assessment
+
+### 120-minute teaching plan
+
+| Time | Activity | Facilitator task | Evidence |
+|---:|---|---|---|
+| 0–10 min | Safety and participation agreement | Explain fictional cases, right to pass, confidentiality limits and disclosure procedure | Learners can state boundaries |
+| 10–25 min | Disagreement vs repeated peer harm | Sort fictional scenarios without asking learners to adjudicate | Accurate risk language |
+| 25–40 min | First response role-play | Practise listening, reassurance and one or two non-leading safety questions | Safe opening conversation |
+| 40–55 min | Triage exercise | Decide which cases can use ordinary school contact and which need immediate safeguarding response | Correct escalation distinction |
+| 55–70 min | Factual record | Separate child report, direct observation, third-party information and inference | Limited, neutral note |
+| 70–85 min | School contact and inclusion | Draft message and next-school-day support plan | Named contact, support and review |
+| 85–100 min | Cyber-harm evidence boundary | Practise no-forward/no-download/no-republication decisions; verify official route | Safe information handling |
+| 100–112 min | Child alleged to have harmed a peer | Practise accountability without shame, retaliation or prejudgment | Fair and non-stigmatising response |
+| 112–120 min | Exit review | Identify one boundary, one action and one follow-up question | Individual exit note |
+
+### Facilitator safeguards
+
+- Do not invite participants to tell real stories about their children or identify a school, child, alleged perpetrator or family.
+- Use fictional composite cases only. Allow participants to observe or pass.
+- Do not ask a participant to role-play a child's disclosure in graphic detail.
+- If a real safeguarding disclosure arises, stop the exercise and follow the current institutional safeguarding route; do not investigate in the room.
+- Do not ask learners to collect, copy or display harmful online material.
+- Do not stage forced mediation where coercion, violence, exploitation, severe power imbalance or safeguarding concern is present.
+- Keep role boundaries explicit: parents support and report; designated staff and authorised agencies investigate or decide formal action.
+
+### Triage decision — expected logic
+
+| Case signal | Expected learner action | Error to reject |
+|---|---|---|
+| One-off disagreement, no known threat or injury | Listen, clarify needs, consider proportionate school contact | Labelling it conclusively as bullying |
+| Repeated exclusion or humiliation | Limited record, named school contact, inclusion and non-retaliation plan | Waiting for a formal label before supporting child |
+| Injury, threat, stalking, coercion or ongoing risk | Immediate safety and appropriate safeguarding/emergency response | Waiting for the next routine PTM |
+| Sexual exploitation, grooming or intimate/abuse imagery | No saving, downloading, forwarding or asking child to resend; contact authorised child-protection/law-enforcement route | Creating copies “for evidence” |
+| Severe distress or self-harm concern | Appropriate health/emergency help and safe adult support | Treating it as only a school discipline issue |
+
+### Case assessment — expected work
+
+**Fictional case:** An 11-year-old says they have repeatedly been excluded from a group project. A class chat contains hurtful comments. The child is afraid that reporting will make classmates target them further.
+
+A strong response includes:
+1. a calm first response and acknowledgement;
+2. only limited, non-leading questions about current safety and help needed;
+3. distinction between the child's report, anything directly observed and assumptions;
+4. a privacy-conscious school message;
+5. a named trusted adult and an inclusion/non-retaliation plan;
+6. a careful digital-safety response with no forwarding harmful material;
+7. an explicit check of whether immediate danger or safeguarding concerns require escalation;
+8. a review date and check-in with the child.
+
+Do not grade whether the allegation is formally upheld or whether the school sanctions another child.
+
+### 40-point rubric — added marking notes
+
+| Criterion | Full-credit evidence | Deduction / critical concern |
+|---|---|---|
+| First response (7) | Calm listening, reassurance, limited open questions | Blame, disbelief or interrogation |
+| Safety and escalation (7) | Immediate safety distinguished from routine school handling | Urgent risk delayed until PTM |
+| Factual note (6) | Sources and uncertainty labelled; minimum necessary data | Inference written as fact; excessive details |
+| School contact (6) | Neutral communication, named responsible person, review requested | Threats, public accusation or demand for another child's file |
+| Support and inclusion (5) | Child voice, trusted adult, safe participation and non-retaliation | Permanent exclusion or placing monitoring burden on child |
+| Digital privacy (4) | No reposting/forwarding/redistribution; correct route verified | Downloading or circulating exploitative material |
+| Non-investigative boundary (3) | No confrontation, forced mediation or repeated questioning | Parent conducts inquiry or confronts alleged child |
+| Follow-through (2) | Review date and child check-in | No follow-up or safety indicator |
+
+### Critical errors
+
+Any recommendation to confront or threaten another child/family; repeatedly question or demand a statement from the child; promise absolute secrecy; publish names or allegations; forward sexual/exploitative material; delay an immediate safety response; force a child into mediation; or treat an allegation as proven without a proper process requires resubmission regardless of score.
+
+### Local resource verification exercise
+
+Learners must correctly distinguish:
+- Child Helpline 1098 as a child-protection support channel under Mission Vatsalya, integrated with ERSS-112 according to the Ministry of Women and Child Development;
+- 112 as the emergency response route;
+- the National Cyber Crime Reporting Portal as the online cybercrime reporting channel;
+- 1930 as currently described on that portal for financial cyber fraud, not an assumed universal bullying hotline.
+
+The December 2026 NCPCR social-media/gaming document is a draft under public consultation at the time of this chapter update, not binding final rules.
