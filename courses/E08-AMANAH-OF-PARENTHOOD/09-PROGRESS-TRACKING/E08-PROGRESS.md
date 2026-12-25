@@ -2,7 +2,7 @@
 
 **Last updated:** 25 December 2026  
 **Branch:** main  
-**State:** architecture created; C03/C04/C05 overlap desk audit complete; Courses A–E outline v1.1 revisions drafted (42/42); limited working-draft authorization is recorded for A01, A02, A03, A04, A05, A06, A07, A08, B01, B02, B03, B04, B05, B06, B07, B08, C01, C02, C03, C04, C05, C06, C07, C08, D01, D03, D04, D05, D06, D07, D08, D09, E01, E02, E03, E04 only; D02 manuscript artifacts remain present but PENDING in the owner register; no formal outline approvals or named reviewer appointments recorded.  
+**State:** architecture created; C03/C04/C05 overlap desk audit complete; Courses A–E outline v1.1 revisions drafted (42/42); limited working-draft authorization is recorded for A01, A02, A03, A04, A05, A06, A07, A08, B01, B02, B03, B04, B05, B06, B07, B08, C01, C02, C03, C04, C05, C06, C07, C08, D01, D02, D03, D04, D05, D06, D07, D08, D09, E01, E02, E03, E04 only; D02 is DRAFT-AUTHORIZED for a limited v0.2 working package only; no formal outline approvals or named reviewer appointments recorded.  
 **Permanent catalogue status:** pending owner approval.
 
 ## Architecture inventory
@@ -28,11 +28,11 @@
 | A — Preconception and Pregnancy | 8 | 8 | 0 | 8 (A01–A08 v0.1) | 0 |
 | B — Birth to Six | 8 | 8 | 0 | 8 (B01–B08 v0.1) | 0 |
 | C — Ages Seven to Twelve | 8 | 8 | 0 | 8 (C01–C02 v0.2; C03–C08 v0.1) | 0 |
-| D — Adolescence to Adulthood | 10 | 10 | 0 | 8 (D01 v0.2; D03–D09; D02 artifacts PENDING) | 0 |
+| D — Adolescence to Adulthood | 10 | 10 | 0 | 8 (D01 v0.2; D03–D09; D02 v0.2) | 0 |
 | E — Jewish Chinuch Comparative Study | 8 | 8 | 0 | 4 (E01–E03 v0.2; E04 v0.1) | 0 |
-| **Total** | **42** | **42** | **0** | **36 DRAFT-AUTHORIZED chapter directions; D02 artifacts remain PENDING** | **0** |
+| **Total** | **42** | **42** | **0** | **37 DRAFT-AUTHORIZED chapter directions; D02 artifacts remain PENDING** | **0** |
 
-A revised outline draft is not formal approval. The live owner register records 36 chapters as DRAFT-AUTHORIZED (A01, A02, A03, A04, A05, A06, A07, A08, B01, B02, B03, B04, B05, B06, B07, B08, C01, C02, C03, C04, C05, C06, C07, C08, D01, D03, D04, D05, D06, D07, D08, D09, E01, E02, E03, E04). These decisions allow limited working packages only; the recorded pedagogical expansions do not constitute formal outline approval. There are 6 pending chapter-level owner decisions (D02, D10, E05–E08); none of the 42 outlines is formally APPROVED. Existing D02 learner/instructor artifacts remain present but its owner-decision row is PENDING.
+A revised outline draft is not formal approval. The live owner register records 36 chapters as DRAFT-AUTHORIZED (A01, A02, A03, A04, A05, A06, A07, A08, B01, B02, B03, B04, B05, B06, B07, B08, C01, C02, C03, C04, C05, C06, C07, C08, D01, D03, D04, D05, D06, D07, D08, D09, E01, E02, E03, E04). These decisions allow limited working packages only; the recorded pedagogical expansions do not constitute formal outline approval. There are 5 pending chapter-level owner decisions (D10, E05–E08); none of the 42 outlines is formally APPROVED. Existing D02 is DRAFT-AUTHORIZED for a limited v0.2 working package only; no formal outline approval, source-plan acceptance or publication permission is implied.
 
 ## Review and approval state
 
@@ -42,7 +42,7 @@ A revised outline draft is not formal approval. The live owner register records 
 | C03/C04/C05 overlap desk audit | COMPLETE; owner acceptance pending |
 | Course A–E v1.1 outline revisions | DRAFTED; owner approval pending |
 | Programme-level decisions | PENDING |
-| Chapter-level owner decisions | 6 PENDING; 36 DRAFT-AUTHORIZED; 0 APPROVED |
+| Chapter-level owner decisions | 5 PENDING; 37 DRAFT-AUTHORIZED; 0 APPROVED |
 | Named reviewer appointments | UNASSIGNED |
 | Qur'an / tafsir / Hadith / historical source collation | OPEN |
 | Hanafi/Ahl-e-Sunnat scholarly review | OPEN |
@@ -52,7 +52,7 @@ A revised outline draft is not formal approval. The live owner register records 
 | Educational assessment review | OPEN |
 | Urdu/Arabic language review | OPEN |
 | Visual/accessibility review | OPEN |
-| 37 learner/instructor chapter packages/artifact sets (A01–A08, B01–B08, C01–C08, D01–D09, E01–E04) | Present; D02 package artifacts remain PENDING in the owner register |
+| 37 learner/instructor chapter packages/artifact sets (A01–A08, B01–B08, C01–C08, D01–D09, E01–E04) | Present; D02 limited v0.2 working package is DRAFT-AUTHORIZED; specialist/legal review pending |
 | Platform/CMS integration | NOT STARTED |
 | Publication | NOT STARTED |
 
@@ -63,7 +63,7 @@ A revised outline draft is not formal approval. The live owner register records 
 - [Course A chapter production index](../02-COURSES/COURSE-A-PRECONCEPTION-AND-PREGNANCY/chapters/README.md) — A01–A08 learner manuscripts, instructor keys, source dossiers and separate SVG assets.
 - [Course B chapter production index](../02-COURSES/COURSE-B-BIRTH-TO-SIX/chapters/README.md) — B01–B06 limited working packages and review gates.
 - [Course D Chapter index and production record](../02-COURSES/COURSE-D-ADOLESCENCE-TO-ADULTHOOD/chapters/README.md) — D01–D09 learner packages, instructor keys, source dossiers and eighteen SVG assets; sixteen D01–D07 and D09 diagrams rendered at 1600 × 1120 and visually inspected; D08's two SVGs still require internal render QA; external accessibility/Urdu review pending.
-- [D02 pending-work record](../02-COURSES/COURSE-D-ADOLESCENCE-TO-ADULTHOOD/chapters/CHAPTER-02-PENDING-WORK.md) — official court-copy collation, exact Hanafi source reconciliation, specialist appointments and remaining production gates.
+- [D02 limited draft-work record](../02-COURSES/COURSE-D-ADOLESCENCE-TO-ADULTHOOD/chapters/CHAPTER-02-PENDING-WORK.md) — official court-copy collation, exact Hanafi source reconciliation, specialist appointments and remaining production gates.
 - [D03 learner package](../02-COURSES/COURSE-D-ADOLESCENCE-TO-ADULTHOOD/chapters/CHAPTER-03-REPRODUCTIVE-HEALTH-CONVERSATIONS-PRIVACY-DIGNITY-AND-REFERRAL.md) — Urdu-first communication/referral manuscript, instructor key, preliminary source register and two SVGs; internal render QA complete.
 - [D03 pending-work record](../02-COURSES/COURSE-D-ADOLESCENCE-TO-ADULTHOOD/chapters/CHAPTER-03-PENDING-WORK.md) — official policy PDF collation, local AFHC service verification, specialist reviews and remaining release gates.
 - [D04 learner package](../02-COURSES/COURSE-D-ADOLESCENCE-TO-ADULTHOOD/chapters/CHAPTER-04-ADOLESCENT-DISTRESS-SUPPORTIVE-CONVERSATION-AND-REFERRAL-NAVIGATION.md) — non-diagnostic Urdu-first parent-support/referral manuscript, instructor answer key, preliminary source register and two SVGs; internal render QA complete.
@@ -80,7 +80,7 @@ A revised outline draft is not formal approval. The live owner register records 
 2. Owner reviews each of the 42 proposed outlines and records APPROVED, CHANGES-REQUIRED, HOLD or WITHDRAWN with rationale and date.
 3. Owner appoints qualified reviewers; do not invent or assume names.
 4. After an outline is approved, accept its chapter-specific source plan and complete relevant specialist review before treating the content as approved.
-5. A01–A08, B01–B08, C01–C08, D01, D03–D09 and E01–E04 are current limited owner-authorized exceptions for working-draft preparation only; D02 artifacts remain present but its current owner-decision row is PENDING. Required specialist and editorial reviews remain open. Other chapters remain on hold pending their owner decisions and source-plan gates.
+5. A01–A08, B01–B08, C01–C08, D01–D09 and E01–E04 are current limited owner-authorized exceptions for working-draft preparation only; D02 artifacts remain present but its current owner-decision row is PENDING. Required specialist and editorial reviews remain open. Other chapters remain on hold pending their owner decisions and source-plan gates.
 
 ## Production rule
 
@@ -154,7 +154,7 @@ A01–A08, B01–B08, C01–C08, D01, D03–D09 and E01–E04 have current owner
 - 25 December 2026 — owner directed continuation to Course C Chapter 04 with `nxt` following C03. C04 v0.1 Urdu-first learner manuscript (665 lines), instructor answer key, preliminary source register and two separate SVG assets committed to main. UNICEF Asia-Pacific positive-parenting guidance (2026), UNICEF's 2020 parenting-programme guidance, AAP discipline guidance (policy reaffirmed June 2024) and a 2023/2024 systematic review of family routines were collated with explicit scope limits. Both SVGs rendered at 1600 × 1100 with Inkscape and visually inspected. DOCX/PDF exports, specialist family/parenting/child-development/safeguarding/Urdu review, source verification and publication approval remain pending. C04 is DRAFT-AUTHORIZED only; no source is VERIFIED-FOR-SCOPE.
 
 
-- 25 December 2026 — curriculum owner directed continuation to Course D Chapter 04 after D03. D04 v0.1 Urdu-first learner manuscript, instructor answer key, preliminary source register, pending-work record, chapter README and two SVG assets committed to main. WHO adolescent mental-health fact sheet (2025), WHO/UNICEF caregiver-support facilitator guide (17 November 2026), WHO Helping Adolescents Thrive sources, official Tele-MANAS service information, DGHS/NHM mental-health programmes, MHA ERSS 112 and J&K government service locators were collated for limited claims. Both D04 diagrams were rendered at 1600 × 1120 with Inkscape and visually inspected; no visible clipping or overlap remained. D04 is DRAFT-AUTHORIZED only; full source collation, live local-service checks, specialist appointments, formal outline approval, external Urdu/accessibility review, DOCX/PDF exports, platform integration and publication approval remain pending. No source is VERIFIED-FOR-SCOPE. Live owner-register status for D01–D02 remains PENDING despite their package artifacts being present.
+- 25 December 2026 — curriculum owner directed continuation to Course D Chapter 04 after D03. D04 v0.1 Urdu-first learner manuscript, instructor answer key, preliminary source register, pending-work record, chapter README and two SVG assets committed to main. WHO adolescent mental-health fact sheet (2025), WHO/UNICEF caregiver-support facilitator guide (17 November 2026), WHO Helping Adolescents Thrive sources, official Tele-MANAS service information, DGHS/NHM mental-health programmes, MHA ERSS 112 and J&K government service locators were collated for limited claims. Both D04 diagrams were rendered at 1600 × 1120 with Inkscape and visually inspected; no visible clipping or overlap remained. D04 is DRAFT-AUTHORIZED only; full source collation, live local-service checks, specialist appointments, formal outline approval, external Urdu/accessibility review, DOCX/PDF exports, platform integration and publication approval remain pending. No source is VERIFIED-FOR-SCOPE. Live owner-register status for D01–D02 is DRAFT-AUTHORIZED despite their package artifacts being present.
 
 
 - 25 December 2026 — curriculum owner directed continuation to Course B Chapter 04 following B03. B04 v0.1 Urdu-first learner manuscript, instructor answer key and preliminary source register committed to main. The learner chapter covers evidence-to-practice, observation versus interpretation, communication beyond speech, disability-inclusive interaction design, multilingual context and realistic caregiver capacity. WHO ECD guidance, a 2026 scoping review of 138 studies, UNICEF disability-inclusive parenting/ECD resources and ASHA professional portals were collated with explicit scope limits; ASHA's US-specific legal/service content is not presented as Indian policy, and one NCBI full-text verification limitation is recorded. B04 is DRAFT-AUTHORIZED only; no source is VERIFIED-FOR-SCOPE and no reviewer is appointed. Two SVGs rendered at 1600 × 1120 with Inkscape and visually inspected; the return arrow was refined and both diagrams embedded in the learner manuscript. Early-childhood development, inclusive education, speech-language/occupational-therapy, disability-inclusion, evidence-methods, safeguarding, accessibility and Urdu review, full source verification, DOCX/PDF exports, platform integration, formal outline approval and publication approval remain pending.
