@@ -2,7 +2,7 @@
 
 **School E — Islamic Civilisation, Leadership and the Future** · Permanent course ID E07
 
-This is the E07 course architecture workspace. Initial Urdu-first editorial draft packages now exist for Chapters 01–15; Chapter 16 remains outline-only. These drafts are not scholarly, educational or publication-approved teaching material.
+This is the E07 course architecture workspace. Initial Urdu-first editorial draft packages now exist for Chapters 01–16. These drafts are not scholarly, educational or publication-approved teaching material.
 
 ## Documents
 
@@ -17,7 +17,7 @@ This is the E07 course architecture workspace. Initial Urdu-first editorial draf
 - Core textbook: *Building the Muslim Future: Service, Innovation, Knowledge and Human Development*
 - Planned volumes: 1 · Planned chapters: 16
 - Target age: 16–30 · Prerequisites: School A foundations, B01, D01, D02 and E06
-- Status: **Chapters 01–15 drafted for review; 1 outline remains; no approved manuscripts**
+- Status: **Chapters 01–16 have initial drafts for review; no approved manuscripts**
 
 ## How to write a chapter here
 
@@ -76,3 +76,8 @@ This is the E07 course architecture workspace. Initial Urdu-first editorial draf
 ## Chapter 15 package update
 
 - [Chapter 15 — Evaluating Social Impact](books/VOLUME-01/chapters/CHAPTER-15-README.md) — Urdu-first learner manuscript, separate instructor answer key, preliminary source register, two original SVG assets embedded in Markdown and pending-work checklist. Covers outputs versus outcomes, counterfactual humility and honest failure reporting; feedback loops, participatory evaluation and safe complaints; mid-course evaluation, transparent public reporting and improvement from findings. All source leads remain UNVERIFIED; evaluation-methods, religious, legal, safeguarding, educational, language, visual and publication gates remain open.
+
+
+## Chapter 16 package update
+
+- [Chapter 16 — The Responsibilities of the Next Muslim Generation](books/VOLUME-01/chapters/CHAPTER-16-README.md) — Urdu-first learner manuscript, separate instructor answer key, preliminary source register, two original SVG assets embedded in Markdown and pending-work checklist. Covers the graduate's integrated charge across Schools A–E; the knowledge–action–service triad; a voluntary lifelong builder's covenant; accountable companionship; a revisable ten-year vision; and public commissioning through a build-project presentation. Religious source locators remain UNVERIFIED; scholarly, educational, mentoring, safeguarding, language, visual, accessibility and publication gates remain open.
