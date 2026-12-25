@@ -1,13 +1,13 @@
 # E07 — Pending Work and Review Record
 
-**Status:** limited v0.1 working package; DRAFT-AUTHORIZED only  
+**Status:** v0.2 expanded limited working package; DRAFT-AUTHORIZED only  
 **Outline:** E-OUTLINE v1.1, Chapter 07; formally unapproved  
 **Publication:** HOLD
 
 ## Included in this working package
-- Urdu-first learner teaching unit with central principle, observable outcomes, course boundaries, structured sections, worked comparisons, applied case lab, two learner activities, reusable comparison matrix, self-assessment and glossary.
-- Separate instructor answer key with 115-minute lesson sequence, 90-minute adaptation, outcome/evidence map, model response, common-error guidance, safeguards and 40-point rubric.
-- Preliminary 11-entry source register with claim-to-source map and source-category limits.
+- Urdu-first learner teaching unit with central principle, eight observable outcomes, course boundaries, three additional source-reading cards, three fictional case calibrations, three learner activities, reusable comparison matrix, twelve-question self-assessment and expanded glossary.
+- Separate instructor answer key with 120-minute lesson sequence, 90-minute adaptation, eight-outcome evidence map, three worked model readings, three fictional case calibrations, twelve self-assessment answers, safeguards and 40-point rubric.
+- Preliminary source register with ten external locators plus one internal prerequisite record; v0.2 locator/metadata refresh, corrected Kiddushin 29b:8–9 segments, and claim-to-source map. All external sources remain LOCATED-ONLINE.
 - Two original SVG working diagrams embedded in the learner manuscript and indexed.
 - Course index, course README, owner register, source tracker and dashboard updated for E07.
 
@@ -37,3 +37,12 @@ This chapter does not establish a universal Jewish or Muslim parenting model; do
 
 ## Release gate
 Do not mark E07 approved, final, source-verified or published until primary-text collation, qualified Jewish and Islamic scholarly review, comparative-method appraisal, language/accessibility review and formal owner decisions are recorded.
+
+
+## v0.2 teaching-unit expansion and locator-refresh update — 25 December 2026
+
+The existing limited E07 authorization has been pedagogically expanded in place to v0.2. The learner unit now includes three structured source-reading cards, two additional fictional case calibrations, an evidence-asymmetry activity, an expanded source-to-claim worksheet, eight aligned outcomes, twelve self-assessment questions and a 450–600-word transfer response. The instructor guide now aligns to eight outcomes, a 120-minute lesson sequence, three worked model readings, three case calibrations, answer guidance for all twelve self-assessment questions and the retained 40-point rubric.
+
+The source register received a public locator/metadata refresh dated 25 December 2026. It corrects the Sefaria navigation segments for Kiddushin 29b:8–9, records translation options visible for Deuteronomy 6:4–9, confirms the listed Qur'an/tafsir and Hadith navigation pages, and clarifies the limits of the 2023 and 2025 terminology papers. These checks do not constitute primary-text collation, full-text appraisal or specialist review.
+
+The two existing E07 SVGs remain embedded and unchanged. The prior internal Inkscape render/inspection at 1600 × 1100 remains the available QA record; no fresh render, export review or independent accessibility approval is claimed. All ten external source locators remain LOCATED-ONLINE; no source is VERIFIED-FOR-SCOPE. Formal outline/source-plan approval, Jewish and Islamic specialist review, comparative-method appraisal, language review, external Urdu/RTL/accessibility review, platform integration and publication remain open.
