@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1120" viewBox="0 0 1600 1120" role="img" aria-labelledby="title desc">
+  <title id="title">B04 Accessible Activity Design Map</title>
+  <desc id="desc">Five design lenses for an accessible activity: child's interest, communication, physical and sensory access, language and cultural context, and caregiver capacity.</desc>
+  <rect width="1600" height="1120" fill="#f3f6fa"/>
+  <text x="800" y="82" text-anchor="middle" font-family="Lato, sans-serif" font-size="42" font-weight="700" fill="#16324a">DESIGN AROUND THE CHILD</text>
+  <text x="800" y="138" text-anchor="middle" font-family="Noto Nastaliq Urdu, Noto Naskh Arabic, sans-serif" font-size="34" fill="#315b78" direction="rtl">سرگرمی بچے کے مطابق بنائیں</text>
+  <text x="800" y="183" text-anchor="middle" font-family="Lato, sans-serif" font-size="23" fill="#465a6b">Five lenses for an inclusive, low-pressure interaction</text>
+
+  <g stroke="#ffffff" stroke-width="3">
+    <rect x="35" y="250" width="285" height="485" rx="26" fill="#e2edf5" stroke="#8eafc5"/>
+    <rect x="345" y="250" width="285" height="485" rx="26" fill="#e8f0e9" stroke="#9ab9a1"/>
+    <rect x="655" y="250" width="285" height="485" rx="26" fill="#f5eddf" stroke="#c8b18b"/>
+    <rect x="965" y="250" width="285" height="485" rx="26" fill="#e8f0e9" stroke="#9ab9a1"/>
+    <rect x="1275" y="250" width="290" height="485" rx="26" fill="#e2edf5" stroke="#8eafc5"/>
+  </g>
+  <g font-family="Lato, sans-serif" text-anchor="middle" fill="#16324a" font-size="24" font-weight="700">
+    <text x="177" y="315">01 · INTEREST</text>
+    <text x="487" y="315">02 · COMMUNICATION</text>
+    <text x="797" y="315">03 · ACCESS</text>
+    <text x="1107" y="315">04 · CONTEXT</text>
+    <text x="1420" y="315">05 · CAPACITY</text>
+  </g>
+  <g font-family="Noto Nastaliq Urdu, Noto Naskh Arabic, sans-serif" text-anchor="middle" direction="rtl" fill="#234b64" font-size="31">
+    <text x="177" y="375">بچے کی دلچسپی</text>
+    <text x="487" y="375">ابلاغ کا طریقہ</text>
+    <text x="797" y="375">جسمانی و حسی رسائی</text>
+    <text x="1107" y="375">زبان اور ماحول</text>
+    <text x="1420" y="375">خاندان کی صلاحیت</text>
+  </g>
+  <g font-family="Lato, sans-serif" text-anchor="middle" fill="#40576a" font-size="21">
+    <text x="177" y="450"><tspan x="177" dy="0">Start from what the child</tspan><tspan x="177" dy="32">already notices, chooses</tspan><tspan x="177" dy="32">or enjoys.</tspan></text>
+    <text x="487" y="450"><tspan x="487" dy="0">Speech, gesture, signs,</tspan><tspan x="487" dy="32">objects, pictures and</tspan><tspan x="487" dy="32">AAC may all matter.</tspan></text>
+    <text x="797" y="450"><tspan x="797" dy="0">Reach, positioning, sound,</tspan><tspan x="797" dy="32">light, vision, hearing</tspan><tspan x="797" dy="32">and sensory comfort.</tspan></text>
+    <text x="1107" y="450"><tspan x="1107" dy="0">Home languages, dialects,</tspan><tspan x="1107" dy="32">culture, routines and</tspan><tspan x="1107" dy="32">familiar materials.</tspan></text>
+    <text x="1420" y="450"><tspan x="1420" dy="0">Time, energy, support,</tspan><tspan x="1420" dy="32">cost and a realistic</tspan><tspan x="1420" dy="32">family routine.</tspan></text>
+  </g>
+  <g font-family="Noto Naskh Arabic, sans-serif" text-anchor="middle" fill="#40576a" font-size="24" direction="rtl">
+    <text x="177" y="610">پسند سے آغاز کریں</text>
+    <text x="487" y="610">بولنا لازمی نہیں</text>
+    <text x="797" y="610">رکاوٹ کم کریں</text>
+    <text x="1107" y="610">گھر کے معمولات شامل کریں</text>
+    <text x="1420" y="610">غیر حقیقی بوجھ نہ ڈالیں</text>
+  </g>
+  <g font-family="Lato, sans-serif" text-anchor="middle" fill="#526779" font-size="18">
+    <text x="177" y="665">Choice before instruction</text>
+    <text x="487" y="665">Respect every mode</text>
+    <text x="797" y="665">Adapt, do not label</text>
+    <text x="1107" y="665">Keep all home languages</text>
+    <text x="1420" y="665">No fixed minute rule</text>
+  </g>
+
+  <rect x="90" y="810" width="1420" height="190" rx="28" fill="#16324a"/>
+  <text x="800" y="865" text-anchor="middle" font-family="Lato, sans-serif" font-size="27" font-weight="700" fill="#ffffff">OFFER OPTIONS  →  WAIT  →  ADAPT  →  REVIEW</text>
+  <text x="800" y="925" text-anchor="middle" font-family="Noto Nastaliq Urdu, Noto Naskh Arabic, sans-serif" font-size="34" fill="#ffffff" direction="rtl">اختیارات دیں  ←  انتظار کریں  ←  تبدیلی کریں  ←  جائزہ لیں</text>
+  <text x="800" y="970" text-anchor="middle" font-family="Lato, sans-serif" font-size="20" fill="#dce8f0">An observation guide is not a diagnostic tool. Refer clinical questions to qualified professionals.</text>
+</svg>
