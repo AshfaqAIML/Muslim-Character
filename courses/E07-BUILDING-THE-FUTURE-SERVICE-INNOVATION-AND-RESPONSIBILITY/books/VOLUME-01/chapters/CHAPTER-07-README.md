@@ -48,3 +48,8 @@ Both original SVGs are stored in the dedicated visuals directory and embedded di
 Qualified Hanafi/Ahl-e-Sunnat review of maqasid framing; Hadith/source review; current AI ethics and security research review; accessibility specialist and lived-experience review; privacy/legal review for intended jurisdiction; cybersecurity/engineering review; educational pilot; safeguarding review; Urdu/Arabic proofreading; SVG XML and browser/print RTL render; accessibility inspection; DOCX/PDF production and page QA; LMS/CMS integration; editorial and publication approval.
 
 **No DOCX/PDF, rendered visual QA or LMS/CMS integration is claimed. No manuscript is approved.**
+
+ 
+## First-pass coordinated review — 25 December 2026
+
+The controlling outline, learner manuscript, instructor answer key, source register, pending checklist and both referenced SVG paths were reviewed. All three outline topics, the ethical technology screening framework and the E07 build-project application are substantially covered. D05 and D06 boundaries are retained; Chapters 05 and 06 are treated as upstream inputs rather than repeated instruction. The review record is [Chapter 07 Review and QA](reviews/CHAPTER-07-REVIEW-AND-QA.md). The manuscript remains an unapproved draft; all source entries remain UNVERIFIED. SVG XML validation, rendering and visual inspection were not performed. Religious, technical, legal/privacy, security, accessibility, educational, safeguarding, Urdu, DOCX/PDF, responsive/print, platform and publication gates remain open.
