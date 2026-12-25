@@ -105,7 +105,7 @@ Deuteronomy 6:4–9 میں تعلیم، یاد دہانی اور گھر و رو�
 
 ### دوسرا ماخذ: ربانی بحث
 
-Babylonian Talmud, Kiddushin 29b:1 ایک متعلقہ rabbinic discussion کا locator ہے جس میں والد کے بچوں کو تورات سکھانے کی ذمہ داری زیرِ بحث آتی ہے۔ سابقہ عمومی locator “Kiddushin 29a” کو اس مخصوص بحث کے لیے درست اور زیادہ دقیق locator “Kiddushin 29b:1” سے بدلنا چاہیے۔ مکمل عبارت، Sefaria کی numbering/translation، folio context اور بعد کے فقہی اطلاق کی تصدیق Jewish textual/rabbinic specialist کرے گا۔
+Babylonian Talmud, Kiddushin 29a:10 ایک متعلقہ rabbinic discussion کا locator ہے جس میں والد کے بچوں کو تورات سکھانے کی ذمہ داری زیرِ بحث آتی ہے۔ سابقہ عمومی locator “Kiddushin 29a” کو اس مخصوص بحث کے لیے درست اور زیادہ دقیق locator “Kiddushin 29a:10” سے بدلنا چاہیے۔ مکمل عبارت، Sefaria کی numbering/translation، folio context اور بعد کے فقہی اطلاق کی تصدیق Jewish textual/rabbinic specialist کرے گا۔
 
 ### تیسرا ماخذ: بعد کی commentary
 
@@ -221,3 +221,8 @@ E01 میں اسلامی tarbiyah کی مکمل تعلیم شامل نہیں ہو
 - D08 Chapters 01, 02, 04 and 12 — methodological prerequisites.
 
 **حتمی حیثیت:** یہ pre-production research package ہے، teaching chapter نہیں۔ E01 کی formal outline approval، accepted source plan، نامزد reviewers، زبان/تحقیق کی جانچ اور publication decision ابھی باقی ہیں۔
+
+
+## Locator correction — 25 December 2026
+
+The specific baraita on parental obligations, including teaching Torah and a trade, is located in the current Sefaria presentation at Babylonian Talmud, Kiddushin 29a:10. A previous E01 edit incorrectly changed the locator to 29b:1; this has now been corrected. Full-text collation and Jewish textual/rabbinic review remain outstanding.
