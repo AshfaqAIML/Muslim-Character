@@ -3,23 +3,23 @@
 
 **Last updated:** 25 December 2026  
 **Canonical repository:** AshfaqAIML/Muslim-Character · branch main  
-**Current frontier:** Chapter 10 — Community Institutions and Voluntary Service  
-**Next chapter in syllabus order:** Chapter 11 — Research and Evidence-Based Decision-Making
+**Current frontier:** Chapter 11 — Research and Evidence-Based Decision-Making  
+**Next chapter in syllabus order:** Chapter 12 — Youth Leadership and Mentorship
 
 ## Production status
 
 | Deliverable | Current count | Status |
 |---|---:|---|
 | Official chapter outlines | 16/16 | Preserved; syllabus order unchanged |
-| Initial learner manuscript packages | 10/16 | Chapters 01–10 committed |
-| Separate instructor answer keys | 10/16 | Chapters 01–10 committed |
-| Preliminary source registers | 10/16 | All entries UNVERIFIED |
-| Standalone SVG source assets | 20 | Two per drafted chapter |
+| Initial learner manuscript packages | 11/16 | Chapters 01–11 committed |
+| Separate instructor answer keys | 11/16 | Chapters 01–11 committed |
+| Preliminary source registers | 11/16 | All entries UNVERIFIED |
+| Standalone SVG source assets | 22 | Two per drafted chapter |
 | Approved manuscripts | 0/16 | No approval claimed |
 | DOCX/PDF learner editions | 0 | Not produced |
 | DOCX/PDF instructor editions | 0 | Not produced |
-| Browser/print/assistive visual QA | 0/10 chapters | Pending |
-| Learning-platform integration | 0/10 chapters | Not claimed |
+| Browser/print/assistive visual QA | 0/11 chapters | Pending |
+| Learning-platform integration | 0/11 chapters | Not claimed |
 
 ## Chapter frontier
 
@@ -169,4 +169,4 @@ Source collation; qualified religious/Hadith review; historical and technical ev
 
 ## Updated course-level position — 25 December 2026
 
-E07 now has 10/16 initial Urdu-first learner packages, 10/16 separate instructor answer keys, 10/16 preliminary source registers and 20 standalone SVG source assets. All source-register entries remain UNVERIFIED; approved manuscripts remain 0/16. Learner/instructor DOCX/PDF editions have not been produced. Browser/print/assistive QA and learning-platform integration remain 0/10 chapters. Chapter 11 is next. D-03 and D-04 remain OPEN.
+E07 now has 11/16 initial Urdu-first learner packages, 11/16 separate instructor answer keys, 11/16 preliminary source registers and 22 standalone SVG source assets. All source-register entries remain UNVERIFIED; approved manuscripts remain 0/16. Learner/instructor DOCX/PDF editions have not been produced. Browser/print/assistive QA and learning-platform integration remain 0/11 chapters. Chapter 12 is next. D-03 and D-04 remain OPEN.

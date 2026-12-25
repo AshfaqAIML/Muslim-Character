@@ -2,7 +2,7 @@
 ## Building the Muslim Future: Service, Innovation, Knowledge and Human Development
 
 **Volume status:** One planned core volume · 16 official chapters · D-03 volume allocation remains an owner decision.  
-**Production status:** Chapters 01–10 have initial Urdu-first working packages; Chapters 11–16 remain outline-only. **Approved manuscripts: 0.**
+**Production status:** Chapters 01–11 have initial Urdu-first working packages; Chapters 12–16 remain outline-only. **Approved manuscripts: 0.**
 
 ## Chapter 01 — What Does It Mean to Build the Future?
 
@@ -134,12 +134,25 @@
 
 **Chapter status:** Initial Urdu-first editorial draft; scholarly, waqf/fiqh, legal, governance, volunteer-safeguarding, educational, language, visual, accessibility and publication reviews remain open.
 
-## Chapters 11–16 — Outline-only
+## Chapter 11 — Research and Evidence-Based Decision-Making
+
+- [Chapter package README](CHAPTER-11-README.md)
+- [Learner manuscript](CHAPTER-11-RESEARCH-AND-EVIDENCE-BASED-DECISION-MAKING.md)
+- [Instructor answer key](answer-keys/CHAPTER-11-ANSWER-KEY.md)
+- [Preliminary source register](source-registers/CHAPTER-11-SOURCE-REGISTER.md)
+- [Evidence habit card SVG](visuals/CHAPTER-11-EVIDENCE-HABIT-CARD.svg)
+- [Indicator worksheet SVG](visuals/CHAPTER-11-INDICATOR-WORKSHEET.svg)
+- [Pending-work checklist](pending-work/CHAPTER-11-PENDING-WORK.md)
+- [Controlling chapter outline](../chapter-outlines/CHAPTER-11-OUTLINE.md)
+
+**Chapter status:** Initial Urdu-first editorial draft; religious, M&E/statistical, research-ethics, privacy, educational, safeguarding, language, visual, accessibility and publication reviews remain open.
+
+## Chapters 12–16 — Outline-only
 
 | Chapter | Official title | Status |
 |---:|---|---|
 
-| 11 | Research and Evidence-Based Decision-Making | Outline only |
+
 | 12 | Youth Leadership and Mentorship | Outline only |
 | 13 | Collaboration Across Communities | Outline only |
 | 14 | Building Sustainable Projects | Outline only |

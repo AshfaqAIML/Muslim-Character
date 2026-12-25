@@ -2,7 +2,7 @@
 
 **Book specification and proposed table of contents — v1.0**
 
-**Status: Initial editorial drafts for Chapters 01–10.** The remaining 6 chapters are outline-only. Nothing on this page or in the draft packages has been reviewed or approved by qualified scholars; religious references remain research leads pending verification.
+**Status: Initial editorial drafts for Chapters 01–11.** The remaining 5 chapters are outline-only. Nothing on this page or in the draft packages has been reviewed or approved by qualified scholars; religious references remain research leads pending verification.
 
 ## Book Identity
 
@@ -110,3 +110,8 @@ Chapter 09 has an initial Urdu-first working package: learner manuscript, separa
 ## Production note — Chapter 10 (25 December 2026)
 
 Chapter 10 has an initial Urdu-first working package: learner manuscript, separate instructor answer key, preliminary source register, two original SVGs embedded in Markdown, package README and pending-work checklist. It follows the outline's institutional container, volunteer corps and strengthening strands. All religious and modern source leads remain UNVERIFIED; no waqf/fiqh ruling, legal form, volunteer employment classification or institutional governance approval is claimed. Review and production gates remain open. D-03 and D-04 remain owner decisions.
+
+
+## Production note — Chapter 11 (25 December 2026)
+
+Chapter 11 has an initial Urdu-first working package: learner manuscript, separate instructor answer key, preliminary source register, two original SVGs embedded in Markdown, package README and pending-work checklist. It follows the evidence habit, M&E and instrumented-project strands. All references remain UNVERIFIED; no statistical certification, causal attribution, research-ethics approval or religious ruling is claimed. Review and production gates remain open. D-03 and D-04 remain owner decisions.

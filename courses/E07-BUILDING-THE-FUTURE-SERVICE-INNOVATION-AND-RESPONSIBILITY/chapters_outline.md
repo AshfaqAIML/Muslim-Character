@@ -56,7 +56,7 @@
 | Prerequisites | School A foundations, B01, D01, D02 and E06 |
 | Primary discipline | Leadership, social development and applied ethics |
 | Primary explanatory language | Urdu (Arabic for verified revealed texts; English supplementary) |
-| Current production state | Initial Urdu-first draft packages for Chapters 01–10; Chapters 11–16 outline-only; 0 approved manuscripts |
+| Current production state | Initial Urdu-first draft packages for Chapters 01–11; Chapters 12–16 outline-only; 0 approved manuscripts |
 
 ### Course description (Master Curriculum Catalogue, verbatim)
 
@@ -237,7 +237,7 @@ Why it belongs here: the chapter carries its part's purpose — why the future m
 - Volume assignment: Volume I — Complete single-volume core textbook (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 1 — Vision and Foundations for the Future (mid-part chapter; proposed grouping, decision D-04 open).
 - Target learner: 16–30.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial Urdu-first editorial working package — committed 25 December 2026.
 
 **Educational purpose**
 
@@ -724,7 +724,7 @@ Why it belongs here: the chapter carries its part's purpose — knowledge, innov
 - Chapter-specific preliminary source register (repository reference-record template); every lead marked `UNVERIFIED` until checked.
 - Two original non-depicting SVG visuals as specified above (the existing production standard; 0 committed for this course so far).
 - Cross-references to preserve: E06 (Leadership and the future).
-- Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
+- Current production state: initial learner manuscript, instructor answer key, preliminary source register, README, pending-work checklist and two SVG source assets committed; all source, scholarly, M&E/statistical, research-ethics, educational, safeguarding, language, visual, accessibility and publication reviews remain open.
 
 ---
 
@@ -1681,3 +1681,8 @@ Initial Urdu-first editorial package committed in the E07 workspace. It follows 
 ### E07 Chapter 10 — Community Institutions and Voluntary Service (25 December 2026)
 
 Initial Urdu-first editorial package committed in the E07 workspace. It follows the official container, volunteer corps and institutional strengthening strands: institutions outliving founders; distinct waqf and association concepts; non-linear institutional life-cycle stages; skills-based volunteer matching, care, development and recognition without burnout; institutional strength diagnosis; a one-contribution commitment; and succession/documentation. The learner manuscript embeds two original SVGs; separate instructor key, preliminary source register, package README and pending-work checklist are included. All religious and modern source leads remain UNVERIFIED. No waqf ruling, organisational legal advice, employment classification, volunteer safeguarding certification or governance approval is claimed. Browser/print/assistive visual QA, DOCX/PDF production and LMS/CMS integration remain open. E07 is now 10/16 initial packages, 6 outline-only, 20 SVG source assets and 0 approved manuscripts; Chapter 11 — Research and Evidence-Based Decision-Making — is next. D-03/D-04 remain open.
+
+
+### E07 Chapter 11 — Research and Evidence-Based Decision-Making (25 December 2026)
+
+Initial Urdu-first editorial package committed in the E07 workspace. It follows the official evidence habit, monitoring/evaluation and instrumented project strands: decision logs, benchmark research and shura of knowledge; pre-defined indicators, proportionate data collection and regular learning reviews; project dashboard, baseline and honest reporting. The learner manuscript embeds two original SVGs; a separate instructor key, preliminary source register, package README and pending-work checklist are included. Modern research leads include OECD results frameworks and evaluation criteria, the World Bank results-based M&E handbook, USAID ADS 201 and UNICEF evidence ethics material; all entries remain UNVERIFIED pending full source collation and human review. No causal attribution, statistical certification, research-ethics approval or religious ruling is claimed. DOCX/PDF, browser/print/assistive QA and LMS/CMS integration remain open. E07 is now 11/16 initial packages, 5 outline-only, 22 SVG source assets and 0 approved manuscripts; Chapter 12 — Youth Leadership and Mentorship — is next. D-03/D-04 remain open.
