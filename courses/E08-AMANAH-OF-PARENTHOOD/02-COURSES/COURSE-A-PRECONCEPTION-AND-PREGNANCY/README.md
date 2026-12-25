@@ -5,7 +5,7 @@
 **Proposed size:** 8 chapters · approximately 22 guided hours (planning estimate only).  
 **Outline revision:** A-OUTLINE v1.1.  
 **Status:** revised outline draft; curriculum-owner and specialist approval pending.  
-**Manuscript status:** A01, A02, A03, A04 and A05 working drafts v0.1 prepared under limited owner directions; other chapter manuscripts not started. Specialist and publication review remain pending.
+**Manuscript status:** A01–A08 v0.1 working drafts prepared under limited owner directions; formal outline, source verification, specialist and publication reviews remain pending.
 
 ## Purpose
 
@@ -50,4 +50,4 @@ Required specialist review includes obstetrics/midwifery, reproductive health, p
 
 ## Production gate
 
-A-OUTLINE v1.1 remains formally unapproved. The curriculum owner's instructions authorise limited A01, A02, A03, A04 and A05 working drafts only; they do not constitute formal outline approval, source-plan acceptance, reviewer appointment, scholarly sign-off or publication permission. Their manuscripts, instructor keys and two SVGs each are working deliverables with all human review gates open. A03 has a preliminary source dossier and 16-page DOCX/PDF review exports; A04 and A05 each have preliminary source dossiers and 18-page DOCX/PDF review exports. A05's PDF page images and DOCX pages were visually inspected; its DOCX accessibility audit reported zero findings. All human review gates remain open. No other chapter has started.
+A-OUTLINE v1.1 remains formally unapproved. Specific owner directions authorise limited A01–A08 v0.1 working drafts only; they do not constitute formal outline approval, source-plan acceptance, reviewer appointment, scholarly or clinical sign-off, or publication permission. All eight packages have learner manuscripts, instructor answer keys, preliminary source dossiers and two SVG source assets each. A01–A05 have historic DOCX/PDF convenience-export records, with A05's earlier exports stale after later manuscript corrections; A06–A08 have no DOCX/PDF review exports in this pass. A08's two diagrams were rendered at 1600 × 1120 and visually inspected after a filter-rendering and Urdu-alignment correction. Claim-level source verification, qualified clinical and family-systems review, perinatal mental-health review, safeguarding, accessibility, Urdu review, platform integration and publication approval remain open. No source in A08 is marked VERIFIED-FOR-SCOPE. Do not use any working draft as unsupervised clinical, legal or religious advice.
