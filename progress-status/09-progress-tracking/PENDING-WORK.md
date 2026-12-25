@@ -3951,3 +3951,12 @@ Initial Urdu-first seven-file working package committed on 25 December 2026.
 **Review and production gates still open:** Selected printed Mushaf, Urdu translation and tafsir collation; original historical reports, Duri and other institutional histories; barīd scholarship and papyri; hisba texts and inscriptions; Umar-era appointment and dismissal reports; al-Mawardi and Abu Yusuf editions; qualified Qur'an/tafsir, Hadith where later added, early Islamic institutional history, Abbasid administration, Hanafi/Ahl-e-Sunnat and governance review; educational review; Urdu proofreading; safeguarding/privacy; SVG browser RTL/mobile/print/accessibility checks; editorial and publication approval. No DOCX/PDF or website/CMS integration has been performed.
 
 **E06 repository baseline after Chapter 08:** 7/16 learner manuscripts; 7/16 instructor keys; 7/16 preliminary source registers; 14 SVG working assets; 0 approved manuscripts. Chapter 01 remains outside the count until its previously reported package is integrated and read back from main. D-03 and D-04 remain curriculum-owner decisions.
+
+
+# YE-01 — Chapter 01 v0.2 editorial refinement — 25 December 2026
+
+Chapter 01 — **اللہ تعالیٰ کون ہیں؟** — has been refined in place from its existing first editorial draft to v0.2. The Urdu-first learner manuscript and separate answer key are aligned; two original non-depictive SVG teaching aids are committed and embedded. The refinement clarifies the boundary with Chapter 02 (creation) and Chapter 03 (Tawhid), distinguishes prescribed worship from other good deeds, marks the Hadith passage as a child-friendly summary, makes personal reflection optional/private, and adapts the gratitude task for diverse learner circumstances.
+
+Both SVGs were parsed and rendered at 1600 × 1100 with Inkscape and internally visually inspected. This does not replace independent Urdu/RTL, screen-reader or accessibility review.
+
+**Status remains draft only.** The 12-chapter sequence is still a working editorial proposal. Qur'anic text and Urdu translation still require printed Mushaf/Kanz-ul-Iman collation; Hadith text, edition and grading require the full register and qualified Hadith review; Aqeedah wording, Urdu copy-edit, child educational suitability, safeguarding, accessibility and final publication gates remain open. No source is VERIFIED and no scholarly approval is claimed.
