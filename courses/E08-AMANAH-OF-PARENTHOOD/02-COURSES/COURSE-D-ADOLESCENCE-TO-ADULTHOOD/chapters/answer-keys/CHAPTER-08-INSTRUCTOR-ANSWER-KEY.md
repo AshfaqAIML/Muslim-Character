@@ -2,7 +2,7 @@
 
 **Chapter:** Adolescent Digital Autonomy: Privacy, AI Content and Family Agreements  
 **Urdu:** نوجوان کی ڈیجیٹل خودمختاری: رازداری، مصنوعی ذہانت کا مواد اور خاندانی معاہدے  
-**Version:** 0.1 — limited owner-directed working draft  
+**Version:** 0.2 — Course D teaching-unit retrofit  
 **Status:** DRAFT-AUTHORIZED for D08 only; not a legal, cyber-investigation or AI-forensics qualification.
 
 ## 1. Purpose
@@ -126,6 +126,142 @@ Before release:
 - review the chapter's privacy/consent language against current law;
 - conduct safeguarding review of all scenarios;
 - verify Urdu RTL shaping, SVG accessibility and exported DOCX/PDF.
+
+
+## 7A. Facilitator preparation and learning environment
+
+Before the session:
+
+- Read the learner chapter and the full D08 source register. Confirm that no live platform feature, local contact or legal statement is being presented without a dated check.
+- Prepare only fictional materials: one generic AI-generated-content claim, one made-up platform privacy statement, one classroom assignment scenario and one family profile. Do not use screenshots from real children or participants.
+- Provide printed/digital blank copies of the Platform/AI Claim Audit Card, Digital Autonomy Agreement and Family Review Record.
+- Ensure the room has a private, non-judgmental way for a learner to pause or leave an activity. Do not ask why.
+- Tell learners that the session is educational. It is not a cyber-forensics course, legal clinic, counselling service or safeguarding investigation.
+- Identify the institution's current safeguarding lead and emergency process before the session. Do not improvise an unverified telephone number during a disclosure.
+
+Opening script:
+
+“آج ہم کسی حقیقی بچے، اکاؤنٹ یا تصویر کی جانچ نہیں کریں گے۔ ہم فرضی مثالوں پر سیکھیں گے کہ دعویٰ کیسے verify کیا جاتا ہے، privacy کیسے محفوظ رہتی ہے، اور گھر میں ایسا معاہدہ کیسے بنتا ہے جس میں نوجوان کی آواز اور محفوظ مدد شامل ہو۔ اگر کوئی ذاتی معاملہ ذہن میں آئے تو اسے کلاس میں بتانا ضروری نہیں۔”
+
+## 7B. Detailed case answer keys
+
+### Case 4 — Platform safety feature rumour
+
+**Task:** A parent group claims that a recent update removed every parental safety control.
+
+**Expected reasoning sequence:**
+1. Convert the rumour into a specific claim: which control, in which product, in which country/account and on what date?
+2. Locate the official help page or release note, not merely a video repost.
+3. Record the page update date and current access date.
+4. Identify age, region, account type, operating system and product version if the page says they matter.
+5. Separate what the company documents from claims about effectiveness.
+6. Seek independent corroboration where the claim is consequential.
+7. Report “unverified” if evidence is insufficient. Do not seize a device or activate covert surveillance on the strength of a rumour.
+
+**Model conclusion:** “The message does not establish that all controls have disappeared. We need the current official documentation for this product, country, account and version. Until that check is complete, we should not change the family agreement.”
+
+### Case 5 — AI-assisted assignment
+
+**Task:** A teenager wants to submit AI-generated text as entirely their own.
+
+**Expected reasoning sequence:** Read the school's or awarding body's current academic-integrity policy; ask what forms of support are permitted; distinguish brainstorming, translation, grammar feedback, outlining and generated prose; verify every factual claim and citation; require the learner to understand and be able to explain the submitted work; disclose assistance wherever the applicable policy requires it.
+
+**Model conclusion:** “The correct answer depends on the institution's current rules. The family should help the learner understand and comply with that policy rather than inventing a universal rule.”
+
+### Case 6 — AI companion as the only confidant
+
+**Task:** A fictional young person says they no longer speak to humans about distress and rely only on a chatbot.
+
+**Expected reasoning sequence:** Listen without ridicule; ask open questions about what feels helpful and what feels difficult; consider observed changes in sleep, school, relationships or daily life without diagnosing; keep a real trusted adult available; seek qualified mental-health or safeguarding support when indicated; address immediate safety first. Do not use forced access to every private conversation as the default response.
+
+**Model conclusion:** “The young person's statement deserves respectful attention. The aim is not to shame them for using a tool; it is to restore safe human support and check whether the situation needs professional help.”
+
+## 7C. Two practical activities — facilitation and answer key
+
+### Activity 1 — Platform/AI Claim Audit Lab (25 minutes)
+
+**Materials:** fictional claim cards and the blank audit card only.
+
+**Sequence:** 3 minutes to define the claim; 5 minutes to identify the official source needed; 5 minutes to identify date, country, age and version; 5 minutes to identify independent corroboration; 4 minutes to state unknowns; 3 minutes for group explanation.
+
+**Expected submission:** one completed audit card with a cautious decision, evidence trail and explicit unknowns.
+
+**Strong work:** identifies the original source, scope and date; distinguishes company statements from independent evidence; uses “unverified” where appropriate; does not overstate a detector or a signature; gives a safe practical next step.
+
+**Weak work:** relies on forwarded screenshots, omits country/version/date, treats a policy as legal advice, or claims certainty from an AI-detector score.
+
+### Activity 2 — Family Digital Autonomy Agreement Workshop (30 minutes)
+
+**Materials:** fictional family profile, agreement worksheet and review record.
+
+**Sequence:** 5 minutes for the young person's stated priorities; 8 minutes for privacy, image/voice consent and AI-use boundaries; 7 minutes for transparent oversight; 5 minutes for help-seeking and mistake-repair clauses; 5 minutes for review timing and presentation.
+
+**Expected submission:** a one-page agreement with named purpose, youth voice, data boundaries, consent, school/work integrity, transparent oversight, a trusted help route, non-punitive repair steps and a review date.
+
+**Strong work:** rules apply to adults as well as young people; oversight is purpose-limited and reviewable; a mistake can be reported without automatic humiliation; accessibility and reasonable adaptations are included.
+
+**Weak work:** demands passwords as a routine condition, requires secret reading of every conversation, assumes one fixed screen-time rule suits everyone, excludes the young person's voice, or promises that the agreement prevents all harm.
+
+## 7D. Short model dialogue
+
+**Parent:** “I saw a claim that this app keeps no personal data. I do not know whether that is accurate for your account or our country. Shall we check the official privacy page together?”
+
+**Young person:** “I don't want you reading all my chats.”
+
+**Parent:** “I am not asking to read every conversation. Let's identify the specific safety question. We can agree what information is private, which safety settings we review together, and when we revisit the agreement.”
+
+**Young person:** “What if I make a mistake?”
+
+**Parent:** “Tell me early. We will first understand what happened and what help is needed. We will not share your private content or shame you.”
+
+The dialogue is an educational model, not a script to impose in unsafe or coercive family situations. Where parent contact is unsafe, use the appropriate safeguarding route.
+
+## 7E. Dated law and policy teaching note
+
+The instructor should distinguish the DPDP Act text from commencement notifications. Under G.S.R. 843(E), dated 13 November 2025, Section 9 is within the group of provisions appointed to commence 18 months after publication; that scheduled date is 13 May 2027. On the chapter's snapshot date, 25 December 2026, it should not be taught as already commenced under that notification. The Act's commencement is staggered, and the snapshot is not a conclusion that no other privacy law or duty applies.
+
+The DPDP Rules, 2025, G.S.R. 846(E), also have staggered commencement. Rules 1, 2 and 17–21 commenced on publication; Rule 4 is appointed after one year; Rules 3, 5–16, 22 and 23 after 18 months. Do not say that all Rules took effect together.
+
+The NCPCR social-media/gaming document is explicitly marked “Draft for Public Consultation”; the Government's public communication invited comments up to 20 January 2027. It is a draft at the snapshot date, not a final rule. The instructor must recheck its status after the consultation period before any later delivery.
+
+Do not interpret the legal effect of the draft, apply a statute to a family or give legal advice. Use these facts only to teach source classification and date checking; refer legal questions to a qualified India/J&K legal professional.
+
+## 7F. Reporting-route precision
+
+- The National Cyber Crime Reporting Portal lists different complaint categories, including women/children-related crime, financial fraud and other cybercrime. Check the live portal before teaching or use.
+- 1930 is specifically associated with financial cyber fraud; do not call it a universal cyberbullying, deepfake or online-harm helpline.
+- For immediate danger, use the current emergency response route (112 in India) or local police. Do not use a non-emergency portal as a substitute for urgent help.
+- Never ask a learner to download, save, forward, inspect or display sexualised/exploitative content involving a minor. Stop the activity and follow the current safeguarding process.
+
+## 7G. Analytic rubric — performance descriptors
+
+The existing eight criteria remain five points each (40 total). Apply the descriptors consistently:
+
+| Score | Descriptor |
+|---:|---|
+| 5 | Accurate, independent and complete; makes limits and uncertainty explicit; protects dignity and privacy. |
+| 4 | Accurate and safe with one minor omission that does not change the decision. |
+| 3 | Mostly sound but needs a clear correction or additional evidence. |
+| 2 | Significant gap in source quality, participation, proportionality or safe response. |
+| 1 | Major misunderstanding; the work cannot be used without guided reconstruction. |
+| 0 | Unsafe or materially incorrect response, or no evidence supplied. |
+
+**Critical-fail override:** a learner who recommends circulation of exploitative material, amateur investigation or confrontation, routine covert surveillance, victim-blaming, or an unlawful/unsupported legal claim must correct that error before the unit can be marked competent. A high numerical score does not cancel a critical error.
+
+## 7H. Common misconceptions to correct
+
+- “A realistic video is authentic.” Appearance alone is not enough.
+- “A detector says 98%, so the person is guilty.” Detector output is not proof of authorship or intent.
+- “Content Credentials prove the event happened.” Credentials can support provenance; they do not judge the truth of the depicted event.
+- “A policy page is a law.” Platform terms, statutes, regulator notices and consultation drafts are different source types.
+- “If Section 9 is not yet commenced, children have no privacy.” That is an invalid legal inference; other protections and duties may apply.
+- “A family agreement guarantees safety.” It is a learning and communication tool, not a guarantee.
+- “A young person who reports harm has done something wrong.” Reporting should be met first with calm, protection and help.
+
+## 7I. Follow-up and transfer
+
+At the end of the session, learners should choose one fictional or general family rule to review (not disclose a private incident). At 4–6 weeks, they can use the Family Review Record to ask whether the agreement is understandable, fair, accessible and trusted. A new platform, account, feature, school policy or family circumstance is a reason to recheck the relevant claim and review the agreement—not to assume that an old screenshot remains current.
+
 
 ## 12. Instructor guide status
 
