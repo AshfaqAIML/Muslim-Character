@@ -4,7 +4,7 @@
 **Outline revision:** C-OUTLINE v1.1  
 **State:** REVISED OUTLINE DRAFT — CURRICULUM-OWNER AND SPECIALIST REVIEW REQUIRED  
 **Chapter count:** 8 (sequence retained; scopes and assessments revised)  
-**Production gate:** HOLD for C04–C08. C01–C03 have chapter-specific `DRAFT-AUTHORIZED` working-draft exceptions only; this does not approve C-OUTLINE v1.1 or permit publication.
+**Production gate:** HOLD for C05–C08. C01–C04 have chapter-specific `DRAFT-AUTHORIZED` working-draft exceptions only; this does not approve C-OUTLINE v1.1 or permit publication.
 
 > **Revision purpose:** Convert Course C from another general middle-childhood parenting guide into an applied school-age family-support and decision-making laboratory. C03 and C05 remain the owners of foundational child development, Islamic parenting, faith/character, discipline, peer relationships, digital risk, responsibility and safeguarding; C04 remains the owner of foundational parental roles and shared educational responsibility. This revision follows the [E08 overlap audit](../../09-PROGRESS-TRACKING/OVERLAP-AUDIT.md) and is a proposed editorial revision, not an approval decision.
 
@@ -295,3 +295,10 @@ This does not approve C-OUTLINE v1.1, the wider Course C architecture, any legal
 ## Production update — C03, 25 December 2026
 
 C03 v0.1 working package has been committed to `main` following the chapter-specific owner direction. The package includes the Urdu-first learner manuscript, instructor answer key, preliminary source register and two SVG diagrams. Both diagrams were rendered at 1600 × 1100 with Inkscape and visually inspected; one footer contrast issue in the action-log diagram was corrected and re-rendered. The source dossier collates current Ministry of Education/PIB releases on SMC Guidelines 2026 and special-educator availability, NCF-SE 2023 family engagement guidance, UNICEF inclusive-education resources and parent-teacher conference research. The NCF-SE PDF page-image screenshot could not be obtained in this research pass; the limitation is recorded in the source register. DOCX/PDF exports, State/UT and school-type applicability checks, specialist school/inclusion/educational-psychology/policy/safeguarding/Urdu review, platform integration and publication approval remain pending. C03 is DRAFT-AUTHORIZED only; no source is marked VERIFIED-FOR-SCOPE.
+
+
+## Owner decision addendum — C04, 25 December 2026
+
+The curriculum owner directed `nxt` following the completed C03 working package. This direction is recorded as `DRAFT-AUTHORIZED` for C04 only and permits source collation plus preparation of the working learner manuscript, instructor key, preliminary source register and draft visual assets for *Family Routine Improvement: Boundaries, Repair and Consistent Follow-Through*.
+
+This does not approve C-OUTLINE v1.1, the wider Course C architecture, any religious interpretation, the source plan, reviewer appointments or publication. The chapter remains an implementation and review laboratory; it must not introduce a second discipline theory, punishment catalogue, humiliation, corporal punishment, deprivation of basic needs, forced apology, behaviour diagnosis or therapy plan. Qualified family/parenting, child-development, safeguarding and Urdu review remain required; a qualified Hanafi/Ahl-e-Sunnat scholar must review any specific religious claims.
