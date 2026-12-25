@@ -41,7 +41,7 @@ Both key questions are addressed. The prescribed practical application—apply a
 
 ## Cross-course boundaries
 - **D06 — Contemporary Ethical Questions: Technology, Environment and Human Life** owns advanced contemporary environmental ethical analysis and applied-fiqh questions. E07 applies relevant learning through forward-looking service, community action and a preliminary project screen.
-- D06's architecture is planned and does not provide an approved chapter manuscript to cite.
+- D06 has 15 initial working chapter packages, but none is approved; do not treat a D06 draft as a verified scholarly source.
 - The E07 screen is not a replacement for D06's deeper ethical analysis, qualified Hanafi/Ahl-e-Sunnat scholarship, local environmental law, scientific assessment or engineering review.
 - The chapter's focus on future generations and community responsibility should not become a duplicate full course on climate science, environmental jurisprudence or engineering.
 
@@ -69,4 +69,4 @@ Source text, root dimensions, title/description metadata, main labels and relati
 11. LMS/CMS integration, independent editorial review and publication sign-off.
 12. D-03 volume allocation and D-04 Parts grouping remain curriculum-owner decisions.
 
-**Final disposition:** Chapter 09 substantially follows the controlling outline and is a coherent initial teaching package. Clarify its D06 boundary and add escalation guidance before later approval. It remains an unapproved editorial draft; no religious, scientific, legal, educational, technical or publication approval is represented.
+**Final disposition:** Chapter 09 substantially follows the controlling outline and is a coherent initial teaching package. Its D06 boundary is now explicit in the learner manuscript and package README; add escalation guidance and complete the open evidence/review gates before any approval. It remains an unapproved editorial draft; no religious, scientific, legal, educational, technical or publication approval is represented.
