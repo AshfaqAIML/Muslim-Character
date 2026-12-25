@@ -2,7 +2,7 @@
 
 **Course:** E — Jewish Chinuch: A Comparative Study  
 **Outline:** E-OUTLINE v1.1  
-**Working packages:** E01–E03 v0.2; E04–E08 v0.1 limited teaching-unit packages  
+**Working packages:** E01–E03 and E05 v0.2; E04 and E06–E08 v0.1 limited teaching-unit packages  
 **Formal outline approvals:** 0/8  
 **Publication approvals:** 0
 
@@ -49,7 +49,7 @@ Both E03 SVGs were rendered at 1600 × 1100 with Inkscape and visually inspected
 
 ## Course E chapter development standard
 
-All E chapters follow [CHAPTER-DEVELOPMENT-STANDARD.md](../CHAPTER-DEVELOPMENT-STANDARD.md), modelled on Course C learner/instructor architecture. E01, E02 and E03 are v0.2 expanded teaching units. E04–E08 were required to use the standard from their first full drafts; the consolidated audit records the remaining E05 depth, SVG-embedding and render-QA work.
+All E chapters follow [CHAPTER-DEVELOPMENT-STANDARD.md](../CHAPTER-DEVELOPMENT-STANDARD.md), modelled on Course C learner/instructor architecture. E01, E02, E03 and E05 are v0.2 expanded teaching units. E04–E08 were required to use the standard from their first full drafts; the consolidated audit records E05's completed depth retrofit, E04/E05 visual embeds, E05/E06 internal render QA and the remaining E08 visual embeds.
 
 ## Production rules
 
