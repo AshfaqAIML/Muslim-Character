@@ -5,7 +5,7 @@
 **Proposed size:** 10 chapters · approximately 28 guided hours (planning estimate only).  
 **Outline revision:** D-OUTLINE v1.1.  
 **Status:** revised outline draft; curriculum-owner and specialist approval pending.  
-**Manuscript status:** D01–D09 package artifacts present; D03–D09 are DRAFT-AUTHORIZED; D01–D02 remain PENDING in the owner register. D07 is v0.2 pedagogically expanded; D08–D09 are v0.1. D10 remains not started.
+**Manuscript status:** D01–D09 package artifacts present; D01 and D03–D09 are DRAFT-AUTHORIZED working drafts; D02 remains PENDING in the owner register. D01 and D07 are v0.2 teaching-unit packages; D08–D09 are v0.1. D10 remains PENDING.
 
 ## Purpose
 
@@ -50,7 +50,7 @@ See the [E08 cross-course overlap audit](../../09-PROGRESS-TRACKING/OVERLAP-AUDI
 | 09 | [Learner manuscript](chapters/CHAPTER-09-SUPPORTED-DECISION-MAKING-AUTONOMY-MONEY-AND-FAMILY-RISK.md) · [Instructor key](chapters/answer-keys/CHAPTER-09-INSTRUCTOR-ANSWER-KEY.md) · [Source register](chapters/source-registers/CHAPTER-09-SOURCE-REGISTER.md) · [Pending work](chapters/CHAPTER-09-PENDING-WORK.md) · [Two SVGs](chapters/visuals/) | v0.1 DRAFT-AUTHORIZED; both SVGs rendered at 1600 × 1120 and visually inspected; legal, financial-capability, disability, safeguarding, Urdu/accessibility review pending |
 | 10 | No learner package | Not started; PENDING owner decision |
 
-The D01 working-draft direction is not formal approval of D-OUTLINE v1.1. It does not appoint reviewers, verify the sources, or authorise platform publication.
+The D01 working-draft direction now covers a v0.2 pedagogical retrofit to the Course D Chapter Development and Teaching Standard. It is not formal approval of D-OUTLINE v1.1, does not appoint reviewers or verify sources, and does not authorise platform publication.
 
 ## Chapter production status
 
