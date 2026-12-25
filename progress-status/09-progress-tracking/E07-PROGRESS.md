@@ -18,7 +18,7 @@
 | Approved manuscripts | 0/16 | No approval claimed |
 | DOCX/PDF learner editions | 0 | Not produced |
 | DOCX/PDF instructor editions | 0 | Not produced |
-| Browser/print/assistive visual QA | 0/14 chapters | Native-size static SVG checks recorded for Chapters 12–13 only; Chapter 14 render check pending; browser/print/assistive QA pending |
+| Browser/print/assistive visual QA | 0/14 chapters | Native-size static SVG checks recorded for Chapters 12–14; responsive browser/print/assistive QA pending |
 | Learning-platform integration | 0/14 chapters | Not claimed |
 
 ## Chapter frontier
@@ -195,7 +195,7 @@
 - **Source register:** [Preliminary source register](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/source-registers/CHAPTER-14-SOURCE-REGISTER.md)
 - **Visuals:** [Sustainability triangle](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/visuals/CHAPTER-14-SUSTAINABILITY-TRIANGLE.svg) · [Stress-test worksheet](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/visuals/CHAPTER-14-STRESS-TEST-WORKSHEET.svg)
 - **Pending work:** [Review and production checklist](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/pending-work/CHAPTER-14-PENDING-WORK.md)
-- **Read-back:** Pending; do not treat this package as verified until all files are fetched from main and both SVGs are parsed/rendered and visually inspected.
+- **Read-back:** The learner manuscript, package README, instructor key, source register, pending checklist, both SVGs, volume index, course README, architecture and tracker were fetched from main. Both SVGs passed XML parsing, were rendered at native canvas size with Inkscape and visually inspected. The first render exposed a subtitle collision in the sustainability triangle and mixed-direction numbering in the stress-test headings; both were corrected and rerendered. This is a static native-size check, not responsive browser, print or assistive-technology approval.
 - **Review:** Religious source locators and modern research leads remain UNVERIFIED. No financial, legal, accounting, Shariah or regulatory approval is claimed. Specialist, educational, safeguarding, Urdu, browser/print, accessibility, DOCX/PDF and LMS/CMS gates remain open.
 
 ### Chapters 15–16
@@ -226,4 +226,4 @@ E07 now has 13/16 initial Urdu-first learner packages, 13/16 separate instructor
 
 ## Updated course-level position — 25 December 2026
 
-E07 now has 14/16 initial Urdu-first learner packages, 14/16 separate instructor answer keys, 14/16 preliminary source registers and 28 standalone SVG source assets. All source-register entries remain UNVERIFIED; approved manuscripts remain 0/16. Learner/instructor DOCX/PDF editions have not been produced. Native-size static SVG render checks are recorded for Chapters 12–13 only; Chapter 14 visual QA is pending. Responsive browser/print/assistive QA and learning-platform integration remain open for all 14 draft packages. Chapter 15 is next. D-03 and D-04 remain OPEN.
+E07 now has 14/16 initial Urdu-first learner packages, 14/16 separate instructor answer keys, 14/16 preliminary source registers and 28 standalone SVG source assets. All source-register entries remain UNVERIFIED; approved manuscripts remain 0/16. Learner/instructor DOCX/PDF editions have not been produced. Native-size static SVG render checks are recorded for Chapters 12–14; responsive browser/print/assistive QA remains open. Responsive browser/print/assistive QA and learning-platform integration remain open for all 14 draft packages. Chapter 15 is next. D-03 and D-04 remain OPEN.
