@@ -12,7 +12,7 @@
 </style></defs>
 <rect class="bg" width="1600" height="1120"/><rect class="navy" width="1600" height="150"/>
 <text class="h1" x="800" y="72">مالی اور خاندانی خطرے کا نقشہ</text>
-<text class="sub" x="800" y="118">ادائیگی یا commitment سے پہلے — معلومات، اختیار اور حفاظت کی جانچ</text>
+<text class="sub" x="800" y="118">ادائیگی یا ذمہ داری قبول کرنے سے پہلے — معلومات اور حفاظت کی جانچ</text>
 <g>
 <rect class="card" x="65" y="205" width="700" height="205" rx="22"/>
 <circle class="num" cx="705" cy="245" r="27"/><text class="nt" x="705" y="253">1</text>
@@ -21,7 +21,7 @@
 <rect class="card" x="835" y="205" width="700" height="205" rx="22"/>
 <circle class="num" cx="1475" cy="245" r="27"/><text class="nt" x="1475" y="253">2</text>
 <text class="head" x="1435" y="300">مکمل خرچ اور ذمہ داری</text>
-<text class="body" x="1435" y="345">فیس، charges، قسط، وقت، refund اور دیر سے ادائیگی کا اثر؟</text>
+<text class="body" x="1435" y="345">فیس، اضافی اخراجات، قسط، واپسی اور دیر سے ادائیگی کا اثر؟</text>
 <rect class="card" x="65" y="455" width="700" height="205" rx="22"/>
 <circle class="num" cx="705" cy="495" r="27"/><text class="nt" x="705" y="503">3</text>
 <text class="head" x="665" y="550">دباؤ اور بڑے وعدے</text>
@@ -29,16 +29,16 @@
 <rect class="card" x="835" y="455" width="700" height="205" rx="22"/>
 <circle class="num" cx="1475" cy="495" r="27"/><text class="nt" x="1475" y="503">4</text>
 <text class="head" x="1435" y="550">مفادات کا ٹکراؤ</text>
-<text class="body" x="1435" y="595">کیا مددگار کو خود کوئی مالی یا ذاتی فائدہ ہو سکتا ہے؟</text>
+<text class="body" x="1435" y="595">کیا مددگار کو خود کوئی مالی یا ذاتی فائدہ پہنچ سکتا ہے؟</text>
 <rect class="card" x="65" y="705" width="700" height="205" rx="22"/>
 <circle class="num" cx="705" cy="745" r="27"/><text class="nt" x="705" y="753">5</text>
 <text class="head" x="665" y="800">رازداری اور اختیار کا احترام</text>
-<text class="body" x="665" y="845">کیا password، PIN، OTP یا غیر ضروری معلومات مانگی جا رہی ہیں؟</text>
+<text class="body" x="665" y="845">کیا خفیہ رمز، یک وقتی کوڈ یا غیر ضروری معلومات مانگی جا رہی ہیں؟</text>
 <rect class="card" x="835" y="705" width="700" height="205" rx="22"/>
 <circle class="num" cx="1475" cy="745" r="27"/><text class="nt" x="1475" y="753">6</text>
 <text class="head" x="1435" y="800">حفاظت اور آزاد مدد</text>
-<text class="body" x="1435" y="845">کیا آزاد مشورہ، official verification یا complaint route درکار ہے؟</text>
+<text class="body" x="1435" y="845">کیا آزاد مشورہ، سرکاری تصدیق یا شکایت کا راستہ درکار ہے؟</text>
 </g>
 <rect class="soft" x="150" y="950" width="1300" height="100" rx="20"/>
-<text class="foot" x="800" y="1010">دباؤ میں فوری رقم نہ دیں — پہلے توقف، تصدیق اور مناسب مدد حاصل کریں۔</text>
+<text class="foot" x="800" y="1010">دباؤ میں فوری رقم نہ دیں — پہلے توقف کریں، تصدیق اور مناسب مدد حاصل کریں۔</text>
 </svg>
