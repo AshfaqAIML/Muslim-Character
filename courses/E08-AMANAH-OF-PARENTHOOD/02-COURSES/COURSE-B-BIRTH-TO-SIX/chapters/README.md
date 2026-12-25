@@ -17,7 +17,7 @@
 - B01 and B02 are limited working drafts directed by the curriculum owner on 25 December 2026. These do **not** approve B-OUTLINE v1.1 or permit publication.
 - No named reviewer appointments or source-plan acceptance are recorded.
 - B01 uses NHM SSBSK 2026 for programme context but excludes exact visit dates pending page-image reconciliation and local confirmation. B02 uses SSBSK 2026 for worker-level support and referral scope, SUMAN/JSSK for public programme routes, and DGHS for Tele-MANAS; none of these sources removes the need to confirm local eligibility and service availability.
-- B01's two SVGs were rendered locally at 1600 × 1120 with Inkscape and visually inspected. B02's two SVGs are source assets; render inspection and independent Urdu/accessibility review must be recorded before production approval.
+- B01's two SVGs were rendered locally at 1600 × 1120 with Inkscape and visually inspected. B02's two SVGs were rendered at 1600 × 1120 with Inkscape and visually inspected. The handover-loop diagram and service-navigation map showed no visible clipping or overlap in the reviewed render. Urdu-language, independent accessibility and external reviewer approval remain open.
 - Clinical, health-literacy, privacy, safeguarding, accessibility and Urdu reviews remain open.
 - DOCX/PDF convenience editions and platform/CMS integration have not been produced.
 
