@@ -2,7 +2,7 @@
 
 **Course:** E — Jewish Chinuch: A Comparative Study  
 **Outline:** E-OUTLINE v1.1  
-**Working packages:** E01 and E02 v0.1  
+**Working packages:** E01, E02 and E03 v0.1  
 **Formal outline approvals:** 0/8  
 **Publication approvals:** 0
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | E01 | Researching Jewish Family Education: Text, Interpretation, Practice and Evidence | DRAFT-AUTHORIZED v0.1; independent review pending |
 | E02 | Jewish Texts and Community Diversity in Family Education | DRAFT-AUTHORIZED v0.1; independent review pending |
-| E03 | Pregnancy and Birth in Selected Jewish Sources and Communities | PENDING |
+| E03 | Pregnancy and Birth in Selected Jewish Sources and Communities | DRAFT-AUTHORIZED v0.1; independent review pending |
 | E04 | Home, Ritual and Early Childhood Learning in Selected Jewish Contexts | PENDING |
 | E05 | Chinuch and Gradual Religious Learning: Textual Meaning and Interpretive Diversity | PENDING |
 | E06 | Parental Education, Gender and Family Roles: Texts, Interpretations and Lived Context | PENDING |
@@ -37,6 +37,16 @@
 
 Both E02 SVGs were rendered at 1600 × 1100 with Inkscape and visually inspected. No visible clipping or overlap was found in the current PNG previews. External Jewish-studies, Urdu and accessibility review remains pending.
 
+## E03 working package
+
+- Learner manuscript: [Chapter 03](CHAPTER-03-PREGNANCY-AND-BIRTH-IN-SELECTED-JEWISH-SOURCES-AND-COMMUNITIES.md)
+- Instructor answer key: [Answer key](answer-keys/CHAPTER-03-INSTRUCTOR-ANSWER-KEY.md)
+- Source register: [Source register](source-registers/CHAPTER-03-SOURCE-REGISTER.md)
+- Pending work: [Review record](CHAPTER-03-PENDING-WORK.md)
+- Visuals: [Contextual practice dossier](visuals/CHAPTER-03-CONTEXTUAL-PRACTICE-DOSSIER.svg) · [Religious and clinical evidence boundaries](visuals/CHAPTER-03-RELIGIOUS-AND-CLINICAL-EVIDENCE-BOUNDARIES.svg)
+
+Both E03 SVGs were rendered at 1600 × 1100 with Inkscape and visually inspected. No visible overlap or clipping was found. External Jewish-studies/rabbinic, community-context, maternal-health/research-methods as applicable, Urdu and accessibility review remain pending.
+
 ## Production rules
 
 1. Follow E-OUTLINE v1.1 and the E08 Academic Standards.
@@ -45,8 +55,8 @@ Both E02 SVGs were rendered at 1600 × 1100 with Inkscape and visually inspected
 4. Do not generalise from one authority, denomination, community, school, family or study sample to all Jews.
 5. No source is VERIFIED-FOR-SCOPE until claim-level collation and qualified human review are recorded.
 6. DRAFT-AUTHORIZED permits only the named v0.1 working package; it is not formal outline approval or publication approval.
-7. Do not begin E03 while its owner decision remains PENDING.
+7. Do not begin E04–E08 while their owner decisions remain PENDING.
 
 ## Current review state
 
-E01 and E02 have limited DRAFT-AUTHORIZED status only. Formal E-OUTLINE v1.1 approval, accepted source plans, Jewish textual/community-context review, comparative-method review, Urdu/English review, accessibility review, platform integration and publication approval remain open. E03–E08 remain PENDING.
+E01, E02 and E03 have limited DRAFT-AUTHORIZED status only. Formal E-OUTLINE v1.1 approval, accepted source plans, Jewish textual/community-context review, comparative-method review, Urdu/English review, accessibility review, platform integration and publication approval remain open. E04–E08 remain PENDING.

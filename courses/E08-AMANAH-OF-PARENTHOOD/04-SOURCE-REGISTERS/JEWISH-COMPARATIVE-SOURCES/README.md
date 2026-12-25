@@ -100,3 +100,21 @@ See the [E01 preliminary source register](../../02-COURSES/COURSE-E-JEWISH-CHINU
 ### E02 scope note — 25 December 2026
 
 The E02 learner package and source register use these as preliminary locators only. Exact Hebrew/Aramaic edition collation, full research appraisal and human Jewish-studies/community-context review remain pending. The sources must not be combined into a single universal educational model or a strict linear chain. No source is VERIFIED-FOR-SCOPE.
+
+## E03 — Pregnancy and birth: preliminary contextual locators
+
+| Source | Proposed use | Context warning and verification needed |
+|---|---|---|
+| Leviticus 12:1–8 — https://www.sefaria.org/Leviticus.12.1-8 | Biblical ritual-law passage concerning postpartum status and offerings | Ancient religious/legal text; not clinical maternity advice or proof of current practice. Select edition/translation and specialist review required. |
+| Genesis 30:20–21 — https://www.sefaria.org/Genesis.30.20-21 | Narrative of Leah naming Zevulun and Dina | Narrative, not a prescribed universal birth-naming ceremony. |
+| Psalm 121 — https://www.sefaria.org/Psalms.121 | Biblical prayer referenced by Chabad.org in birth guidance | The psalm alone does not prove a universal birth custom; the practice attribution comes from the specific Chabad-hosted page. |
+| Novick, “Birth Rituals,” Deracheha / Torat Har Etzion — https://etzion.org.il/en/halakha/studies-halakha/women-and-mitzvot/birth-rituals | Secondary study of shevua ha-ben / ha-bat, Hollekreisch, Iraqi Sheshe, zeved ha-bat and simchat bat | Each historical and current example must be bounded by source, date and named community; verify cited primary sources. |
+| Zaklikowski, “Are There Jewish Customs for Pregnancy and Birth?”, Chabad.org — https://www.chabad.org/library/article_cdo/aid/484409/jewish/Are-There-Jewish-Customs-for-Pregnancy-and-Birth.htm | Chabad-hosted pregnancy/birth guidance including charity, Psalms and Psalm 121 | Attribute to Chabad.org; page contains spiritual advice and medical-sounding language, neither of which establishes clinical evidence or universal Jewish practice. |
+| Teman & Ivry (2021), *Medical Anthropology* 40(8), 772–784 — https://doi.org/10.1080/01459740.2021.1961244 | Interviews with 49 Haredi women in Israel and the United States | Specific qualitative sample, not all Haredi women or all Jews; full research-method appraisal pending. |
+| Noble et al. (2022), *Journal of Integrative and Complementary Medicine* 28(6), 507–516 — https://doi.org/10.1089/jicm.2021.0359 | Ethnographic interviews with 53 observant and non-observant Jewish women | Qualitative account of reported spiritual practices; not prevalence or efficacy evidence. |
+| Movalled et al. (2023), *BMC Pediatrics* 23:183 — https://doi.org/10.1186/s12887-023-03990-7 | Systematic review of prenatal sound stimulation and later stimulus-specific neonatal responses | Eight studies; selection/detection bias risks noted; does not establish increased IQ, mathematics learning or Jewish practice. |
+| Schleger et al. (2014), *Developmental Neuropsychology* 39(4), 316–329 — https://doi.org/10.1080/87565641.2014.914212 | Laboratory study of fetal/neonatal auditory numerosity discrimination | Narrow auditory task, not maternal arithmetic training, general intelligence or later academic outcomes. |
+
+### E03 scope note — 25 December 2026
+
+These E03 items are preliminary online locators only. The learner chapter distinguishes biblical text, rabbinic citation, Chabad-hosted guidance, secondary ritual history, qualitative lived-experience research and scientific studies. It does not infer that Chabad guidance represents all Jewish women or that selected birth rituals represent all Sephardi/Ashkenazi/Iraqi families. No primary Hebrew/Aramaic text has been collated to a selected authoritative edition; no source is VERIFIED-FOR-SCOPE. Full-method appraisal, community-context scrutiny, maternal-health review where relevant, Urdu review and formal outline/source-plan decisions remain pending.
