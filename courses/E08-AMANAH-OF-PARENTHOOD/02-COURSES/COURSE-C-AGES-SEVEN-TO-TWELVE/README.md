@@ -155,3 +155,8 @@ C02 has been pedagogically expanded in place: fictional cases on fairness, suffe
 ## C03 v0.2 working-package expansion
 
 C03 has been expanded in place with practical parent–school meeting preparation, a structured agenda and script, question bank, worked fictional meeting brief, disagreement pathway, age-appropriate child participation and accessibility prompts, follow-up message and action-review checklist. The instructor key now includes a 120-minute teaching plan and expanded marking descriptors. Additional UNICEF inclusive-education and caregiver-school sources are recorded with jurisdictional limitations. Existing diagrams are retained; no new visual QA is claimed. C03 remains DRAFT-AUTHORIZED only; no source is VERIFIED-FOR-SCOPE and specialist, policy, Urdu/accessibility, formal outline and publication approvals remain pending.
+
+
+## C04 v0.2 working-package expansion
+
+C04 has been expanded in place with clearer distinctions among safety boundaries, shared household principles and adult preferences; a practical five-part boundary script; an adult pause-and-return plan; a co-created routine agreement; low-resource and accessibility adaptations; and a review decision map (continue, adjust, stop or refer). The instructor key adds a 120-minute lesson plan, facilitator safeguards, rubric calibration and a model case response. The source register adds current UNICEF caregiver self-regulation guidance and bounds the AAP policy claims. Existing diagrams are retained; no new visual QA is claimed. C04 remains DRAFT-AUTHORIZED only; specialist, safeguarding, Urdu/accessibility, formal outline and publication approvals remain pending.
