@@ -26,7 +26,7 @@
 <text x="1155" y="405" class="small">Questions before examinations / procedures</text>
 <line x1="875" y1="445" x2="1435" y2="445" stroke="#9aabba" stroke-width="2"/>
 <rect x="125" y="525" width="640" height="180" rx="18" fill="#f7f2e9" stroke="#e4d9c5" stroke-width="2"/>
-<text x="445" y="570" class="ur">میرا companion اور رازداری</text>
+<text x="445" y="570" class="ur">میرا معاون فرد اور رازداری</text>
 <text x="445" y="620" class="small">Who may attend? What stays private?</text>
 <line x1="165" y1="660" x2="725" y2="660" stroke="#9aabba" stroke-width="2"/>
 <rect x="835" y="525" width="640" height="180" rx="18" fill="#f1eef6" stroke="#d8d0e5" stroke-width="2"/>
@@ -38,7 +38,7 @@
 <text x="800" y="835" class="small">Questions for the care team • preferences to revisit • next contact</text>
 <line x1="165" y1="875" x2="1435" y2="875" stroke="#9aabba" stroke-width="2"/>
 </g>
-<rect x="135" y="962" width="1330" height="128" rx="18" fill="url(#navy)"/>
-<text x="800" y="1012" class="small" style="fill:#fff">A conversation aid only — not a clinical order, consent form or outcome promise.</text>
-<text x="800" y="1080" class="ur" style="fill:#fff">یہ گفتگو کا سانچہ ہے، طبی حکم یا ضمانت نہیں۔</text>
+<rect x="135" y="945" width="1330" height="145" rx="18" fill="url(#navy)"/>
+<text x="800" y="995" class="small" style="fill:#fff">A conversation aid only — not a clinical order, consent form or outcome promise.</text>
+<text x="800" y="1067" class="ur" style="fill:#fff">یہ گفتگو کا سانچہ ہے، طبی حکم یا ضمانت نہیں۔</text>
 </svg>
