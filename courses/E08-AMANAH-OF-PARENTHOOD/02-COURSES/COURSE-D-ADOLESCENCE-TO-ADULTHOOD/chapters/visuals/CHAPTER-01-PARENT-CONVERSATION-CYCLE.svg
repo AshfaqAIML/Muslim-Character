@@ -1,73 +1,56 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1120" viewBox="0 0 1600 1120" role="img" aria-labelledby="title desc">
-  <title id="title">والدین اور نوجوان کے درمیان گفتگو کا پانچ مرحلوں کا طریقہ</title>
-  <desc id="desc">پانچ خانوں پر مشتمل ترتیب: مخصوص مشاہدہ بیان کرنا، نوجوان کی بات سننا، سیاق اور رکاوٹ سمجھنا، ایک سہولت باہمی رضامندی سے طے کرنا، اور جائزہ لے کر ضرورت پر ماہر سے رجوع کرنا۔ نیچے یاد دہانی ہے کہ تشخیص، شرمندگی اور زبردستی نہ کریں۔</desc>
-  <defs>
-    <style>
-      .bg{fill:#fbfaf6}.ink{fill:#1d2a23}.muted{fill:#55614f}.green{fill:#205c46}
-      .box{fill:#fff;stroke:#8da696;stroke-width:3}
-      .num{fill:#1f3a30;stroke:#b08a3e;stroke-width:3}
-      .title{font:700 39px 'Noto Nastaliq Urdu','Noto Naskh Arabic',serif;fill:#1d2a23}
-      .sub{font:22px Arial,sans-serif;fill:#55614f}
-      .urdu{font:700 28px 'Noto Nastaliq Urdu','Noto Naskh Arabic',serif;fill:#1d2a23}
-      .small{font:20px 'Noto Nastaliq Urdu','Noto Naskh Arabic',serif;fill:#55614f}
-      .eng{font:19px Arial,sans-serif;fill:#55614f}
-      .ntext{font:700 28px Arial,sans-serif;fill:#fff}
-      .foot{font:700 28px 'Noto Nastaliq Urdu','Noto Naskh Arabic',serif;fill:#7d2c22}
-    </style>
-    <marker id="arrow" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto">
-      <path d="M0 0 L12 6 L0 12 Z" fill="#8da696"/>
-    </marker>
-  </defs>
-  <rect class="bg" width="1600" height="1120"/>
-  <text x="800" y="82" class="title" text-anchor="middle" direction="rtl">والدین کی گفتگو: پانچ مرحلے</text>
-  <text x="800" y="124" class="sub" text-anchor="middle">A practical conversation cycle — adapt it to the young person's needs and context</text>
-
-  <path d="M300 510 H1300" fill="none" stroke="#8da696" stroke-width="5" marker-end="url(#arrow)"/>
-
-  <rect class="box" x="65" y="315" width="275" height="380" rx="24"/>
-  <circle class="num" cx="202" cy="300" r="34"/>
-  <text class="ntext" x="202" y="310" text-anchor="middle">1</text>
-  <text class="urdu" x="202" y="405" text-anchor="middle" direction="rtl">مشاہدہ بیان کریں</text>
-  <text class="eng" x="202" y="451" text-anchor="middle">Describe what happened</text>
-  <text class="small" x="202" y="525" text-anchor="middle" direction="rtl">کردار پر فیصلہ نہیں</text>
-  <text class="small" x="202" y="570" text-anchor="middle" direction="rtl">ایک خاص مثال</text>
-
-  <rect class="box" x="370" y="315" width="275" height="380" rx="24"/>
-  <circle class="num" cx="507" cy="300" r="34"/>
-  <text class="ntext" x="507" y="310" text-anchor="middle">2</text>
-  <text class="urdu" x="507" y="405" text-anchor="middle" direction="rtl">نوجوان کی بات سنیں</text>
-  <text class="eng" x="507" y="451" text-anchor="middle">Invite their perspective</text>
-  <text class="small" x="507" y="525" text-anchor="middle" direction="rtl">کھلا سوال</text>
-  <text class="small" x="507" y="570" text-anchor="middle" direction="rtl">وقت اور رازداری</text>
-
-  <rect class="box" x="675" y="315" width="275" height="380" rx="24"/>
-  <circle class="num" cx="812" cy="300" r="34"/>
-  <text class="ntext" x="812" y="310" text-anchor="middle">3</text>
-  <text class="urdu" x="812" y="405" text-anchor="middle" direction="rtl">سیاق سمجھیں</text>
-  <text class="eng" x="812" y="451" text-anchor="middle">Understand the context</text>
-  <text class="small" x="812" y="525" text-anchor="middle" direction="rtl">کام، ماحول، وقت</text>
-  <text class="small" x="812" y="570" text-anchor="middle" direction="rtl">طاقتیں اور رکاوٹیں</text>
-
-  <rect class="box" x="980" y="315" width="275" height="380" rx="24"/>
-  <circle class="num" cx="1117" cy="300" r="34"/>
-  <text class="ntext" x="1117" y="310" text-anchor="middle">4</text>
-  <text class="urdu" x="1117" y="405" text-anchor="middle" direction="rtl">سہولت طے کریں</text>
-  <text class="eng" x="1117" y="451" text-anchor="middle">Agree one useful support</text>
-  <text class="small" x="1117" y="525" text-anchor="middle" direction="rtl">مشاورت اور رضامندی</text>
-  <text class="small" x="1117" y="570" text-anchor="middle" direction="rtl">چھوٹی قابلِ عمل تبدیلی</text>
-
-  <rect class="box" x="1285" y="315" width="250" height="380" rx="24"/>
-  <circle class="num" cx="1410" cy="300" r="34"/>
-  <text class="ntext" x="1410" y="310" text-anchor="middle">5</text>
-  <text class="urdu" x="1410" y="405" text-anchor="middle" direction="rtl">جائزہ لیں</text>
-  <text class="eng" x="1410" y="451" text-anchor="middle">Review &amp; refer if needed</text>
-  <text class="small" x="1410" y="525" text-anchor="middle" direction="rtl">کیا مدد ملی؟</text>
-  <text class="small" x="1410" y="570" text-anchor="middle" direction="rtl">ماہر سے رجوع؟</text>
-
-  <rect x="230" y="800" width="1140" height="135" rx="22" fill="#e9efe7" stroke="#c9dbd1" stroke-width="2"/>
-  <text x="800" y="858" text-anchor="middle" class="urdu" direction="rtl">ہر مرحلے میں نوجوان کی عزت، آواز اور حفاظت مقدم</text>
-  <text x="800" y="899" text-anchor="middle" class="eng">Respect · participation · privacy · proportionate support</text>
-
-  <text x="800" y="1010" text-anchor="middle" class="foot" direction="rtl">تشخیص نہ کریں • شرمندہ نہ کریں • زبردستی نہ کریں</text>
-  <text x="800" y="1052" text-anchor="middle" class="eng">An educational conversation framework — not a clinical assessment tool</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1120" viewBox="0 0 1600 1120">
+<defs>
+ <style>
+  .bg{fill:#f5f7fa}.title{font-family:'Noto Nastaliq Urdu','Noto Naskh Arabic',sans-serif;font-size:46px;font-weight:700;fill:#17263c}
+  .sub{font-family:'Noto Sans',sans-serif;font-size:23px;fill:#526176}.head{font-family:'Noto Sans',sans-serif;font-size:25px;font-weight:700;fill:#20334d}
+  .urdu{font-family:'Noto Nastaliq Urdu','Noto Naskh Arabic',sans-serif;font-size:27px;fill:#20334d}
+  .body{font-family:'Noto Nastaliq Urdu','Noto Naskh Arabic',sans-serif;font-size:23px;fill:#44546a}
+  .small{font-family:'Noto Sans',sans-serif;font-size:19px;fill:#59697e}.card{fill:#fff;stroke:#d5dde7;stroke-width:2}
+  .dark{fill:#1e3b5e}.line{stroke:#71869f;stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round}
+  .guard{fill:#e9eff5;stroke:#cbd6e2;stroke-width:2}
+ </style>
+ <marker id="arrow" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M0 0 L12 6 L0 12 z" fill="#71869f"/></marker>
+</defs>
+<rect class="bg" width="1600" height="1120"/>
+<text class="title" x="800" y="78" text-anchor="middle" direction="rtl">والدین اور نوجوان کی گفتگو کے پانچ مرحلے</text>
+<text class="sub" x="800" y="120" text-anchor="middle">PARENT–YOUNG PERSON CONVERSATION CYCLE · E08-D01</text>
+<rect class="card" x="80" y="210" width="430" height="245" rx="24"/>
+<circle cx="135" cy="265" r="28" fill="#1e3b5e"/><text x="135" y="275" text-anchor="middle" font-family="Noto Sans" font-size="27" font-weight="700" fill="#fff">1</text>
+<text class="head" x="305" y="268" text-anchor="middle">OBSERVE</text>
+<text class="urdu" x="295" y="330" text-anchor="middle" direction="rtl">مخصوص مشاہدہ بیان کریں</text>
+<text class="body" x="295" y="382" text-anchor="middle" direction="rtl">کیا ہوا؟ کب؟ کس کام میں؟</text>
+<text class="small" x="295" y="420" text-anchor="middle">Facts before labels.</text>
+<rect class="card" x="585" y="210" width="430" height="245" rx="24"/>
+<circle cx="640" cy="265" r="28" fill="#1e3b5e"/><text x="640" y="275" text-anchor="middle" font-family="Noto Sans" font-size="27" font-weight="700" fill="#fff">2</text>
+<text class="head" x="810" y="268" text-anchor="middle">LISTEN</text>
+<text class="urdu" x="800" y="330" text-anchor="middle" direction="rtl">نوجوان کی بات سنیں</text>
+<text class="body" x="800" y="382" text-anchor="middle" direction="rtl">ترجیح، احساس اور اپنا بیان</text>
+<text class="small" x="800" y="420" text-anchor="middle">Pause; do not pressure.</text>
+<rect class="card" x="1090" y="210" width="430" height="245" rx="24"/>
+<circle cx="1145" cy="265" r="28" fill="#1e3b5e"/><text x="1145" y="275" text-anchor="middle" font-family="Noto Sans" font-size="27" font-weight="700" fill="#fff">3</text>
+<text class="head" x="1315" y="268" text-anchor="middle">MAP CONTEXT</text>
+<text class="urdu" x="1305" y="330" text-anchor="middle" direction="rtl">سیاق اور رکاوٹ سمجھیں</text>
+<text class="body" x="1305" y="382" text-anchor="middle" direction="rtl">کام، ماحول، وقت اور وسائل</text>
+<text class="small" x="1305" y="420" text-anchor="middle">Keep several explanations open.</text>
+<path class="line" marker-end="url(#arrow)" d="M510 335 H570"/>
+<path class="line" marker-end="url(#arrow)" d="M1015 335 H1075"/>
+<rect class="card" x="330" y="590" width="430" height="245" rx="24"/>
+<circle cx="385" cy="645" r="28" fill="#1e3b5e"/><text x="385" y="655" text-anchor="middle" font-family="Noto Sans" font-size="27" font-weight="700" fill="#fff">4</text>
+<text class="head" x="555" y="648" text-anchor="middle">CO-DESIGN</text>
+<text class="urdu" x="545" y="710" text-anchor="middle" direction="rtl">ایک چھوٹی تبدیلی مل کر طے کریں</text>
+<text class="body" x="545" y="762" text-anchor="middle" direction="rtl">سہولت، مدد یا مختلف طریقہ</text>
+<text class="small" x="545" y="800" text-anchor="middle">Ask what the young person prefers.</text>
+<rect class="card" x="840" y="590" width="430" height="245" rx="24"/>
+<circle cx="895" cy="645" r="28" fill="#1e3b5e"/><text x="895" y="655" text-anchor="middle" font-family="Noto Sans" font-size="27" font-weight="700" fill="#fff">5</text>
+<text class="head" x="1065" y="648" text-anchor="middle">REVIEW / REFER</text>
+<text class="urdu" x="1055" y="710" text-anchor="middle" direction="rtl">جائزہ لیں، ضرورت پر رجوع کریں</text>
+<text class="body" x="1055" y="762" text-anchor="middle" direction="rtl">کیا مددگار رہا؟ اگلا قدم کیا ہے؟</text>
+<text class="small" x="1055" y="800" text-anchor="middle">Adjust, continue or seek qualified help.</text>
+<path class="line" marker-end="url(#arrow)" d="M1310 455 C1310 520 1260 540 1170 575"/>
+<path class="line" marker-end="url(#arrow)" d="M840 710 H780"/>
+<path class="line" marker-end="url(#arrow)" d="M330 710 C190 710 190 535 190 470"/>
+<rect class="guard" x="150" y="865" width="1300" height="205" rx="22"/>
+<text class="head" x="800" y="919" text-anchor="middle">GUARDRAILS THROUGH EVERY STEP</text>
+<text class="urdu" x="800" y="980" text-anchor="middle" direction="rtl" font-size="25">عزت · رازداری · بامعنی شرکت · عدمِ تشخیص · حفاظتی حدود</text>
+<text class="small" x="800" y="1038" text-anchor="middle">If immediate safety concerns arise, do not wait for the routine review cycle.</text>
 </svg>
