@@ -24,7 +24,7 @@ PENDING → LOCATED → COLLATED → APPRAISED → REVIEWED → ACCEPTED-FOR-CHA
 
 | ID | Chapter | Source domains to collate | Status |
 |---|---|---|---|
-| A01 | Family-systems readiness | Family systems; unpaid-care/time-use; disability-inclusive support; social determinants; social work. | PENDING |
+| A01 | Family-systems readiness | Family systems; unpaid-care/time-use; disability-inclusive support; social determinants; social work. | LOCATED — preliminary A01 register created; specialist appraisal pending |
 | A02 | Reproductive-health information literacy | WHO; Indian MoHFW/NHM; clinical guidance; peer-reviewed reproductive-health and health-communication research. | PENDING |
 | A03 | Antenatal information navigation | WHO antenatal guidance; Indian national/local maternal guidance; midwifery standards; shared-decision and health-literacy research. | PENDING |
 | A04 | Maternal nutrition claims | WHO/Indian nutrition guidance; systematic reviews; food-security; misinformation and commercial-conflict research. | PENDING |
@@ -66,6 +66,10 @@ PENDING → LOCATED → COLLATED → APPRAISED → REVIEWED → ACCEPTED-FOR-CHA
 | E06 | Parental education, gender and family roles | Primary texts/translations; rabbinic commentaries; denominational sources; Jewish family/education studies; gender/institution/lived-practice research. | PENDING |
 | E07 | Bounded Jewish–Islamic comparison | Verified Jewish texts; verified Qur'an/Hadith/classical/Hanafi sources; comparative education research; D08 fair-representation method. | PENDING |
 | E08 | Fact-checking Jewish parenting claims | Jewish primary/community sources; academic Jewish studies/pregnancy research; medical/developmental evidence; misinformation research; D08 methods. | PENDING |
+
+### A01 status note — 25 December 2026
+
+A01 has a preliminary chapter-specific source register at `02-COURSES/COURSE-A-PRECONCEPTION-AND-PREGNANCY/chapters/source-registers/CHAPTER-01-SOURCE-REGISTER.md`. The register records source locators and limited collation notes. No source is marked VERIFIED-FOR-SCOPE; the reviewer appointments and decisions remain open. This LOCATED status is not acceptance of the source plan for publication.
 
 ## Discipline-specific rules
 
