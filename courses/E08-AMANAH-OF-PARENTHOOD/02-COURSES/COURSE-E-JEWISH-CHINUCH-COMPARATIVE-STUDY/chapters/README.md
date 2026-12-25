@@ -2,7 +2,7 @@
 
 **Course:** E — Jewish Chinuch: A Comparative Study  
 **Outline:** E-OUTLINE v1.1  
-**Working packages:** E01–E03 and E05 v0.2; E04 and E06–E08 v0.1 limited teaching-unit packages  
+**Working packages:** E01–E05 v0.2; E06–E08 v0.1 limited teaching-unit packages  
 **Formal outline approvals:** 0/8  
 **Publication approvals:** 0
 
@@ -13,7 +13,7 @@
 | E01 | Researching Jewish Family Education: Text, Interpretation, Practice and Evidence | DRAFT-AUTHORIZED v0.2; Course C teaching-unit structure applied; independent review pending |
 | E02 | Jewish Texts and Community Diversity in Family Education | DRAFT-AUTHORIZED v0.2; Course C teaching-unit structure applied; independent review pending |
 | E03 | Pregnancy and Birth in Selected Jewish Sources and Communities | DRAFT-AUTHORIZED v0.2; Course C teaching-unit structure applied; independent review pending |
-| E04 | Home, Ritual and Early Childhood Learning in Selected Jewish Contexts | DRAFT-AUTHORIZED v0.1; first full teaching-unit package; independent review pending |
+| E04 | Home, Ritual and Early Childhood Learning in Selected Jewish Contexts | DRAFT-AUTHORIZED v0.2; expanded Course C-style teaching-unit package; independent source, Jewish-studies, community-context, Urdu and accessibility review pending |
 | E05 | Chinuch and Gradual Religious Learning: Textual Meaning and Interpretive Diversity | DRAFT-AUTHORIZED v0.2; teaching-unit expansion complete; source collation and specialist review pending |
 | E06 | Parental Education, Gender and Family Roles: Texts, Interpretations and Lived Context | DRAFT-AUTHORIZED v0.1; primary-text and specialist review pending |
 | E07 | A Bounded Comparison: Selected Jewish Chinuch and Islamic Tarbiyah | DRAFT-AUTHORIZED v0.1; comparative-method and specialist review pending |
@@ -49,7 +49,7 @@ Both E03 SVGs were rendered at 1600 × 1100 with Inkscape and visually inspected
 
 ## Course E chapter development standard
 
-All E chapters follow [CHAPTER-DEVELOPMENT-STANDARD.md](../CHAPTER-DEVELOPMENT-STANDARD.md), modelled on Course C learner/instructor architecture. E01, E02, E03 and E05 are v0.2 expanded teaching units. E04–E08 were required to use the standard from their first full drafts; the consolidated audit records E05's completed depth retrofit, E04/E05 visual embeds, E05/E06 internal render QA and the remaining E08 visual embeds.
+All E chapters follow [CHAPTER-DEVELOPMENT-STANDARD.md](../CHAPTER-DEVELOPMENT-STANDARD.md), modelled on Course C learner/instructor architecture. E01–E05 are v0.2 expanded teaching units. E06–E08 were required to use the standard from their first full drafts; the consolidated audit records E05's completed depth retrofit, E04/E05 visual embeds, E05/E06 internal render QA and the remaining E08 visual embeds.
 
 ## Production rules
 
@@ -63,7 +63,7 @@ All E chapters follow [CHAPTER-DEVELOPMENT-STANDARD.md](../CHAPTER-DEVELOPMENT-S
 
 ## Current review state
 
-E01–E03 are DRAFT-AUTHORIZED v0.2; E04–E08 are DRAFT-AUTHORIZED v0.1. All eight are limited working packages only; none has formal outline, scholarly or publication approval. The owner register records 8/8 limited draft directions, 0/8 formal outline approvals and 0 publication approvals. No chapter source is VERIFIED-FOR-SCOPE; named specialist appointments, accepted source plans, primary-text/translation collation, research appraisal, Urdu/English review, independent accessibility review, platform integration and publication approval remain open.
+E01–E05 are DRAFT-AUTHORIZED v0.2; E06–E08 are DRAFT-AUTHORIZED v0.1. All eight are limited working packages only; none has formal outline, scholarly or publication approval. The owner register records 8/8 limited draft directions, 0/8 formal outline approvals and 0 publication approvals. No chapter source is VERIFIED-FOR-SCOPE; named specialist appointments, accepted source plans, primary-text/translation collation, research appraisal, Urdu/English review, independent accessibility review, platform integration and publication approval remain open.
 
 The [Course E consolidated package audit](../../../09-PROGRESS-TRACKING/COURSE-E-CONSOLIDATED-AUDIT-2026-12-25.md) records the cross-chapter findings. Post-audit remediation (25 December 2026): E04, E05 and E08 now have both indexed SVGs embedded in their learner manuscripts with relative paths, descriptive alt text and Urdu captions. E05 has been expanded to approximately 5,078 words. Both E05 and E06 diagrams have passed internal render/inspection, and E08's two SVGs were previously rendered and inspected. All eight chapters now have 2/2 learner-file visual embeds. Independent Urdu/RTL and accessibility review remains pending; no fresh DOCX/PDF render is claimed for the E08 embed update.
 
@@ -116,3 +116,12 @@ Following E07, the curriculum owner directed continuation to E08 with “nxt”.
 The learner manuscript is approximately 6,000 words. It decomposes the required prenatal-mathematics claim into practice, identity, prevalence and causal-effect sub-claims; records a bounded search; distinguishes Chabad-hosted community guidance from universal Jewish practice; and separates auditory/language-related prenatal learning studies from claims about mathematics or general IQ. It also includes a second audit of a Chabad-specific pregnancy custom, non-blaming pregnancy communication, status labels, reusable audit sheet and a 5–7 minute public-facing assessment. The preliminary register contains ten external source locators plus internal E08 prerequisites; all external sources remain LOCATED-ONLINE and none is VERIFIED-FOR-SCOPE. Primary/community-page collation, full research-method appraisal, Jewish-studies, maternal-health/developmental, media-literacy, Urdu/English and accessibility reviews remain pending.
 
 Both SVGs were rendered at 1600 × 1100 with Inkscape and visually inspected; no visible clipping or overlap was found. This is internal render QA only; independent Urdu/RTL and accessibility review remains pending. Post-audit update (25 December 2026): both assets are now embedded at their relevant teaching points in the learner manuscript with relative paths, descriptive Urdu alt text and captions; the Markdown references were read back from main. E08 completes the eight Course E chapter working packages but does not approve E-OUTLINE v1.1 or authorise publication.
+
+
+## E04 v0.2 teaching-unit retrofit — 25 December 2026
+
+E04 has been expanded from its initial v0.1 full teaching-unit draft to v0.2. The learner manuscript now includes a source-fit check, a third worked example on CASJE Jewish early-care education research, two additional fictional composite cases on institutional access and accessible child participation, a third optional evidence-audit activity, an expanded Contextual Practice Dossier, twelve self-assessment questions and an expanded glossary. The Bnei Menashe preschool discussion has been tightened to the accessible abstract and bibliographic record, without unsupported broad claims about child ages or community-wide language use.
+
+The instructor guide now provides an eight-outcome evidence map, a 110-minute teaching sequence, answer guidance for three source examples and three fictional cases, twelve self-assessment answers, optional CASJE activity guidance, a criterion-level 40-point analytic rubric and critical-error reassessment rules. The source register includes a 25 December metadata check for the official CASJE records and University of Haifa article record. All eight external sources remain LOCATED-ONLINE; no source is VERIFIED-FOR-SCOPE.
+
+Both existing E04 SVGs remain embedded and unchanged. Their previous 1600 × 1100 Inkscape render and internal visual inspection record is retained; no fresh v0.2 render is claimed. Independent Hebrew/Aramaic, Jewish-studies, early-childhood, community-context, research-methods, Urdu/English and accessibility review remain outstanding. E-OUTLINE v1.1 remains formally unapproved and publication remains on HOLD.
