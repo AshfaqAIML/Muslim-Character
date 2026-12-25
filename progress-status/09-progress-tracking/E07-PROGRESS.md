@@ -3,23 +3,23 @@
 
 **Last updated:** 25 December 2026  
 **Canonical repository:** AshfaqAIML/Muslim-Character · branch main  
-**Current frontier:** Chapter 13 — Collaboration Across Communities  
-**Next chapter in syllabus order:** Chapter 14 — Building Sustainable Projects
+**Current frontier:** Chapter 14 — Building Sustainable Projects  
+**Next chapter in syllabus order:** Chapter 15 — Evaluating Social Impact
 
 ## Production status
 
 | Deliverable | Current count | Status |
 |---|---:|---|
 | Official chapter outlines | 16/16 | Preserved; syllabus order unchanged |
-| Initial learner manuscript packages | 13/16 | Chapters 01–13 committed |
-| Separate instructor answer keys | 13/16 | Chapters 01–13 committed |
-| Preliminary source registers | 13/16 | All entries UNVERIFIED |
-| Standalone SVG source assets | 26 | Two per drafted chapter |
+| Initial learner manuscript packages | 14/16 | Chapters 01–14 committed |
+| Separate instructor answer keys | 14/16 | Chapters 01–14 committed |
+| Preliminary source registers | 14/16 | All entries UNVERIFIED |
+| Standalone SVG source assets | 28 | Two per drafted chapter |
 | Approved manuscripts | 0/16 | No approval claimed |
 | DOCX/PDF learner editions | 0 | Not produced |
 | DOCX/PDF instructor editions | 0 | Not produced |
-| Browser/print/assistive visual QA | 0/13 chapters | Native-size static SVG checks recorded for Chapters 12–13 only; browser/print/assistive QA pending |
-| Learning-platform integration | 0/13 chapters | Not claimed |
+| Browser/print/assistive visual QA | 0/14 chapters | Native-size static SVG checks recorded for Chapters 12–13 only; Chapter 14 render check pending; browser/print/assistive QA pending |
+| Learning-platform integration | 0/14 chapters | Not claimed |
 
 ## Chapter frontier
 
@@ -185,9 +185,22 @@
 - **Read-back:** All nine Chapter 13 package/index/outline files were fetched from main. Both SVGs passed XML parsing, include title/description metadata, were rendered at native canvas size with Inkscape and visually inspected. Mixed-direction labels found in the first render were revised and rerendered. This is a native-size static render check, not responsive browser, print or assistive-technology approval.
 - **Review:** Religious locators and modern source leads remain UNVERIFIED. D08 retains comparative-religion/interfaith-methodology ownership. Legal/financial, governance, safeguarding, educational, Urdu, responsive browser/print, accessibility, DOCX/PDF and LMS/CMS gates remain open. Approved manuscripts remain 0/16.
 
-### Chapters 14–16
+### Chapter 14 — Building Sustainable Projects
 
-Outline-only. Generate one complete chapter package at a time, in syllabus order, after reading its controlling outline and current course architecture.
+- **Status:** Initial Urdu-first editorial working package; no scholarly, finance/accounting, legal/governance, safeguarding, educational or publication approval.
+- **Package commits:** learner manuscript [9423bd82](https://github.com/AshfaqAIML/Muslim-Character/commit/9423bd8268f8a64f0b07a3d27900a90eb8694487); instructor key [1dd17844](https://github.com/AshfaqAIML/Muslim-Character/commit/1dd178449fd43d3a02dd2b4d8e9925cd17643afc); source register [66c1eb62](https://github.com/AshfaqAIML/Muslim-Character/commit/66c1eb629492d004166c819c1cf56a863eab9c5f); README [7c51fbab](https://github.com/AshfaqAIML/Muslim-Character/commit/7c51fbabf070d0985de70ce00ba8d3106539b07e); pending checklist [00b3f8c2](https://github.com/AshfaqAIML/Muslim-Character/commit/00b3f8c26718d9513683b5bfa4691dd29e3ac0f2); SVGs [00da1056](https://github.com/AshfaqAIML/Muslim-Character/commit/00da105603c2c60777b265857d0a62b1fbe13ff6), [3d8d1012](https://github.com/AshfaqAIML/Muslim-Character/commit/3d8d1012e7729a8a6024ed7f5ed613661680b558).
+- **Learner manuscript:** [Chapter 14](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/CHAPTER-14-BUILDING-SUSTAINABLE-PROJECTS.md)
+- **Package README:** [Chapter 14 package](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/CHAPTER-14-README.md)
+- **Instructor answer key:** [Separate answer key](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/answer-keys/CHAPTER-14-ANSWER-KEY.md)
+- **Source register:** [Preliminary source register](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/source-registers/CHAPTER-14-SOURCE-REGISTER.md)
+- **Visuals:** [Sustainability triangle](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/visuals/CHAPTER-14-SUSTAINABILITY-TRIANGLE.svg) · [Stress-test worksheet](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/visuals/CHAPTER-14-STRESS-TEST-WORKSHEET.svg)
+- **Pending work:** [Review and production checklist](../../courses/E07-BUILDING-THE-FUTURE-SERVICE-INNOVATION-AND-RESPONSIBILITY/books/VOLUME-01/chapters/pending-work/CHAPTER-14-PENDING-WORK.md)
+- **Read-back:** Pending; do not treat this package as verified until all files are fetched from main and both SVGs are parsed/rendered and visually inspected.
+- **Review:** Religious source locators and modern research leads remain UNVERIFIED. No financial, legal, accounting, Shariah or regulatory approval is claimed. Specialist, educational, safeguarding, Urdu, browser/print, accessibility, DOCX/PDF and LMS/CMS gates remain open.
+
+### Chapters 15–16
+
+Outline-only. Continue one complete chapter package at a time, in syllabus order, after reading its controlling outline and current course architecture.
 
 
 ## Open course-level decisions
@@ -209,3 +222,8 @@ Source collation; qualified religious/Hadith review; historical and technical ev
 ## Updated course-level position — 25 December 2026
 
 E07 now has 13/16 initial Urdu-first learner packages, 13/16 separate instructor answer keys, 13/16 preliminary source registers and 26 standalone SVG source assets. All source-register entries remain UNVERIFIED; approved manuscripts remain 0/16. Learner/instructor DOCX/PDF editions have not been produced. Chapters 12–13 have native-size static SVG render checks only; responsive browser/print/assistive QA and learning-platform integration remain open for all 13 draft packages. Chapter 14 is next. D-03 and D-04 remain OPEN.
+
+
+## Updated course-level position — 25 December 2026
+
+E07 now has 14/16 initial Urdu-first learner packages, 14/16 separate instructor answer keys, 14/16 preliminary source registers and 28 standalone SVG source assets. All source-register entries remain UNVERIFIED; approved manuscripts remain 0/16. Learner/instructor DOCX/PDF editions have not been produced. Native-size static SVG render checks are recorded for Chapters 12–13 only; Chapter 14 visual QA is pending. Responsive browser/print/assistive QA and learning-platform integration remain open for all 14 draft packages. Chapter 15 is next. D-03 and D-04 remain OPEN.
