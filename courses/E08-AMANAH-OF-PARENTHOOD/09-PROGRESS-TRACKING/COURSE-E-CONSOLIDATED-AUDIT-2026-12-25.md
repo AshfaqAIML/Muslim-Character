@@ -109,7 +109,7 @@ Historical, date-labelled progress notes are retained as historical sequence rec
 | E01 | ~5,741 words | 8 | 2/2 | Complete |
 | E02 | ~7,255 words | 10 | 2/2 | Complete |
 | E03 | ~7,323 words | 15 | 2/2 | Complete |
-| E04 | ~6,675 words | 8 | 2/2 | Complete |
+| E04 | ~8,095 whitespace-delimited words (v0.2) | 8 | 2/2 | Prior internal render/inspection retained; SVGs unchanged in v0.2 |
 | E05 | ~5,078 words (v0.2) | 10 | 2/2 | Complete |
 | E06 | ~5,454 words | 11 | 2/2 | Complete |
 | E07 | ~5,443 words | 10 | 2/2 | Complete |
@@ -132,3 +132,18 @@ E05's ten external locators remain LOCATED-ONLINE only. E06's eleven external lo
 - Platform integration: not certified by this audit
 
 All eight Course E learner manuscripts now embed their two indexed SVGs, and E05's depth gap plus E05/E06 internal render-QA tasks are complete. The next non-blocking editorial task is a focused E02/E03 repetition review, followed by the outstanding source, specialist, Urdu/English and independent accessibility gates. No chapter should be described as academically approved, publication-ready or a universal account of Jewish practice on the basis of this audit.
+
+
+## E04 v0.2 teaching-unit retrofit — 25 December 2026
+
+After the initial audit remediation and visual-embedding update recorded above, E04 was expanded from its v0.1 first full teaching-unit package to v0.2 under the Course E Chapter Development and Teaching Standard.
+
+The learner manuscript adds a source-fit method matching research question to unit of analysis, age group, sample and method; a third worked source example on CASJE's Jewish early-care education research; two additional fictional composite cases on institutional access and accessible child participation; an optional third activity auditing engagement measures; an expanded Contextual Practice Dossier; twelve self-assessment questions and a revised glossary. The Bnei Menashe preschool example was tightened to the accessible University of Haifa abstract/bibliographic record: it is a single preschool case, and unsupported broad claims about all participant ages or Mizu language use have been removed.
+
+The separate instructor guide now contains an eight-outcome evidence map, 110-minute lesson sequence, worked-answer guidance for all three sources and all three fictional cases, model responses, answer guidance for all twelve self-assessment items, optional CASJE activity guidance, a criterion-level 40-point rubric and critical-error reassessment rules. The source register adds a dated public-metadata check for the CASJE final-report page, Research Brief 2 and the University of Haifa record for the 2026 preschool article. These checks do not constitute full-text appraisal. All eight external sources remain LOCATED-ONLINE; none is VERIFIED-FOR-SCOPE.
+
+The revised learner manuscript is approximately 8,095 whitespace-delimited words. This is above the Course E general 4,500–6,000-word target, which is guidance rather than a quota. During independent review, editors should check for genuine repetition and trim only where this can be done without losing source/context distinctions or accessibility safeguards.
+
+The two E04 SVGs remain embedded and unchanged. Their prior 1600 × 1100 Inkscape rendering and internal visual inspection record remains the available QA evidence; no fresh v0.2 render, DOCX/PDF export render or full-page inspection is claimed. Independent Hebrew/Aramaic collation, full-text research appraisal, Jewish-studies, early-childhood, community-context, research-methods, Urdu/English and external accessibility review remain pending.
+
+Governance remains unchanged: E04 is DRAFT-AUTHORIZED for a limited working package only; E-OUTLINE v1.1 remains formally unapproved; no source is VERIFIED-FOR-SCOPE; reviewers remain unappointed; platform integration and publication remain on HOLD. Earlier E04 v0.1 length/status entries above describe the pre-retrofit audit snapshot.
