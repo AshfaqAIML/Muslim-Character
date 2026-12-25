@@ -4,7 +4,7 @@
 **Proposed size:** 8 chapters · approximately 18 guided hours (planning estimate).  
 **Outline revision:** E-OUTLINE v1.1.  
 **Status:** revised outline draft; curriculum-owner, Jewish-studies, Islamic-scholarly and comparative-method approval pending.  
-**Manuscript status:** E01–E03 v0.2 and E04–E08 v0.1 limited teaching-unit packages. All remain DRAFT-AUTHORIZED working drafts only, with specialist review and publication hold active.
+**Manuscript status:** E01–E03 and E05 v0.2; E04 and E06–E08 v0.1 limited teaching-unit packages. All remain DRAFT-AUTHORIZED working drafts only, with specialist review and publication hold active.
 
 ## Purpose
 
@@ -51,7 +51,7 @@ Required reviewers include Jewish-studies and rabbinic/community specialists, a 
 
 E-OUTLINE v1.1 remains a proposed revision only. E01–E08 now exist as limited **DRAFT-AUTHORIZED** working packages; this direction does not formally approve the outline, accept the source plan, appoint reviewers, certify sources or permit publication. Formal outline approvals remain 0/8, sources VERIFIED-FOR-SCOPE remain 0, and publication approvals remain 0. Independent scholarly, community-context, research-methods, language, accessibility and specialist review gates remain open.
 
-The [Course E consolidated package audit](../../09-PROGRESS-TRACKING/COURSE-E-CONSOLIDATED-AUDIT-2026-12-25.md) records the remaining pedagogical, visual-embedding, render-QA and tracking harmonisation work. Post-audit update (25 December 2026): E04 and E05 now have both SVGs embedded in their learner manuscripts with relative paths, alt text and Urdu captions; E05's two diagrams have also passed internal render/inspection. E08 still requires its learner-file embeds.
+The [Course E consolidated package audit](../../09-PROGRESS-TRACKING/COURSE-E-CONSOLIDATED-AUDIT-2026-12-25.md) records the remaining pedagogical, visual-embedding, render-QA and tracking harmonisation work. Post-audit update (25 December 2026): E04 and E05 now have both SVGs embedded in their learner manuscripts with relative paths, alt text and Urdu captions; E05 and E06 diagrams have passed internal render/inspection. E08 still requires its learner-file embeds.
 
 
 ## Chapter 01 pre-production work
@@ -86,7 +86,7 @@ The [E03 learner manuscript](chapters/CHAPTER-03-PREGNANCY-AND-BIRTH-IN-SELECTED
 
 Course E follows the learner/instructor design established in Course C — Ages Seven to Twelve. The pedagogical structure is adopted without importing Course C subject matter into Jewish studies. Each E chapter must function as a teachable learning unit: introduction and central principle; observable outcomes; prerequisites and scope boundaries; structured teaching parts; worked examples; applied case laboratory; learner activities; reusable worksheet or dossier; self-assessment; glossary; summary and sources; two chapter-specific SVGs; and a separate instructor key with lesson timing, outcome mapping, model responses, analytic rubric and teaching safeguards.
 
-See [Course E — Chapter Development and Teaching Standard](CHAPTER-DEVELOPMENT-STANDARD.md). E01–E03 and E05 are v0.2 expanded teaching units; E04 and E06–E08 are v0.1 first-draft teaching units. The E08 Academic Standards, E-OUTLINE v1.1 and independent review gates remain controlling. The E08 Academic Standards, E-OUTLINE v1.1 and independent review gates remain controlling.
+See [Course E — Chapter Development and Teaching Standard](CHAPTER-DEVELOPMENT-STANDARD.md). E01–E03 and E05 are v0.2 expanded teaching units; E04 and E06–E08 are v0.1 first-draft teaching units. The E08 Academic Standards, E-OUTLINE v1.1 and independent review gates remain controlling.
 
 
 ## E01 v0.2 teaching-unit retrofit — 25 December 2026
@@ -119,7 +119,7 @@ Nine source locators are recorded, all LOCATED-ONLINE only; no source is VERIFIE
 
 Following the completion of E05, the curriculum owner directed continuation with “nxt”. The owner register records **DRAFT-AUTHORIZED for E06 only**, authorising a limited v0.1 Urdu-first teaching unit: learner manuscript, separate instructor answer key, preliminary source register, pending-work record and two original SVG assets.
 
-E06 studies selected Jewish sources and interpretations on parental education, gender and family roles. It distinguishes the father–son teaching discussion in *Kiddushin* 29a–29b from later legal interpretation, the history of girls’ religious education (including the specific Bais Yaakov case), contemporary community guidance and sample-specific social research. It does not infer that women never taught, that one historic movement represents all Orthodox or Jewish families, or that household-labour research measures Torah teaching. Eleven source locators are recorded, all LOCATED-ONLINE; none is VERIFIED-FOR-SCOPE. Both SVGs are source assets only and internal rendering/visual inspection is pending.
+E06 studies selected Jewish sources and interpretations on parental education, gender and family roles. It distinguishes the father–son teaching discussion in *Kiddushin* 29a–29b from later legal interpretation, the history of girls’ religious education (including the specific Bais Yaakov case), contemporary community guidance and sample-specific social research. It does not infer that women never taught, that one historic movement represents all Orthodox or Jewish families, or that household-labour research measures Torah teaching. Eleven source locators are recorded, all LOCATED-ONLINE; none is VERIFIED-FOR-SCOPE. Both SVGs are embedded in the learner manuscript and have passed internal 1600 × 1100 Inkscape rendering and visual inspection; independent Urdu/RTL and accessibility review remain pending.
 
 This direction does not formally approve E-OUTLINE v1.1, accept the source plan, appoint reviewers, certify sources, authorise a halakhic conclusion or permit publication. Jewish-studies, rabbinic/halakhic, gender/family-sociology, Jewish-education, Urdu/English and accessibility reviews remain open. E07–E08 remain PENDING.
 
