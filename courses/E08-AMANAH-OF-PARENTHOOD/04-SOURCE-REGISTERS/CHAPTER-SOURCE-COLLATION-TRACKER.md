@@ -64,7 +64,7 @@ PENDING → LOCATED → COLLATED → APPRAISED → REVIEWED → ACCEPTED-FOR-CHA
 | E04 | Home, ritual and early childhood learning | Jewish primary texts/commentaries; early-childhood research; community education resources; ethnography/family studies; place/time context. | LOCATED — preliminary 8-entry chapter dossier created; exact Hebrew/Aramaic collation, full-text research appraisal and specialist review pending; no source VERIFIED-FOR-SCOPE |
 | E05 | Chinuch and gradual religious learning | Exact Mishnah/Talmud texts/translations; named rabbinic commentaries; community-specific education material; Jewish education research. | LOCATED — preliminary 9-entry dossier created; Hebrew/Aramaic collation and specialist appraisal pending; no source VERIFIED-FOR-SCOPE |
 | E06 | Parental education, gender and family roles | Exact primary text/translation; named rabbinic interpretation; girls' education history; Jewish community sources; gender/family sociology and lived-practice research | LOCATED — 11 preliminary source locators mapped to limited claims; primary collation and specialist appraisal pending; no source VERIFIED-FOR-SCOPE |
-| E07 | Bounded Jewish–Islamic comparison | Verified Jewish texts; verified Qur'an/Hadith/classical/Hanafi sources; comparative education research; D08 fair-representation method. | PENDING |
+| E07 | Bounded Jewish–Islamic comparison | Jewish primary texts and rabbinic interpretation; Qur'an/Hadith/tafsir/Hanafi scholarship; research on chinuch/tarbiyah terminology; D08 comparative method | LOCATED — ten external preliminary locators plus internal prerequisites; source plan not accepted; no source VERIFIED-FOR-SCOPE; specialist collation and review pending |
 | E08 | Fact-checking Jewish parenting claims | Jewish primary/community sources; academic Jewish studies/pregnancy research; medical/developmental evidence; misinformation research; D08 methods. | PENDING |
 
 ### A01 status note — 25 December 2026
@@ -193,3 +193,8 @@ E05's preliminary chapter-specific source register records nine locators: Mishna
 - **Domains:** Adult-development and emerging-adulthood research; family-systems review; US and Hong Kong parent–adult child studies; India-focused joint-family and intergenerational-care studies; CRPD Article 19; India RPwD Act 2016 Section 5.
 - **Cautions:** Samples are context-specific; no universal family model is inferred. No marriage, living-arrangement, maintenance, property, legal-majority or religious ruling is offered. Specific legal/religious claims require exact sources and qualified review.
 - **Verification:** No source VERIFIED-FOR-SCOPE. Full-text research appraisal, current Indian/Kashmir-context evidence, family-systems, adult-development, disability/supported-living, safeguarding, legal (if required), Urdu/accessibility and specialist review remain pending.
+
+
+### E07 status note — 25 December 2026
+
+E07 has a preliminary source register with ten external online locators and one internal prerequisite record. External sources include Deuteronomy 6:4–9; Kiddushin 29a–29b; Rambam, Hilchot Talmud Torah 1:1–2; Qur'an 31:13–19 and 66:6 with selected tafsir locators; Sahih al-Bukhari 7138; Sahih Muslim 1829a; and contemporary literature on the terms *tarbiyah*, *ta'lim* and *ta'dib*. Each is assigned only a narrow claim. No source is VERIFIED-FOR-SCOPE; exact Hebrew/Aramaic/Arabic text, translations, editions, commentaries, methods and qualified specialist appraisal remain pending. No matched empirical Jewish–Muslim family-practice comparison is claimed.

@@ -4,7 +4,7 @@
 **Proposed size:** 8 chapters · approximately 18 guided hours (planning estimate).  
 **Outline revision:** E-OUTLINE v1.1.  
 **Status:** revised outline draft; curriculum-owner, Jewish-studies, Islamic-scholarly and comparative-method approval pending.  
-**Manuscript status:** E01–E03 v0.2 and E04–E06 v0.1 limited teaching-unit packages. All remain DRAFT-AUTHORIZED working drafts only, with specialist review and publication hold active.
+**Manuscript status:** E01–E03 v0.2 and E04–E07 v0.1 limited teaching-unit packages. All remain DRAFT-AUTHORIZED working drafts only, with specialist review and publication hold active.
 
 ## Purpose
 
@@ -120,3 +120,12 @@ Following the completion of E05, the curriculum owner directed continuation with
 E06 studies selected Jewish sources and interpretations on parental education, gender and family roles. It distinguishes the father–son teaching discussion in *Kiddushin* 29a–29b from later legal interpretation, the history of girls’ religious education (including the specific Bais Yaakov case), contemporary community guidance and sample-specific social research. It does not infer that women never taught, that one historic movement represents all Orthodox or Jewish families, or that household-labour research measures Torah teaching. Eleven source locators are recorded, all LOCATED-ONLINE; none is VERIFIED-FOR-SCOPE. Both SVGs are source assets only and internal rendering/visual inspection is pending.
 
 This direction does not formally approve E-OUTLINE v1.1, accept the source plan, appoint reviewers, certify sources, authorise a halakhic conclusion or permit publication. Jewish-studies, rabbinic/halakhic, gender/family-sociology, Jewish-education, Urdu/English and accessibility reviews remain open. E07–E08 remain PENDING.
+
+
+## E07 limited working package — 25 December 2026
+
+Following E06, the curriculum owner directed continuation to E07 with “nxt”. The owner register records **DRAFT-AUTHORIZED for E07 only**, permitting a limited v0.1 teaching unit: learner manuscript, instructor answer key, preliminary source register, pending-work record and two original SVG assets.
+
+E07 makes a bounded comparison of selected Jewish *chinuch* and Islamic *tarbiyah* sources. It compares Deuteronomy 6:4–9 and *Kiddushin* 29a–29b with Qur'an 31:13–19, Qur'an 66:6 and Sahih al-Bukhari 7138 while keeping text genres, authority and interpretation separate. *Chinuch* and *tarbiyah* are not treated as equivalents, and no contemporary cross-community practice claim is made. The source register contains ten external locators and one internal prerequisite record; no source is VERIFIED-FOR-SCOPE. The two SVG source assets have not yet passed internal rendering/visual inspection.
+
+This is a limited working-draft direction, not formal approval of E-OUTLINE v1.1, source-plan acceptance, reviewer appointment, religious ruling or publication permission. Jewish-studies/rabbinic, qualified Sunni Hanafi/Ahl-e-Sunnat, tafsir/hadith, comparative-method, education, Urdu/Arabic/Hebrew and accessibility reviews remain open. E08 remains PENDING.

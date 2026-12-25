@@ -2,7 +2,7 @@
 
 **Course:** E — Jewish Chinuch: A Comparative Study  
 **Outline:** E-OUTLINE v1.1  
-**Working packages:** E01–E03 v0.2; E04–E06 v0.1 limited teaching-unit packages  
+**Working packages:** E01–E03 v0.2; E04–E07 v0.1 limited teaching-unit packages  
 **Formal outline approvals:** 0/8  
 **Publication approvals:** 0
 
@@ -16,7 +16,7 @@
 | E04 | Home, Ritual and Early Childhood Learning in Selected Jewish Contexts | DRAFT-AUTHORIZED v0.1; first full teaching-unit package; independent review pending |
 | E05 | Chinuch and Gradual Religious Learning: Textual Meaning and Interpretive Diversity | DRAFT-AUTHORIZED v0.1; primary-source collation and specialist review pending |
 | E06 | Parental Education, Gender and Family Roles: Texts, Interpretations and Lived Context | DRAFT-AUTHORIZED v0.1; primary-text and specialist review pending |
-| E07 | A Bounded Comparison: Selected Jewish Chinuch and Islamic Tarbiyah | PENDING |
+| E07 | A Bounded Comparison: Selected Jewish Chinuch and Islamic Tarbiyah | DRAFT-AUTHORIZED v0.1; comparative-method and specialist review pending |
 | E08 | Fact-Checking Jewish Parenting Claims and Communicating Findings Responsibly | PENDING |
 
 ## E01 working package
@@ -49,7 +49,7 @@ Both E03 SVGs were rendered at 1600 × 1100 with Inkscape and visually inspected
 
 ## Course E chapter development standard
 
-All E chapters follow [CHAPTER-DEVELOPMENT-STANDARD.md](../CHAPTER-DEVELOPMENT-STANDARD.md), modelled on Course C learner/instructor architecture. E01, E02 and E03 are v0.2 expanded teaching units. E04 and E05 are new chapters authored to the standard from their first full drafts; E06–E08 must follow the same standard.
+All E chapters follow [CHAPTER-DEVELOPMENT-STANDARD.md](../CHAPTER-DEVELOPMENT-STANDARD.md), modelled on Course C learner/instructor architecture. E01, E02 and E03 are v0.2 expanded teaching units. E04 and E05 are new chapters authored to the standard from their first full drafts; E07–E08 must follow the same standard.
 
 ## Production rules
 
@@ -59,11 +59,11 @@ All E chapters follow [CHAPTER-DEVELOPMENT-STANDARD.md](../CHAPTER-DEVELOPMENT-S
 4. Do not generalise from one authority, denomination, community, school, family or study sample to all Jews.
 5. No source is VERIFIED-FOR-SCOPE until claim-level collation and qualified human review are recorded.
 6. DRAFT-AUTHORIZED permits only the named limited working package and its recorded pedagogical expansion; it is not formal outline approval or publication approval.
-7. Do not begin E06–E08 while their owner decisions remain PENDING.
+7. Do not begin E08 while its owner decision remains PENDING.
 
 ## Current review state
 
-E01, E02 and E03 are DRAFT-AUTHORIZED v0.2; E04 and E05 are DRAFT-AUTHORIZED v0.1. These are limited working packages only; none has formal outline, scholarly or publication approval. Formal E-OUTLINE v1.1 approval, accepted source plans, Jewish textual/community-context review, comparative-method review, research-methods appraisal, early-childhood review, Urdu/English review, accessibility review, platform integration and publication approval remain open. E06–E08 remain PENDING.
+E01, E02 and E03 are DRAFT-AUTHORIZED v0.2; E04 and E05 are DRAFT-AUTHORIZED v0.1. These are limited working packages only; none has formal outline, scholarly or publication approval. Formal E-OUTLINE v1.1 approval, accepted source plans, Jewish textual/community-context review, comparative-method review, research-methods appraisal, early-childhood review, Urdu/English review, accessibility review, platform integration and publication approval remain open. E08 remains PENDING.
 
 
 ## E01 v0.2 teaching-unit retrofit — 25 December 2026
@@ -95,3 +95,10 @@ The chapter distinguishes Mishnah Avot 5:21, Sukkah 42a, Kiddushin 29a–30a and
 Following the E05 working package, the curriculum owner directed continuation with “nxt”. E06 is recorded as **DRAFT-AUTHORIZED** for a limited v0.1 package only: the [Urdu-first learner manuscript](CHAPTER-06-PARENTAL-EDUCATION-GENDER-AND-FAMILY-ROLES.md), [separate instructor answer key](answer-keys/CHAPTER-06-INSTRUCTOR-ANSWER-KEY.md), [preliminary source register](source-registers/CHAPTER-06-SOURCE-REGISTER.md), [pending-work record](CHAPTER-06-PENDING-WORK.md), and two original SVG working assets: [Text-to-Practice Evidence Layers](visuals/CHAPTER-06-TEXT-TO-PRACTICE-EVIDENCE-LAYERS.svg) and [Parental Roles and Learning Ecosystem](visuals/CHAPTER-06-PARENTAL-ROLES-AND-LEARNING-ECOSYSTEM.svg).
 
 The learner unit distinguishes *Kiddushin* 29a–29b, Mishnah *Kiddushin* 1:7, later codification, Bais Yaakov history and sample-specific contemporary research. It does not treat the Talmudic discussion as a survey of everyday practice, infer the absence of women's teaching from a narrow legal exemption, or generalise one community or study sample to all Jews. Eleven preliminary sources are located online; none is VERIFIED-FOR-SCOPE. Hebrew/Aramaic and Rambam collation, rabbinic/halakhic, Jewish-studies, gender/family-sociology, Jewish-education, Urdu/English and accessibility review remain pending. Both SVGs are source assets only; internal render/visual QA is not yet recorded. E07–E08 remain PENDING.
+
+
+## E07 limited working package — 25 December 2026
+
+Following E06, the curriculum owner directed continuation to E07 with “nxt”. E07 is **DRAFT-AUTHORIZED** for a limited v0.1 working package only: the [learner manuscript](CHAPTER-07-BOUNDED-COMPARISON-CHINUCH-AND-TARBIYAH.md), [instructor answer key](answer-keys/CHAPTER-07-INSTRUCTOR-ANSWER-KEY.md), [preliminary source register](source-registers/CHAPTER-07-SOURCE-REGISTER.md), [pending-work record](CHAPTER-07-PENDING-WORK.md), and two original SVG assets: [Bounded Comparison Workflow](visuals/CHAPTER-07-BOUNDED-COMPARISON-WORKFLOW.svg) and [Similarity, Difference and Evidence Matrix](visuals/CHAPTER-07-SIMILARITY-DIFFERENCE-EVIDENCE-MATRIX.svg).
+
+The learner chapter is approximately 5,400 words and compares selected sources only. It distinguishes Deuteronomy 6:4–9, *Kiddushin* 29a–29b and Rambam's later codification from Qur'an 31:13–19, Qur'an 66:6, selected tafsir and Sahih al-Bukhari 7138. It does not equate *chinuch* and *tarbiyah*, treat different source genres as identical, issue religious rulings or infer contemporary family practice from classical texts. The register contains ten external source locators plus one internal prerequisite record; all external sources remain LOCATED-ONLINE and none is VERIFIED-FOR-SCOPE. Primary-text and translation collation, qualified Jewish and Islamic scholarly review, comparative-method appraisal, Urdu/Arabic/Hebrew language review and visual/accessibility QA remain pending. Both SVGs are source assets only; internal render/inspection is not yet claimed. E08 remains PENDING.
