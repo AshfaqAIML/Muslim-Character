@@ -38,7 +38,7 @@ For each decision, record the decision-maker, role/authority, date, outline vers
 |---|---|---|---|
 | A01 | Family-Systems Readiness: Expectations, Support and Care-Work Mapping | DRAFT-AUTHORIZED (owner direction, 25 Dec 2026; draft only) | Family-systems/education; Islamic ethics; safeguarding; Urdu |
 | A02 | Reproductive-Health Information Literacy: Fertility, Uncertainty and Compassionate Referral | DRAFT-AUTHORIZED (owner direction, 25 Dec 2026; draft only) | Reproductive-health clinician; health-literacy educator; Islamic ethics; Urdu |
-| A03 | Antenatal Information Navigation: Appointments, Questions and Referral Boundaries | PENDING | Obstetric/midwifery professional; health-literacy educator; safeguarding; Urdu |
+| A03 | Antenatal Information Navigation: Appointments, Questions and Referral Boundaries | DRAFT-AUTHORIZED (owner direction, 25 Dec 2026; draft only) | Obstetric/midwifery professional; health-literacy educator; safeguarding; accessibility; Urdu |
 | A04 | Maternal Nutrition Claims: Evidence, Access and Individualised Advice | PENDING | Dietitian/qualified nutrition professional; obstetric professional; evidence reviewer; Urdu |
 | A05 | Perinatal Mental-Health Literacy: Dignity, Agency and Supportive Response | PENDING | Perinatal mental-health professional; safeguarding; Islamic ethics; Urdu |
 | A06 | Father Engagement in the Perinatal Period: A Measurable Shared-Care Plan | PENDING | Family-systems/parenting educator; maternal-health professional; Islamic ethics; Urdu |
@@ -158,3 +158,8 @@ This entry records the narrow owner instruction without converting it into a for
 - **Publication / platform release:** not authorised.
 
 This entry records a narrow owner direction for a working draft. It does not convert A02 into a formally approved outline.
+
+
+## A03 limited working-draft direction — 25 December 2026
+
+The curriculum owner directed continuation to A03 after A02. This authorises preparation of the A03 v0.1 learner manuscript, instructor key, preliminary source dossier and two SVG working assets only. It is not formal outline approval, source-plan acceptance, reviewer appointment, clinical or scholarly sign-off, or publication permission. Specialist reviewers remain unassigned; all sources remain subject to exact-claim review; no source is VERIFIED-FOR-SCOPE.
