@@ -16,8 +16,8 @@
 | Specialist pathway READMEs | 3 | 3 | Draft |
 | Source-register categories | 7 | 7 | Research leads only; verification pending |
 | Assessment/worksheet templates | 5 | 5 | Draft |
-| Visual standards | 1 | 1 | Draft; A01–A08, B01–B08, C01–C08, D01–D10 and E01–E06 each have two separate SVG sources; A08, B03, B07, B08, C01, C04, C06, C07, C08, D01, D02, D03, D04, D05, D06, D07, D09, D10 and E04 rendered at 1600 × 1120 or chapter-specific dimensions and visually inspected; external review pending |
-| Instructor resource framework | 1 | 1 | Draft; A01–A08, B01–B08, C01–C08, D01–D10 and E01–E06 instructor answer keys created, review pending |
+| Visual standards | 1 | 1 | Draft; A01–A08, B01–B08, C01–C08, D01–D10 and E01–E07 each have two separate SVG sources; A08, B03, B07, B08, C01, C04, C06, C07, C08, D01, D02, D03, D04, D05, D06, D07, D09, D10 and E04, E07 rendered at 1600 × 1120 or chapter-specific dimensions and visually inspected; external review pending |
+| Instructor resource framework | 1 | 1 | Draft; A01–A08, B01–B08, C01–C08, D01–D10 and E01–E07 instructor answer keys created, review pending |
 | Scholarly review framework | 2 | 2 | Framework and reviewer matrix present; appointments pending |
 | Progress / decision records | 4 | 6 | Includes approval and reviewer-assignment registers |
 
@@ -314,4 +314,7 @@ The curriculum owner directed continuation to E06 with “nxt” after E05. E06 
 
 ## Course E Chapter 07 limited working package — 25 December 2026
 
-The curriculum owner directed continuation to E07 with “nxt” after E06. E07 is recorded as DRAFT-AUTHORIZED for a limited v0.1 package only. Its learner manuscript (~5,400 words), separate instructor answer key (115-minute lesson and 40-point rubric), preliminary source register (ten external locators plus internal prerequisites), pending-work record and two original SVG assets are present. The comparison keeps selected Jewish primary/rabbinic sources distinct from Qur'an, Hadith and tafsir; it does not treat *chinuch* and *tarbiyah* as equivalents or claim a matched contemporary family-practice study. No source is VERIFIED-FOR-SCOPE. Hebrew/Aramaic/Arabic and translation collation, Jewish and qualified Hanafi/Ahl-e-Sunnat review, hadith/tafsir review, comparative-method/education review, Urdu accessibility and SVG internal rendering remain open. E08 remains PENDING.
+The curriculum owner directed continuation to E07 with “nxt” after E06. E07 is recorded as DRAFT-AUTHORIZED for a limited v0.1 package only. Its learner manuscript (~5,400 words), separate instructor answer key (115-minute lesson and 40-point rubric), preliminary source register (ten external locators plus internal prerequisites), pending-work record and two original SVG assets are present. The comparison keeps selected Jewish primary/rabbinic sources distinct from Qur'an, Hadith and tafsir; it does not treat *chinuch* and *tarbiyah* as equivalents or claim a matched contemporary family-practice study. No source is VERIFIED-FOR-SCOPE. Hebrew/Aramaic/Arabic and translation collation, Jewish and qualified Hanafi/Ahl-e-Sunnat review, hadith/tafsir review, comparative-method/education review, External Urdu/RTL/accessibility review remains open. Both E07 SVGs were rendered at 1600 × 1100 with Inkscape and visually inspected; no visible clipping, overlap or connector collision was found. This is internal render QA only. E08 remains PENDING.
+
+
+- 25 December 2026 — E07 visual QA: both SVG files were rendered at 1600 × 1100 with Inkscape and visually inspected. No visible clipping, overlap or connector collision was found. Internal render QA is complete; external Urdu/RTL/accessibility review remains open.

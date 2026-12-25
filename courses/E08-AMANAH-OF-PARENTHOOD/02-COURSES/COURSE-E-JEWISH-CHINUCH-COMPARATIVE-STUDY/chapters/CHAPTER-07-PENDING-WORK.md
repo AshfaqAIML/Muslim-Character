@@ -26,7 +26,7 @@
 | Jewish and Islamic review | Qualified Jewish-studies/rabbinic and Sunni Hanafi/Ahl-e-Sunnat reviewers | UNASSIGNED |
 | Education research | Appraise whether comparable two-community empirical evidence is available; do not invent one | PENDING |
 | Urdu/Arabic/Hebrew | Terminology, translation, transliteration and RTL language review | PENDING |
-| SVG quality | Parse, render at authored size and visually inspect both diagrams; font fallback, clipping, layout and connector QA | PENDING |
+| SVG quality | Both SVGs rendered at 1600 × 1100 with Inkscape and visually inspected; no visible clipping, overlap or connector collision. External Urdu/RTL/accessibility review remains pending. | INTERNAL RENDER QA COMPLETE; EXTERNAL REVIEW PENDING |
 | Accessibility | Independent contrast, descriptions, reading order and accessibility review | PENDING |
 | Owner/source gate | Formal outline decision and source-plan acceptance | PENDING |
 | Platform/exports | CMS integration and DOCX/PDF production after approval | NOT STARTED |
