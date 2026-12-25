@@ -14,7 +14,7 @@ approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogu
 - **Target age:** 16–30
 - **Prerequisites:** School A foundations, B01, D01, D02 and E06
 - **Primary discipline:** Leadership, social development and applied ethics
-- **Course status:** Initial Urdu-first editorial draft packages for Chapters 01–15; all review gates open; 1 outline remains
+- **Course status:** Initial Urdu-first editorial draft packages for Chapters 01–16; all review gates open; 0 outlines remain
 
 ## Course Description
 
@@ -137,3 +137,8 @@ An initial Urdu-first working package for Building Sustainable Projects is commi
 ## Chapter 15 production note — 25 December 2026
 
 An initial Urdu-first package for Evaluating Social Impact is committed. It follows the three-topic outline: honest evaluation (outputs/outcomes, counterfactual humility and honest failure reporting); beneficiary voice (feedback loops, participatory evaluation and complaints); and evaluation/reporting (mid-course review, public transparency and improvement actions). It distinguishes observed change from causal attribution and includes a mid-course evaluation exercise and one-page report. All religious and modern research leads remain UNVERIFIED. No evaluation certification, causal impact claim, legal compliance, safeguarding approval or publication approval is claimed. Specialist, educational, language, visual/accessibility, DOCX/PDF and LMS/CMS gates remain open.
+
+
+## Chapter 16 production note — 25 December 2026
+
+An initial Urdu-first package for The Responsibilities of the Next Muslim Generation is committed. It follows the official three-topic outline: the graduate's integrated charge across Schools A–E, the knowledge–action–service triad and response to the era's needs; a voluntary written builder's covenant, accountable companionship and revisable ten-year vision; and public commissioning through a build-project presentation, mentors' blessing and closing du'a. The practical application is a public project presentation and signed covenant. Two original SVG assets are embedded through relative Markdown references. Qur'anic and Hadith locators remain UNVERIFIED; no religious quotation is reproduced. No religious, educational, safeguarding or publication approval is claimed. Native-size visual rendering, responsive/print/accessibility QA, DOCX/PDF production and LMS/CMS integration remain open.
