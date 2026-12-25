@@ -26,7 +26,7 @@
 | 18–30 | Vocabulary workshop: chinuch, mitzvah, halakhah, Talmud Torah | terminology worksheet |
 | 30–44 | Avot 5:21 close reading | text claim vs universalised age schedule |
 | 44–59 | Sukkah 42a close reading | capability-specific examples |
-| 59–72 | Kiddushin 29a–30a and Rambam | text/authority/time distinction |
+| 59–72 | Kiddushin 29a–30a, Bava Batra 21a and Rambam | separate parental duty, marriage-age context, institutional schooling and codified early instruction |
 | 72–86 | Activity 1: Annotated Text Dossier | completed source annotation |
 | 86–98 | Activity 2: Interpretation Pathway Map | three-column map |
 | 98–105 | Fictional website claim audit | bounded correction |
@@ -42,6 +42,7 @@
 | Locate primary passage | Avot/Sukkah close reading | exact locator |
 | Separate text and interpretation | Rambam case | layered evidence table |
 | Analyse readiness and capability | Sukkah 42a | specific-action analysis |
+| Distinguish age, capability and institutional school-entry claims | Avot 5:21, Bava Batra 21a, Kiddushin 30a and Rambam 1:6 | comparison matrix with source-specific boundaries |
 | Bound contemporary claims | website audit | corrected sentence |
 | Identify missing evidence | Interpretation Pathway Map | explicit “unknown” entry |
 
@@ -59,6 +60,18 @@ Avot 5:21 and Sukkah 42a should not be collapsed. One provides a sequence of stu
 
 Rambam is a major medieval Jewish legal authority, but his codification is still a named source in a particular intellectual and legal tradition. The instructor must not erase later disagreements or variation among communities.
 
+### Kiddushin 30a is not an early-childhood timetable
+
+The 16–22 and 18–24 age statements appear in a local discussion about the period of paternal influence and marriage, alongside the interpretation of Proverbs 22:6. Do not teach this as the age at which chinuch begins or as a preschool/primary-school entry point. Ask learners to identify the immediately surrounding question before repeating a number.
+
+### Bava Batra 21a concerns institutional provision
+
+The discussion attributed to Yehoshua ben Gamla concerns teachers being established across towns and regions. Its age-related discussion belongs to an institutional history of schooling. It is not a census of all Jewish communities, ancient or modern, and not a universal developmental threshold. The learner should distinguish household instruction from organised teacher provision.
+
+### Rambam 1:2 and 1:6 must remain separate
+
+In 1:2 Rambam discusses who teaches whom: father, grandson and students, including the scholar's broader teaching responsibility. In 1:6 he discusses the beginning and pace of a child's instruction: after speech begins, selected verses are taught gradually, with the child brought to a teacher at around six or seven according to ability. Do not attribute the speech-onset sequence to 1:2 or omit the ability qualification from 1:6.
+
 ### Parental roles require separate evidence
 
 Kiddushin 29a includes a father/son formulation. It does not by itself provide a full account of all historical or contemporary family roles. E06 is the designated chapter for deeper source-critical work on parental education and gender roles.
@@ -67,7 +80,7 @@ Kiddushin 29a includes a father/son formulation. It does not by itself provide a
 
 **Prompt:** “All Jewish children begin Bible at five and are ready for every mitzvah at six.”
 
-**Model answer:** Mishnah Avot 5:21 lists stages of study, including Scripture at five and Mishnah at ten. Sukkah 42a, however, gives distinct capability-linked examples for particular practices. The passages address different questions. They do not establish a universal schedule for every child or contemporary community. A current practice claim would need community- and institution-specific evidence.
+**Model answer:** Mishnah Avot 5:21 lists ages linked to stages of study; Sukkah 42a gives capability-linked examples for particular practices; Bava Batra 21a discusses teacher provision and school-entry history; and Rambam 1:6 describes a gradual teaching sequence with an ability qualification. These sources address different questions and belong to different textual layers. They do not establish one universal schedule for every child or contemporary community. A current practice claim needs community- and institution-specific evidence.
 
 **Feedback prompt:** Which words in the primary text support “all”, “every” and “ready”? If no words support them, remove them.
 
@@ -83,7 +96,13 @@ Kiddushin 29a includes a father/son formulation. It does not by itself provide a
 
 **Prompt:** “Rambam simply repeats Avot 5:21.”
 
-**Model answer:** Rambam’s *Mishneh Torah, Talmud Torah* presents a legal codification that draws on rabbinic sources and discusses early teaching, gradual instruction and organised study. It must be read as a later authority’s formulation, not treated as a verbatim repetition of Mishnah Avot. The relationship between the sources requires exact collation and specialist review.
+**Model answer:** Rambam's *Talmud Torah* 1:2 describes teaching relationships and responsibilities involving a father, grandfather and students; 1:6 describes a staged beginning of instruction after speech, followed by gradual teaching and transfer to a teacher at around six or seven according to the child's ability. These are different halakhot and different questions. They are a later codification, not a verbatim repetition of Mishnah Avot or the Talmud. Exact wording, edition and commentary still require specialist collation.
+
+## Model response 4 — Bava Batra and the school-entry claim
+
+**Prompt:** “Bava Batra 21a proves every Jewish child must start school at six.”
+
+**Model answer:** Bava Batra 21a preserves a rabbinic account of teachers being established in towns and regions, together with discussion of bringing children to learn at six or seven. It is a primary-text locator for a historical/institutional discussion, not proof that every Jewish community adopted one uniform school system or that all current families follow the same entry age. Rambam 1:6 later describes instruction beginning after speech and a gradual transition to a teacher around six or seven according to ability. The two sources should be compared, not collapsed into one universal rule.
 
 ## Activity guidance
 
