@@ -5,7 +5,7 @@
 **Proposed size:** 10 chapters · approximately 28 guided hours (planning estimate only).  
 **Outline revision:** D-OUTLINE v1.1.  
 **Status:** revised outline draft; curriculum-owner and specialist approval pending.  
-**Manuscript status:** not started; production hold remains active.
+**Manuscript status:** D01 v0.1 owner-directed working draft created; Chapters 02–10 not started.
 
 ## Purpose
 
@@ -35,6 +35,15 @@ See the [E08 cross-course overlap audit](../../09-PROGRESS-TRACKING/OVERLAP-AUDI
 | 08 | Adolescent Digital Autonomy: Privacy, AI Content and Family Agreements | Support privacy, source verification, digital judgement and proportionate oversight. |
 | 09 | Supported Decision-Making: Autonomy, Money and Family Risk | Transfer decision responsibility with support, evidence and review. |
 | 10 | Parent–Adult Child Partnership: Boundaries, Consultation and Family Transition | Renegotiate adult privacy, family support and boundaries without coercion. |
+
+## Chapter production status
+
+| Chapter | Current working package | Status |
+|---|---|---|
+| 01 | [Learner manuscript](chapters/CHAPTER-01-SUPPORTING-DEVELOPMENTAL-VARIATION.md) · [Instructor key](chapters/answer-keys/CHAPTER-01-INSTRUCTOR-ANSWER-KEY.md) · [Source register](chapters/source-registers/CHAPTER-01-SOURCE-REGISTER.md) · [Two SVGs](chapters/visuals/) | v0.1 owner-directed working draft; specialist, source, Urdu, visual and publication reviews pending |
+| 02–10 | No learner packages | Not started; remain on hold |
+
+The D01 working-draft direction is not formal approval of D-OUTLINE v1.1. It does not appoint reviewers, verify the sources, or authorise platform publication.
 
 ## Outcomes
 
