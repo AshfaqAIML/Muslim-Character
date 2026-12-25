@@ -2,7 +2,7 @@
 
 **Course:** E08 — Amanah of Parenthood / Course D — Adolescence to Adulthood  
 **Outline:** D-OUTLINE v1.1  
-**Status:** D01–D09 package artifacts present; D03–D09 are DRAFT-AUTHORIZED working drafts; current owner-decision register shows D01–D02 as PENDING. D07 is pedagogically expanded to v0.2; D08 and D09 are v0.1. Specialist, source, language and publication reviews remain open.
+**Status:** D01–D09 package artifacts present; D01 and D03–D09 are DRAFT-AUTHORIZED working drafts; D02 remains PENDING in the owner register. D01 and D07 are pedagogically expanded to v0.2; D08 and D09 are v0.1. Specialist, source, language and publication reviews remain open.
 
 | Chapter | Learner manuscript | Instructor key | Source register | Visuals | Status |
 |---|---|---|---|---|---|
@@ -48,7 +48,7 @@
 
 ## Course-wide production boundary
 
-The current owner-decision register records D03–D07 as DRAFT-AUTHORIZED; D01 and D02 package artifacts remain present but their current owner-decision rows are PENDING. These drafts/artifacts do not formally approve D-OUTLINE v1.1, create reviewer appointments or waive claim-level, scholarly, clinical, legal, safeguarding, language, accessibility or publication review. D07–D10 remain pending owner decisions and source-plan gates. No learner should be asked to disclose personal bodily, religious, health, legal or family information in a class or graded assessment.
+The current owner-decision register records D01 and D03–D09 as DRAFT-AUTHORIZED; D02 package artifacts remain present but its current owner-decision row is PENDING. These drafts/artifacts do not formally approve D-OUTLINE v1.1, create reviewer appointments or waive claim-level, scholarly, clinical, legal, safeguarding, language, accessibility or publication review. D10 remains PENDING. No learner should be asked to disclose personal bodily, religious, health, legal or family information in a class or graded assessment.
 
 
 ## D05 control notes
