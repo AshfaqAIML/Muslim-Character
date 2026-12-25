@@ -16,7 +16,7 @@
 - B01 is a limited working draft directed by the curriculum owner on 25 December 2026. This does **not** approve B-OUTLINE v1.1 or permit publication.
 - No named reviewer appointments or source-plan acceptance are recorded.
 - The NHM SSBSK 2026 document was consulted for current national programme context. Its extracted visit-schedule tables contain inconsistencies and the PDF page-image tool was inaccessible during this review; B01 therefore does not reproduce an exact home-visit timetable.
-- Both SVGs are source assets. Render inspection, external accessibility review and Urdu-language review remain required before production approval.
+- Both SVGs were rendered locally at 1600 × 1120 with Inkscape and visually inspected. The handover diagram's numbered markers were moved clear of Nastaliq text and re-rendered. External accessibility review and independent Urdu-language review remain required before production approval.
 - Clinical, health-literacy, privacy, safeguarding, accessibility and Urdu reviews remain open.
 - DOCX/PDF convenience editions and platform/CMS integration have not been produced.
 
