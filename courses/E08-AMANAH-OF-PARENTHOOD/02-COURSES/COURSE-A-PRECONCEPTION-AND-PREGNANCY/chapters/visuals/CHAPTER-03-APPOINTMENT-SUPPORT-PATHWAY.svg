@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1120" viewBox="0 0 1600 1120" role="img" aria-labelledby="title desc">
+<title id="title">Patient-led appointment support pathway</title>
+<desc id="desc">Three stages: before appointment identify patient priorities and permissions; during appointment listen, ask and clarify; after appointment record only agreed next steps.</desc>
+<defs><style>
+.bg{fill:#f7f5f0}.panel{fill:#fff;stroke:#41566f;stroke-width:3}.head{fill:#17324d}.headtxt{font:700 29px sans-serif;fill:#fff;text-anchor:middle}.en{font:700 24px sans-serif;fill:#17324d;text-anchor:middle}.ur{font:29px 'Noto Nastaliq Urdu',serif;fill:#273747;text-anchor:middle;direction:rtl;unicode-bidi:plaintext}.urwhite{font:29px 'Noto Nastaliq Urdu',serif;fill:#ffffff;text-anchor:middle;direction:rtl;unicode-bidi:plaintext}.body{font:21px sans-serif;fill:#384b5c;text-anchor:middle}.arrow{stroke:#72869a;stroke-width:7;fill:none;stroke-linecap:round;stroke-linejoin:round}
+</style></defs>
+<rect class="bg" width="1600" height="1120" rx="26"/>
+<text x="800" y="72" class="en">PATIENT-LED ANTENATAL APPOINTMENT SUPPORT</text>
+<text x="800" y="132" class="ur">ملاقات میں معاونت کا طریقہ</text>
+<g transform="translate(55,205)">
+<rect class="panel" x="0" y="0" width="455" height="690" rx="26"/><rect class="head" x="0" y="0" width="455" height="110" rx="24"/><text class="headtxt" x="227" y="48">BEFORE</text><text class="urwhite" x="227" y="91">ملاقات سے پہلے</text>
+<text class="en" x="227" y="170">PATIENT'S PRIORITIES</text><text class="ur" x="227" y="220">اپنی ترجیحات</text><text class="body" x="227" y="259">What matters to the pregnant person?</text>
+<line x1="60" y1="290" x2="395" y2="290" stroke="#d5dce2" stroke-width="2"/>
+<text class="en" x="227" y="345">PERMISSION</text><text class="ur" x="227" y="395">ساتھی کی اجازت</text><text class="body" x="227" y="435">Who may attend, listen or take notes?</text>
+<line x1="60" y1="465" x2="395" y2="465" stroke="#d5dce2" stroke-width="2"/>
+<text class="en" x="227" y="520">ACCESS</text><text class="ur" x="227" y="570">زبان و رسائی</text><text class="body" x="227" y="612">Ask about language / access support.</text>
+
+<rect class="panel" x="545" y="0" width="455" height="690" rx="26"/><rect class="head" x="545" y="0" width="455" height="110" rx="24"/><text class="headtxt" x="772" y="48">DURING</text><text class="urwhite" x="772" y="91">ملاقات کے دوران</text>
+<text class="en" x="772" y="170">LISTEN FIRST</text><text class="ur" x="772" y="220">مریض کی بات سنیں</text><text class="body" x="772" y="259">Do not answer over or for the patient.</text>
+<line x1="605" y1="290" x2="940" y2="290" stroke="#d5dce2" stroke-width="2"/>
+<text class="en" x="772" y="345">ASK &amp; CLARIFY</text><text class="ur" x="772" y="395">سوال اور جواب</text><text class="body" x="772" y="435">Purpose, options, uncertainty, next step.</text>
+<line x1="605" y1="465" x2="940" y2="465" stroke="#d5dce2" stroke-width="2"/>
+<text class="en" x="772" y="520">RESPECT CONSENT</text><text class="ur" x="772" y="570">اجازت اور رازداری</text><text class="body" x="772" y="612">Patient chooses what is shared.</text>
+
+<rect class="panel" x="1090" y="0" width="455" height="690" rx="26"/><rect class="head" x="1090" y="0" width="455" height="110" rx="24"/><text class="headtxt" x="1317" y="48">AFTER</text><text class="urwhite" x="1317" y="91">ملاقات کے بعد</text>
+<text class="en" x="1317" y="170">CONFIRMED NOTES</text><text class="ur" x="1317" y="220">درست نوٹس</text><text class="body" x="1317" y="259">Record what the care team actually said.</text>
+<line x1="1150" y1="290" x2="1485" y2="290" stroke="#d5dce2" stroke-width="2"/>
+<text class="en" x="1317" y="345">NEXT ACTION</text><text class="ur" x="1317" y="395">اگلا قدم</text><text class="body" x="1317" y="435">Use the team's stated follow-up route.</text>
+<line x1="1150" y1="465" x2="1485" y2="465" stroke="#d5dce2" stroke-width="2"/>
+<text class="en" x="1317" y="520">PATIENT CONTROL</text><text class="ur" x="1317" y="570">ریکارڈ پر اختیار</text><text class="body" x="1317" y="612">Share or store only with permission.</text>
+</g>
+<path class="arrow" d="M515 550 L535 550 M1005 550 L1025 550"/>
+<text x="800" y="990" class="en">THE COMPANION SUPPORTS - THE PREGNANT PERSON LEADS</text>
+<text x="800" y="1045" class="ur">ساتھی مدد کرے، ترجیح حاملہ فرد کی</text>
+</svg>
