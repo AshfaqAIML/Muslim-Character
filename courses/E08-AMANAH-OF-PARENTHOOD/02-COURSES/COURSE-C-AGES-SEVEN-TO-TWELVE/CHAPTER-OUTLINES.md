@@ -4,7 +4,7 @@
 **Outline revision:** C-OUTLINE v1.1  
 **State:** REVISED OUTLINE DRAFT — CURRICULUM-OWNER AND SPECIALIST REVIEW REQUIRED  
 **Chapter count:** 8 (sequence retained; scopes and assessments revised)  
-**Production gate:** HOLD for C02–C08. A chapter-specific owner direction authorises a limited C01 draft only; this does not approve C-OUTLINE v1.1.
+**Production gate:** HOLD for C04–C08. C01–C03 have chapter-specific `DRAFT-AUTHORIZED` working-draft exceptions only; this does not approve C-OUTLINE v1.1 or permit publication.
 
 > **Revision purpose:** Convert Course C from another general middle-childhood parenting guide into an applied school-age family-support and decision-making laboratory. C03 and C05 remain the owners of foundational child development, Islamic parenting, faith/character, discipline, peer relationships, digital risk, responsibility and safeguarding; C04 remains the owner of foundational parental roles and shared educational responsibility. This revision follows the [E08 overlap audit](../../09-PROGRESS-TRACKING/OVERLAP-AUDIT.md) and is a proposed editorial revision, not an approval decision.
 
@@ -283,3 +283,10 @@ C01 v0.1 working package has been committed to the repository following the chap
 ## Owner decision addendum — C02, 25 December 2026
 
 The curriculum owner directed `nxt` following the C01 working package. Under the E08 decision-code rules this is recorded as `DRAFT-AUTHORIZED` for C02 only. It authorises preparation of a working learner manuscript, instructor key, preliminary source register and draft visual assets for *Difficult Questions and Moral Dialogue: A Parent Facilitation Laboratory*. It does not approve the overall Course C outline, the religious interpretation of any verse or hadith, the chapter's source plan, reviewer appointments or publication. All religious references remain subject to qualified scholarly review.
+
+
+## Owner decision addendum — C03, 25 December 2026
+
+The curriculum owner directed `nxt` following the completed C02 working package. This direction is recorded as `DRAFT-AUTHORIZED` for C03 only and permits source collation plus preparation of the working learner manuscript, instructor key, preliminary source register and draft visual assets for *Parent–School Partnership: Learning Support, Communication and Follow-Through*.
+
+This does not approve C-OUTLINE v1.1, the wider Course C architecture, any legal entitlement, local school procedure or source claim; it does not appoint reviewers or permit publication. Use current Indian national guidance only within its stated scope. School-management arrangements, inclusion resources and statutory responsibilities require State/UT and school-type applicability checks before being described as a learner entitlement. No diagnosis, legal advice, formal assessment or school dispute adjudication is provided.
