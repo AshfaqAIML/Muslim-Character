@@ -2,7 +2,7 @@
 
 **Last updated:** 25 December 2026  
 **Branch:** main  
-**State:** architecture created; C03/C04/C05 overlap desk audit complete; Courses A–E outline v1.1 revisions drafted (42/42); limited working drafts are owner-authorized for A01–A06, B01, C01 and D01 only; no formal outline approvals or named reviewer appointments recorded.  
+**State:** architecture created; C03/C04/C05 overlap desk audit complete; Courses A–E outline v1.1 revisions drafted (42/42); limited working drafts are owner-authorized for A01–A07, B01, C01 and D01 only; no formal outline approvals or named reviewer appointments recorded.  
 **Permanent catalogue status:** pending owner approval.
 
 ## Architecture inventory
@@ -16,8 +16,8 @@
 | Specialist pathway READMEs | 3 | 3 | Draft |
 | Source-register categories | 7 | 7 | Research leads only; verification pending |
 | Assessment/worksheet templates | 5 | 5 | Draft |
-| Visual standards | 1 | 1 | Draft; A01–A06, B01 and D01 each have two separate SVG sources; D01 rendered at 1600 × 1120 and visually inspected; external review pending |
-| Instructor resource framework | 1 | 1 | Draft; A01–A06, B01, C01 and D01 instructor answer keys created, review pending |
+| Visual standards | 1 | 1 | Draft; A01–A07, B01 and D01 each have two separate SVG sources; D01 rendered at 1600 × 1120 and visually inspected; external review pending |
+| Instructor resource framework | 1 | 1 | Draft; A01–A07, B01, C01 and D01 instructor answer keys created, review pending |
 | Scholarly review framework | 2 | 2 | Framework and reviewer matrix present; appointments pending |
 | Progress / decision records | 4 | 6 | Includes approval and reviewer-assignment registers |
 
@@ -25,14 +25,14 @@
 
 | Course | Planned | v1.1 entries drafted | Owner-approved | Working manuscript drafts | Approved manuscripts |
 |---|---:|---:|---:|---:|---:|
-| A — Preconception and Pregnancy | 8 | 8 | 0 | 6 (A01–A06 v0.1) | 0 |
+| A — Preconception and Pregnancy | 8 | 8 | 0 | 7 (A01–A07 v0.1) | 0 |
 | B — Birth to Six | 8 | 8 | 0 | 1 (B01 v0.1) | 0 |
 | C — Ages Seven to Twelve | 8 | 8 | 0 | 1 (C01 v0.1) | 0 |
 | D — Adolescence to Adulthood | 10 | 10 | 0 | 1 (D01 v0.1) | 0 |
 | E — Jewish Chinuch Comparative Study | 8 | 8 | 0 | 0 | 0 |
-| **Total** | **42** | **42** | **0** | **9** | **0** |
+| **Total** | **42** | **42** | **0** | **10** | **0** |
 
-A revised outline draft is not formal approval. A01–A06, B01, C01 and D01 are the only chapters with owner-directed working manuscripts; their formal outline decisions remain DRAFT-AUTHORIZED (not APPROVED). The other 33 chapter-level owner decisions remain PENDING; none of the 42 outlines is formally APPROVED.
+A revised outline draft is not formal approval. A01–A07, B01, C01 and D01 are the only chapters with owner-directed working manuscripts; their formal outline decisions remain DRAFT-AUTHORIZED (not APPROVED). The other 32 chapter-level owner decisions remain PENDING; none of the 42 outlines is formally APPROVED.
 
 ## Review and approval state
 
@@ -42,7 +42,7 @@ A revised outline draft is not formal approval. A01–A06, B01, C01 and D01 are 
 | C03/C04/C05 overlap desk audit | COMPLETE; owner acceptance pending |
 | Course A–E v1.1 outline revisions | DRAFTED; owner approval pending |
 | Programme-level decisions | PENDING |
-| Chapter-level owner decisions | 33 PENDING; 9 DRAFT-AUTHORIZED; 0 APPROVED |
+| Chapter-level owner decisions | 32 PENDING; 10 DRAFT-AUTHORIZED; 0 APPROVED |
 | Named reviewer appointments | UNASSIGNED |
 | Qur'an / tafsir / Hadith / historical source collation | OPEN |
 | Hanafi/Ahl-e-Sunnat scholarly review | OPEN |
@@ -52,7 +52,7 @@ A revised outline draft is not formal approval. A01–A06, B01, C01 and D01 are 
 | Educational assessment review | OPEN |
 | Urdu/Arabic language review | OPEN |
 | Visual/accessibility review | OPEN |
-| A01–A06, B01, C01 and D01 working manuscripts/instructor keys | DRAFT v0.1; review pending |
+| A01–A07, B01, C01 and D01 working manuscripts/instructor keys | DRAFT v0.1; review pending |
 | Platform/CMS integration | NOT STARTED |
 | Publication | NOT STARTED |
 
@@ -60,7 +60,7 @@ A revised outline draft is not formal approval. A01–A06, B01, C01 and D01 are 
 
 - [Outline approval and owner decision register](OUTLINE-APPROVAL-AND-REVIEW-REGISTER.md) — programme-level decisions plus all 42 chapter rows, with decision codes and required reviewer roles.
 - [Reviewer assignment matrix](../08-SCHOLARLY-REVIEW/REVIEWER-ASSIGNMENT-MATRIX.md) — discipline-specific competence, course routing and appointment records. All individuals remain unassigned.
-- [Course A chapter production index](../02-COURSES/COURSE-A-PRECONCEPTION-AND-PREGNANCY/chapters/README.md) — A01–A06 learner manuscripts, instructor keys, source dossiers and separate SVG assets.\n- [Course B chapter production index](../02-COURSES/COURSE-B-BIRTH-TO-SIX/chapters/README.md) — B01 limited working package and review gates.
+- [Course A chapter production index](../02-COURSES/COURSE-A-PRECONCEPTION-AND-PREGNANCY/chapters/README.md) — A01–A07 learner manuscripts, instructor keys, source dossiers and separate SVG assets.\n- [Course B chapter production index](../02-COURSES/COURSE-B-BIRTH-TO-SIX/chapters/README.md) — B01 limited working package and review gates.
 - [Course D Chapter 01 production record](../02-COURSES/COURSE-D-ADOLESCENCE-TO-ADULTHOOD/chapters/README.md) — D01 learner manuscript, instructor key, preliminary source dossier and two SVG assets; both diagrams rendered at 1600 × 1120 and visually inspected; external accessibility/Urdu review pending.
 
 ## Required next decisions
@@ -105,3 +105,6 @@ A01–A06, B01, C01 and D01 have specific owner directions to prepare limited wo
 - 25 December 2026 — Course C C01 learner manuscript, instructor answer key, preliminary source register and two SVG assets committed to main. This follows the explicit owner instruction “MOVE TO C 01 CH 1” and is recorded as DRAFT-AUTHORIZED for C01 only. Both diagrams rendered at 1600 × 1100 with Inkscape; text contrast was corrected and both images visually inspected. DOCX/PDF review exports not generated. C02–C08 remain on hold; C01 specialist review, source verification, Urdu review and formal approval remain pending.
 
 - 25 December 2026 — curriculum owner directed work to begin on Course D Chapter 01. D01 v0.1 Urdu-first learner manuscript, instructor answer key, preliminary source register, two SVG source files and chapter production record committed to main. WHO and UNICEF web sources were text-collated for limited claims; Qur'anic references remain preliminary and selected-edition/Urdu-translation/tafsir collation is open. D01 is DRAFT-AUTHORIZED only; D-OUTLINE v1.1 remains formally unapproved and named reviewers remain unassigned. Both SVGs were rendered locally at 1600 × 1120 with Inkscape and visually inspected; external accessibility/Urdu review and DOCX/PDF production remain pending. No publication approval is recorded.
+
+
+- 25 December 2026 — owner directed continuation to A07. A07 v0.1 learner manuscript, instructor answer key, preliminary source dossier and two SVG assets committed to main. WHO 2025 consolidated maternal-health guidance and Indian NHM/LaQshya/SUMAN/CEmONC materials plus UNICEF disability-access guidance were collated. Both SVGs rendered at 1600 × 1120 with Inkscape and visually inspected after a worksheet footer-spacing correction. Formal outline approval, claim-level source verification, specialist appointments, external accessibility review, DOCX/PDF exports, platform integration and publication approval remain pending. No source is VERIFIED-FOR-SCOPE.
