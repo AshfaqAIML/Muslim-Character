@@ -109,7 +109,7 @@ Historical, date-labelled progress notes are retained as historical sequence rec
 | E01 | ~5,741 words | 8 | 2/2 | Complete |
 | E02 | ~7,255 words | 10 | 2/2 | Complete |
 | E03 | ~7,323 words | 15 | 2/2 | Complete |
-| E04 | ~6,502 words | 8 | 2/2 | Complete |
+| E04 | ~6,675 words | 8 | 2/2 | Complete |
 | E05 | ~5,078 words (v0.2) | 10 | 2/2 | Complete |
 | E06 | ~5,454 words | 11 | 2/2 | Complete |
 | E07 | ~5,443 words | 10 | 2/2 | Complete |
