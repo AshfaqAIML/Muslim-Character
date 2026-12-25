@@ -40,9 +40,9 @@
 
 ## Internal production
 
-- [ ] Render both SVGs at 1600 × 1120 using Inkscape or an equivalent renderer.
-- [ ] Inspect typography, Urdu shaping, arrows, contrast, margins and clipping.
-- [ ] Check that figures are embedded in the learner manuscript with meaningful alt descriptions.
+- [x] Render both SVGs at 1600 × 1120 using Inkscape.
+- [x] Inspect typography, Urdu shaping, arrows, contrast, margins and clipping; both diagrams passed internal visual inspection with no visible clipping or overlap.
+- [x] Check that both figures are embedded in the learner manuscript with meaningful alt descriptions.
 - [ ] Run Markdown heading/link checks and review all service contacts.
 - [ ] Generate DOCX/PDF exports only after manuscript and source list stabilise.
 - [ ] Inspect pagination and Urdu font rendering in all exports.
