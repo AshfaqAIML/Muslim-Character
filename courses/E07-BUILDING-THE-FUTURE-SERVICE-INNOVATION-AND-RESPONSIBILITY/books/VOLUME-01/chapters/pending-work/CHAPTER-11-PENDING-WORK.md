@@ -72,3 +72,19 @@
 - [ ] D-04 — approve the proposed Parts grouping; remains OPEN.
 
 **Current package limits:** Learner manuscript, separate instructor key, preliminary source register, package README, pending-work checklist and two standalone SVG source files are committed. DOCX/PDF editions, browser/print visual approval, formal accessibility conformance, research-ethics approval and LMS/CMS integration have not been completed or claimed.
+
+## First-pass coordinated review — 25 December 2026
+
+- [x] First-pass outline/package review recorded in [CHAPTER-11-REVIEW-AND-QA.md](../reviews/CHAPTER-11-REVIEW-AND-QA.md).
+- [x] Confirmed both SVG assets exist and both relative image references appear in the learner manuscript.
+- [x] Clarified the D02/E06/E07 boundary in the learner manuscript.
+- [ ] Pilot the indicator worksheet and verify operational definition, unit, population, numerator/denominator, period, source, frequency, responsible person, baseline date, target rationale and limits.
+- [ ] Reconcile the instructor rubric's suggested 100-point weighting with the course-level assessment weighting.
+- [ ] Map all substantive modern M&E and research-ethics claims to exact source sections, versions, methods, dates, scope and limitations.
+- [ ] Verify the requirements for any live data collection involving participants, particularly under-18s; consent does not substitute for institutional ethics approval or local legal compliance.
+- [ ] Confirm role-based access, data minimisation, retention/deletion, incident response and small-cell disclosure controls for any real dashboard/dataset.
+- [ ] Validate both SVGs with an XML parser, render at native size and visually inspect; then conduct browser/print/RTL/accessibility review.
+- [ ] Complete qualified Hanafi/Ahl-e-Sunnat, Hadith, M&E/statistical, research-ethics, safeguarding, privacy/legal, educational and Urdu reviews.
+- [ ] Produce learner/instructor DOCX and PDF, inspect every page, integrate into LMS/CMS, and obtain independent publication approval.
+
+**Decision:** The first-pass review is not approval. All source entries remain UNVERIFIED; no research-ethics approval, statistical certification, legal clearance, religious approval or publication clearance is claimed.
