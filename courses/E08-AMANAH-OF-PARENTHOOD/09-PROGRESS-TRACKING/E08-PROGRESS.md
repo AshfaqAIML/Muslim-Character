@@ -2,7 +2,7 @@
 
 **Last updated:** 25 December 2026  
 **Branch:** main  
-**State:** architecture created; C03/C04/C05 overlap desk audit complete; Courses A–E outline v1.1 revisions drafted (42/42); limited working-draft authorization is recorded for A01, A02, A03, A04, A05, A06, A07, A08, B01, B02, B03, B04, B05, B06, B07, B08, C01, C02, C03, C04, C05, C06, C07, C08, D01, D02, D03, D04, D05, D06, D07, D08, D09, D10, E01, E02, E03, E04, E05, E06, E07, E08 only; D02–D09 have completed v0.2 DRAFT-AUTHORIZED teaching-unit expansions; D01–D09 are v0.2 Course D packages and D10 remains v0.1; no formal outline approvals or named reviewer appointments recorded.  
+**State:** architecture created; C03/C04/C05 overlap desk audit complete; Courses A–E outline v1.1 revisions drafted (42/42); limited working-draft authorization is recorded for A01, A02, A03, A04, A05, A06, A07, A08, B01, B02, B03, B04, B05, B06, B07, B08, C01, C02, C03, C04, C05, C06, C07, C08, D01, D02, D03, D04, D05, D06, D07, D08, D09, D10, E01, E02, E03, E04, E05, E06, E07, E08 only; D01–D10 have completed v0.2 DRAFT-AUTHORIZED teaching-unit expansions; all Course D packages D01–D10 are v0.2; no formal outline approvals or named reviewer appointments recorded.  
 **Permanent catalogue status:** pending owner approval.
 
 ## Architecture inventory
@@ -28,7 +28,7 @@
 | A — Preconception and Pregnancy | 8 | 8 | 0 | 8 (A01–A08 v0.1) | 0 |
 | B — Birth to Six | 8 | 8 | 0 | 8 (B01–B08 v0.1) | 0 |
 | C — Ages Seven to Twelve | 8 | 8 | 0 | 8 (C01–C07 v0.2; C08 v0.1) | 0 |
-| D — Adolescence to Adulthood | 10 | 10 | 0 | 10 (D01–D09 v0.2; D10 v0.1) | 0 |
+| D — Adolescence to Adulthood | 10 | 10 | 0 | 10 (D01–D10 v0.2) | 0 |
 | E — Jewish Chinuch Comparative Study | 8 | 8 | 0 | 8 (E01–E03 and E05 v0.2; E04 and E06–E08 v0.1) | 0 |
 | **Total** | **42** | **42** | **0** | **42 DRAFT-AUTHORIZED chapter directions** | **0** |
 
@@ -52,7 +52,7 @@ A revised outline draft is not formal approval. The live owner register records 
 | Educational assessment review | OPEN |
 | Urdu/Arabic language review | OPEN |
 | Visual/accessibility review | OPEN |
-| 42 learner/instructor chapter packages/artifact sets (A01–A08, B01–B08, C01–C08, D01–D10, E01–E08) | Present; D01–D09 are v0.2 Course D teaching-unit working packages and D10 remains v0.1; specialist/source/language review pending |
+| 42 learner/instructor chapter packages/artifact sets (A01–A08, B01–B08, C01–C08, D01–D10, E01–E08) | Present; D01–D10 are v0.2 Course D teaching-unit working packages; specialist/source/language/accessibility review pending |
 | Platform/CMS integration | NOT STARTED |
 | Publication | NOT STARTED |
 
@@ -367,3 +367,12 @@ C07 has been expanded in place from v0.1 to v0.2 under the chapter-specific limi
 The source register adds UNICEF's sharenting and negative-online-experience guidance, WHO's recommendation to limit sedentary behaviour (especially recreational screen time) for ages 5–17, official India Code DPDP Act text, the official DPDP Rules Gazette locator and PIB's 19 December 2026 confirmation that NCPCR's 18 December social-media/gaming guidelines remain a public-consultation draft with comments due 20 January 2027. Legal status remains date-bounded: as at 25 December 2026, Sections 7–10 of the Act (including Section 9) are scheduled for commencement on 13 May 2027 under G.S.R. 843(E); the 2025 Rules have their own staged commencement and are not conflated with commencement of Section 9. The Removal of Difficulties Order official e-Gazette PDF remains inaccessible for this automated visual check and still requires human legal collation.
 
 Both existing C07 SVGs are retained unchanged; their earlier 1600 × 1100 Inkscape rendering/inspection is the recorded QA. No fresh render, DOCX/PDF export, independent Urdu/accessibility approval or platform integration is claimed. No source is VERIFIED-FOR-SCOPE. Child online-safety, media-literacy, privacy/legal, child-development, safeguarding, Urdu and accessibility reviewers remain unassigned. Formal C-OUTLINE v1.1 and publication approval remain pending.
+
+
+## D10 v0.2 teaching-unit retrofit — 25 December 2026
+
+The curriculum owner continued the Course D sequence after D09. D10 was expanded in place from its limited v0.1 package to v0.2 under the Course D Chapter Development and Teaching Standard. The Urdu-first learner manuscript adds a personal/shared-impact decision framework, five guiding questions, a care-task map, safeguards against gender/proximity assumptions, older-person participation and ageism teaching, two additional fictional cases, review triggers, 12-question self-assessment and expanded glossary.
+
+The separate instructor guide now includes a 110-minute teaching sequence, 12-outcome evidence map, case answer guides for six fictional cases, a model Urdu facilitation response, two activity guides, self-assessment answers, a criterion-level 40-point rubric and critical-error rules. The preliminary source register has ten entries, adding WHO's UN Decade of Healthy Ageing material and the UN Principles for Older Persons for limited non-clinical and non-legal claims.
+
+The two D10 SVG files were not modified. Their prior internal Inkscape rendering and visual inspection record remains the current QA evidence; no fresh v0.2 render is claimed. The v0.2 expansion does not change the DRAFT-AUTHORIZED state into formal outline or publication approval. D-OUTLINE v1.1 remains unapproved; no source is VERIFIED-FOR-SCOPE; reviewers remain unappointed; external Urdu/RTL and accessibility review, DOCX/PDF exports, platform integration and publication remain open. Earlier dashboard sentences stating D10 was v0.1 describe the state before this dated retrofit and are superseded by this entry.
