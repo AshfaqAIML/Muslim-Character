@@ -1,7 +1,7 @@
 # E08-D03 — Chapter Source Register
 
 **Chapter:** Reproductive-Health Conversations: Privacy, Dignity and Professional Referral  
-**Version:** 0.1 — preliminary source dossier  
+**Version:** 0.2 — expanded preliminary source dossier  
 **Research checked:** 25 December 2026  
 **Status:** Selected official guidance text-collated for narrow communication/privacy/service-framework claims. No source is marked VERIFIED-FOR-SCOPE. Clinical, legal, safeguarding and religious review remains pending.
 
@@ -28,6 +28,7 @@ A source may be text-collated without being verified for publication or local le
 | D03-S06 | Internal prerequisite: C05-04, C05-05 and C05-06 — puberty/religious accountability, personal hygiene/taharah, and modesty/privacy/boundaries. | Establishes non-duplication boundary and points detailed teaching to the owning chapters. | INTERNAL CROSS-REFERENCE. The exact current versions and their source registers must be rechecked before final platform release. Not an independent clinical or religious authority. |
 | D03-S07 | Internal prerequisite: C03-13 — Parenting Through Adolescence. | Retains foundational parenting duties in the owning course; D03 narrows to privacy-conscious reproductive-health conversations and referral. | INTERNAL CROSS-REFERENCE. Not an independent authority. |
 | D03-S08 | Internal prerequisite: A08 — Hanafi Fiqh; Course A Chapters 02–03 — reproductive-health information literacy. | Routes detailed Hanafi taharah rulings to A08 and research/source appraisal to Course A. | INTERNAL CROSS-REFERENCE. Confirm approved current versions before publication. D03 quotes no new religious ruling. |
+| D03-S09 | World Health Organization. “Menstrual health.” Fact sheet, 18 June 2026. [Official WHO page](https://www.who.int/news-room/fact-sheets/detail/menstrual-health) | Supports dignity, timely age-appropriate information before the first period, stigma reduction, access to appropriate materials/facilities, and health-worker evaluation when menstrual concerns disrupt daily activity. | TEXT-COLLATED 25 Dec 2026. Global public-health fact sheet; it is not an individual diagnostic tool, clinical threshold table, treatment protocol or India/J&K service directive. Use only for the bounded education, dignity and referral claims. Adolescent-health clinician review pending. |
 
 ## Claim-to-source map
 
@@ -36,8 +37,16 @@ A source may be text-collated without being verified for publication or local le
 | Adolescent healthcare should respect privacy and participation. | D03-S01; D03-S02 | State as health-service guidance; do not generalize into an unconditional legal guarantee. |
 | Health providers should explain how confidentiality is managed and when it may need to be limited. | D03-S01; D03-S02 | State that context and local law matter. Do not specify an unverified Indian reporting rule. |
 | India’s RKSK/AFHC model includes adolescent counselling and clinical services, with privacy, dignity, non-judgmental care and referral as service expectations. | D03-S03; D03-S04 | Programme framework only. Do not promise local availability, hours, staffing, or specific clinical service at every PHC/CHC/DH. |
-| Menstrual health policy context includes dignity, access, facilities and stigma reduction. | D03-S05 | Cite the official NHM overview only; full policy PDF collation still required for detailed claims. |
+| Menstrual health policy context includes dignity, access, facilities and stigma reduction. | D03-S05; D03-S09 | D03-S05 is the NHM policy overview only; full policy PDF collation remains required for specific policy claims. D03-S09 supports global dignity/education/referral context, not Indian policy detail. |
+| Age-appropriate menstrual education should precede menarche; menstrual concerns affecting ordinary activity deserve to be heard and referred for health-worker evaluation. | D03-S09 | General public-health/education point only. Do not give a symptom checklist, diagnosis, treatment or numerical clinical threshold. |
 | Health concerns and religious/taharah questions require separate routes. | D03-S06; D03-S08 | No fiqh ruling, menstrual timing rule or medical fact is added. Qualified scholar and clinician decisions remain separate. |
+
+## Evidence interpretation notes
+
+- WHO’s 18 June 2026 fact sheet is the newest source added in this v0.2 pass. It supports education-before-menarche, dignity, stigma reduction and referral when concerns affect normal participation. It does not turn D03 into a clinical chapter.
+- NHM’s AFHC overview is a programme description and a service-quality benchmark, not a live directory. A particular centre’s hours, staffing, privacy arrangements or service availability must be checked locally at the time of use.
+- WHO’s adolescent autonomy/confidentiality material is written for health-service policy or health-care providers. It must not be rewritten as an unconditional legal right or a promise of secret care in India.
+- The full National Menstrual Hygiene Policy PDF has not been fully collated in this update; retain the NHM overview's bounded use only.
 
 ## Scope limits and exclusions
 
@@ -72,5 +81,6 @@ A source may be text-collated without being verified for publication or local le
 - 25 Dec 2026 — NHM/RKSK M-AFHC official PDF opened; cover and interior pages were visually checked, and privacy/dignity, counselling and referral passages were text-collated.
 - 25 Dec 2026 — NHM AFHC programme page checked for service types, non-judgmental provider, confidentiality and referral benchmarks.
 - 25 Dec 2026 — NHM Menstrual Hygiene Policy page located; its overview records November 2024 approval and broad objectives. The underlying full PDF requires further collation.
+- 25 Dec 2026 — WHO “Menstrual health” fact sheet (18 June 2026) opened and text-checked for dignity, age-appropriate education before menarche, stigma reduction and referral for concerns that disrupt ordinary activities. No clinical diagnosis or threshold has been taken from this source.
 
 **No source is marked VERIFIED-FOR-SCOPE. All specialist review and formal source approval remain open.**
