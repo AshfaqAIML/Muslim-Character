@@ -9,7 +9,7 @@
 
 | Chapter | Revised title | Working status | Approval state |
 |---|---|---|---|
-| C01 | Strengths-Based Observation: Individual Learning Needs and Support Decisions | v0.1 package committed | DRAFT-AUTHORIZED only; review pending |
+| C01 | Strengths-Based Observation: Individual Learning Needs and Support Decisions | v0.2 expanded teaching package committed | DRAFT-AUTHORIZED only; review pending |
 | C02 | Difficult Questions and Moral Dialogue: A Parent Facilitation Laboratory | v0.1 package committed | DRAFT-AUTHORIZED only; review pending |
 | C03 | Parent–School Partnership: Learning Support, Communication and Follow-Through | v0.1 package committed | DRAFT-AUTHORIZED only; review pending |
 | C04 | Family Routine Improvement: Boundaries, Repair and Consistent Follow-Through | v0.1 package committed | DRAFT-AUTHORIZED only; review pending |
@@ -28,12 +28,16 @@
 
 ## QA and remaining gates
 
-**Completed:** learner manuscript and instructor key committed; preliminary source register prepared; two SVG assets rendered at 1600 × 1100 using Inkscape and visually inspected after text-contrast correction.
+**Completed:** learner manuscript and instructor key expanded to v0.2; preliminary source register extended with an NCERT NCF-SE 2023 source locator and bounded claim map; two existing SVG assets remain unchanged and their prior 1600 × 1100 rendering/visual inspection is recorded. No new visual QA or external accessibility sign-off is claimed.
 
 **Still open:** DOCX/PDF review exports; source-by-source specialist verification; special/inclusive-education review; educational psychologist review; child safeguarding review; legal/education-policy review; Urdu language review; external accessibility sign-off; formal outline approval; publication approval.
 
 No named reviewer or approval is implied by the presence of these files. Owner directions are limited to C01, C02, C03, C04, C05, C06 and C07 separately; they do not approve Course C v1.1 as a whole.
 
+
+## C01 v0.2 expansion
+
+The v0.2 package adds a worked school-age case, task/context evidence table, support-trial record, school consultation brief, role-boundary matrix, distinctions among law/policy/curriculum/design sources, a 120-minute teaching plan, 40-point rubric, instructor checklist and transfer assignment. It retains the existing SVG assets. This is not a new outline approval or publication permission.
 
 ## C02 package
 
