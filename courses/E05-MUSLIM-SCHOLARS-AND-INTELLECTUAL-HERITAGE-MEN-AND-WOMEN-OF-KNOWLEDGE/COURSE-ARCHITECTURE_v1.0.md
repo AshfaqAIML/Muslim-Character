@@ -14,7 +14,7 @@ approval. Chapter titles are quoted verbatim from the Master Curriculum Catalogu
 - **Target age:** 13–25
 - **Prerequisites:** A06, E01 and E02
 - **Primary discipline:** Islamic intellectual history and biographies
-- **Course status:** First working manuscript packages generated for Chapters 01–13; scholarly, educational, language and publication reviews remain pending
+- **Course status:** First working manuscript packages generated for Chapters 01–14; scholarly, educational, language and publication reviews remain pending
 
 ## Course Description
 
