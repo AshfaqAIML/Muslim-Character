@@ -10,7 +10,7 @@ This is the E07 course architecture workspace. Initial Urdu-first editorial draf
 - [E07 progress tracker](../../progress-status/09-progress-tracking/E07-PROGRESS.md) — chapter frontier, package counts and open review gates
 - Volume specifications and chapter outlines:
 
-- [Volume I — Complete single-volume core textbook](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (16 official chapters; initial working drafts for Chapters 01–14)
+- [Volume I — Complete single-volume core textbook](books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md) (16 official chapters; initial working drafts for Chapters 01–15)
 
 ## Quick facts
 
