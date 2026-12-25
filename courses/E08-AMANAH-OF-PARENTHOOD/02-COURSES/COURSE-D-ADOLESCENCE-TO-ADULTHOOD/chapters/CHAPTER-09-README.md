@@ -19,4 +19,4 @@ D09 focuses on transfer of decision responsibility, young-person participation, 
 
 ## Status and remaining gates
 
-DRAFT-AUTHORIZED for D09 only. Official-source collation, specialist legal/financial/disability/safeguarding review, Urdu/accessibility review, internal SVG render QA, DOCX/PDF exports, platform integration and publication approval remain pending.
+DRAFT-AUTHORIZED for D09 only. Both SVGs were rendered at 1600 × 1120 with Inkscape and visually inspected after Urdu label refinements; no visible clipping or overlap was found. Official-source collation, specialist legal/financial/disability/safeguarding review, external Urdu/accessibility review, DOCX/PDF exports, platform integration and publication approval remain pending.
