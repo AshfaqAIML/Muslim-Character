@@ -5,7 +5,7 @@
 **Book:** Building the Muslim Future: Service, Innovation, Knowledge and Human Development  
 **Volume:** I · **Chapter:** 09 of 16 · **Learner:** 16–30 · Advanced  
 **Language:** Urdu-first · English terms are supplementary and explained at first use  
-**Status:** Initial editorial draft · 25 December 2026 · all review gates open
+**Status:** Initial editorial draft · NOT APPROVED · 25 December 2026 · all review gates open
 
 > **علمی اور دینی وضاحت:** یہ باب ماحولیاتی ذمہ داری، کمیونٹی کی سطح پر عملی اقدامات اور منصوبوں کی ابتدائی ماحولیاتی جانچ کا تعلیمی تعارف ہے۔ اس میں خلافت، میزان اور امانت جیسے اسلامی تصورات کو اخلاقی غور و فکر کے لیے پیش کیا گیا ہے؛ یہ کسی آیت کی مکمل تفسیر، فتویٰ، شرعی حکم، قانونی رائے یا کسی خاص ماحولیاتی منصوبے کی منظوری نہیں۔ کوئی قرآنی عبارت، ترجمہ، حدیث یا عالم کا قول لفظاً نقل نہیں کیا گیا۔ تمام دینی حوالہ جات اور جدید تحقیقی ماخذ اہلِ علم اور متعلقہ ماہرین کی جانچ تک UNVERIFIED ہیں۔ ماحولیاتی سائنس، اخلاقی استدلال، مقامی مشاہدہ، قانون اور فقہی حکم الگ الگ سوالات ہیں؛ انہیں ایک دوسرے کا متبادل نہ سمجھا جائے۔
 
