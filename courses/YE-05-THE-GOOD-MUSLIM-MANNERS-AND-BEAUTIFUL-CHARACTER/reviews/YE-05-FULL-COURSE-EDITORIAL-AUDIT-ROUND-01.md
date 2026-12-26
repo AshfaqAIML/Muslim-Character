@@ -20,7 +20,7 @@ Two small wording/typography corrections were applied:
 - Chapter 9: the glossary definition of حق was corrected from “جس کا دوسروں کو خیال ملنا چاہیے” to “جس کا خیال رکھا جانا چاہیے”.
 - Chapter 4 teacher key: “گھر یلو اختلاف” was corrected to “گھریلو اختلاف”.
 
-The manuscript set is **not publication-ready**. This audit does not certify religious sources, Urdu proofreading, age suitability, safeguarding compliance, browser rendering or website import behaviour.
+The manuscript set is **not publication-ready**. This audit does not certify religious sources, Urdu proofreading, age suitability, safeguarding compliance, browser rendering or website import behaviour. A separate online Source Locator Check Round 01 has since screened the 24 Qur'anic locators (covering 27 verse numbers) and 22 Hadith collection references. This is locator screening only; all remain UNVERIFIED pending printed collation and scholarly review.
 
 ## Coverage and status
 
@@ -85,13 +85,17 @@ These were source/read-back checks only. They do not prove XML validity in every
 |---|---|---|---|
 | YE05-AUD-01 | High — traceability | Chapters 1–5 had no separate source-register files, unlike Chapters 6–12. | **Addressed structurally:** created preliminary registers for Chapters 1–5 and added links to the course README and chapter index. Their entries remain UNVERIFIED. |
 | YE05-AUD-02 | High — source integrity | Every chapter's religious citations still require exact printed-edition collation and qualified scholarly review. | **Open:** select and record the exact Mushaf, Kanz-ul-Iman and Hadith editions; then verify every Arabic quotation, reference, context and child-facing explanation. |
-| YE05-AUD-03 | Medium — reference consistency | The parallel Muslim locator for the “speak good or remain silent” narration appears as `Sahih Muslim 47a` in Chapter 6 and `Sahih Muslim 47` in Chapter 12. | **Open:** verify the exact online and selected printed-edition numbering, then use one documented citation format across Chapters 6, 7 and 12. Do not assume the suffix difference is an error until checked. |
-| YE05-AUD-04 | Medium — source-to-claim mapping | Chapter 8 lists Sahih al-Bukhari 6013 in its further-reading references, but the body does not clearly connect that narration to a specific teaching paragraph. | **Open:** after source verification, either add a short, accurate teaching link in the learner text or remove the unused reference from the reading list and register. |
+| YE05-AUD-03 | Medium — reference consistency | The parallel Muslim locator for the “speak good or remain silent” narration was written as `Sahih Muslim 47` in Chapter 12, while Sunnah.com identifies it as `Sahih Muslim 47a`. | **Online-format issue addressed:** Sunnah.com’s `/muslim:47` page identifies the entry as 47a; Chapter 12 learner text, teacher key and register now use 47a. Printed-edition numbering remains open. See the Source Locator Check Round 01 report. |
+| YE05-AUD-04 | Medium — source-to-claim mapping | Chapter 8 listed Sahih al-Bukhari 6013 in further reading without a clear corresponding body paragraph. | **Addressed in draft:** added a labelled mercy subsection in the learner text with a short Arabic clause and child-friendly explanatory meaning; the teacher key already included the report. Printed wording and scholarly review remain open. |
 | YE05-AUD-05 | Medium — wording | Chapter 2 used “مستند مثالیں” while the source status remained unverified. | **Addressed:** changed to “منتخب مثالیں”; keep “verified/authentic” wording out until the source review is complete. |
 | YE05-AUD-06 | Low — Urdu edit | Chapter 9 glossary used the awkward phrase “جس کا دوسروں کو خیال ملنا چاہیے”. | **Addressed:** corrected to “جس کا خیال رکھا جانا چاہیے”. |
 | YE05-AUD-07 | Low — typography | Chapter 4 teacher key split “گھریلو” into “گھر یلو”. | **Addressed:** corrected the word. |
 | YE05-AUD-08 | Medium — editorial consistency | Chapter metadata and teacher-key layouts vary between Chapters 1–5 and Chapters 6–12. | **Open:** standardise title metadata, version/date/status fields, section order, review notes and answer-key headings across all twelve chapters. |
 | YE05-AUD-09 | High — render and integration QA | GitHub/browser rendering, Urdu/RTL accessibility, mobile/print layout and Vercel importer path resolution were not exercised. | **Open:** conduct browser-based checks on representative pages and then all twelve chapters; confirm imported assets resolve from the website's deployed content location. |
+
+## Related source-screening report
+
+- [YE-05 Source Locator Check — Round 01](./YE-05-SOURCE-LOCATOR-CHECK-ROUND-01.md) — records 24 Qur'anic online locators and 22 Hadith collection references screened, corrections made, and the outstanding printed-edition and scholarly-review gates. No source is marked VERIFIED.
 
 ## Required next-stage work
 
