@@ -56,6 +56,34 @@ A completed line-edit pass is not printed-source collation, Hadith authenticatio
 These online pages are locator aids for this editorial pass. They do not close the printed-edition register or independently constitute scholarly approval.
 
 
+## Chapter 2 — detailed edit record
+
+**Manuscript:** `chapters/CHAPTER-02-SHAHADAH-WITNESS-OF-ISLAM.md`  
+**Separate key:** `chapters/answer-keys/CHAPTER-02-ANSWER-KEY.md`  
+**Visual:** `assets/YE04-CH02-SHAHADAH.svg`
+
+### Changes made
+
+1. Refined the Urdu opening and learning objectives to use clear, age-appropriate terms for Shahadah, testimony and the two declarations.
+2. Preserved the recognised first-person Shahadah recitation form **أَشْهَدُ... وَأَشْهَدُ...** and explicitly labelled it as the teaching/recitation formula, not as a verbatim quotation of the Hadith's full sentence.
+3. Added the relevant Arabic wording from Sahih Muslim 16c — **شَهَادَةِ أَنْ لَا إِلَهَ إِلَّا اللّٰهِ وَأَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ** — and distinguished its reported sentence form from the first-person teaching formula.
+4. Corrected the source note to state the modern online locator (Sahih Muslim 16c) alongside its in-book reference (Book 1, Hadith 21).
+5. Clarified that Qur'an 48:29 begins with **مُحَمَّدٌ رَّسُولُ اللّٰهِ**, and that this is the opening phrase of a longer verse describing the Prophet's ﷺ Companions; it is not the entire verse or the full Shahadah.
+6. Refined the explanation of the first testimony so the essential point remains the exclusive right of Allah تعالیٰ to worship, rather than reducing Tawhid to the fact that Allah created us.
+7. Improved the second testimony section to consistently include both the Prophet's ﷺ servanthood and Messengership, and kept the distinction between love/respect and the meaning of Prophethood clear.
+8. Added a learner-friendly prompt to practise the Arabic wording with a parent or teacher and to ask for help with pronunciation without embarrassment.
+9. Updated the visual's Arabic second panel from the Qur'anic phrase alone to **مُحَمَّدٌ عَبْدُهُ وَرَسُولُهُ**, so the diagram visibly includes both elements of the second testimony. The visual remains fully non-depictive.
+10. Rechecked all five short-answer responses, five true/false answers, matching pairs and the activity guidance in the separate teacher key.
+
+### Online locators consulted (navigation only)
+
+- Qur'an 3:18 — https://quran.com/ali-imran/18
+- Qur'an 48:29 — https://quran.com/al-fath/29
+- Sahih Muslim 16c — https://sunnah.com/muslim:16c
+
+These online pages are locator aids for this editorial pass. They do not close the printed-edition register or independently constitute scholarly approval.
+
+
 ## Chapter 3 — اللہ تعالیٰ پر ایمان
 
 - Simplified sentence structure and reduced repetition while preserving the four core teaching points: Allah's oneness, Creator and Lordship, worship belonging to Allah alone, and that nothing is like Him.
@@ -155,34 +183,6 @@ These online pages are locator aids for this editorial pass. They do not close t
 - Qur'an 3:97 — https://quran.com/3:97
 - Sahih Muslim 8a — https://sunnah.com/muslim:8a
 - Sahih al-Bukhari 8 — https://sunnah.com/bukhari:8
-
-These online pages are locator aids for this editorial pass. They do not close the printed-edition register or independently constitute scholarly approval.
-
-
-## Chapter 2 — detailed edit record
-
-**Manuscript:** `chapters/CHAPTER-02-SHAHADAH-WITNESS-OF-ISLAM.md`  
-**Separate key:** `chapters/answer-keys/CHAPTER-02-ANSWER-KEY.md`  
-**Visual:** `assets/YE04-CH02-SHAHADAH.svg`
-
-### Changes made
-
-1. Refined the Urdu opening and learning objectives to use clear, age-appropriate terms for Shahadah, testimony and the two declarations.
-2. Preserved the recognised first-person Shahadah recitation form **أَشْهَدُ... وَأَشْهَدُ...** and explicitly labelled it as the teaching/recitation formula, not as a verbatim quotation of the Hadith's full sentence.
-3. Added the relevant Arabic wording from Sahih Muslim 16c — **شَهَادَةِ أَنْ لَا إِلَهَ إِلَّا اللّٰهِ وَأَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ** — and distinguished its reported sentence form from the first-person teaching formula.
-4. Corrected the source note to state the modern online locator (Sahih Muslim 16c) alongside its in-book reference (Book 1, Hadith 21).
-5. Clarified that Qur'an 48:29 begins with **مُحَمَّدٌ رَّسُولُ اللّٰهِ**, and that this is the opening phrase of a longer verse describing the Prophet's ﷺ Companions; it is not the entire verse or the full Shahadah.
-6. Refined the explanation of the first testimony so the essential point remains the exclusive right of Allah تعالیٰ to worship, rather than reducing Tawhid to the fact that Allah created us.
-7. Improved the second testimony section to consistently include both the Prophet's ﷺ servanthood and Messengership, and kept the distinction between love/respect and the meaning of Prophethood clear.
-8. Added a learner-friendly prompt to practise the Arabic wording with a parent or teacher and to ask for help with pronunciation without embarrassment.
-9. Updated the visual's Arabic second panel from the Qur'anic phrase alone to **مُحَمَّدٌ عَبْدُهُ وَرَسُولُهُ**, so the diagram visibly includes both elements of the second testimony. The visual remains fully non-depictive.
-10. Rechecked all five short-answer responses, five true/false answers, matching pairs and the activity guidance in the separate teacher key.
-
-### Online locators consulted (navigation only)
-
-- Qur'an 3:18 — https://quran.com/ali-imran/18
-- Qur'an 48:29 — https://quran.com/al-fath/29
-- Sahih Muslim 16c — https://sunnah.com/muslim:16c
 
 These online pages are locator aids for this editorial pass. They do not close the printed-edition register or independently constitute scholarly approval.
 
