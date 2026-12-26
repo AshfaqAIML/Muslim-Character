@@ -1,5 +1,18 @@
 
 
+## Chapter 04 v0.2 editorial refinement — 26 December 2026
+
+Chapter 04 — **اللہ تعالیٰ ہمارے مالک اور پروردگار ہیں** — has been refined in place for the Young Explorers age band (7–10). The chapter now defines observable learning goals around Allah as Rabb and the true Owner, the breadth of Rizq, gratitude through heart/words/actions, the relationship between effort, du'a and Tawakkul, food etiquette and sharing blessings. The scope is expressly distinguished from Chapter 02 (creation) and Chapter 03 (Tawhid).
+
+Several pedagogical and safeguarding corrections were made. The opening excerpt of Al-Baqarah 2:284 is identified as a partial quotation and not treated as permission to violate people's property rights. The Hud 11:6 passage is not converted into a simplistic claim that hunger or hardship never occurs; children are instead taught to make lawful effort and help those in need. The Ibrahim 14:7 explanation does not promise immediate fulfilment of each child's wishes or equate hardship with ingratitude. Children who lack food, treatment, protection or other essentials should be guided to tell a trusted adult; gratitude is not a substitute for practical assistance. Illness, disability, poverty and difficulty are not presented as signs of divine displeasure or personal ingratitude.
+
+The food-sharing scenario includes adult permission, cleanliness, allergy and dietary considerations. The food-etiquette Hadith is taught without shaming children who face illness, injury or physical difficulties. The gratitude list and seven-day journal now allow oral/drawing alternatives, are optional and private, and must not be used to compare children or assess spiritual worth. The answer key has been updated accordingly.
+
+Two original non-depictive SVGs are embedded: a Rizq/means map and a Shukr/Tawakkul map. Both were XML-parsed, rendered at 1600 × 1100 using Inkscape and visually inspected. This is internal visual QA only; independent Urdu/RTL, screen-reader, accessibility and age-level review remains open.
+
+Online Qur'an locators checked: Al-Baqarah 2:284 and 2:195; Al-Fatihah 1:2; Hud 11:6; Adh-Dhariyat 51:58; Ibrahim 14:7 and 14:34. The food-etiquette narration is located at Sahih al-Bukhari 5376 (Book 70, Hadith 4) and Sahih Muslim 2022a (Book 36, Hadith 143). The two Hadith locators carry the same core counsel to Umar ibn Abi Salama, not two separate incidents. These online checks do not replace printed edition collation, full Hadith analysis or qualified review. No source is promoted to VERIFIED; no scholarly approval or publication clearance is claimed.
+
+
 ## Chapter 03 v0.2 editorial refinement — 26 December 2026
 
 Chapter 03 — **اللہ تعالیٰ ایک ہیں** — has been refined in place. Its learning outcomes are observable and age-bounded: explain Allah's oneness in simple words, give the basic meaning of Tawhid, identify worship as belonging only to Allah, recall the four core messages of Surah al-Ikhlas, state the lesson from Ibrahim عليه السلام's Qur'anic invitation, and distinguish worship from ordinary permissible human help and relationships.
