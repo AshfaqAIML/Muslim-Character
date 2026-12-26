@@ -101,6 +101,8 @@ Add one row for every quoted or source-dependent claim, not merely one row per c
 | YE04-C01-004 | 01 | Believers affirm Allah, angels, Books and Messengers | Qur'an 2:285 | QUR-01 / QUR-02 | PENDING | NO | NO | NO | PENDING | BLOCKED — Mushaf and Urdu translation editions not selected; not the complete six-article list |
 | YE04-C01-005 | 01 | Hajj obligation for those able | Qur'an 3:97 | QUR-01 / QUR-02 | PENDING | NO | NO | NO | PENDING | BLOCKED — Mushaf and Urdu translation editions not selected |
 | YE04-C02-001 | 02 | Shahadah components | Sahih Muslim 16c | UNLOCKED | PENDING | NO | NO | NO | PENDING | BLOCKED — edition not selected |
+| YE04-C02-002 | 02 | Allah's testimony of Tawhid | Qur'an 3:18 | QUR-01 / QUR-02 | PENDING | NO | NO | NO | PENDING | BLOCKED — Mushaf and Urdu translation editions not selected |
+| YE04-C02-003 | 02 | Muhammad is the Messenger of Allah | Qur'an 48:29 | QUR-01 / QUR-02 | PENDING | NO | NO | NO | PENDING | BLOCKED — Mushaf and Urdu translation editions not selected; quoted phrase is the opening of a longer verse |
 | YE04-C04-001 | 04 | Angels created from light | Sahih Muslim 2996 | UNLOCKED | PENDING | NO | NO | NO | PENDING | BLOCKED — edition not selected |
 | YE04-C06-001 | 06 | Adam's Prophethood report | Al-Hakim / Al-Tabarani — original source to identify | HAD-04 | PENDING | NO | NO | NO | PENDING | BLOCKED — primary print locator and edition not identified |
 | YE04-C07-001 | 07 | No Prophet after the Prophet ﷺ | Sahih al-Bukhari 3455 | HAD-02 | PENDING | NO | NO | NO | PENDING | BLOCKED — edition not selected |
