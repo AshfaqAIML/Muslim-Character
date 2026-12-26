@@ -1,3 +1,12 @@
+## Chapter 12 v0.2 editorial refinement — 26 December 2026
+
+- Chapter 12 **میرا عہد: اللہ تعالیٰ کے ساتھ میرا تعلق** has been refined as the closing synthesis chapter for the 7–10 age pathway.
+- The title is retained from the controlling working specification, but the learner text now states clearly that “عہد” is used only as an educational metaphor for a personal intention. The activity does not constitute or request an oath, vow, bay'ah, new religious obligation or public pledge.
+- The chapter now recaps all eleven preceding learning themes, clarifies the difference between a flexible learning plan and prescribed worship, and offers a small, adaptable next-step template with trusted-adult support.
+- The assessment checks observable knowledge only. Personal intentions, worship, sincerity, private reflections and spiritual standing are not graded or collected. Oral, visual, hypothetical and accessible response routes are permitted.
+- Two original SVGs are embedded in the learner Markdown with relative links: [12-chapter learning journey recap](./visuals/CHAPTER-12-LEARNING-JOURNEY-RECAP-MAP.svg) and [personal intention plan](./visuals/CHAPTER-12-PERSONAL-INTENTION-PLAN-MAP.svg). Each includes title and description metadata; independent Urdu/RTL, browser rendering, screen-reader and accessibility review remains pending.
+- No new Qur'anic quotation or Hadith is introduced in this closing chapter. The existing source register remains subject to printed-edition collation, translation review and qualified scholarly review. YE-01 remains on publication HOLD.
+
 
 
 ## Chapter 04 v0.2 refinement — 26 December 2026
@@ -51,7 +60,7 @@ The active A01 / YE-01 tasks are maintained in the repository-level [PENDING-WOR
 - Chapter 10 has received a v0.2 editorial refinement in its Urdu-first learner manuscript and aligned answer key. It more clearly distinguishes prescribed worship from everyday lawful good deeds, explains that good intention does not legalise an unlawful act or replace obligatory worship, clarifies that Allah's test is not for acquiring new knowledge, and adds surrounding context for the cited Qur'anic passages. Ar-Ra'd 13:28 is now quoted in full. Two original SVG visuals are embedded with relative paths; activities and personal intention reflections are optional/private and adaptable. Printed-source collation and qualified review remain pending.
 - Separate answer keys were added for Chapters 1, 2, 3, 4, 5, 6, 7, 8, 9 and 10.
 - The 12-chapter child-edition map remains a working editorial plan against the 10 A01 learning themes.
-- YE-01 Chapter 11 has now been refined to v0.2 with an aligned answer key and two embedded SVGs. Chapter 12 remains the final first-draft chapter with a separate answer key.
+- YE-01 Chapter 11 and Chapter 12 have now been refined to v0.2 with aligned separate answer keys and two embedded SVGs per chapter. The twelve-chapter learner-writing sequence has received a working editorial pass; independent educational, Urdu/RTL, source-collation, safeguarding, accessibility and qualified scholarly reviews remain open.
 
 - A first whole-book consistency pass was recorded in [WHOLE-BOOK-EDITORIAL-REVIEW_v1.0.md](./reviews/WHOLE-BOOK-EDITORIAL-REVIEW_v1.0.md). It standardised Chapters 11–12 metadata/headings, added a child-level tawakkul section to Chapter 9 and a dhikr section to Chapter 10, and reconciled the book specification with the current working chapter sequence. The report lists the remaining copy-edit, source, educational and scholarly gates.
 
