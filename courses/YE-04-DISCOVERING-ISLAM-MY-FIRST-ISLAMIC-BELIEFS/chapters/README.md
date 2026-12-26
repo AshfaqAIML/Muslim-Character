@@ -2,7 +2,7 @@
 
 **Book:** *Discovering Islam: My First Islamic Beliefs*  
 **Pathway:** Young Explorers · Ages 7–10  
-**Status:** 12 / 12 first editorial drafts; detailed Urdu line-edit pass 1: 4 / 12 chapters complete
+**Status:** 12 / 12 first editorial drafts; detailed Urdu line-edit pass 1: 5 / 12 chapters complete
 
 | Chapter | Title | Manuscript | Answer key | Status |
 |---:|---|---|---|---|
@@ -10,7 +10,7 @@
 | 02 | کلمۂ شہادت: مسلمان ہونے کی گواہی | [Chapter 2](./CHAPTER-02-SHAHADAH-WITNESS-OF-ISLAM.md) | [Answer key](./answer-keys/CHAPTER-02-ANSWER-KEY.md) | First editorial draft; Urdu line-edit pass 1 complete |
 | 03 | اللہ تعالیٰ پر ایمان | [Chapter 3](./CHAPTER-03-BELIEF-IN-ALLAH.md) | [Answer key](./answer-keys/CHAPTER-03-ANSWER-KEY.md) | First editorial draft; Urdu line-edit pass 1 complete |
 | 04 | فرشتوں پر ایمان | [Chapter 4](./CHAPTER-04-BELIEF-IN-ANGELS.md) | [Answer key](./answer-keys/CHAPTER-04-ANSWER-KEY.md) | First editorial draft; Urdu line-edit pass 1 complete |
-| 05 | آسمانی کتابوں پر ایمان | [Chapter 5](./CHAPTER-05-REVEALED-BOOKS.md) | [Answer key](./answer-keys/CHAPTER-05-ANSWER-KEY.md) | First editorial draft |
+| 05 | آسمانی کتابوں پر ایمان | [Chapter 5](./CHAPTER-05-REVEALED-BOOKS.md) | [Answer key](./answer-keys/CHAPTER-05-ANSWER-KEY.md) | First editorial draft; Urdu line-edit pass 1 complete |
 | 06 | انبیاء اور رسولوں پر ایمان | [Chapter 6](./CHAPTER-06-BELIEF-IN-PROPHETS.md) | [Answer key](./answer-keys/CHAPTER-06-ANSWER-KEY.md) | First editorial draft |
 | 07 | حضرت محمد ﷺ اللہ تعالیٰ کے آخری نبی ہیں | [Chapter 7](./CHAPTER-07-FINALITY-OF-PROPHETHOOD.md) | [Answer key](./answer-keys/CHAPTER-07-ANSWER-KEY.md) | First editorial draft |
 | 08 | آخرت اور قیامت پر ایمان | [Chapter 8](./CHAPTER-08-BELIEF-IN-AKHIRAH.md) | [Answer key](./answer-keys/CHAPTER-08-ANSWER-KEY.md) | First editorial draft |
@@ -21,4 +21,4 @@
 
 ## Chapter production rule
 
-Every chapter is authored as a complete Urdu lesson, followed by a separate answer key. Include references and further reading at the end of the lesson. Chapters 1–4 have completed their first detailed Urdu line-edit pass; Chapters 5–12 remain in that pass. A language edit is not source verification. A draft is not source-verified until its exact claims have been checked against selected printed editions and reviewed.
+Every chapter is authored as a complete Urdu lesson, followed by a separate answer key. Include references and further reading at the end of the lesson. Chapters 1–5 have completed their first detailed Urdu line-edit pass; Chapters 6–12 remain in that pass. A language edit is not source verification. A draft is not source-verified until its exact claims have been checked against selected printed editions and reviewed.
