@@ -65,7 +65,7 @@
 | Prerequisites | Follows YE-02 in the Young Explorers Year One sequence |
 | Primary discipline | Introductory Seerah and Shama'il (child level) |
 | Primary explanatory language | Urdu (Arabic for verified revealed texts; English supplementary) |
-| Current production state | In progress — all twelve chapter manuscripts and separate answer keys remain first editorial drafts; the generated digital-reader seed has all twelve as DRAFT and passed CI; initial Urdu line edit 12/12 and detailed sentence-level proofread 6/12, with Chapter 7 next. Printed-source collation, qualified review, safeguarding, assessment and production deployment remain open. The 17 December handover is retained as a historical pause snapshot. |
+| Current production state | In progress — all twelve chapter manuscripts and separate answer keys remain first editorial drafts; the generated digital-reader seed has all twelve as DRAFT and passed CI; initial Urdu line edit 12/12 and detailed sentence-level proofread 7/12, with Chapter 8 next. Printed-source collation, qualified review, safeguarding, assessment and production deployment remain open. The 17 December handover is retained as a historical pause snapshot. |
 
 ### Course description (verbatim)
 
@@ -117,12 +117,12 @@ The working chapter numbering follows the book specification's proposed table; i
 | 04 | حضرت خدیجہ رضی اللہ عنہا کے ساتھ زندگی | First editorial draft; detailed Urdu sentence-level proofreading complete; printed-source collation, qualified Seerah/Hadith review, child pedagogy and safeguarding review pending |
 | 05 | غارِ حرا اور پہلی وحی | First editorial draft; detailed Urdu sentence-level proofreading complete; printed-source collation, qualified Seerah/Hadith review, child pedagogy and safeguarding review pending |
 | 06 | دعوتِ اسلام کا آغاز | First editorial draft; detailed Urdu sentence-level proofreading complete; printed-source collation, qualified Seerah/Hadith review, child pedagogy and safeguarding review pending |
-| 07 | مکہ میں آزمائشیں اور ہجرتِ حبشہ | First editorial draft; detailed Urdu sentence-level proofreading pending (current next chapter: 7); printed-source collation, qualified Seerah/Hadith review, child pedagogy and safeguarding review pending |
-| 08 | اسراء و معراج اور مدینہ کی طرف دعوت | First editorial draft; detailed Urdu sentence-level proofreading pending (current next chapter: 7); printed-source collation, qualified Seerah/Hadith review, child pedagogy and safeguarding review pending |
-| 09 | ہجرتِ مدینہ | First editorial draft; detailed Urdu sentence-level proofreading pending (current next chapter: 7); printed-source collation, qualified Seerah/Hadith review, child pedagogy and safeguarding review pending |
-| 10 | مدینہ میں زندگی اور اسلامی معاشرہ | First editorial draft; detailed Urdu sentence-level proofreading pending (current next chapter: 7); printed-source collation, qualified Seerah/Hadith review, child pedagogy and safeguarding review pending |
-| 11 | شمائلِ نبوی ﷺ: رحمت، عبادت اور بہترین اخلاق | First editorial draft; detailed Urdu sentence-level proofreading pending (current next chapter: 7); printed-source collation, qualified Seerah/Hadith review, child pedagogy and safeguarding review pending |
-| 12 | فتح مکہ، حجۃ الوداع اور آپ ﷺ کی میراث | First editorial draft; detailed Urdu sentence-level proofreading pending (current next chapter: 7); printed-source collation, qualified Seerah/Hadith review, child pedagogy and safeguarding review pending |
+| 07 | مکہ میں آزمائشیں اور ہجرتِ حبشہ | First editorial draft; detailed Urdu sentence-level proofreading complete; printed-source collation, qualified Seerah/Hadith review, child pedagogy and safeguarding review pending |
+| 08 | اسراء و معراج اور مدینہ کی طرف دعوت | First editorial draft; detailed Urdu sentence-level proofreading pending (current next chapter: 8); printed-source collation, qualified Seerah/Hadith review, child pedagogy and safeguarding review pending |
+| 09 | ہجرتِ مدینہ | First editorial draft; detailed Urdu sentence-level proofreading pending (current next chapter: 8); printed-source collation, qualified Seerah/Hadith review, child pedagogy and safeguarding review pending |
+| 10 | مدینہ میں زندگی اور اسلامی معاشرہ | First editorial draft; detailed Urdu sentence-level proofreading pending (current next chapter: 8); printed-source collation, qualified Seerah/Hadith review, child pedagogy and safeguarding review pending |
+| 11 | شمائلِ نبوی ﷺ: رحمت، عبادت اور بہترین اخلاق | First editorial draft; detailed Urdu sentence-level proofreading pending (current next chapter: 8); printed-source collation, qualified Seerah/Hadith review, child pedagogy and safeguarding review pending |
+| 12 | فتح مکہ، حجۃ الوداع اور آپ ﷺ کی میراث | First editorial draft; detailed Urdu sentence-level proofreading pending (current next chapter: 8); printed-source collation, qualified Seerah/Hadith review, child pedagogy and safeguarding review pending |
 
 ## F. Complete chapter-by-chapter outline
 
