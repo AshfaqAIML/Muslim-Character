@@ -40,7 +40,7 @@ All references below are UNVERIFIED. Online Qur'an.com pages are discovery locat
 | 11 — Idris, Ilyas, Al-Yasa and Dhul-Kifl | Maryam 19:56–57; Al-Anbiya 21:85–86; Sad 38:48; As-Saffat 37:123–132 | Brief Qur'anic mentions | Keep brief; do not inflate short mentions using weak reports. |
 | 12 — Zakariya, Yahya, Maryam and Isa | Aal 'Imran 3:33–55; Maryam 19:2–36; Al-Ma'idah 5:110–118; Al-Anbiya 21:89–91 | Prayer, glad tidings, Maryam's devotion, Qur'anic account of Isa | Maryam is not listed here as a Prophet; retain scholarly wording. Avoid depiction. |
 
-## Public online locator discovery — 25 December 2026
+## Public online locator discovery — 26 December 2026
 
 These URLs were opened as online locators during planning. They are not printed-edition collation. All remain UNVERIFIED.
 
