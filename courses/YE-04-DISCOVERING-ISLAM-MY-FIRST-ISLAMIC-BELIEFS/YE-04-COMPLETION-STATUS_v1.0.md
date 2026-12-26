@@ -6,7 +6,7 @@
 **Placement:** Year One · Term Four  
 **Proposed parent-course alignment:** A02 — The Foundations of Iman  
 **Last updated:** 26 December 2026  
-**Overall status:** IN PROGRESS — 12/12 FIRST DRAFTS; CHAPTERS 1–3 URDU LINE-EDIT PASS 1 COMPLETE (3/12)
+**Overall status:** IN PROGRESS — 12/12 FIRST DRAFTS; CHAPTERS 1–4 URDU LINE-EDIT PASS 1 COMPLETE (4/12)
 
 ## Deliverable status
 
@@ -29,7 +29,7 @@
 | Chapter 3 visual | UPDATED — ORIGINAL NON-DEPICTIVE SVG; EMBEDDED IN LEARNER MARKDOWN | assets/YE04-CH03-BELIEF-IN-ALLAH.svg |\n| Chapter 3 Urdu line-edit pass 1 | COMPLETE — 26 December 2026 | reviews/YE-04-URDU-LINE-EDIT-LOG_v1.0.md; learner text, separate answer key, source plan and SVG aligned |
 | Chapter 4 manuscript | FIRST EDITORIAL DRAFT | chapters/CHAPTER-04-BELIEF-IN-ANGELS.md |
 | Chapter 4 separate answer key | FIRST DRAFT | chapters/answer-keys/CHAPTER-04-ANSWER-KEY.md |
-| Chapter 4 visual | CREATED — ORIGINAL SVG | assets/YE04-CH04-BELIEF-IN-ANGELS.svg |
+| Chapter 4 visual | UPDATED — ORIGINAL NON-DEPICTIVE SVG; EMBEDDED IN LEARNER MARKDOWN | assets/YE04-CH04-BELIEF-IN-ANGELS.svg |\n| Chapter 4 Urdu line-edit pass 1 | COMPLETE — 26 December 2026 | reviews/YE-04-URDU-LINE-EDIT-LOG_v1.0.md; learner text, separate answer key, source plan and SVG aligned |
 | Chapter 5 manuscript | FIRST EDITORIAL DRAFT | chapters/CHAPTER-05-REVEALED-BOOKS.md |
 | Chapter 5 separate answer key | FIRST DRAFT | chapters/answer-keys/CHAPTER-05-ANSWER-KEY.md |
 | Chapter 5 visual | CREATED — ORIGINAL SVG | assets/YE04-CH05-REVEALED-BOOKS.svg |
@@ -62,7 +62,7 @@
 
 | Printed-source selection | BLOCKED — exact editions not yet selected | [Source edition lock and collation register](./reviews/YE-04-SOURCE-EDITION-LOCK-AND-COLLATION-REGISTER_v1.0.md); actual publisher, printing and edition details plus inspectable source pages are still required |
 | Qualified scholarly review | NOT STARTED | Requires qualified reviewer and recorded decisions |
-| Urdu line-edit pass 1 | IN PROGRESS — Chapters 1–3 / 12 complete | [Urdu line-edit log](./reviews/YE-04-URDU-LINE-EDIT-LOG_v1.0.md); Chapters 3–12 remain open |
+| Urdu line-edit pass 1 | IN PROGRESS — Chapters 1–4 / 12 complete | [Urdu line-edit log](./reviews/YE-04-URDU-LINE-EDIT-LOG_v1.0.md); Chapters 3–12 remain open |
 | Independent child-suitability review | NOT STARTED | Requires a separate review after editorial line-edit; not implied by this first pass |
 | Assessment and safeguarding review | NOT STARTED | Required before final release |
 | Digital reader integration | COMPLETE — CAT-04; all 12 chapters seeded as clearly labelled DRAFTs | `../../website/prisma/seed-data/ye04-book.ts`; `../../website/scripts/extract-ye04-book-seed.py`; reader routes `/library/ye-04` and `/read/ye-04/<chapter-slug>`. Eleven manuscript chapters embed SVG image blocks; Chapter 12's SVG remains registered as a course asset but is not embedded in its manuscript. |
@@ -74,7 +74,7 @@
 
 ## Next production sequence
 
-1. Continue the detailed Urdu line-edit and child-level clarity pass with Chapter 4, then proceed in syllabus order through Chapter 12; update the log and separate answer-key alignment after each chapter.
+1. Continue the detailed Urdu line-edit and child-level clarity pass with Chapter 5, then proceed in syllabus order through Chapter 12; update the log and separate answer-key alignment after each chapter.
 2. Use the [source edition lock and collation register](./reviews/YE-04-SOURCE-EDITION-LOCK-AND-COLLATION-REGISTER_v1.0.md) to identify and record the actual Mushaf, Kanz-ul-Iman and Hadith editions. This remains blocked until the exact edition details and inspectable source pages are available.
 3. Build the claim-to-source register and collate every Qur'anic and Hadith quotation against the selected printed editions.
 4. Obtain qualified scholarly review of the full course, including Aqeedah wording, Fiqh boundaries, references and teacher answer keys.
