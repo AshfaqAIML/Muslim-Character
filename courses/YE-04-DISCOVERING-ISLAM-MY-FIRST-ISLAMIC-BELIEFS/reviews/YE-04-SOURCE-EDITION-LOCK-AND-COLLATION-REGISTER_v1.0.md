@@ -16,7 +16,7 @@ No publisher, printing, edition, volume, page, Hadith variant, chain assessment 
 The source plan remains the chapter-level locator authority:
 [YE-04 Scope and Source Plan](./YE-04-SCOPE-AND-SOURCE-PLAN_v1.0.md).
 
-The full numbered chapter-reference inventory is now maintained separately in the [YE-04 Claim-to-Source Register](./YE-04-CLAIM-TO-SOURCE-REGISTER_v1.0.md). It contains 71 entries from Chapters 1–12: 49 Qur'anic reference entries, 20 Hadith/report entries and 2 internal-course references. It assigns stable claim IDs and the current online locator to each. It is an inventory only: no printed source has been collated and no row is marked source-verified. Use that file as the row-level index and this document for exact edition metadata, printed-page evidence and sign-off.
+The full numbered chapter-reference inventory is now maintained separately in the [YE-04 Claim-to-Source Register](./YE-04-CLAIM-TO-SOURCE-REGISTER_v1.0.md). It contains 71 entries from Chapters 1–12: 49 Qur'anic reference entries, 20 Hadith/report entries and 2 internal-course references. It assigns stable claim IDs and the current online locator to each. It is an inventory only: no printed source has been collated and no row is marked source-verified. Use that file as the row-level index and this document for exact edition metadata, printed-page evidence and sign-off. The Phase 4 online audit opened 58 unique external pages for these 69 external claim rows (46 distinct Qur'an.com pages, 11 Sunnah.com pages and one Sunnah Global page); this validates locator resolution only, not printed wording or edition numbers.
 
 ## Current source lock
 
