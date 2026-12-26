@@ -1,5 +1,14 @@
 
 
+## Chapter 04 v0.2 refinement — 26 December 2026
+
+Chapter 04 — **اللہ تعالیٰ ہمارے مالک اور پروردگار ہیں** — has been refined in place from its initial Urdu-first editorial draft. The learner manuscript and separate answer key are aligned. The revision makes the boundary with Chapters 02 and 03 explicit, clarifies Rizq as more than money, distinguishes Allah's provision from the human means through which food and services reach people, and emphasises respect for the labour of farmers, workers, shopkeepers and caregivers.
+
+Important safeguards were added: Qur'an 11:6 is not taught as a claim that no creature ever experiences hunger or hardship; illness, disability, poverty and difficulty are not treated as evidence of ingratitude or divine displeasure; gratitude does not silence the need for food, treatment, protection or practical help. Food-sharing now accounts for adult permission, allergies and dietary needs. The food-etiquette teaching includes a no-shaming adaptation for illness, injury or physical difficulty. The blessings diary and seven-day practice are optional, private and adaptable.
+
+Two non-depictive SVG teaching aids are embedded. Both passed XML parsing, Inkscape rendering at 1600 × 1100 and visual inspection. Independent educational, Urdu/RTL, screen-reader and accessibility review remains pending. Qur'anic and Hadith locators were checked online; printed Mushaf and Kanz-ul-Iman collation, Hadith edition/matn/variant/grading checks, and qualified Aqeedah/Tafsir/Hadith review remain outstanding. No source is promoted to VERIFIED and no publication clearance is claimed.
+
+
 ## Chapter 03 v0.2 refinement — 26 December 2026
 
 Chapter 03 — **اللہ تعالیٰ ایک ہیں** — has been refined in place from its initial Urdu-first draft. The learner manuscript and separate answer key are aligned. The revision narrows the chapter to introductory Tawhid, clarifies the boundary with Chapters 02 and 04, distinguishes worship from ordinary permissible human assistance and relationships, improves the Qur'anic story locator, and distinguishes the detail present in Bukhari 2856 from the wording displayed in Muslim 30a. Reflection is optional/private and not graded.
@@ -58,7 +67,7 @@ The active A01 / YE-01 tasks are maintained in the repository-level [PENDING-WOR
 | Chapter 1 v0.2 refinement | Drafted | Learner manuscript, separate key and two SVGs aligned; internal SVG render/inspection complete; independent and scholarly review pending |
 | Chapter 2 v0.2 refinement | Drafted | Learner manuscript, separate key and two SVGs aligned; internal SVG render/inspection complete; independent and scholarly review pending |
 | Chapter 3 v0.2 refinement | Drafted | Learner manuscript and separate key aligned; two original SVGs embedded and internally rendered/inspected; independent educational, Urdu/RTL, source and qualified scholarly review pending |
-| Chapter 4 editing | Drafted | Urdu-first rewrite and answer key added; editorial, educational and scholarly review pending |
+| Chapter 4 v0.2 refinement | Drafted | Learner manuscript and separate key aligned; two original SVGs embedded and internally rendered/inspected; independent educational, Urdu/RTL, source and qualified scholarly review pending |
 | Chapter 5 editing | Drafted | Nine selected Names introduced; answer key added; theological and educational review pending |
 | Chapter 6 editing | Drafted | Urdu-first creation/signs chapter and answer key added; editorial, educational and scholarly review pending |
 | Chapter 7 editing | Drafted | Urdu-first hearing/seeing, du'a and manners chapter with answer key; editorial, educational and scholarly review pending |
