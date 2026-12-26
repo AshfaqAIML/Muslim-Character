@@ -124,3 +124,10 @@ See the repository-level [PENDING-WORK.md](../../../progress-status/09-progress-
 - Final publication and scholarly sign-off: pending.
 
 The working mapping is documented in [YE-01 12-Chapter Alignment and Transfer Plan](../YE-01-12-CHAPTER-ALIGNMENT-AND-TRANSFER-PLAN_v1.0.md).
+
+## Chapter 05 — Names and Attributes (v0.2 refinement)
+
+- Chapter 05's learner manuscript and answer key were refined together on 26 December 2026. It introduces nine selected Names (not an exhaustive list), gives an introductory distinction between a Name and a related perfection/Attribute, and makes the non-resemblance principle explicit: Allah's perfect Attributes are not creaturely qualities and their modality is not invented by the learner.
+- A whole-book overlap pass keeps Allah's knowledge, hearing and seeing concise because Chapter 7 develops those themes further. Chapter 5's distinctive outcomes remain understanding selected Names and making du'a through them.
+- Two original, non-depictive SVG visuals are embedded in the learner manuscript: a concept map of the nine selected Names and a nine-name learning table connecting meaning and ethical application. Both are stored in `edition-drafts/visuals/` and use GitHub-relative Markdown image links so GitHub and a later website import can resolve them. No visual depicts or spatially represents Allah, the Prophets, angels or the unseen.
+- Qur'anic and Hadith online locators were reopened on 26 December 2026. This remains locator checking only; printed Mushaf and Kanz-ul-Iman collation, Hadith edition/matn/variant/grading review, qualified Aqeedah review, Urdu RTL/accessibility QA and child-pilot review remain outstanding.
