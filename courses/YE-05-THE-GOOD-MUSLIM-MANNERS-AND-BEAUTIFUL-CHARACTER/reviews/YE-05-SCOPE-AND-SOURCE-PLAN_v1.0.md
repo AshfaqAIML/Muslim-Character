@@ -41,13 +41,17 @@ For teaching purposes, this book often uses **Akhlaq** for qualities of characte
 | 03 | Qur'an 9:119; 17:34; selected Sahih reports on truthfulness and trust | Verify report wording and context; do not teach children to disclose private information to unsafe people. |
 | 04 | Qur'an 17:23–24; 31:14–15; selected reports on kindness to parents and family | Teach kindness without demanding compliance with harmful or unlawful instructions; avoid taking up YE-07's full family-rights scope. |
 | 05 | Qur'an 20:114; 58:11; selected reports on seeking knowledge and respect for teachers | Avoid inventing a Hadith about a teacher's absolute authority; respect is mutual and safeguarding applies. |
-| 06 | Qur'an 49:11–12; 31:19; selected reports on good speech, greetings and restraint | Explain mockery and backbiting simply; do not invite children to name or expose peers. |
+| 06 | Qur'an 4:86; 17:53; 49:11–12; Sahih al-Bukhari 6018 and Sahih Muslim 47a | The current learner draft uses greeting-response, best speech, avoiding ridicule/nicknames and backbiting; keep safety disclosures distinct from gossip and silence. All locators remain UNVERIFIED pending printed collation. |
 | 07 | Qur'an 4:36; 24:27–28; selected reports on neighbours, guests and visiting | Verify each report; respect household privacy and consent. |
 | 08 | Qur'an 21:107; selected authentic reports on mercy and kindness to animals | Do not anthropomorphise animals or add unsourced stories; emphasise gentle, safe care. |
 | 09 | Qur'an 16:90; 49:13; selected reports on justice and not harming others | Avoid implying fairness means treating unequal situations identically; use age-appropriate examples. |
 | 10 | Qur'an 2:153; 14:7; 31:18; selected reports on patience, gratitude and humility | Avoid telling children to hide distress; gratitude and patience can coexist with asking for help. |
 | 11 | Qur'an 3:134; 41:34; selected reports on anger and forgiveness | Teach safe calming, apology and repair; forgiveness must not be used to force a child to remain in danger. |
-| 12 | Qur'an 17:36; 24:27–28; 49:6; selected reliable reports on responsibility and manners | Digital examples must be age-appropriate; avoid collecting children's private online account details. |
+| 12 | Qur'an 24:27; Sahih al-Bukhari 6018 and Sahih Muslim 47a; modern child-digital-safety/safeguarding guidance (non-scriptural) | The current learner draft uses permission/privacy and good-speech clauses; meals, shared spaces, online privacy, passwords, consent and trusted-adult help are practical/modern applications. Do not present digital-safety recommendations as Qur'an or Hadith wording. All religious locators remain UNVERIFIED pending printed collation. |
+
+## Current-source crosswalk note
+
+The chapter source-family table above has been reconciled for Chapters 6 and 12 against the completed learner drafts. Chapter 6 now records An-Nisa 4:86, Al-Isra 17:53, Al-Hujurat 49:11–12 and the parallel Bukhari 6018 / Muslim 47a report. Chapter 12 now records An-Nur 24:27 and the same parallel report. The online Muslim locator is standardised as 47a because the consulted Sunnah.com record labels the report 47a; printed-edition numbering remains edition-dependent. Digital-safety guidance is a contemporary educational/safeguarding layer, not a religious quotation. All source entries remain UNVERIFIED.
 
 ## Primary locators for Chapter 1
 
