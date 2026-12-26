@@ -25,6 +25,7 @@ YE-04 کا الگ child-level workspace قائم کیا گیا ہے۔ بارہ �
 - [Completion status](./YE-04-COMPLETION-STATUS_v1.0.md)
 - [Scope and source plan](./reviews/YE-04-SCOPE-AND-SOURCE-PLAN_v1.0.md)
 - [Source edition lock and printed-collation register](./reviews/YE-04-SOURCE-EDITION-LOCK-AND-COLLATION-REGISTER_v1.0.md)
+- [Claim-to-source register — 71 chapter-reference entries](./reviews/YE-04-CLAIM-TO-SOURCE-REGISTER_v1.0.md)
 - [Editorial consistency review — Phases 1–2](./reviews/YE-04-EDITORIAL-CONSISTENCY-REVIEW_v1.0.md)
 - [Urdu line-edit and child-suitability log](./reviews/YE-04-URDU-LINE-EDIT-LOG_v1.0.md)
 - [Chapter index](./chapters/README.md)
@@ -80,4 +81,4 @@ YE-04 کا الگ child-level workspace قائم کیا گیا ہے۔ بارہ �
 
 ## Next production sequence
 
-All twelve chapter manuscripts, separate answer keys and original SVG teaching visuals have been drafted. Urdu line-edit pass 1 and the Phase 2 cross-chapter consistency audit are complete; three learner/teacher matching discrepancies were corrected and recorded in [the review report](./reviews/YE-04-EDITORIAL-CONSISTENCY-REVIEW_v1.0.md). The current DRAFT corpus passed YE-04 reader-sync runs #29 and #31; run #31 re-imported the Phase 2 corrections and verified all 12 embedded chapter image blocks. The next stage is exact printed-source selection and collation, followed by a claim-to-source register, qualified scholarly review, independent Urdu and child-suitability review, safeguarding review, assessment pilot and final production QA. The draft set is not yet approved for publication.
+All twelve chapter manuscripts, separate answer keys and original SVG teaching visuals have been drafted. Urdu line-edit pass 1 and the Phase 2 cross-chapter consistency audit are complete; three learner/teacher matching discrepancies were corrected and recorded in [the review report](./reviews/YE-04-EDITORIAL-CONSISTENCY-REVIEW_v1.0.md). The current DRAFT corpus passed YE-04 reader-sync runs #29 and #31; run #31 re-imported the Phase 2 corrections and verified all 12 embedded chapter image blocks. The next stage is exact printed-source selection and collation using the new 71-entry claim-to-source register, followed by qualified scholarly review, independent Urdu and child-suitability review, safeguarding review, assessment pilot and final production QA. The draft set is not yet approved for publication.
