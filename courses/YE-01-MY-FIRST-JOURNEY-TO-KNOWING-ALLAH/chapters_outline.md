@@ -122,7 +122,7 @@ The working chapter numbering follows the book specification's proposed table; i
 | 06 | اللہ تعالیٰ کی تخلیق میں نشانیاں | First editorial draft (in `edition-drafts/`) with separate answer key; first whole-book consistency pass recorded; full proofread, printed-source collation, translation collation, age-suitability review and qualified scholarly review pending |
 | 07 | اللہ تعالیٰ ہمیں دیکھتے اور ہماری دعائیں سنتے ہیں | First editorial draft (in `edition-drafts/`) with separate answer key; first whole-book consistency pass recorded; full proofread, printed-source collation, translation collation, age-suitability review and qualified scholarly review pending |
 | 08 | اللہ تعالیٰ سے محبت کیسے کریں؟ | v0.2 learner manuscript and aligned answer key refined; two chapter-relative SVGs embedded; printed-source, translation, educational, RTL/accessibility and qualified scholarly review pending |
-| 09 | اللہ تعالیٰ سے ڈرنا اور اس سے امید رکھنا | First editorial draft (in `edition-drafts/`) with separate answer key; first whole-book consistency pass recorded; full proofread, printed-source collation, translation collation, age-suitability review and qualified scholarly review pending |
+| 09 | اللہ تعالیٰ سے ڈرنا اور اس سے امید رکھنا | v0.2 learner manuscript and aligned answer key refined; two chapter-relative SVGs embedded; printed-source, translation, educational, Urdu RTL/accessibility and qualified scholarly review pending |
 | 10 | اللہ تعالیٰ نے ہمیں ایک مقصد کے لیے پیدا کیا ہے | First editorial draft (in `edition-drafts/`) with separate answer key; first whole-book consistency pass recorded; full proofread, printed-source collation, translation collation, age-suitability review and qualified scholarly review pending |
 | 11 | ہم اللہ تعالیٰ کے اچھے بندے کیسے بنیں؟ | First editorial draft (in `edition-drafts/`) with separate answer key; first whole-book consistency pass recorded; full proofread, printed-source collation, translation collation, age-suitability review and qualified scholarly review pending |
 | 12 | میرا عہد: اللہ تعالیٰ کے ساتھ میرا تعلق | First editorial draft (in `edition-drafts/`) with separate answer key; first whole-book consistency pass recorded; full proofread, printed-source collation, translation collation, age-suitability review and qualified scholarly review pending |
@@ -896,7 +896,7 @@ No separate planning-level key-question list is recorded for this chapter in the
 - Separate answer key: `courses/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/edition-drafts/answer-keys/CHAPTER-09-ANSWER-KEY.md`.
 - Edition assignment: single-book edition — *میرا پہلا سفر: اللہ تعالیٰ کی معرفت (My First Journey to Knowing Allah)*.
 - Target learner: 7–10 years.
-- Current chapter status: First editorial draft (in `edition-drafts/`) with separate answer key; first whole-book consistency pass recorded; full proofread, printed-source collation, translation collation, age-suitability review and qualified scholarly review pending.
+- Current chapter status: v0.2 learner manuscript and aligned separate answer key refined on 26 December 2026; two chapter-relative SVG visuals embedded. Independent Urdu proofreading, printed-source collation, age-suitability, accessibility and qualified scholarly review remain pending.
 
 **Educational purpose**
 
@@ -966,7 +966,7 @@ No separate planning-level key-question list is recorded for this chapter in the
 
 **Visual resources**
 
-- No visual exists yet for this chapter. Original non-depictive visuals remain to be commissioned per the standard (non-depictive of Allah, the Prophets, angels or the unseen; original or properly licensed; accessibility-checked with Urdu labels and alt-text).
+- Two original, non-depictive SVG visuals are embedded: `edition-drafts/visuals/CHAPTER-09-BALANCE-OF-KHAWF-AND-RAJA.svg` and `edition-drafts/visuals/CHAPTER-09-TAWBAH-AND-REPAIR-STEPS.svg`. Both have Urdu titles/descriptions and labels; independent RTL, screen-reader, print and browser-render checks remain pending.
 
 **Chapter production requirements**
 
@@ -974,7 +974,7 @@ No separate planning-level key-question list is recorded for this chapter in the
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter references registered with honest evidence-status labels (`UNVERIFIED` until checked); printed-source collation before any quotation.
 - Cross-references to preserve: parent-course alignment (A01 — Knowing Allah (child edition; the A01 architecture records YE-01 as an existing manuscript edition)); Young Explorers neighbours per the specification's relationship table.
-- Current production state: First editorial draft (in `edition-drafts/`) with separate answer key; first whole-book consistency pass recorded; full proofread, printed-source collation, translation collation, age-suitability review and qualified scholarly review pending.
+- Current production state: v0.2 refinement committed to the learner manuscript and separate answer key; two chapter-relative SVGs embedded. Independent Urdu proofreading, printed-source collation, age-suitability, accessibility and qualified scholarly review remain pending.
 
 ---
 
