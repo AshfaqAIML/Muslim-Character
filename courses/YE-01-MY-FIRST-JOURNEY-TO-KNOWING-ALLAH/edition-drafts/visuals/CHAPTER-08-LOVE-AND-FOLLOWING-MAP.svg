@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" aria-labelledby="title desc">
+<title id="title">اللہ تعالیٰ سے محبت اور نبی کریم ﷺ کی پیروی — تعلیمی نقشہ</title>
+<desc id="desc">A non-depictive Urdu educational diagram connecting love of Allah with following the Prophet Muhammad, worship, learning the Quran, remembrance, gratitude, good character and respecting the rights of creation. It contains no image of Allah, the Prophet, angels or the unseen.</desc>
+<defs><style>
+.bg{fill:#f6f5ef}.title{font-family:'Noto Naskh Arabic','Amiri',serif;font-size:48px;font-weight:700;fill:#19354b}
+.subtitle{font-family:'Noto Naskh Arabic','Amiri',serif;font-size:25px;fill:#536777}
+.main{fill:#e5eee8;stroke:#789486;stroke-width:4;rx:30}.mainText{font-family:'Noto Naskh Arabic','Amiri',serif;font-size:39px;font-weight:700;fill:#19354b}
+.card{fill:#fff;stroke:#9babb1;stroke-width:3;rx:24}.h{font-family:'Noto Naskh Arabic','Amiri',serif;font-size:31px;font-weight:700;fill:#19354b}.t{font-family:'Noto Naskh Arabic','Amiri',serif;font-size:23px;fill:#40586a}
+.line{stroke:#8299a2;stroke-width:4;fill:none;marker-end:url(#arrow)}.foot{font-family:'Noto Naskh Arabic','Amiri',serif;font-size:22px;fill:#526676}
+</style><marker id="arrow" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M0 0 L12 6 L0 12 z" fill="#8299a2"/></marker></defs>
+<rect class="bg" width="1600" height="1100"/>
+<text class="title" x="800" y="78" text-anchor="middle" direction="rtl">اللہ تعالیٰ سے محبت کا خوبصورت راستہ</text>
+<text class="subtitle" x="800" y="126" text-anchor="middle" direction="rtl">محبت کا دعویٰ نیک کوشش، عبادت، شکرگزاری اور اچھے کردار سے بھی ظاہر ہوتا ہے</text>
+<rect class="main" x="275" y="175" width="1050" height="175"/>
+<text class="mainText" x="800" y="245" text-anchor="middle" direction="rtl">قُلْ إِن كُنتُمْ تُحِبُّونَ اللَّهَ فَاتَّبِعُونِي</text>
+<text class="t" x="800" y="305" text-anchor="middle" direction="rtl">سورۃ آل عمران 3:31 — اللہ تعالیٰ سے محبت میں رسول اللہ ﷺ کی پیروی</text>
+<path class="line" d="M800 360 L800 425"/>
+<rect class="card" x="70" y="455" width="340" height="185"/>
+<text class="h" x="240" y="515" text-anchor="middle" direction="rtl">عبادت</text><text class="t" x="240" y="565" text-anchor="middle" direction="rtl">نماز سیکھنا اور ادا کرنا</text><text class="t" x="240" y="605" text-anchor="middle" direction="rtl">اللہ تعالیٰ کی بندگی</text>
+<rect class="card" x="445" y="455" width="340" height="185"/>
+<text class="h" x="615" y="515" text-anchor="middle" direction="rtl">قرآن و ذکر</text><text class="t" x="615" y="565" text-anchor="middle" direction="rtl">قرآن پڑھنا اور سمجھنا</text><text class="t" x="615" y="605" text-anchor="middle" direction="rtl">دعا اور ذکر</text>
+<rect class="card" x="820" y="455" width="340" height="185"/>
+<text class="h" x="990" y="515" text-anchor="middle" direction="rtl">شکرگزاری</text><text class="t" x="990" y="565" text-anchor="middle" direction="rtl">نعمتوں کی قدر کرنا</text><text class="t" x="990" y="605" text-anchor="middle" direction="rtl">فضل کو ضائع نہ کرنا</text>
+<rect class="card" x="1195" y="455" width="340" height="185"/>
+<text class="h" x="1365" y="515" text-anchor="middle" direction="rtl">حسنِ اخلاق</text><text class="t" x="1365" y="565" text-anchor="middle" direction="rtl">سچائی اور نرمی</text><text class="t" x="1365" y="605" text-anchor="middle" direction="rtl">وعدہ اور امانت</text>
+<path class="line" d="M240 645 L240 700 L800 700"/><path class="line" d="M615 645 L615 700"/><path class="line" d="M990 645 L990 700"/><path class="line" d="M1365 645 L1365 700 L800 700"/>
+<rect class="main" x="190" y="735" width="1220" height="155"/>
+<text class="mainText" x="800" y="795" text-anchor="middle" direction="rtl">مخلوق کے حقوق کا خیال</text>
+<text class="t" x="800" y="850" text-anchor="middle" direction="rtl">والدین یا سرپرست، بہن بھائی، دوست، پڑوسی، ضرورت مند اور جانوروں کے ساتھ نرمی</text>
+<text class="foot" x="800" y="965" text-anchor="middle" direction="rtl">اللہ تعالیٰ کی محبت سب سے بلند ہے؛ مخلوق سے جائز محبت اور ان کے حقوق ادا کرنا بھی اچھا عمل ہے</text>
+<text class="foot" x="800" y="1010" text-anchor="middle" direction="rtl">یہ غیر تصویری تعلیمی نقشہ ہے — اللہ تعالیٰ، نبی کریم ﷺ یا غیب کی کوئی تصویر شامل نہیں</text>
+</svg>
