@@ -73,7 +73,7 @@ repository brings three endeavours together:
 | Architecture blueprints | 493 chapter outlines · 57 book specifications · 56 pathway-edition specs · 41 consolidated chapter-outline documents (A01–E07 and YE-01–YE-05) |
 | Digital library | 95 books · 541 chapters — `48` readable drafted + `493` planned outline rows |
 | Readable manuscripts | 4 labelled editorial drafts — YE-01, A02-01, YE-03, YE-04 |
-| Seeded content blocks | 6,388 (Urdu, Arabic, English, verses, hadith, references, images) |
+| Seeded content blocks | 6,387 (Urdu, Arabic, English, verses, hadith, references, images) |
 | Manuscript drafting | 191 of 207 planned chapters drafted across 16 active workspaces |
 | Database | PostgreSQL · 40-model Prisma schema · Zod-validated service layer |
 
