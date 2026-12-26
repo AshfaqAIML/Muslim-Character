@@ -207,3 +207,16 @@ The Qur'anic material is now contextualised more carefully. Adh-Dhariyat 51:56 i
 Two original, non-depictive SVGs are embedded with relative Markdown links: a prescribed-worship/everyday-good-deeds map and a flexible balanced-day map. Activities and weekly suggestions are optional and adaptable; private intention is not assessed, and non-writing alternatives are available. The learner preview is aligned with the established Chapter 11 title and subject, avoiding duplication between Chapter 10's purpose framework and Chapter 11's practical character formation.
 
 Online Quran.com locators and the surrounding verse contexts were checked on 26 December 2026. Printed Mushaf and Kanz-ul-Iman collation, qualified tafsir/Aqeedah review, Urdu proofreading, independent RTL/mobile/print/screen-reader accessibility QA and child-pilot review remain pending. The SVGs have not been independently browser-rendered or accessibility-certified. No source is promoted to VERIFIED; the book remains on HOLD for publication.
+
+
+## Chapter 11 v0.2 editorial refinement — 26 December 2026
+
+Chapter 11 — **ہم اللہ تعالیٰ کے اچھے بندے کیسے بنیں؟** — has been refined in place with an aligned separate answer key. It preserves the intended learning goals of niyyah and ikhlas, truthfulness, trust, good speech, justice, ihsan, everyday kindness and correction after wrongdoing. The wording clarifies that becoming a good servant does not mean being flawless; it means continuing to pursue good conduct and appropriate repair after mistakes.
+
+The Qur'anic focus is An-Nahl 16:90 and Al-'Asr 103:1–3. An-Nahl 16:90 is not reduced to a generic instruction to be nice: its commands to justice, ihsan and giving relatives their due, and its prohibitions of wrongdoing and transgression, are retained. Al-'Asr is included in its full three-verse scope of faith, righteous deeds, mutual counsel to truth and mutual counsel to patience.
+
+Hadith locator leads are Bukhari 1 / Muslim 1907a (intentions), Bukhari 6094 / Muslim 2607c (truthfulness), Bukhari 6018 / Muslim 47a (good speech alongside neighbour and guest rights), and Muslim 2626 (not belittling a good deed). The learner text uses child-friendly summaries, not claimed verbatim translations, and identifies the good-speech clause as an excerpt from a wider narration.
+
+Safeguarding changes make explicit that the good-speech/silence teaching does not mean hiding bullying, threats, harm or danger. Respect for adults does not require unsafe obedience or secrecy. Children should seek safe, trusted adult help; children who have been harmed are not blamed or forced to forgive, reconcile or apologise. Personal diaries and reflections remain private and optional, and the answer key prohibits grading iman, sincerity or private intention.
+
+Two original non-depictive SVGs are embedded via chapter-relative Markdown paths: an intention/action/repair map and a respect/child-safety map. Online Quran.com and Sunnah.com locators were checked on 26 December 2026. Printed Mushaf/Kanz-ul-Iman collation, Hadith printed-edition/matn/variant/grading review, qualified Sunni Hanafi/Ahl-e-Sunnat scholarly review, Urdu proofreading, independent RTL/accessibility QA and child-pilot review remain outstanding. The overall book remains on HOLD for publication.
