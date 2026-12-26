@@ -5,8 +5,8 @@
 **Pathway:** Young Explorers · Ages 7–10  
 **Placement:** Year One · Term Four  
 **Proposed parent-course alignment:** A02 — The Foundations of Iman  
-**Last updated:** 18 December 2026  
-**Overall status:** IN PROGRESS — ALL 12 CHAPTER FIRST DRAFTS, ANSWER KEYS AND VISUALS CREATED
+**Last updated:** 26 December 2026  
+**Overall status:** IN PROGRESS — 12/12 FIRST DRAFTS; CHAPTER 1 URDU LINE-EDIT PASS 1 COMPLETE (1/12)
 
 ## Deliverable status
 
@@ -19,6 +19,7 @@
 | Chapter 1 manuscript | FIRST EDITORIAL DRAFT | chapters/CHAPTER-01-WHAT-IS-ISLAM-AND-IMAN.md |
 | Chapter 1 separate answer key | FIRST DRAFT | chapters/answer-keys/CHAPTER-01-ANSWER-KEY.md |
 | Chapter 1 visual | CREATED — ORIGINAL SVG | assets/YE04-CH01-ISLAM-AND-IMAN.svg |
+| Chapter 1 Urdu line-edit pass 1 | COMPLETE — 26 December 2026 | reviews/YE-04-URDU-LINE-EDIT-LOG_v1.0.md; learner text, separate answer key, source plan and SVG aligned |
 | Chapter 2 manuscript | FIRST EDITORIAL DRAFT | chapters/CHAPTER-02-SHAHADAH-WITNESS-OF-ISLAM.md |
 | Chapter 2 separate answer key | FIRST DRAFT | chapters/answer-keys/CHAPTER-02-ANSWER-KEY.md |
 | Chapter 2 visual | CREATED — ORIGINAL SVG | assets/YE04-CH02-SHAHADAH.svg |
@@ -60,21 +61,23 @@
 
 | Printed-source selection | BLOCKED — exact editions not yet selected | [Source edition lock and collation register](./reviews/YE-04-SOURCE-EDITION-LOCK-AND-COLLATION-REGISTER_v1.0.md); actual publisher, printing and edition details plus inspectable source pages are still required |
 | Qualified scholarly review | NOT STARTED | Requires qualified reviewer and recorded decisions |
-| Urdu line-edit and child-suitability review | NOT STARTED | Required after manuscript drafts |
+| Urdu line-edit pass 1 | IN PROGRESS — Chapter 1 / 12 complete | [Urdu line-edit log](./reviews/YE-04-URDU-LINE-EDIT-LOG_v1.0.md); Chapters 2–12 remain open |
+| Independent child-suitability review | NOT STARTED | Requires a separate review after editorial line-edit; not implied by this first pass |
 | Assessment and safeguarding review | NOT STARTED | Required before final release |
 | Digital reader integration | COMPLETE — CAT-04; all 12 chapters seeded as clearly labelled DRAFTs | `../../website/prisma/seed-data/ye04-book.ts`; `../../website/scripts/extract-ye04-book-seed.py`; reader routes `/library/ye-04` and `/read/ye-04/<chapter-slug>`. Eleven manuscript chapters embed SVG image blocks; Chapter 12's SVG remains registered as a course asset but is not embedded in its manuscript. |
-| Dedicated YE-04 reader-sync CI workflow | RESTORED — RE-RUN #50227899695 IN PROGRESS | [Workflow file](../../.github/workflows/sync-ye04-reader.yml) · [Latest GitHub Actions run #50227899695](https://github.com/AshfaqAIML/Muslim-Character/actions/runs/50227899695). The first run stopped at a repository-wide lint error in `check-catalogue-totals.ts`; the unnecessary explicit `any` was removed in commit `1db52ce`, and the corrected workflow was triggered again. Seed regeneration passed in both runs; full CI verification remains pending. |
+| Dedicated YE-04 reader-sync CI workflow | RESTORED — RUN #2 COMPLETED SUCCESSFULLY (historical baseline) | [Workflow file](../../.github/workflows/sync-ye04-reader.yml) · [GitHub Actions run #2](https://github.com/AshfaqAIML/Muslim-Character/actions/runs/50227899695). Seed regeneration, seed-block validation, lint, build, migrations/test database, TypeScript, reader startup, database sync, chapter route/image verification and planned-catalogue checks all passed on 18 December 2026. This run predates the 26 December Chapter 1 edits; a fresh run is required to verify the current manuscript. CI used a temporary PostgreSQL service and does not confirm production deployment. |
 
 ## Content count
 
-**12 / 12** chapter manuscripts drafted; **12 / 12** separate answer keys present; **12** original non-depictive SVG visuals are present. Initial chapter drafting is complete; review and publication gates remain open.
+**12 / 12** chapter manuscripts drafted; **12 / 12** separate answer keys present; **12** original non-depictive SVG visuals are present. Chapter 1 Urdu line-edit pass 1 is complete (**1 / 12**); Chapters 2–12 remain in that pass. Initial chapter drafting is complete; print collation and specialist review gates remain open.
 
 ## Next production sequence
 
-1. Use the [source edition lock and collation register](./reviews/YE-04-SOURCE-EDITION-LOCK-AND-COLLATION-REGISTER_v1.0.md) to record the exact Mushaf, Kanz-ul-Iman and Hadith editions, including publisher, printer, printing, edition, volumes and inspectable pages.
-2. Build the claim-to-source register and collate every Qur'anic and Hadith quotation against those printed editions.
-3. Obtain qualified scholarly review of the full course, including Aqeedah wording, Fiqh boundaries, references and teacher answer keys.
-4. Complete the Urdu line edit, age-suitability and safeguarding review.
-5. Pilot the Chapter 12 revision assessment and personal learning plan; after any approved manuscript corrections, re-run the already integrated digital reader sync, content-fidelity, route and release QA checks.
+1. Continue the detailed Urdu line-edit and child-level clarity pass with Chapter 2, then proceed in syllabus order through Chapter 12; update the log and separate answer-key alignment after each chapter.
+2. Use the [source edition lock and collation register](./reviews/YE-04-SOURCE-EDITION-LOCK-AND-COLLATION-REGISTER_v1.0.md) to identify and record the actual Mushaf, Kanz-ul-Iman and Hadith editions. This remains blocked until the exact edition details and inspectable source pages are available.
+3. Build the claim-to-source register and collate every Qur'anic and Hadith quotation against the selected printed editions.
+4. Obtain qualified scholarly review of the full course, including Aqeedah wording, Fiqh boundaries, references and teacher answer keys.
+5. Complete independent Urdu proofreading, child-suitability and safeguarding review.
+6. Pilot the Chapter 12 revision assessment and personal learning plan; after approved manuscript corrections, re-run reader sync, content-fidelity, route and release QA checks.
 
-See [Initial Editorial Consistency Review](./reviews/YE-04-EDITORIAL-CONSISTENCY-REVIEW_v1.0.md) for detailed findings and open actions. Do not mark the book publication-ready until all review gates are documented as complete.
+See [Initial Editorial Consistency Review](./reviews/YE-04-EDITORIAL-CONSISTENCY-REVIEW_v1.0.md) and the [Urdu line-edit log](./reviews/YE-04-URDU-LINE-EDIT-LOG_v1.0.md) for detailed findings and open actions. Do not mark the book publication-ready until all review gates are documented as complete.
