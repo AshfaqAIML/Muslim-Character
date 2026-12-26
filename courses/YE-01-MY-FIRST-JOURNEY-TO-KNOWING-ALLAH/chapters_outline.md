@@ -1,3 +1,12 @@
+## Chapter 12 v0.2 editorial refinement — 26 December 2026
+
+- Chapter 12 **میرا عہد: اللہ تعالیٰ کے ساتھ میرا تعلق** has been refined as the closing synthesis chapter for the 7–10 age pathway.
+- The title is retained from the controlling working specification, but the learner text now states clearly that “عہد” is used only as an educational metaphor for a personal intention. The activity does not constitute or request an oath, vow, bay'ah, new religious obligation or public pledge.
+- The chapter now recaps all eleven preceding learning themes, clarifies the difference between a flexible learning plan and prescribed worship, and offers a small, adaptable next-step template with trusted-adult support.
+- The assessment checks observable knowledge only. Personal intentions, worship, sincerity, private reflections and spiritual standing are not graded or collected. Oral, visual, hypothetical and accessible response routes are permitted.
+- Two original SVGs are embedded in the learner Markdown with relative links: [12-chapter learning journey recap](./visuals/CHAPTER-12-LEARNING-JOURNEY-RECAP-MAP.svg) and [personal intention plan](./visuals/CHAPTER-12-PERSONAL-INTENTION-PLAN-MAP.svg). Each includes title and description metadata; independent Urdu/RTL, browser rendering, screen-reader and accessibility review remains pending.
+- No new Qur'anic quotation or Hadith is introduced in this closing chapter. The existing source register remains subject to printed-edition collation, translation review and qualified scholarly review. YE-01 remains on publication HOLD.
+
 # YE-01 — Consolidated Chapters Outline
 
 ## میرا پہلا سفر: اللہ تعالیٰ کی معرفت (My First Journey to Knowing Allah)
@@ -125,7 +134,7 @@ The working chapter numbering follows the book specification's proposed table; i
 | 09 | اللہ تعالیٰ سے ڈرنا اور اس سے امید رکھنا | v0.2 learner manuscript and aligned answer key refined; two chapter-relative SVGs embedded; printed-source, translation, educational, Urdu RTL/accessibility and qualified scholarly review pending |
 | 10 | اللہ تعالیٰ نے ہمیں ایک مقصد کے لیے پیدا کیا ہے | v0.2 learner manuscript and aligned answer key refined; two SVGs embedded; printed-source, translation, educational, Urdu RTL/accessibility and qualified scholarly review pending |
 | 11 | ہم اللہ تعالیٰ کے اچھے بندے کیسے بنیں؟ | First editorial draft (in `edition-drafts/`) with separate answer key; first whole-book consistency pass recorded; full proofread, printed-source collation, translation collation, age-suitability review and qualified scholarly review pending |
-| 12 | میرا عہد: اللہ تعالیٰ کے ساتھ میرا تعلق | First editorial draft (in `edition-drafts/`) with separate answer key; first whole-book consistency pass recorded; full proofread, printed-source collation, translation collation, age-suitability review and qualified scholarly review pending |
+| 12 | میرا عہد: اللہ تعالیٰ کے ساتھ میرا تعلق | v0.2 refined closing synthesis; separate aligned answer key; two SVGs embedded; print-source, Urdu/RTL, educational and qualified scholarly review pending |
 
 ## F. Complete chapter-by-chapter outline
 
