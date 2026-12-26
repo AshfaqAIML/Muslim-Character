@@ -215,7 +215,7 @@ These are online locators only. Exact Arabic, selected printed Mushaf, Kanz-ul-I
 
 - [ ] Select and record exact Mushaf and Kanz-ul-Iman editions.
 - [ ] Select and record exact Hadith editions used.
-- [ ] Create a claim-to-source register as chapters are produced.
+- [x] Create the full chapter-reference claim-to-source inventory (71 numbered entries across Chapters 1–12): [YE-04 Claim-to-Source Register](./YE-04-CLAIM-TO-SOURCE-REGISTER_v1.0.md). **Printed collation remains blocked** until exact source editions are selected and inspected.
 - [ ] Obtain qualified scholarly review of the content and wording.
 - [ ] Complete Urdu proofread and child-suitability review.
 - [ ] Check answer keys against the exact lesson text.
