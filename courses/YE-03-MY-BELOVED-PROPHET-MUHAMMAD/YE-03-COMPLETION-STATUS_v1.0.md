@@ -3,7 +3,7 @@
 **Book:** My Beloved Prophet Muhammad ﷺ · میرے محبوب نبی حضرت محمد ﷺ
 **Pathway:** Young Explorers · Ages 7–10
 **Placement:** Year One · Term Three
-**Last updated:** 17 December 2026
+**Last updated:** 26 December 2026
 **Overall status:** IN PROGRESS — FIRST-DRAFT SET PRESERVED. All twelve manuscript chapters and separate answer keys remain committed as first editorial drafts; the latest generated digital-reader seed has all twelve as DRAFT and passed CI run #50068492513. Detailed Urdu proofreading is now 6/12; Chapters 7–12 remain. Printed-source collation, qualified review, safeguarding, assessment and production deployment remain open. The 17 December handover is retained as a historical pause snapshot; the live resume point is Chapter 7.
 
 ## Deliverable status
@@ -54,7 +54,7 @@
 | Qualified Seerah/Hadith review | REVIEW REQUIRED | No review has yet been provided |
 | Child pedagogy and safeguarding review | OPEN | Required after a complete first draft |
 | Illustrations and asset register | COMPLETE — ALL 12 CHAPTERS | Original SVG teaching diagrams and chapter visual sections are present for all twelve chapters. External photo/map references, creators and licences are listed in assets/README.md. The latest image-aware reader sync passed CI with 21 image blocks. Final editorial art review remains open. |
-| Whole-book Urdu copy-edit | NOT STARTED | Requires complete manuscript |
+| Whole-book Urdu copy-edit | IN PROGRESS — DETAILED PROOFREAD 6/12 | Initial language edit complete for all twelve chapters; detailed sentence-level proofread complete for Chapters 1–6, with Chapters 7–12 still open |
 | Final assessment and publication package | NOT STARTED | After chapter and review gates |
 
 **Content count:** 12 / 12 chapter manuscripts drafted; 12 / 12 separate answer keys present; 0 chapters not yet drafted.
