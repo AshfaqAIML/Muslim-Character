@@ -1,3 +1,12 @@
+
+
+## Chapter 03 v0.2 editorial refinement — 26 December 2026
+
+- Chapter 03 **اللہ تعالیٰ ایک ہیں** is refined in place to v0.2, with an aligned separate answer key.
+- The scope is explicitly bounded between Chapter 02 (creation) and Chapter 04 (Rabb, provision and gratitude). The lesson focuses on Tawhid, exclusive worship, Surah al-Ikhlas, Ibrahim عليه السلام's Qur'anic invitation and the Mu'adh narration.
+- Everyday human help, affection and respect are carefully distinguished from worship. The learner is not asked to judge, label or argue about another person's faith. Personal reflection is optional/private and not graded.
+- Two original non-depictive SVGs are embedded: [Tawhid concept map](./visuals/CHAPTER-03-TAWHID-CONCEPT-MAP.svg) and [Worship and daily help](./visuals/CHAPTER-03-WORSHIP-AND-DAILY-HELP.svg). Both were XML-parsed, rendered at 1600 × 1100 with Inkscape and visually inspected; independent RTL, screen-reader and accessibility review remains pending.
+- Qur'anic and Hadith references remain research locators. Printed Mushaf/translation collation and qualified Aqeedah/Hadith review are not complete.
 # YE-01 — Proposed 12-Chapter Child Edition
 
 **Book:** میرا پہلا سفر: اللہ تعالیٰ کی معرفت  
@@ -16,7 +25,7 @@ See the repository-level [PENDING-WORK.md](../../../progress-status/09-progress-
 |---:|---|---|---|---|
 | 1 | اللہ تعالیٰ کون ہیں؟ | [Chapter 1 v0.2](./CHAPTER-01-ALLAH-TAALA-KON-HAIN.md) | [Answer key v0.2](./answer-keys/CHAPTER-01-ANSWER-KEY.md) | First editorial refinement complete; two SVGs embedded; independent review pending |
 | 2 | اللہ تعالیٰ ہمارے خالق ہیں | [Chapter 2 v0.2](./CHAPTER-02-ALLAH-TAALA-HAMARE-KHALIQ-HAIN.md) | [Answer key v0.2](./answer-keys/CHAPTER-02-ANSWER-KEY.md) | First editorial refinement complete; two SVGs embedded; independent review pending |
-| 3 | اللہ تعالیٰ ایک ہیں | [Chapter 3](./CHAPTER-03-ALLAH-TAALA-EK-HAIN.md) | [Answer key](./answer-keys/CHAPTER-03-ANSWER-KEY.md) | First Urdu-first editorial rewrite completed; review pending |
+| 3 | اللہ تعالیٰ ایک ہیں | [Chapter 3 v0.2](./CHAPTER-03-ALLAH-TAALA-EK-HAIN.md) | [Answer key v0.2](./answer-keys/CHAPTER-03-ANSWER-KEY.md) | Refined draft; two SVGs embedded; internal visual QA complete; independent review pending |
 | 4 | اللہ تعالیٰ ہمارے مالک اور پروردگار ہیں | [Chapter 4](./CHAPTER-04-ALLAH-TAALA-HAMARE-MALIK-AUR-PARWARDIGAR-HAIN.md) | [Answer key](./answer-keys/CHAPTER-04-ANSWER-KEY.md) | First Urdu-first editorial rewrite completed; review pending |
 | 5 | اللہ تعالیٰ کے خوبصورت نام اور صفات | [Chapter 5](./CHAPTER-05-ALLAH-TAALA-KI-KHUBSOORAT-SIFAAT.md) | [Answer key](./answer-keys/CHAPTER-05-ANSWER-KEY.md) | First Urdu-first editorial rewrite completed; review pending |
 | 6 | اللہ تعالیٰ کی تخلیق میں نشانیاں | [Chapter 6](./CHAPTER-06-ALLAH-TAALA-KI-TASNEEQ-MEIN-NISHANIYAN.md) | [Answer key](./answer-keys/CHAPTER-06-ANSWER-KEY.md) | First Urdu-first editorial rewrite completed; review pending |
