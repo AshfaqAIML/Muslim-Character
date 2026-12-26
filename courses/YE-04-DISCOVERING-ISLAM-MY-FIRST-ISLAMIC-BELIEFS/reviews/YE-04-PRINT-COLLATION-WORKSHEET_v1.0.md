@@ -5,7 +5,7 @@
 **Pathway:** Young Explorers · Ages 7–10  
 **Worksheet version:** 1.0  
 **Prepared:** 26 December 2026  
-**Status:** PRE-COLLATION WORKSHEET PREPARED — 69 EXTERNAL CLAIMS BLOCKED PENDING EDITION LOCK; 2 INTERNAL LINKS REQUIRE ROUTE CHECK ONLY
+**Status:** PRE-COLLATION WORKSHEET PREPARED — 69 EXTERNAL CLAIMS BLOCKED PENDING EDITION LOCK; 2 INTERNAL CROSS-REFERENCES ALREADY CHECKED IN PHASE 2
 
 ## Purpose and boundary
 
@@ -81,11 +81,11 @@ Complete a separate evidence note for every external Claim ID. Do not use a sing
 - `TEXT COLLATION RECORDED — SCHOLAR REVIEW PENDING`: printed text and translation comparison has an evidence record, but this is not approval.
 - `READY FOR SCHOLAR REVIEW`: collation record is complete enough to be sent for qualified review.
 - `SCHOLAR REVIEWED`: use only when the named qualified reviewer has recorded a decision and evidence.
-- `INTERNAL LINK CHECKED`: for INT-01 rows only; not a printed-source status.
+- `INTERNAL LINK CHECKED IN PHASE 2`: for the two INT-01 rows already checked in Phase 2; re-check only if a destination changes. This is not a printed-source status.
 
 ## Complete claim-level work queue
 
-The claim descriptions below are concise identifiers copied from the current register. They are not independent validation of the propositions. All 69 external rows begin blocked. Internal references are routed to an internal-link check and are not print-collation tasks.
+The claim descriptions below are concise identifiers copied from the current register. They are not independent validation of the propositions. All 69 external rows begin blocked. The two internal references were already checked in Phase 2; keep that status and re-check only if either destination changes. They are not print-collation tasks.
 
 | Claim ID | Chapter | Source ID(s) | Claim / source proposition | Printed location and edition | Text / translation / context evidence | Current status |
 |---|---:|---|---|---|---|---|
@@ -158,8 +158,8 @@ The claim descriptions below are concise identifiers copied from the current reg
 | YE04-C12-002 | 12 | HAD-02 | Five Pillars of Islam — Sahih al-Bukhari 8 | NOT RECORDED | NOT RECORDED | BLOCKED — EDITION NOT SELECTED |
 | YE04-C12-003 | 12 | QUR-01; QUR-02 if quoted | The Messenger and believers affirm Allah, angels, Books and Messengers — Qur'an 2:285; not a complete six-article list | NOT RECORDED | NOT RECORDED | BLOCKED — EDITION NOT SELECTED |
 | YE04-C12-004 | 12 | QUR-01; QUR-02 if quoted | Belief in Allah, His Messenger, Books, angels, Messengers and the Last Day is emphasised — Qur'an 4:136; it is not used as the complete six-article list | NOT RECORDED | NOT RECORDED | BLOCKED — EDITION NOT SELECTED |
-| YE04-C12-005 | 12 | INT-01 | Six articles are revised through the internal lesson sequence — Chapters 3–10 | NOT RECORDED | NOT RECORDED | INTERNAL LINK CHECK PENDING — N/A |
-| YE04-C12-006 | 12 | INT-01 | Five Pillars are revised through the internal lesson — Chapter 11 | NOT RECORDED | NOT RECORDED | INTERNAL LINK CHECK PENDING — N/A |
+| YE04-C12-005 | 12 | INT-01 | Six articles are revised through the internal lesson sequence — Chapters 3–10 | N/A — internal route to Chapters 3–10 | Phase 2 internal-link check; no print-source evidence applicable | INTERNAL LINK CHECKED IN PHASE 2 — PRIMARY SOURCES STILL PENDING |
+| YE04-C12-006 | 12 | INT-01 | Five Pillars are revised through the internal lesson — Chapter 11 | N/A — internal route to Chapter 11 | Phase 2 internal-link check; no print-source evidence applicable | INTERNAL LINK CHECKED IN PHASE 2 — PRIMARY SOURCES STILL PENDING |
 
 ## High-attention review queue
 
@@ -175,8 +175,8 @@ These items need more than a simple word-for-word page match. The queue routes t
 | YE04-C07-003 | Jami' al-Tirmidhi 2219 | Check Arabic matn, printed numbering and exact attribution of “hasan sahih” to Imam al-Tirmidhi. |
 | YE04-C09-002 | Qur'an 3:131 | Read with surrounding verses and retain the safeguarding rule against children labelling individuals. |
 | YE04-C10-001–005 | Qadar, human effort and responsibility | Text collation is not a substitute for qualified Sunni Aqeedah review of decree, responsibility and explanatory wording. |
-| YE04-C11-004–005 and other Chapter 11 rows | Fasting, Zakah and Hajj | Obtain qualified Hanafi Fiqh review for concessions, conditions, recipients and ability; keep child fasting safeguards explicit. |
-| YE04-C12-* and repeated Hadith Jibril rows | Six articles of Iman and the distinct account of Ihsan | Keep Hadith Jibril as the primary complete six-article enumeration; Qur'an 2:285 and 4:136 are supporting passages, not a substitute complete list; do not count Ihsan as a seventh article. |
+| YE04-C11-003–005, YE04-C11-007–008 | Salah, Zakah, fasting and Hajj source boundaries | Obtain qualified Hanafi Fiqh review for Zakah conditions and recipients, fasting concessions, Hajj ability and child fasting safeguards. |
+| YE04-C01-004; YE04-C05-002; YE04-C06-008; YE04-C08-005; YE04-C10-004; YE04-C11-002; YE04-C12-001 | Repeated Hadith Jibril source use | Keep Hadith Jibril as the primary complete six-article enumeration; Qur'an 2:285 and 4:136 are supporting passages, not a substitute complete list; do not count Ihsan as a seventh article. |
 
 ## Discrepancy log — copy for each issue
 
