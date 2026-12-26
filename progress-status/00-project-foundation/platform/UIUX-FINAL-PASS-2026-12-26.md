@@ -41,3 +41,29 @@ The Vercel↔GitHub status integration has been silent since 2026-12-18 (`ef1357
 - Production confirmed still serving the pre-pass build: the live homepage HTML contains none of the new markers (`hero-atmosphere`, `reveal`, header gold hairline), the served CSS bundle contains none of the new rules, and the edge response was ~31 hours old — no Vercel build ran for any of the four commits.
 - The owner reconnected the GitHub integration on 2026-12-26; this documentation update is pushed to trigger a fresh production build of `main`.
 - If production still serves the old CSS bundle after this push, redeploy the latest `main` commit manually from the Vercel dashboard (project `muslim-character`, team `ai-ml-eng`), then re-run `website/scripts/verify-planned-live.py` (expect 38 passed, 0 failed).
+
+## Final — deployment confirmed and verified (2026-12-26, closing session)
+
+The reconnected integration works. Push of `dc90b59` triggered a production build that went live at **14:26:37 UTC**.
+
+**Live bundle verification (served CSS `3fpi9d8es8dm0.css`, 91,180 bytes):**
+- `hero-atmosphere` washes present in both light and dark variants; 169 `.dark` selectors in the bundle
+- `animation-timeline: view()` scroll reveals (with `@supports` gating), `.reveal` keyframes, `content-visibility`, `--ease-out-expo` (×9), footer `mask-image`, `text-wrap` and the brand-tinted scrollbar all confirmed in the served file
+
+**Live HTML and route verification:**
+- Homepage HTML contains `hero-atmosphere`, `reveal` and the nav-underline markers
+- The repaired Start-reading link serves the dynamic href `/read/ye-01/allah-taala-kon-hain`
+- All public routes return 200: `/`, `/library`, `/library/ye-01`, `/schools`, `/pathways`, `/faq`, `/about`
+- Gold header hairline verified at pixel level: gradient arc across the top edge, centre pixel RGB 211, 183, 118
+
+**Visual QA (screenshots + vision review):**
+- Urdu Nastaliq and Arabic Naskh render correctly with full diacritics; no bidi or RTL defects anywhere
+- Dark-mode hero glow present; library, book and reader pages clean at desktop and mobile widths
+
+**Hover card motion note (not a defect):**
+The hover lift does not fire in headless browsers because Tailwind v4 wraps hover variants in `@media (hover: hover)` and headless clients report no hover capability. On real desktop pointers the full choreography (4px lift, `border-gold-300/60`, `shadow-lg`, 300 ms ease-out-expo) is active — confirmed by forced-injection testing and vision review ("subtle but present, clean"). Optional future tuning if the owner wants more perceptible feedback: raise the lift to ~6px or deepen the shadow a step.
+
+**Live verification suite:**
+`website/scripts/verify-planned-live.py` run against production — **38 passed, 0 failed**.
+
+The UI/UX final pass is live, verified, and this record completes the documentation trail. No outstanding work items.
