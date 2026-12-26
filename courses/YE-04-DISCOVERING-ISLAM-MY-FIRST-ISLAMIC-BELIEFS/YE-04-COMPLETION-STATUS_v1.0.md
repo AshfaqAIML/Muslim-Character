@@ -66,7 +66,8 @@
 | Chapter 12 Urdu line-edit pass 1 | COMPLETE — 26 December 2026 | reviews/YE-04-URDU-LINE-EDIT-LOG_v1.0.md; learner manuscript, answer key, source note and embedded SVG aligned |
 | Visual asset register | CREATED | assets/README.md (original SVG visual credits and non-depictive policy) |
 | Full 12-chapter first-draft set | COMPLETE | All manuscripts, answer keys and original SVGs created; editorial review pending |
-| Initial cross-chapter editorial consistency audit | PHASE 1 COMPLETE — FOLLOW-UP OPEN | reviews/YE-04-EDITORIAL-CONSISTENCY-REVIEW_v1.0.md |
+| Initial cross-chapter editorial consistency audit | PHASE 1 COMPLETE | reviews/YE-04-EDITORIAL-CONSISTENCY-REVIEW_v1.0.md |
+| Phase 2 full cross-chapter consistency audit | COMPLETE — 26 December 2026; three learner/key matching discrepancies corrected | reviews/YE-04-EDITORIAL-CONSISTENCY-REVIEW_v1.0.md — Phase 2 addendum |
 | First citation corrections from audit | COMMITTED | Chapters 6 and 11, their source plan and relevant teacher keys updated |
 | Teacher-key review checklists | PRESENT IN ALL 12 KEYS | Chapters 1–3 checklists added during the initial audit |
 
@@ -75,8 +76,8 @@
 | Urdu line-edit pass 1 | COMPLETE — Chapters 1–12 / 12 (100%) | [Urdu line-edit log](./reviews/YE-04-URDU-LINE-EDIT-LOG_v1.0.md); all 12 learner manuscripts, separate keys and visuals aligned |
 | Independent child-suitability review | NOT STARTED | Requires a separate review after editorial line-edit; not implied by this first pass |
 | Assessment and safeguarding review | NOT STARTED | Required before final release |
-| Digital reader integration | CAT-04 BASELINE COMPLETE; CHAPTER 12 IMAGE-IMPORT REVERIFICATION IN PROGRESS — RUN #29 | `../../website/prisma/seed-data/ye04-book.ts`; `../../website/scripts/extract-ye04-book-seed.py`; reader routes `/library/ye-04` and `/read/ye-04/<chapter-slug>`. All 12 source manuscripts now embed their chapter SVGs with relative paths, including Chapter 12 at `../assets/YE04-CH12-IMAN-REVISION-AND-FIVE-PILLARS.svg`. Run #27 stopped at seed validation because the two verifier scripts still hard-coded 11 images; both checks now require 12 images and verify every chapter has one. Run #29 is executing the corrected validation. |
-| Dedicated YE-04 reader-sync CI workflow | RUN #29 IN PROGRESS — 26 December 2026 | [Workflow file](../../.github/workflows/sync-ye04-reader.yml) · [GitHub Actions run #29](https://github.com/AshfaqAIML/Muslim-Character/actions/runs/51947618734). Run #27 failed at “Validate all YE-04 seed blocks” because the local validator and route verifier retained the previous 11-image expectation after Chapter 12 was embedded. Both scripts have now been corrected to require 12 image blocks and confirm image coverage in every chapter. Run #29 is the active verification against the corrected scripts; seed validation, lint, database build, type-check and route/image checks are not yet confirmed. CI uses temporary PostgreSQL; production deployment is not verified. |
+| Digital reader integration | COMPLETE FOR THE CURRENT DRAFT CORPUS — CAT-04; all 12 chapters seeded with relative SVG image blocks | `../../website/prisma/seed-data/ye04-book.ts`; `../../website/scripts/extract-ye04-book-seed.py`; reader routes `/library/ye-04` and `/read/ye-04/<chapter-slug>`. Each learner manuscript embeds its original SVG using a relative path. YE-04 reader-sync run #29 regenerated the seed and verified all 12 image blocks, every chapter's image coverage, routes and database sync. Production deployment is not verified. |
+| Dedicated YE-04 reader-sync CI workflow | RUN #29 COMPLETED SUCCESSFULLY — 26 December 2026 | [Workflow file](../../.github/workflows/sync-ye04-reader.yml) · [GitHub Actions run #29](https://github.com/AshfaqAIML/Muslim-Character/actions/runs/51947618734). Run #27 exposed stale 11-image assertions after Chapter 12 gained its inline SVG. The local validator and route verifier were updated to require 12 image blocks, one in every chapter. Run #29 passed seed regeneration, all-block validation, lint, temporary PostgreSQL build/migrate/seed, type-check, reader startup, database sync, chapter-route and image verification, planned-catalogue validation and generated-seed commit. CI uses temporary PostgreSQL; production deployment is not verified. |
 
 ## Content count
 
@@ -84,11 +85,11 @@
 
 ## Next production sequence
 
-1. Conduct a final cross-chapter consistency audit of terminology, Qur'anic/Hadith references, answer keys, diagrams, learner ages and safeguarding language across all 12 chapters.
-2. Use the [source edition lock and collation register](./reviews/YE-04-SOURCE-EDITION-LOCK-AND-COLLATION-REGISTER_v1.0.md) to identify and record the actual Mushaf, Kanz-ul-Iman and Hadith editions. This remains blocked until the exact edition details and inspectable source pages are available.
-3. Build the claim-to-source register and collate every Qur'anic and Hadith quotation against the selected printed editions.
-4. Obtain qualified Sunni scholarly review of the full course, including Aqeedah wording, Fiqh boundaries, references and teacher answer keys.
-5. Complete independent professional Urdu proofreading, child-suitability and safeguarding review.
-6. Pilot the Chapter 12 revision assessment and personal learning plan; after approved manuscript corrections, re-run reader sync, content-fidelity, route and release QA checks.
+1. Identify and record the exact Mushaf, Kanz-ul-Iman, Hadith and relevant Tafsir editions in the [source edition lock and collation register](./reviews/YE-04-SOURCE-EDITION-LOCK-AND-COLLATION-REGISTER_v1.0.md). This remains blocked until edition details and inspectable pages are available.
+2. Build a claim-to-source register and collate every Qur'anic and Hadith quotation, translation and doctrinal paraphrase against the selected printed editions.
+3. Obtain qualified Sunni scholarly review of the full course, including Aqeedah wording, Fiqh boundaries, references and teacher answer keys.
+4. Complete independent professional Urdu proofreading, child-suitability and safeguarding review.
+5. Pilot the Chapter 12 revision assessment and personal learning plan; document teacher/learner feedback and revisions.
+6. After approved source and scholarly corrections, re-run reader sync, content-fidelity, route and production release QA.
 
 See [Initial Editorial Consistency Review](./reviews/YE-04-EDITORIAL-CONSISTENCY-REVIEW_v1.0.md) and the [Urdu line-edit log](./reviews/YE-04-URDU-LINE-EDIT-LOG_v1.0.md) for detailed findings and open actions. Do not mark the book publication-ready until all review gates are documented as complete.
