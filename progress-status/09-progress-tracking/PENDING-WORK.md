@@ -1,3 +1,11 @@
+# YE-05 — Chapter 06 production record — 26 December 2026
+
+## Chapter 06 production record — 26 December 2026
+
+Chapter 06 — **گفتگو، سلام اور زبان کی حفاظت** — now has a complete Urdu-first learner manuscript, separate teacher answer key, preliminary claim-to-source register and an original non-depictive SVG visual. The manuscript embeds the SVG using a relative Markdown path. The lesson covers salam and returning greetings, speaking thoughtfully, listening, avoiding ridicule/offensive nicknames, rumours and backbiting, respectful disagreement, and the distinction between gossip and reporting danger to a safe adult. Online Quran.com locators were checked for An-Nisa 4:86, Al-Isra 17:53 and Al-Hujurat 49:11–12. The hadith locators are Sahih al-Bukhari 6018 and Sahih Muslim 47a; these are parallel collection locations for closely related wording, not two separate incidents. All references remain UNVERIFIED pending printed-source collation, full hadith review and qualified scholarly review. No publication readiness is claimed.
+
+**Current production count:** 6/12 learner manuscripts, 6/12 separate answer keys, 6 original SVGs; Chapter 06 preliminary source register created. **Next:** Chapter 07 — دوست، پڑوسی، مہمان اور ملاقات کے آداب. Printed-source collation, qualified scholarly review, Urdu proofreading, child-suitability, safeguarding, assessment and reader integration remain OPEN.
+
 # YE-01 — Chapter 12 v0.2 closing refinement — 26 December 2026
 
 **Chapter:** میرا عہد: اللہ تعالیٰ کے ساتھ میرا تعلق  
