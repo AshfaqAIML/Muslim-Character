@@ -1,3 +1,14 @@
+## 26 December 2026 — YE-01 Chapter 04 v0.2 editorial refinement
+
+- Refined **اللہ تعالیٰ ہمارے مالک اور پروردگار ہیں** in place to v0.2; aligned the separate answer key with the learner activities.
+- Clarified the chapter boundary with Chapters 02 (creation) and 03 (Tawhid); kept the focus on Rububiyyah, ownership, Rizq, Shukr and Tawakkul.
+- Added careful explanations that hunger and hardship do occur; poverty, illness, disability or unmet needs are not treated as evidence of ingratitude or divine displeasure. Gratitude does not replace food, treatment, safeguarding or practical assistance.
+- Adjusted food-sharing for adult permission, allergy and dietary needs; introduced non-shaming accommodations in food etiquette; made the gratitude diary and seven-day exercise optional and adaptable.
+- Expanded Hadith locators: Bukhari 5376 (Book 70, Hadith 4) and Muslim 2022a (Book 36, Hadith 143).
+- Added two original non-depictive SVG visuals, both XML-parsed, rendered at 1600 × 1100 with Inkscape and visually inspected.
+- Updated chapter outline, edited-draft index, completion record, whole-book editorial review, Qur'an/Hadith source register and progress dashboards.
+- Online locators checked only. Printed-source collation, qualified scholarly review, independent Urdu/RTL and accessibility review, and publication clearance remain pending.
+
 ## 26 December 2026 — YE-02 The Beautiful Stories of the Prophets: commissioned working book and Chapter 01
 
 - Replaced the former placeholder-only YE-02 state with an Urdu-first Young Explorers book specification and a fresh proposed 12-chapter contents sequence for ages 7–10 (Year One, Term Two). The sequence remains an editorial proposal pending owner review; it is not a recovered or approved contents list.
