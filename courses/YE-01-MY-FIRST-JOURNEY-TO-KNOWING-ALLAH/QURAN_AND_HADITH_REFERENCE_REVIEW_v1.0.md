@@ -160,3 +160,19 @@ Hadith locator checks:
 - Sahih Muslim 2735c — https://sunnah.com/muslim:2735. The online locator identifies the report from Abu Hurairah رضي الله عنه on not supplicating for sin or severing kinship and not becoming impatient to the point of abandoning du'a. Its current in-book locator is Book 48, Hadith 127; the deprecated USC-MSA reference is Book 35, Hadith 6595. The printed edition selected for the course must be stated consistently.
 
 These are online locator and source-context checks only. The learner Urdu explanations are editorial child-friendly meanings, not Kanz-ul-Iman quotations. No Qur'anic or Hadith entry is promoted to VERIFIED. Printed Mushaf and the selected Kanz-ul-Iman edition must be collated letter-by-letter; Hadith matn, editions, variants, narrators, numbering and grading require qualified review. Qualified Sunni Hanafi/Ahl-e-Sunnat (Barelvi) Aqeedah and fiqh review remains mandatory. No scholarly approval or publication clearance is claimed.
+
+## Chapter 08 reference-scope note — 26 December 2026
+
+Quran.com online locators were checked for all quoted or further-reading Qur'anic passages:
+- Al-Baqarah 2:165 — https://quran.com/al-baqarah/165. The verse includes the passage on believers being strongest in love for Allah, within a wider discussion of those who set up rivals with Allah. The chapter's short excerpt is accompanied by a context note.
+- An-Nahl 16:18 — https://quran.com/an-nahl/18. The verse says that if people tried to count Allah's blessing, they could not enumerate it.
+- Aal-e-Imran 3:31 — https://quran.com/ali-imran/31. Locator confirms the wording that if people love Allah, they should follow the Messenger ﷺ; Allah will love them and forgive them.
+- Al-Baqarah 2:222 — https://quran.com/al-baqarah/222. The closing clauses are إِنَّ اللَّهَ يُحِبُّ التَّوَّابِينَ وَيُحِبُّ الْمُتَطَهِّرِينَ. The complete verse has a specific legal context concerning menstruation and purification. The child lesson preserves this context in the teacher note and does not attempt to teach the full fiqh ruling.
+- Aal-e-Imran 3:146 — https://quran.com/ali-imran/146. The wording وَاللَّهُ يُحِبُّ الصَّابِرِينَ is the verse's closing phrase. Its surrounding passage concerns steadfast followers with prophets in Allah's cause; the child-level lesson must not equate patience with silently enduring abuse or danger.
+- Al-Baqarah 2:195 — https://quran.com/al-baqarah/195. The quoted clause إِنَّ اللَّهَ يُحِبُّ الْمُحْسِنِينَ is at the end of a verse that begins with guidance about spending in Allah's cause and not falling into destruction. The excerpt is labelled as such.
+- Al-Ma'idah 5:54 — https://quran.com/al-maidah/54. This is listed as further reading, not quoted in the lesson body. The verse speaks of a people whom Allah loves and who love Him, and continues with attributes that require full-context teacher guidance.
+
+Hadith locator:
+- Sahih al-Bukhari 16 — https://sunnah.com/bukhari:16. The narrator is Anas رضي الله عنه. The online reference identifies it as Book 2 (Belief), Hadith 9 in current in-book numbering. The older USC-MSA web reference is Vol. 1, Book 2, Hadith 16. Do not conflate the two numbering systems; cite the edition used by the final printed book.
+
+These are online locator and source-context checks only, not printed-source verification. The child-friendly Urdu meanings are editorial explanations, not Kanz-ul-Iman quotations. No Qur'anic or Hadith source is promoted to VERIFIED. Printed Mushaf and the selected Kanz-ul-Iman edition must be collated word by word; Hadith wording, print-edition numbering and scholarly review remain required. Qualified Sunni Hanafi/Ahl-e-Sunnat (Barelvi) Aqeedah and fiqh review, independent Urdu RTL/accessibility review and child-pilot review remain mandatory. No scholarly approval or publication clearance is claimed.
