@@ -397,7 +397,7 @@ EDITION_LINKS: dict[str, list[tuple[str, str]]] = {
     "A02": [
         ("YE-04", "Discovering Islam: My First Islamic Beliefs (child-level pathway edition, 12/12 first drafts; library editorial draft)"),
     ],
-    "A07": [("YE-03", "My Beloved Prophet Muhammad ﷺ (child edition, 12/12 first drafts; detailed Urdu proofread 8/12, next Chapter 9)")],
+    "A07": [("YE-03", "My Beloved Prophet Muhammad ﷺ (child edition, 12/12 first drafts; detailed Urdu proofread 9/12, next Chapter 10)")],
     "B01": [("YE-05", "The Good Muslim: Manners and Beautiful Character (child-level pathway edition, active production — see the workspace)")],
     "B02": [("YE-05", "The Good Muslim: Manners and Beautiful Character (child-level pathway edition, active production — see the workspace)")],
 }
