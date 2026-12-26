@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
 <title id="title">کلمۂ شہادت کی دو بنیادی گواہیاں</title>
-<desc id="desc">A non-depictive educational diagram showing the two parts of the Shahadah: Allah alone is worthy of worship, and Muhammad is Allah's servant and Messenger. No Prophets, angels or unseen beings are depicted.</desc>
+<desc id="desc">A non-depictive educational diagram showing the two parts of the Shahadah: Allah alone is worthy of worship, and Muhammad is Allah's servant and Messenger. The second panel writes the servant-and-Messenger wording; no Prophets, angels or unseen beings are depicted. No Prophets, angels or unseen beings are depicted.</desc>
 <rect width="1200" height="700" rx="28" fill="#f6f5ef"/>
 <text x="600" y="64" text-anchor="middle" font-family="Arial, sans-serif" font-size="38" font-weight="700" fill="#28384a">کلمۂ شہادت — دو بنیادی گواہیاں</text>
 <text x="600" y="108" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#687681">ایمان کی دو بنیادی باتیں جن کی ہم گواہی دیتے ہیں</text>
@@ -16,7 +16,7 @@
 <circle cx="880" cy="250" r="55" fill="#eee8dc"/>
 <path d="M880 207L891 234L920 245L891 256L880 284L869 256L840 245L869 234Z" fill="#a48754"/>
 <text x="880" y="355" text-anchor="middle" font-size="34" font-weight="700" fill="#26384a">دوسری گواہی</text>
-<text x="880" y="415" text-anchor="middle" font-size="39" font-weight="700" fill="#967746">مُحَمَّدٌ رَّسُولُ اللّٰهِ</text>
+<text x="880" y="415" text-anchor="middle" font-size="31" font-weight="700" fill="#967746">مُحَمَّدٌ عَبْدُهُ وَرَسُولُهُ</text>
 <text x="880" y="465" text-anchor="middle" font-size="22" fill="#53636c">حضرت محمد ﷺ اللہ تعالیٰ</text>
 <text x="880" y="497" text-anchor="middle" font-size="22" fill="#53636c">کے بندے اور رسول ہیں۔</text>
 </g>
