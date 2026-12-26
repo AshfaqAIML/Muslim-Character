@@ -6,7 +6,7 @@
 **Placement:** Year One · Term Four  
 **Proposed parent-course alignment:** A02 — The Foundations of Iman  
 **Last updated:** 26 December 2026  
-**Overall status:** IN PROGRESS — 12/12 FIRST DRAFTS; CHAPTERS 1–5 URDU LINE-EDIT PASS 1 COMPLETE (5/12)
+**Overall status:** IN PROGRESS — 12/12 FIRST DRAFTS; CHAPTERS 1–6 URDU LINE-EDIT PASS 1 COMPLETE (6/12)
 
 ## Deliverable status
 
@@ -38,7 +38,8 @@
 | Chapter 5 Urdu line-edit pass 1 | COMPLETE — 26 December 2026 | reviews/YE-04-URDU-LINE-EDIT-LOG_v1.0.md; learner text, separate answer key, source plan and SVG aligned |
 | Chapter 6 manuscript | FIRST EDITORIAL DRAFT | chapters/CHAPTER-06-BELIEF-IN-PROPHETS.md |
 | Chapter 6 separate answer key | FIRST DRAFT | chapters/answer-keys/CHAPTER-06-ANSWER-KEY.md |
-| Chapter 6 visual | CREATED — ORIGINAL SVG | assets/YE04-CH06-BELIEF-IN-PROPHETS.svg |
+| Chapter 6 visual | UPDATED — ORIGINAL NON-DEPICTIVE SVG; EMBEDDED IN LEARNER MARKDOWN | assets/YE04-CH06-BELIEF-IN-PROPHETS.svg |
+| Chapter 6 Urdu line-edit pass 1 | COMPLETE — 26 December 2026 | reviews/YE-04-URDU-LINE-EDIT-LOG_v1.0.md; learner text, separate answer key, source plan and SVG aligned |
 | Chapter 7 manuscript | FIRST EDITORIAL DRAFT | chapters/CHAPTER-07-FINALITY-OF-PROPHETHOOD.md |
 | Chapter 7 separate answer key | FIRST DRAFT | chapters/answer-keys/CHAPTER-07-ANSWER-KEY.md |
 | Chapter 7 visual | CREATED — ORIGINAL SVG | assets/YE04-CH07-FINALITY-OF-PROPHETHOOD.svg |
@@ -65,19 +66,19 @@
 
 | Printed-source selection | BLOCKED — exact editions not yet selected | [Source edition lock and collation register](./reviews/YE-04-SOURCE-EDITION-LOCK-AND-COLLATION-REGISTER_v1.0.md); actual publisher, printing and edition details plus inspectable source pages are still required |
 | Qualified scholarly review | NOT STARTED | Requires qualified reviewer and recorded decisions |
-| Urdu line-edit pass 1 | IN PROGRESS — Chapters 1–4 / 12 complete | [Urdu line-edit log](./reviews/YE-04-URDU-LINE-EDIT-LOG_v1.0.md); Chapters 5–12 remain open |
+| Urdu line-edit pass 1 | IN PROGRESS — Chapters 1–6 / 12 complete | [Urdu line-edit log](./reviews/YE-04-URDU-LINE-EDIT-LOG_v1.0.md); Chapters 5–12 remain open |
 | Independent child-suitability review | NOT STARTED | Requires a separate review after editorial line-edit; not implied by this first pass |
 | Assessment and safeguarding review | NOT STARTED | Required before final release |
 | Digital reader integration | COMPLETE — CAT-04; all 12 chapters seeded as clearly labelled DRAFTs | `../../website/prisma/seed-data/ye04-book.ts`; `../../website/scripts/extract-ye04-book-seed.py`; reader routes `/library/ye-04` and `/read/ye-04/<chapter-slug>`. Eleven manuscript chapters embed SVG image blocks; Chapter 12's SVG remains registered as a course asset but is not embedded in its manuscript. |
-| Dedicated YE-04 reader-sync CI workflow | RUN #11 COMPLETED SUCCESSFULLY — 26 December 2026 | [Workflow file](../../.github/workflows/sync-ye04-reader.yml) · [GitHub Actions run #11](https://github.com/AshfaqAIML/Muslim-Character/actions/runs/51931853042). This successful run included the Chapter 4 learner manuscript and SVG update. Earlier run #7 covered Chapter 2. Chapter 5's reader-sync result is tracked separately after the Chapter 5 manuscript and SVG push. CI used temporary PostgreSQL; production deployment is not verified. |
+| Dedicated YE-04 reader-sync CI workflow | RUN #13 COMPLETED SUCCESSFULLY — 26 December 2026 | [Workflow file](../../.github/workflows/sync-ye04-reader.yml) · [GitHub Actions run #13](https://github.com/AshfaqAIML/Muslim-Character/actions/runs/51932947558). This successful run included the Chapter 5 learner manuscript and SVG update. Earlier run #11 covered Chapter 4. Chapter 6's reader-sync result is tracked separately after the Chapter 6 manuscript and SVG push. CI used temporary PostgreSQL; production deployment is not verified. |
 
 ## Content count
 
-**12 / 12** chapter manuscripts drafted; **12 / 12** separate answer keys present; **12** original non-depictive SVG visuals are present. Chapters 1–5 Urdu line-edit pass 1 are complete (**5 / 12; 41.7%**); Chapters 6–12 remain in that pass. Initial chapter drafting is complete; print collation and specialist review gates remain open.
+**12 / 12** chapter manuscripts drafted; **12 / 12** separate answer keys present; **12** original non-depictive SVG visuals are present. Chapters 1–6 Urdu line-edit pass 1 are complete (**6 / 12; 50%**); Chapters 7–12 remain in that pass. Initial chapter drafting is complete; print collation and specialist review gates remain open.
 
 ## Next production sequence
 
-1. Continue the detailed Urdu line-edit and child-level clarity pass with Chapter 6, then proceed in syllabus order through Chapter 12; update the log and separate answer-key alignment after each chapter.
+1. Continue the detailed Urdu line-edit and child-level clarity pass with Chapter 7, then proceed in syllabus order through Chapter 12; update the log and separate answer-key alignment after each chapter.
 2. Use the [source edition lock and collation register](./reviews/YE-04-SOURCE-EDITION-LOCK-AND-COLLATION-REGISTER_v1.0.md) to identify and record the actual Mushaf, Kanz-ul-Iman and Hadith editions. This remains blocked until the exact edition details and inspectable source pages are available.
 3. Build the claim-to-source register and collate every Qur'anic and Hadith quotation against the selected printed editions.
 4. Obtain qualified scholarly review of the full course, including Aqeedah wording, Fiqh boundaries, references and teacher answer keys.
