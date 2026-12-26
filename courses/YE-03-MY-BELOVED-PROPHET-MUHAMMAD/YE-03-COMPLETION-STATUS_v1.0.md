@@ -4,7 +4,7 @@
 **Pathway:** Young Explorers · Ages 7–10
 **Placement:** Year One · Term Three
 **Last updated:** 26 December 2026
-**Overall status:** IN PROGRESS — FIRST-DRAFT SET PRESERVED. All twelve manuscript chapters and separate answer keys remain committed as first editorial drafts; the latest generated digital-reader seed has all twelve as DRAFT and passed YE-03 reader sync run [#63](https://github.com/AshfaqAIML/Muslim-Character/actions/runs/51903275448). Detailed Urdu proofreading is now 6/12; Chapters 7–12 remain. Printed-source collation, qualified review, safeguarding, assessment and production deployment remain open. The 17 December handover is retained as a historical pause snapshot; the live resume point is Chapter 7.
+**Overall status:** IN PROGRESS — FIRST-DRAFT SET PRESERVED. All twelve manuscript chapters and separate answer keys remain committed as first editorial drafts; the latest generated digital-reader seed has all twelve as DRAFT and passed YE-03 reader sync run [#63](https://github.com/AshfaqAIML/Muslim-Character/actions/runs/51903275448). Detailed Urdu proofreading is now 7/12; Chapters 8–12 remain. Printed-source collation, qualified review, safeguarding, assessment and production deployment remain open. The 17 December handover is retained as a historical pause snapshot; the live resume point is Chapter 8.
 
 ## Deliverable status
 
@@ -15,7 +15,7 @@
 | Book specification and proposed contents | INITIAL DRAFT | BOOK_SPECIFICATION_AND_PROPOSED_TOC_v1.0.md |
 | Scope and source plan | INITIAL REVIEW | reviews/YE-03-SCOPE-AND-SOURCE-REVIEW_v1.0.md |
 | Whole-book structural/editorial audit | INITIAL STRUCTURAL AUDIT COMPLETE | reviews/YE-03-WHOLE-BOOK-EDITORIAL-AUDIT_v1.0.md (core lesson components checked; no identical long paragraphs found; line-by-line Urdu proofread and semantic review remain open) |
-| Urdu line-edit and detailed proofread log | INITIAL PASS 12/12; DETAILED PROOFREAD 6/12 | reviews/YE-03-URDU-LINE-EDIT-LOG_v1.0.md (initial language edit and consistency review recorded for all twelve chapters; detailed sentence-level proofread complete for Chapters 1–6 with separate answer keys checked; Chapters 7–12 remain open) |
+| Urdu line-edit and detailed proofread log | INITIAL PASS 12/12; DETAILED PROOFREAD 7/12 | reviews/YE-03-URDU-LINE-EDIT-LOG_v1.0.md (initial language edit and consistency review recorded for all twelve chapters; detailed sentence-level proofread complete for Chapters 1–7 with separate answer keys checked; Chapters 8–12 remain open) |
 | Cross-chapter consistency review | SECOND-PASS CHECK RECORDED | reviews/YE-03-CROSS-CHAPTER-CONSISTENCY-REVIEW_v1.0.md (terminology, chronology-sensitive transitions, names/honorifics, chapter structure and selected answer-key alignment checked; detailed proofread, age suitability and scholarly review remain open) |
 | Master Seerah/Hadith source register | WORKING LOCATOR INVENTORY — 78 LINKS | reviews/YE-03-MASTER-SOURCE-REGISTER_v1.0.md (all twelve chapters and 78 online locators consolidated; Chapter 2 Hadith locator corrected to Sahih Muslim 1162e; printed-source collation and qualified report assessment remain open) |
 | Claim-level printed-source collation tracker | READY — EDITIONS NOT SELECTED | reviews/YE-03-CLAIM-LEVEL-COLLATION-TRACKER_v1.0.md (chapter-level claims/source groups, edition metadata, Arabic/Urdu comparison, context, variant, reviewer and decision fields prepared) |
@@ -54,7 +54,7 @@
 | Qualified Seerah/Hadith review | REVIEW REQUIRED | No review has yet been provided |
 | Child pedagogy and safeguarding review | OPEN | Required after a complete first draft |
 | Illustrations and asset register | COMPLETE — ALL 12 CHAPTERS | Original SVG teaching diagrams and chapter visual sections are present for all twelve chapters. External photo/map references, creators and licences are listed in assets/README.md. The latest image-aware reader sync passed CI with 21 image blocks. Final editorial art review remains open. |
-| Whole-book Urdu copy-edit | IN PROGRESS — DETAILED PROOFREAD 6/12 | Initial language edit complete for all twelve chapters; detailed sentence-level proofread complete for Chapters 1–6, with Chapters 7–12 still open |
+| Whole-book Urdu copy-edit | IN PROGRESS — DETAILED PROOFREAD 7/12 | Initial language edit complete for all twelve chapters; detailed sentence-level proofread complete for Chapters 1–7, with Chapters 8–12 still open |
 | Final assessment and publication package | NOT STARTED | After chapter and review gates |
 
 **Content count:** 12 / 12 chapter manuscripts drafted; 12 / 12 separate answer keys present; 0 chapters not yet drafted.
@@ -65,7 +65,7 @@ The initial outline is not formal curriculum-board approval. Chapters 1–12 are
 
 ## Next production sequence
 
-1. Continue the detailed Urdu sentence-level proofread from Chapter 7 and check each separate answer key after editing.
+1. Continue the detailed Urdu sentence-level proofread from Chapter 8 and check each separate answer key after editing.
 2. Resolve or formally record the A05/A07 parent-course crosswalk; the current working crosswalk is YE-03 → A07, while the legacy A05 entry remains a documented conflict.
 3. Select actual printed editions, then collate every Qur'anic quotation, Urdu translation, Hadith text and historical report; obtain qualified Seerah/Hadith review.
 4. Complete educational, safeguarding, accessibility and cumulative-assessment review.
