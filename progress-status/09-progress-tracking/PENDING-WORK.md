@@ -1,3 +1,15 @@
+# YE-01 — Chapter 11 v0.2 editorial refinement — 26 December 2026
+
+Chapter 11 — **ہم اللہ تعالیٰ کے اچھے بندے کیسے بنیں؟** — has been refined in its Urdu-first learner manuscript and aligned answer key. The lesson develops intention and ikhlas, truthfulness, trust, good speech, justice and ihsan, everyday kindness and responsible correction after wrongdoing. It clarifies that becoming a good servant does not mean never making a mistake.
+
+Two original non-depictive SVGs are embedded through relative Markdown links: intention/action/repair, and respect/child safety. The learner chapter and answer key make private intention and reflection optional and ungraded. They explicitly reject using respect, good speech or silence as a reason to conceal harm, threats, bullying or danger; children should seek a safe, trusted adult. Children who have been harmed are not blamed or forced to forgive or reconcile.
+
+The chapter cites An-Nahl 16:90 and Al-'Asr 103:1–3, and the Hadith locator leads Bukhari 1 / Muslim 1907a, Bukhari 6094 / Muslim 2607c, Bukhari 6018 / Muslim 47a, and Muslim 2626. Online Quran.com and Sunnah.com locators were checked on 26 December 2026. This is not printed-source collation or qualified scholarly verification.
+
+**Still pending:** printed Mushaf and Kanz-ul-Iman collation; Hadith printed-edition, Arabic matn, variant and grading review; qualified Sunni Hanafi/Ahl-e-Sunnat (Barelvi) review; Urdu proofreading; independent RTL/mobile/print/screen-reader and SVG accessibility QA; age-suitability, safeguarding and child-pilot review. No source is promoted to VERIFIED and no publication clearance is claimed.
+
+---
+
 # YE-01 — Chapter 10 v0.2 editorial refinement — 26 December 2026
 
 Chapter 10 — **اللہ تعالیٰ نے ہمیں ایک مقصد کے لیے پیدا کیا ہے** — has been refined in place with an aligned answer key. The chapter distinguishes prescribed worship from everyday lawful good deeds; good intention does not make an unlawful act permissible or replace obligatory worship. The life-as-test analogy avoids implying that Allah acquires new knowledge. Qur'anic context notes cover Adh-Dhariyat 51:56–58, Al-Baqarah 2:21–22, Al-Mulk 67:1–4, Al-'Asr 103:1–3, Ar-Ra'd 13:27–29 and Al-An'am 6:161–164. Ar-Ra'd 13:28 is quoted in full.
