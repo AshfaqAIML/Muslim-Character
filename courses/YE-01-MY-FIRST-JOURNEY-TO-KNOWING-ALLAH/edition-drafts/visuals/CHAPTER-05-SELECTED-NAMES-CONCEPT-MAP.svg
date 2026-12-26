@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" aria-labelledby="title desc">
+<title id="title">اللہ تعالیٰ کے منتخب خوبصورت نام — مفہومی نقشہ</title>
+<desc id="desc">Nine selected Divine Names arranged as learning cards around the theme of Allah's beautiful Names. It contains no depiction of Allah or the unseen.</desc>
+<defs><style>.bg{fill:#f7f4ec}.head{font-family:'Noto Naskh Arabic','Amiri',serif;font-size:50px;font-weight:700;fill:#17324d}.sub{font-family:'Noto Naskh Arabic','Amiri',serif;font-size:24px;fill:#45576c}.card{fill:#fff;stroke:#9daeb9;stroke-width:3;rx:24}.name{font-family:'Noto Naskh Arabic','Amiri',serif;font-size:42px;font-weight:700;fill:#17324d}.meaning{font-family:'Noto Naskh Arabic','Amiri',serif;font-size:29px;fill:#243b53}.lesson{font-family:'Noto Naskh Arabic','Amiri',serif;font-size:22px;fill:#4a5b68}.center{fill:#e8eef2;stroke:#58748a;stroke-width:3;rx:30}.centerText{font-family:'Noto Naskh Arabic','Amiri',serif;font-size:36px;font-weight:700;fill:#17324d}</style></defs>
+<rect class="bg" width="1600" height="1100"/>
+<text class="head" x="800" y="82" text-anchor="middle" direction="rtl">اللہ تعالیٰ کے خوبصورت نام</text>
+<text class="sub" x="800" y="128" text-anchor="middle" direction="rtl">نو منتخب اسماء الحسنیٰ — یہ مکمل فہرست نہیں</text>
+<rect class="center" x="535" y="410" width="530" height="220" rx="30"/>
+<text class="centerText" x="800" y="490" text-anchor="middle" direction="rtl">اَسْمَاءُ الْحُسْنٰی</text>
+<text class="meaning" x="800" y="545" text-anchor="middle" direction="rtl">اللہ تعالیٰ کے سب سے خوبصورت نام</text>
+<text class="lesson" x="800" y="590" text-anchor="middle" direction="rtl">ان ناموں سے دعا اور معرفت حاصل کریں</text>
+<g>
+<rect class="card" x="65" y="175" width="440" height="200"/><text class="name" x="285" y="240" text-anchor="middle" direction="rtl">الرَّحْمٰن</text><text class="meaning" x="285" y="292" text-anchor="middle" direction="rtl">بہت رحمت فرمانے والا</text><text class="lesson" x="285" y="342" text-anchor="middle" direction="rtl">رحمت اور نرمی</text>
+<rect class="card" x="580" y="175" width="440" height="200"/><text class="name" x="800" y="240" text-anchor="middle" direction="rtl">الرَّحِيم</text><text class="meaning" x="800" y="292" text-anchor="middle" direction="rtl">بہت رحم فرمانے والا</text><text class="lesson" x="800" y="342" text-anchor="middle" direction="rtl">امید اور توبہ</text>
+<rect class="card" x="1095" y="175" width="440" height="200"/><text class="name" x="1315" y="240" text-anchor="middle" direction="rtl">الْخَالِق</text><text class="meaning" x="1315" y="292" text-anchor="middle" direction="rtl">پیدا فرمانے والا</text><text class="lesson" x="1315" y="342" text-anchor="middle" direction="rtl">خالق اور مخلوق میں فرق</text>
+<rect class="card" x="65" y="690" width="440" height="200"/><text class="name" x="285" y="755" text-anchor="middle" direction="rtl">الْعَلِيم</text><text class="meaning" x="285" y="807" text-anchor="middle" direction="rtl">سب کچھ جاننے والا</text><text class="lesson" x="285" y="857" text-anchor="middle" direction="rtl">سچائی اور امانت</text>
+<rect class="card" x="580" y="690" width="440" height="200"/><text class="name" x="800" y="755" text-anchor="middle" direction="rtl">السَّمِيع</text><text class="meaning" x="800" y="807" text-anchor="middle" direction="rtl">سب کچھ سننے والا</text><text class="lesson" x="800" y="857" text-anchor="middle" direction="rtl">دعا اور اچھی گفتگو</text>
+<rect class="card" x="1095" y="690" width="440" height="200"/><text class="name" x="1315" y="755" text-anchor="middle" direction="rtl">الْبَصِير</text><text class="meaning" x="1315" y="807" text-anchor="middle" direction="rtl">سب کچھ دیکھنے والا</text><text class="lesson" x="1315" y="857" text-anchor="middle" direction="rtl">تنہائی میں بھی اچھا عمل</text>
+<rect class="card" x="220" y="930" width="350" height="135"/><text class="name" x="395" y="980" text-anchor="middle" direction="rtl">الْغَفُور</text><text class="lesson" x="395" y="1025" text-anchor="middle" direction="rtl">مغفرت اور اصلاح</text>
+<rect class="card" x="625" y="930" width="350" height="135"/><text class="name" x="800" y="980" text-anchor="middle" direction="rtl">الْحَفِيظ</text><text class="lesson" x="800" y="1025" text-anchor="middle" direction="rtl">دعا اور احتیاط</text>
+<rect class="card" x="1030" y="930" width="350" height="135"/><text class="name" x="1205" y="980" text-anchor="middle" direction="rtl">الْحَكِيم</text><text class="lesson" x="1205" y="1025" text-anchor="middle" direction="rtl">حکمت اور عاجزی</text>
+</g>
+<text class="sub" x="800" y="1090" text-anchor="middle" direction="rtl">تعلیمی خاکہ — کسی تشبیہ، تصویر یا کیفیت کا بیان نہیں</text>
+</svg>
