@@ -181,7 +181,7 @@ export default async function BookPage({ params }: BookPageProps) {
                 {draftedCount > 0 ? (
                   <Button asChild size="lg">
                     <Link
-                      href={`/read/${book.slug}/{
+                      href={`/read/${book.slug}/${
                         book.chapters.find((c) => readable.has(c.status))?.slug
                       }`}
                     >
