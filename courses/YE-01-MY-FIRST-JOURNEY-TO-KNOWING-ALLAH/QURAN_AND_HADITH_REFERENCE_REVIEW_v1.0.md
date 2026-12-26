@@ -124,3 +124,11 @@ The animal-care account remains located as **Sunan Abi Dawud 2549** on the Sunna
 **Sahih al-Bukhari 4569** is retained as the locator for the report from Ibn Abbas concerning the Prophet ﷺ looking towards the sky and reciting the passage from Aal 'Imran 3:190. The consulted online record identifies it as Book 65, Hadith 91; its deprecated English numbering is Volume 6, Book 60, Hadith 93. The edition selected for the final book must be stated consistently.
 
 No Chapter 02 reference is advanced to **VERIFIED**. The selected printed Mushaf, Kanz-ul-Iman edition, Hadith printed editions and qualified tafsir/Aqeedah/Hadith review remain outstanding. Online locators do not replace those checks.
+
+## Chapter 05 reference-scope note — 26 December 2026
+
+The chapter's Qur'anic locator leads (Al-A'raf 7:180; Ar-Rahman 55:1–2; Al-Ahzab 33:43; Al-Hashr 59:24; Al-Baqarah 2:282; Al-Hajj 22:61; Al-Baqarah 2:173; Hud 11:57; and Ash-Shura 42:11) were reopened online during this editorial pass. This confirms passage locations only, not printed Mushaf verification or Kanz-ul-Iman word-for-word comparison.
+
+The Hadith locator leads are Sahih al-Bukhari 2736 and Sahih Muslim 2677a, attributed in the consulted records to Abu Hurairah رضي الله عنه. The cited report texts refer to the virtue connected with Allah's ninety-nine Names; they do not themselves enumerate a complete list. The nine Names in this lesson are a selected child-level sample, not a claim that this is a complete or exclusively fixed list.
+
+No source is promoted to VERIFIED. Printed Mushaf and selected Kanz-ul-Iman edition collation, Hadith printed-edition/matn/variant/grading review, and qualified Sunni Hanafi/Ahl-e-Sunnat review remain outstanding. No scholarly approval or publication clearance is claimed.
