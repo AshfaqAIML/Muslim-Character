@@ -1082,7 +1082,7 @@ No separate planning-level key-question list is recorded for this chapter in the
 - Separate answer key: `courses/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/edition-drafts/answer-keys/CHAPTER-11-ANSWER-KEY.md`.
 - Edition assignment: single-book edition — *میرا پہلا سفر: اللہ تعالیٰ کی معرفت (My First Journey to Knowing Allah)*.
 - Target learner: 7–10 years.
-- Current chapter status: First editorial draft (in `edition-drafts/`) with separate answer key; first whole-book consistency pass recorded; full proofread, printed-source collation, translation collation, age-suitability review and qualified scholarly review pending.
+- Current chapter status: v0.2 refinement in `edition-drafts/` with aligned separate answer key and two embedded chapter-relative SVGs; printed-source collation, translation review, full Urdu proofread, age-suitability review, independent accessibility QA and qualified scholarly review pending.
 
 **Educational purpose**
 
@@ -1099,6 +1099,7 @@ Why it belongs here: the chapter carries the book's purpose at its own level wit
 - دوسروں کے ساتھ انصاف اور بھلائی کرنا سیکھیں گے۔
 - غلطی ہو جانے پر اسے ماننے اور اصلاح کرنے کی اہمیت جانیں گے۔
 - چھوٹی نیکی کو بھی اہم سمجھیں گے۔
+- سمجھیں گے کہ کسی کو نقصان، دھمکی یا خطرے کے بارے میں محفوظ بڑے کو بتانا درست ہے۔
 
 **Content structure (as implemented in the current draft; verbatim section headings)**
 
@@ -1110,6 +1111,7 @@ Why it belongs here: the chapter carries the book's purpose at its own level wit
 - والدین اور اساتذہ کا احترام کرو
 - غلطی ہو جائے تو کیا کریں؟
 - چھوٹی نیکی کو معمولی نہ سمجھو
+- ایمان، اچھے اعمال اور صبر
 - ہر جگہ اچھا کردار اختیار کرو
 - عام غلط فہمیاں
 - باب کا خلاصہ
@@ -1126,7 +1128,7 @@ No separate planning-level key-question list is recorded for this chapter in the
 - Qur'anic anchors (course-level leads, not verified chapter citations): The book specification requires every Qur'anic quotation to be verified letter-by-letter against a selected printed Mushaf before use; the child-level explanatory meanings must be labelled separately and never presented as the Kanz-ul-Iman translation. No book-level anchor list is fixed in the specification; chapter-level references are recorded in the drafts and the reference review.
 - Hadith source areas (course-level leads): Every report requires collection, book/chapter, number (edition-specific), narrator, wording, variant and grading registered through the approved register; the Hadith reference-location audit has corrected edition-specific identifiers where the consulted record uses sub-references.
 - Classical and academic leads: No book-level scholar list is defined for this child edition; scholarly orientation is the responsible Sunni Hanafi, South Asian Ahl-e-Sunnat (Barelvi) tradition, and every religious interpretation requires qualified review before publication.
-- Chapter-level references currently carried in the draft (verbatim locator lines): «صحیح البخاری، حدیث 1؛ صحیح مسلم، حدیث 1907a۔» | «صحیح البخاری، حدیث 6094؛ صحیح مسلم، حدیث 2607c۔» | «صحیح البخاری، حدیث 6018؛ صحیح مسلم، حدیث 47a۔» | «صحیح مسلم، حدیث 2626۔».
+- Chapter-level references currently carried in the v0.2 draft: Surah An-Nahl 16:90; Surah Al-'Asr 103:1–3; Sahih al-Bukhari 1 and Sahih Muslim 1907a (intention); Sahih al-Bukhari 6094 and Sahih Muslim 2607c (truthfulness); Sahih al-Bukhari 6018 and Sahih Muslim 47a (good speech, neighbour and guest); Sahih Muslim 2626 (not belittling a good deed). These remain source leads pending printed-edition and qualified review.
 - These are **source leads, not verified citations**. Before any quotation: select the exact passage, verify against the chosen printed Mushaf and Urdu translation (for the Qur'an), record collection, book/chapter, number, wording and grading (for Hadith), and register the item with an honest evidence-status label. No quotation, hadith number, grading, edition or page reference may be supplied from memory or invented.
 
 **Teaching method**
@@ -1144,7 +1146,9 @@ No separate planning-level key-question list is recorded for this chapter in the
 
 **Visual resources**
 
-- No visual exists yet for this chapter. Original non-depictive visuals remain to be commissioned per the standard (non-depictive of Allah, the Prophets, angels or the unseen; original or properly licensed; accessibility-checked with Urdu labels and alt-text).
+- [Intention, good action and repair](edition-drafts/visuals/CHAPTER-11-INTENTION-TRUTH-AND-REPAIR-MAP.svg) — maps intention, lawful action, rights and appropriate repair after a mistake.
+- [Respect and child safety](edition-drafts/visuals/CHAPTER-11-RESPECT-AND-CHILD-SAFETY-MAP.svg) — distinguishes respect from silence in the face of harm and shows safe help-seeking.
+- Both are original, non-depictive SVGs with Urdu labels and SVG title/description metadata. Independent browser rendering, RTL, print, screen-reader and accessibility QA remains pending.
 
 **Chapter production requirements**
 
@@ -1152,7 +1156,7 @@ No separate planning-level key-question list is recorded for this chapter in the
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter references registered with honest evidence-status labels (`UNVERIFIED` until checked); printed-source collation before any quotation.
 - Cross-references to preserve: parent-course alignment (A01 — Knowing Allah (child edition; the A01 architecture records YE-01 as an existing manuscript edition)); Young Explorers neighbours per the specification's relationship table.
-- Current production state: First editorial draft (in `edition-drafts/`) with separate answer key; first whole-book consistency pass recorded; full proofread, printed-source collation, translation collation, age-suitability review and qualified scholarly review pending.
+- Current production state: v0.2 editorial refinement with aligned separate answer key and two embedded SVGs; printed-source/translation collation, full Urdu proofread, age-suitability, independent accessibility and qualified scholarly review remain pending.
 
 ---
 
