@@ -1,3 +1,10 @@
+
+
+## Chapter 03 v0.2 refinement — 26 December 2026
+
+Chapter 03 — **اللہ تعالیٰ ایک ہیں** — has been refined in place from its initial Urdu-first draft. The learner manuscript and separate answer key are aligned. The revision narrows the chapter to introductory Tawhid, clarifies the boundary with Chapters 02 and 04, distinguishes worship from ordinary permissible human assistance and relationships, improves the Qur'anic story locator, and distinguishes the detail present in Bukhari 2856 from the wording displayed in Muslim 30a. Reflection is optional/private and not graded.
+
+Two original non-depictive SVGs are embedded. Both passed XML parsing, Inkscape rendering at 1600 × 1100 and visual inspection. Independent educational, Urdu/RTL, screen-reader and accessibility review remains pending. Online Qur'an and Hadith locators were checked; printed Mushaf, Kanz-ul-Iman, Hadith editions/matn/variants/grading and qualified scholarly review remain outstanding. No source is promoted to VERIFIED and no publication clearance is claimed.
 # YE-01 Completion Status — Working Editorial Record
 
 **Book:** میرا پہلا سفر: اللہ تعالیٰ کی معرفت  
@@ -50,7 +57,7 @@ The active A01 / YE-01 tasks are maintained in the repository-level [PENDING-WOR
 | Chapters 1–10 editorial rewrites | Drafted | Urdu copy-edit, compare all quoted translation text with Kanz-ul-Iman, and qualified Aqeedah/Hadith review |
 | Chapter 1 v0.2 refinement | Drafted | Learner manuscript, separate key and two SVGs aligned; internal SVG render/inspection complete; independent and scholarly review pending |
 | Chapter 2 v0.2 refinement | Drafted | Learner manuscript, separate key and two SVGs aligned; internal SVG render/inspection complete; independent and scholarly review pending |
-| Chapter 3 editing | Drafted | Urdu-first rewrite and answer key added; editorial, educational and scholarly review pending |
+| Chapter 3 v0.2 refinement | Drafted | Learner manuscript and separate key aligned; two original SVGs embedded and internally rendered/inspected; independent educational, Urdu/RTL, source and qualified scholarly review pending |
 | Chapter 4 editing | Drafted | Urdu-first rewrite and answer key added; editorial, educational and scholarly review pending |
 | Chapter 5 editing | Drafted | Nine selected Names introduced; answer key added; theological and educational review pending |
 | Chapter 6 editing | Drafted | Urdu-first creation/signs chapter and answer key added; editorial, educational and scholarly review pending |
