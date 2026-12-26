@@ -15,6 +15,7 @@
 | [YE05-CH05-TEACHERS-KNOWLEDGE-SCHOOL-MANNERS.svg](./YE05-CH05-TEACHERS-KNOWLEDGE-SCHOOL-MANNERS.svg) | 5 | Shows attentive learning, asking questions politely, cooperating with classmates, and caring for school resources. | Original project-created SVG. |
 
 | [YE05-CH06-GREETING-SPEECH-GUARDING-TONGUE.svg](./YE05-CH06-GREETING-SPEECH-GUARDING-TONGUE.svg) | 6 | Shows salam, thoughtful speech, attentive listening and avoiding hurtful talk; includes a safety reminder. | Original project-created SVG. |
+| [YE05-CH07-FRIENDS-NEIGHBOURS-GUESTS-VISITING.svg](./YE05-CH07-FRIENDS-NEIGHBOURS-GUESTS-VISITING.svg) | 7 | Summarises fair friendship, neighbourly kindness, guest hospitality and permission before visiting; includes a child-safety reminder. | Original project-created SVG. |
 
 ## Visual quality notes
 
