@@ -143,3 +143,20 @@ Science-education references checked for the revised explanations:
 - NASA, [Facts About Earth](https://science.nasa.gov/earth/facts/) — supports the basic explanation of Earth's rotation and the day/night cycle.
 
 These science references support general educational facts; they do not establish tafsir or prove a theological claim. No Hadith is cited in Chapter 06. No Qur'anic source is promoted to VERIFIED, and no qualified tafsir/Aqeedah approval or publication clearance is claimed.
+
+## Chapter 07 reference-scope note — 26 December 2026
+
+Quran.com online verse locators were reopened for the Qur'anic passages used by the chapter:
+- Ash-Shura 42:11 — https://quran.com/ash-shuraa/11; locator confirms the passage containing Laysa kamithlihi shay and Wa huwa al-Samee al-Baseer.
+- Al-Mujadila 58:1 — https://quran.com/al-mujadila/1; locator confirms the woman's plea and Allah hearing the exchange.
+- Al-Mulk 67:13–14 — https://quran.com/al-mulk/13 and https://quran.com/al-mulk/14; locators confirm the wording about secret/open speech, what is in hearts, and the Creator's knowledge.
+- Taha 20:46 — https://quran.com/taha/46; locator confirms the reassurance to Musa and Harun عليهما السلام. The verse's ma'iyyah wording needs qualified Sunni Aqeedah explanation; it must not be rendered as bodily/spatial presence.
+- Al-Baqarah 2:186 — https://quran.com/al-baqarah/186; locator confirms the passage on Allah's nearness and responding to the caller.
+- Ghafir 40:60 — https://quran.com/ghafir/60; locator confirms the command to call upon Allah.
+- Al-A'raf 7:55 — https://quran.com/al-araf/55; locator confirms the wording about calling upon the Lord humbly and quietly.
+
+Hadith locator checks:
+- Jami at-Tirmidhi 3477 — https://sunnah.com/tirmidhi:3477. The online page gives the narrator as Fadalah ibn Ubayd via Amr ibn Malik al-Janbi and reproduces the salah context: a man supplicating in his prayer, followed by guidance to begin with praise of Allah, send salat upon the Prophet ﷺ, then supplicate. The page records Imam al-Tirmidhi's statement Hasan Sahih; a separate Darussalam label appears as Hasan. This is a locator/text comparison only; edition, variants and grading presentation require printed-edition/qualified review. The chapter must not present the sequence as a universal obligatory formula for every du'a.
+- Sahih Muslim 2735c — https://sunnah.com/muslim:2735. The online locator identifies the report from Abu Hurairah رضي الله عنه on not supplicating for sin or severing kinship and not becoming impatient to the point of abandoning du'a. Its current in-book locator is Book 48, Hadith 127; the deprecated USC-MSA reference is Book 35, Hadith 6595. The printed edition selected for the course must be stated consistently.
+
+These are online locator and source-context checks only. The learner Urdu explanations are editorial child-friendly meanings, not Kanz-ul-Iman quotations. No Qur'anic or Hadith entry is promoted to VERIFIED. Printed Mushaf and the selected Kanz-ul-Iman edition must be collated letter-by-letter; Hadith matn, editions, variants, narrators, numbering and grading require qualified review. Qualified Sunni Hanafi/Ahl-e-Sunnat (Barelvi) Aqeedah and fiqh review remains mandatory. No scholarly approval or publication clearance is claimed.
