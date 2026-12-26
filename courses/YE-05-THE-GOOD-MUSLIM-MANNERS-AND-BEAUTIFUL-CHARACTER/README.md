@@ -31,11 +31,11 @@ YE-05 کا الگ child-level workspace قائم کیا گیا ہے۔ اس کت�
 
 | Chapter | Learner manuscript | Teacher key | Source register | Visual |
 |---:|---|---|---|---|
-| 01 | [Chapter 1](./chapters/CHAPTER-01-AKHLAQ-AND-ADAB.md) | [Answer key](./chapters/answer-keys/CHAPTER-01-ANSWER-KEY.md) | — | [SVG](./assets/YE05-CH01-AKHLAQ-AND-ADAB.svg) |
-| 02 | [Chapter 2](./chapters/CHAPTER-02-PROPHET-EXCELLENT-CHARACTER.md) | [Answer key](./chapters/answer-keys/CHAPTER-02-ANSWER-KEY.md) | — | [SVG](./assets/YE05-CH02-PROPHET-EXCELLENT-CHARACTER.svg) |
-| 03 | [Chapter 3](./chapters/CHAPTER-03-TRUTHFULNESS-PROMISES-TRUST.md) | [Answer key](./chapters/answer-keys/CHAPTER-03-ANSWER-KEY.md) | — | [SVG](./assets/YE05-CH03-TRUTHFULNESS-PROMISES-TRUST.svg) |
-| 04 | [Chapter 4](./chapters/CHAPTER-04-RESPECT-PARENTS-ELDERS-FAMILY.md) | [Answer key](./chapters/answer-keys/CHAPTER-04-ANSWER-KEY.md) | — | [SVG](./assets/YE05-CH04-RESPECT-PARENTS-ELDERS-FAMILY.svg) |
-| 05 | [Chapter 5](./chapters/CHAPTER-05-TEACHERS-KNOWLEDGE-SCHOOL-MANNERS.md) | [Answer key](./chapters/answer-keys/CHAPTER-05-ANSWER-KEY.md) | — | [SVG](./assets/YE05-CH05-TEACHERS-KNOWLEDGE-SCHOOL-MANNERS.svg) |
+| 01 | [Chapter 1](./chapters/CHAPTER-01-AKHLAQ-AND-ADAB.md) | [Answer key](./chapters/answer-keys/CHAPTER-01-ANSWER-KEY.md) | [Sources](./reviews/CHAPTER-01-SOURCE-REGISTER.md) | [SVG](./assets/YE05-CH01-AKHLAQ-AND-ADAB.svg) |
+| 02 | [Chapter 2](./chapters/CHAPTER-02-PROPHET-EXCELLENT-CHARACTER.md) | [Answer key](./chapters/answer-keys/CHAPTER-02-ANSWER-KEY.md) | [Sources](./reviews/CHAPTER-02-SOURCE-REGISTER.md) | [SVG](./assets/YE05-CH02-PROPHET-EXCELLENT-CHARACTER.svg) |
+| 03 | [Chapter 3](./chapters/CHAPTER-03-TRUTHFULNESS-PROMISES-TRUST.md) | [Answer key](./chapters/answer-keys/CHAPTER-03-ANSWER-KEY.md) | [Sources](./reviews/CHAPTER-03-SOURCE-REGISTER.md) | [SVG](./assets/YE05-CH03-TRUTHFULNESS-PROMISES-TRUST.svg) |
+| 04 | [Chapter 4](./chapters/CHAPTER-04-RESPECT-PARENTS-ELDERS-FAMILY.md) | [Answer key](./chapters/answer-keys/CHAPTER-04-ANSWER-KEY.md) | [Sources](./reviews/CHAPTER-04-SOURCE-REGISTER.md) | [SVG](./assets/YE05-CH04-RESPECT-PARENTS-ELDERS-FAMILY.svg) |
+| 05 | [Chapter 5](./chapters/CHAPTER-05-TEACHERS-KNOWLEDGE-SCHOOL-MANNERS.md) | [Answer key](./chapters/answer-keys/CHAPTER-05-ANSWER-KEY.md) | [Sources](./reviews/CHAPTER-05-SOURCE-REGISTER.md) | [SVG](./assets/YE05-CH05-TEACHERS-KNOWLEDGE-SCHOOL-MANNERS.svg) |
 | 06 | [Chapter 6](./chapters/CHAPTER-06-GREETING-SPEECH-AND-GUARDING-THE-TONGUE.md) | [Answer key](./chapters/answer-keys/CHAPTER-06-ANSWER-KEY.md) | [Sources](./reviews/CHAPTER-06-SOURCE-REGISTER.md) | [SVG](./assets/YE05-CH06-GREETING-SPEECH-GUARDING-TONGUE.svg) |
 | 07 | [Chapter 7](./chapters/CHAPTER-07-FRIENDS-NEIGHBOURS-GUESTS-VISITING-MANNERS.md) | [Answer key](./chapters/answer-keys/CHAPTER-07-ANSWER-KEY.md) | [Sources](./reviews/CHAPTER-07-SOURCE-REGISTER.md) | [SVG](./assets/YE05-CH07-FRIENDS-NEIGHBOURS-GUESTS-VISITING.svg) |
 | 08 | [Chapter 8](./chapters/CHAPTER-08-MERCY-KINDNESS-CARE-FOR-CREATION.md) | [Answer key](./chapters/answer-keys/CHAPTER-08-ANSWER-KEY.md) | [Sources](./reviews/CHAPTER-08-SOURCE-REGISTER.md) | [SVG](./assets/YE05-CH08-MERCY-CARE-CREATION.svg) |
@@ -43,6 +43,10 @@ YE-05 کا الگ child-level workspace قائم کیا گیا ہے۔ اس کت�
 | 10 | [Chapter 10](./chapters/CHAPTER-10-PATIENCE-GRATITUDE-HUMILITY.md) | [Answer key](./chapters/answer-keys/CHAPTER-10-ANSWER-KEY.md) | [Sources](./reviews/CHAPTER-10-SOURCE-REGISTER.md) | [SVG](./assets/YE05-CH10-PATIENCE-GRATITUDE-HUMILITY.svg) |
 | 11 | [Chapter 11](./chapters/CHAPTER-11-ANGER-FORGIVENESS-AND-REPAIR.md) | [Answer key](./chapters/answer-keys/CHAPTER-11-ANSWER-KEY.md) | [Sources](./reviews/CHAPTER-11-SOURCE-REGISTER.md) | [SVG](./assets/YE05-CH11-ANGER-FORGIVENESS-REPAIR.svg) |
 | 12 | [Chapter 12](./chapters/CHAPTER-12-DAILY-MANNERS-ONLINE-ETHICS-PRACTICAL-PLAN.md) | [Answer key](./chapters/answer-keys/CHAPTER-12-ANSWER-KEY.md) | [Sources](./reviews/CHAPTER-12-SOURCE-REGISTER.md) | [SVG](./assets/YE05-CH12-DAILY-MANNERS-ONLINE-ETHICS-PLAN.svg) |
+
+## Audit and review records
+
+- [YE-05 Full-Course Editorial Audit — Round 01](./reviews/YE-05-FULL-COURSE-EDITORIAL-AUDIT-ROUND-01.md)
 
 ## Editorial rules
 
