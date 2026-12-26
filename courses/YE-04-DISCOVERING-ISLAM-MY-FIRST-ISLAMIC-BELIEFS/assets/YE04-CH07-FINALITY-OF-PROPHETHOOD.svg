@@ -23,7 +23,7 @@
   <rect class="panel" x="160" y="405" width="880" height="135" rx="22"/>
   <circle class="badge" cx="225" cy="470" r="30"/><text class="number" x="225" y="479" text-anchor="middle">2</text>
   <text class="head" x="980" y="460" text-anchor="end" direction="rtl">رسول اللہ ﷺ کا فرمان</text>
-  <text class="body" x="980" y="505" text-anchor="end" direction="rtl">وَلَا نَبِيَّ بَعْدِي — میرے بعد کوئی نبی نہیں</text>
+  <text class="body" x="980" y="505" text-anchor="end" direction="rtl">لَا نَبِيَّ بَعْدِي — میرے بعد کوئی نبی نہیں</text>
 
   <path class="arrow" d="M600 545 L600 595" marker-end="url(#arr)"/>
 
