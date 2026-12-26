@@ -5,7 +5,7 @@
 **Pathway:** Young Explorers · Ages 7–10  
 **Review date:** 18 December 2026  
 **Review stage:** Initial cross-chapter editorial and structural audit  
-**Status:** PHASES 1–3 PREPARATION COMPLETE — EDITORIAL AUDIT AND CLAIM INVENTORY RECORDED; PRINTED-SOURCE AND SCHOLARLY REVIEW STILL PENDING
+**Status:** PHASES 1–4 PREPARATION COMPLETE — EDITORIAL AUDIT, CLAIM INVENTORY AND ONLINE LOCATOR AUDIT RECORDED; PRINTED-SOURCE AND SCHOLARLY REVIEW STILL PENDING
 
 ## Executive verdict
 
@@ -172,6 +172,40 @@ The new [Claim-to-Source Register](./YE-04-CLAIM-TO-SOURCE-REGISTER_v1.0.md) ass
 The inventory does **not** unlock QUR-01, QUR-02, HAD-01, HAD-02, HAD-03 or HAD-04. Exact printed editions remain unselected; title pages, copyright/imprint pages and relevant source pages have not been inspected. The online locators are navigation aids only. The original printed work for the Abu Umamah report must still be identified rather than inferred from the Sunnah Global page.
 
 **Next dependency:** the selected physical books or verifiable scans and their bibliographic/imprint pages must be supplied before edition locking and page-level collation can begin. Do not invent publisher, printing, year, volume, page or Hadith numbering details.
+
+## Phase 4 — online source-locator audit
+
+**Audit date:** 26 December 2026  
+**Scope:** All unique external URLs represented in the 71-entry claim inventory, and the relevant locator descriptions in the learner chapters.  
+**Result:** 58 unique online endpoints opened: 46 Qur'an.com pages, 11 Sunnah.com pages and one Sunnah Global page. These supported 69 external claim rows; the two remaining rows are internal-course references. No dead or obviously unrelated locator was found in this pass.
+
+### What the online check supports
+
+- All 46 distinct Qur'anic URLs resolve to the intended Surah/ayah or range and broadly match the proposition recorded in the associated learner reference.
+- All 12 Hadith/report URLs resolve to the cited online collection/report and broadly match the subject of the associated claim.
+- The internal Chapter 3–10 and Chapter 11 revision references point to the intended internal YE-04 chapter sequence.
+- The online text supports the chapter-level mapping for the Hadith of Jibril, Five Pillars, Shahadah components, angels created from light, finality of Prophethood, mercy, effort and five obligatory prayers.
+
+### Numbering and source-attribution controls
+
+Online references are not printed edition references. The pages consulted illustrate several differing numbering systems: Bukhari 8 shows in-book Book 2, Hadith 1 and the older USC-MSA Vol. 1, Book 2, Hadith 8; Bukhari 3455 shows in-book Book 60, Hadith 122 and an older USC-MSA Vol. 4, Book 55, Hadith 661; Muslim 2996 shows in-book Book 55, Hadith 78 and older USC-MSA Book 42, Hadith 7134; Muslim 16c shows Book 1, Hadith 21 and older Book 1, Hadith 20; Bukhari 5999 shows Book 78, Hadith 30 and older Vol. 8, Book 73, Hadith 28; Bukhari 5673 shows Book 75, Hadith 33 and older Vol. 7, Book 70, Hadith 577; Tirmidhi 2219 shows Book 33, Hadith 62 and an English-reference display as Vol. 4, Book 7, Hadith 2219. These online crosswalks must **not** be presumed to match any chosen printed edition.
+
+### Interpretive flags preserved for printed tafsir and specialist review
+
+1. **Qur'an 21:19–20:** the verses refer to those in the heavens and earth and “those with Him” who worship and glorify night and day. The identification and angel-related explanatory application still need selected printed tafsir and qualified review.
+2. **Qur'an 82:10–12:** the text mentions guardians and honourable writers; the more detailed teaching that these are recording angels must be collated against tafsir and reviewed.
+3. **Qur'an 5:48:** the word `مُهَيْمِنًا` is rendered with different English glosses such as criterion, guardian or authority. The chapter's Urdu explanation needs a selected tafsir and scholarly review.
+4. **Qur'an 33:40:** the verse explicitly uses `خَاتَمَ النَّبِيِّينَ` (“Seal of the Prophets”); it does not literally call the Qur'an “the final Book”. The lesson's note retains this distinction.
+5. **Qur'an 3:131:** the warning against the Fire must remain contextualised with the surrounding passage; children must not use it to label individuals.
+6. **Sahih Muslim 8a:** the online report begins with a Qadar discussion and then includes the Hadith of Jibril. The latter portion lists the five acts of Islam, six articles of Iman, and explains Ihsan separately.
+7. **Bukhari 8 and Muslim 8a:** their list order for Hajj and Ramadan fasting differs. The course already records the difference and does not claim a single order is verbatim in both.
+8. **Abu Umamah report (Sunnah Global 10858):** the online page attributes the report to Al-Hakim and At-Tabarani and labels it authentic, but the exact original printed work, chain location, edition and grading authority have not been identified. Keep the claim blocked for primary-source review.
+
+### Phase 4 limitations
+
+Online page validation is not printed-source collation. It does not check a selected Mushaf's script, recitation/riwayah, diacritics, verse boundaries or pages; it does not establish a selected Kanz-ul-Iman wording; it does not verify Hadith numbering, Arabic variants or Urdu translation in a chosen physical edition; and it does not replace independent Hadith authentication, tafsir review, qualified Sunni Aqeedah review or Hanafi Fiqh review.
+
+**Phase 4 decision:** Online-locator mapping is complete for the current 71-entry inventory. All 69 external rows are recorded as online-locator checked while remaining print-collation blocked. No printed source, interpretation or theological claim is marked finally verified or scholar-approved.
 
 ## Publication gate
 
