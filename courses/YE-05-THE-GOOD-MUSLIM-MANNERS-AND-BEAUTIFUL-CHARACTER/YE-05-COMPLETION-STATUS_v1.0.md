@@ -6,7 +6,7 @@
 **Placement:** Year One · Term Four  
 **Proposed parent-course alignment:** B01 — Akhlaq; B02 — Adab  
 **Last updated:** 26 December 2026  
-**Overall status:** IN PROGRESS — CHAPTERS 1–11 FIRST DRAFTS CREATED
+**Overall status:** FIRST-DRAFT PHASE COMPLETE — CHAPTERS 1–12 CREATED
 
 ## Deliverable status
 
@@ -49,16 +49,17 @@
 | Chapter 11 manuscript | FIRST EDITORIAL DRAFT | chapters/CHAPTER-11-ANGER-FORGIVENESS-AND-REPAIR.md |
 | Chapter 11 separate answer key | FIRST DRAFT | chapters/answer-keys/CHAPTER-11-ANSWER-KEY.md |
 | Chapter 11 preliminary source register | CREATED — UNVERIFIED | reviews/CHAPTER-11-SOURCE-REGISTER.md |
-| Chapter 11 visual | CREATED — ORIGINAL SVG | assets/YE05-CH11-ANGER-FORGIVENESS-REPAIR.svg |\n| Chapter 12 manuscript | FIRST EDITORIAL DRAFT | chapters/CHAPTER-12-DAILY-MANNERS-ONLINE-ETHICS-PRACTICAL-PLAN.md |\n| Chapter 12 separate answer key | FIRST DRAFT | chapters/answer-keys/CHAPTER-12-ANSWER-KEY.md |\n| Chapter 12 preliminary source register | CREATED — UNVERIFIED | reviews/CHAPTER-12-SOURCE-REGISTER.md |\n| Chapter 12 visual | CREATED — ORIGINAL SVG | assets/YE05-CH12-DAILY-MANNERS-ONLINE-ETHICS-PLAN.svg |
+| Chapter 11 visual | CREATED — ORIGINAL SVG | assets/YE05-CH11-ANGER-FORGIVENESS-REPAIR.svg |
+| Chapter 12 manuscript | FIRST EDITORIAL DRAFT | chapters/CHAPTER-12-DAILY-MANNERS-ONLINE-ETHICS-PRACTICAL-PLAN.md |
+| Chapter 12 separate answer key | FIRST DRAFT | chapters/answer-keys/CHAPTER-12-ANSWER-KEY.md |
+| Chapter 12 preliminary source register | CREATED — UNVERIFIED | reviews/CHAPTER-12-SOURCE-REGISTER.md |
+| Chapter 12 visual | CREATED — ORIGINAL SVG | assets/YE05-CH12-DAILY-MANNERS-ONLINE-ETHICS-PLAN.svg |
 | Chapter 1 visual | CREATED — ORIGINAL SVG | assets/YE05-CH01-AKHLAQ-AND-ADAB.svg |
 | Chapter 2 visual | CREATED — ORIGINAL SVG | assets/YE05-CH02-PROPHET-EXCELLENT-CHARACTER.svg |
 | Chapter 3 visual | CREATED — ORIGINAL SVG | assets/YE05-CH03-TRUTHFULNESS-PROMISES-TRUST.svg |
 | Chapter 4 visual | CREATED — ORIGINAL SVG | assets/YE05-CH04-RESPECT-PARENTS-ELDERS-FAMILY.svg |
 | Chapter 5 visual | CREATED — ORIGINAL SVG | assets/YE05-CH05-TEACHERS-KNOWLEDGE-SCHOOL-MANNERS.svg |
 | Visual asset register | CREATED | assets/README.md |
-| Chapter 12 | PLANNED | See proposed TOC |
-| Separate answer key 12 | PLANNED | One teacher-facing key for the final chapter |
-| Chapter 12 original visual | PLANNED | Add where the final chapter visual improves understanding |
 | Printed-source selection | NOT STARTED | Exact Mushaf, Kanz-ul-Iman and Hadith editions not selected |
 | Qualified scholarly review | NOT STARTED | Requires qualified reviewer and recorded decisions |
 | Urdu line-edit and child-suitability review | NOT STARTED | Required after draft set |
@@ -71,10 +72,10 @@
 
 ## Next production sequence
 
-1. Draft Chapter 12 — روزمرہ آداب، آن لائن اخلاق اور میرا عملی منصوبہ — with a complete Urdu lesson, separate answer key, preliminary source register and original non-depictive visual.
-2. Complete the 12-chapter sequence while recording exact online source locators and unresolved source checks.
-3. Complete a child-level Urdu consistency pass, then collate every Qur'anic and Hadith quotation against selected printed editions.
-4. Obtain qualified scholarly review, age-suitability and safeguarding review, and assessment review.
+1. Complete a consolidated Urdu consistency and line-edit pass across all twelve learner manuscripts and answer keys.
+2. Collate every Qur'anic and Hadith quotation against selected printed editions and record exact edition details.
+3. Obtain qualified scholarly review, age-suitability and safeguarding review, and assessment review.
+4. Verify all SVGs in browser, RTL, mobile and print layouts; test the Vercel importer's relative-path handling.
 5. Do not mark the book publication-ready until all review gates are documented as complete.
 
 ## Current review gates
@@ -86,4 +87,5 @@
 - [ ] Obtain qualified scholarly review.
 - [ ] Complete Urdu proofreading and child-suitability review.
 - [ ] Complete answer-key, assessment and safeguarding checks.
-- [ ] Define and verify digital reader integration\n- [ ] Complete all twelve source registers and claim-to-source mapping.
+- [ ] Define and verify digital reader integration
+- [ ] Complete all twelve source registers and claim-to-source mapping
