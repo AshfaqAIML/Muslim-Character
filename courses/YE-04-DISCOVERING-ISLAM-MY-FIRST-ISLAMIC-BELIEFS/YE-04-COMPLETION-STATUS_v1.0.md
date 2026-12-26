@@ -26,10 +26,12 @@
 | Chapter 2 Urdu line-edit pass 1 | COMPLETE — 26 December 2026 | reviews/YE-04-URDU-LINE-EDIT-LOG_v1.0.md; learner text, separate answer key, source plan and SVG aligned |
 | Chapter 3 manuscript | FIRST EDITORIAL DRAFT | chapters/CHAPTER-03-BELIEF-IN-ALLAH.md |
 | Chapter 3 separate answer key | FIRST DRAFT | chapters/answer-keys/CHAPTER-03-ANSWER-KEY.md |
-| Chapter 3 visual | UPDATED — ORIGINAL NON-DEPICTIVE SVG; EMBEDDED IN LEARNER MARKDOWN | assets/YE04-CH03-BELIEF-IN-ALLAH.svg |\n| Chapter 3 Urdu line-edit pass 1 | COMPLETE — 26 December 2026 | reviews/YE-04-URDU-LINE-EDIT-LOG_v1.0.md; learner text, separate answer key, source plan and SVG aligned |
+| Chapter 3 visual | UPDATED — ORIGINAL NON-DEPICTIVE SVG; EMBEDDED IN LEARNER MARKDOWN | assets/YE04-CH03-BELIEF-IN-ALLAH.svg |
+| Chapter 3 Urdu line-edit pass 1 | COMPLETE — 26 December 2026 | reviews/YE-04-URDU-LINE-EDIT-LOG_v1.0.md; learner text, separate answer key, source plan and SVG aligned |
 | Chapter 4 manuscript | FIRST EDITORIAL DRAFT | chapters/CHAPTER-04-BELIEF-IN-ANGELS.md |
 | Chapter 4 separate answer key | FIRST DRAFT | chapters/answer-keys/CHAPTER-04-ANSWER-KEY.md |
-| Chapter 4 visual | UPDATED — ORIGINAL NON-DEPICTIVE SVG; EMBEDDED IN LEARNER MARKDOWN | assets/YE04-CH04-BELIEF-IN-ANGELS.svg |\n| Chapter 4 Urdu line-edit pass 1 | COMPLETE — 26 December 2026 | reviews/YE-04-URDU-LINE-EDIT-LOG_v1.0.md; learner text, separate answer key, source plan and SVG aligned |
+| Chapter 4 visual | UPDATED — ORIGINAL NON-DEPICTIVE SVG; EMBEDDED IN LEARNER MARKDOWN | assets/YE04-CH04-BELIEF-IN-ANGELS.svg |
+| Chapter 4 Urdu line-edit pass 1 | COMPLETE — 26 December 2026 | reviews/YE-04-URDU-LINE-EDIT-LOG_v1.0.md; learner text, separate answer key, source plan and SVG aligned |
 | Chapter 5 manuscript | FIRST EDITORIAL DRAFT | chapters/CHAPTER-05-REVEALED-BOOKS.md |
 | Chapter 5 separate answer key | FIRST DRAFT | chapters/answer-keys/CHAPTER-05-ANSWER-KEY.md |
 | Chapter 5 visual | CREATED — ORIGINAL SVG | assets/YE04-CH05-REVEALED-BOOKS.svg |
