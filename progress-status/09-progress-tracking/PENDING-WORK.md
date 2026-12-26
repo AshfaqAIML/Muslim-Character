@@ -1,3 +1,11 @@
+# YE-05 — Chapter 10 production record — 26 December 2026
+
+Chapter 10 — **صبر، شکر اور عاجزی** — now has an Urdu-first learner manuscript, separate teacher answer key, preliminary source register and original non-depictive SVG embedded in the learner Markdown by a relative path. The chapter teaches steady and safe effort, gratitude through recognition and responsible use of blessings, and humility through respect and willingness to learn. It explicitly distinguishes patience from silence about harm, gratitude from hiding sadness, and humility from self-degradation or surrendering rights. Quran.com online locators were checked for Al-Baqarah 2:153, Ibrahim 14:7 and Luqman 31:18. Sunnah.com online locators were checked for Sahih Muslim 2999 and 2588. All source claims remain UNVERIFIED pending printed-source collation, full Hadith review and qualified scholarly review. Independent SVG/browser/RTL/mobile/print/accessibility QA and Vercel importer testing remain pending.
+
+**Current production count:** 10/12 learner manuscripts, 10/12 separate answer keys, 10 original SVGs; Chapters 06–10 have preliminary source registers. **Next:** Chapter 11 — غصہ، معافی اور غلطی کی اصلاح. Printed-source collation, qualified scholarly review, Urdu proofreading, child-suitability, safeguarding, assessment and reader integration remain OPEN.
+
+---
+
 # YE-05 — Chapter 09 production record — 26 December 2026
 
 Chapter 09 — **انصاف، برابری اور دوسروں کے حقوق** — now has an Urdu-first learner manuscript, separate teacher answer key, preliminary source register and original non-depictive SVG embedded in the learner Markdown by a relative path. The chapter covers fair procedures, equal dignity, differences in individual needs, turns and shared resources, property, privacy and bodily boundaries, and safe adult support when harm or unfairness occurs. Quran.com online locators were checked for An-Nahl 16:90 and Al-Hujurat 49:13. Sunnah.com was checked for Sahih al-Bukhari 2442. The manuscript keeps the hadith's Muslim-to-Muslim context distinct from the Qur'an's address to all humanity, and does not equate fairness with identical treatment. All source claims remain UNVERIFIED pending printed-source collation, full Hadith review and qualified scholarly review. Independent SVG/browser/RTL/mobile/print/accessibility QA and Vercel importer testing remain pending.
