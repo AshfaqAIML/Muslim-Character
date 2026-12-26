@@ -62,7 +62,7 @@
 
 | Printed-source selection | BLOCKED — exact editions not yet selected | [Source edition lock and collation register](./reviews/YE-04-SOURCE-EDITION-LOCK-AND-COLLATION-REGISTER_v1.0.md); actual publisher, printing and edition details plus inspectable source pages are still required |
 | Qualified scholarly review | NOT STARTED | Requires qualified reviewer and recorded decisions |
-| Urdu line-edit pass 1 | IN PROGRESS — Chapters 1–4 / 12 complete | [Urdu line-edit log](./reviews/YE-04-URDU-LINE-EDIT-LOG_v1.0.md); Chapters 3–12 remain open |
+| Urdu line-edit pass 1 | IN PROGRESS — Chapters 1–4 / 12 complete | [Urdu line-edit log](./reviews/YE-04-URDU-LINE-EDIT-LOG_v1.0.md); Chapters 5–12 remain open |
 | Independent child-suitability review | NOT STARTED | Requires a separate review after editorial line-edit; not implied by this first pass |
 | Assessment and safeguarding review | NOT STARTED | Required before final release |
 | Digital reader integration | COMPLETE — CAT-04; all 12 chapters seeded as clearly labelled DRAFTs | `../../website/prisma/seed-data/ye04-book.ts`; `../../website/scripts/extract-ye04-book-seed.py`; reader routes `/library/ye-04` and `/read/ye-04/<chapter-slug>`. Eleven manuscript chapters embed SVG image blocks; Chapter 12's SVG remains registered as a course asset but is not embedded in its manuscript. |
