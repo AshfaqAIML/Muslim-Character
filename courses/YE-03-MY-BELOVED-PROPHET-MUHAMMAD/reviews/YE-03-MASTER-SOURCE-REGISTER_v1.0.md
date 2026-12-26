@@ -219,7 +219,7 @@ The count below is the number of direct Markdown links in each chapter's own "On
 ## باب 07 — مکہ میں آزمائشیں اور ہجرتِ حبشہ
 
 **Chapter file:** `CHAPTER-07-TRIALS-IN-MAKKAH-AND-MIGRATION-TO-ABYSSINIA.md`  
-**Extracted locator links:** 5  
+**Extracted locator links:** 6  
 **Initial status:** Draft locators only — printed-source verification pending.
 
 ## ماخذی نوٹ اور تدوینی احتیاط
