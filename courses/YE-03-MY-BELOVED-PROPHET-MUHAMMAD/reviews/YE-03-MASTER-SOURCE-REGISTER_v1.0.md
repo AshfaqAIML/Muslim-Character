@@ -42,7 +42,7 @@ The count below is the number of direct Markdown links in each chapter's own "On
 | 11 | Qur'an 68:4, 21:107 and 33:21; Sahih Muslim 746a and 2328a; Sahih al-Bukhari 5997, 676, 6038, 3554, 1130, 3445 and 6018; Jami' al-Tirmidhi 1942 | 13 | Check full Hadith context and edition numbering; keep Muslim 2328a's stated exception intact. |
 | 12 | Sahih al-Bukhari 4287–4288, 1739, 45, 1387 and 4449; Sahih Muslim 1218a; Qur'an 17:81, 110:1–3, 5:3 and 33:21 | 10 | Check the Farewell Hajj excerpts in full context; do not attribute popular wording to Bukhari 4287–4288. |
 
-**Total direct online links in chapter-level locator lists:** 78 (Chapters 1–2: 11; Chapters 3–12: 67). Direct online locators are now present in all twelve chapters. Several source notes still refer to volume/page details that must be matched to the selected physical editions.
+**Total direct online links in chapter-level locator lists:** 79 (Chapters 1–2: 11; Chapters 3–12: 67). Direct online locators are now present in all twelve chapters. Several source notes still refer to volume/page details that must be matched to the selected physical editions.
 
 ## Minimum fields required before a source can be marked verified
 
@@ -400,7 +400,7 @@ The count below is the number of direct Markdown links in each chapter's own "On
 ## باب 12 — فتح مکہ، حجۃ الوداع اور آپ ﷺ کی میراث
 
 **Chapter file:** `CHAPTER-12-FATH-MAKKAH-FAREWELL-HAJJ-AND-LEGACY.md`  
-**Extracted locator links:** 10  
+**Extracted locator links:** 11  
 **Initial status:** Draft locators only — printed-source verification pending.
 
 ## ماخذی نوٹ اور تدوینی احتیاط
@@ -415,6 +415,7 @@ The count below is the number of direct Markdown links in each chapter's own "On
 - **صحیح البخاری 1387، کتاب الجنائز:** حضرت عائشہ رضی اللہ عنہا کی روایت کے مطابق رسول اللہ ﷺ کا وصال پیر کے دن ہوا۔
 - **صحیح البخاری 4449، کتاب المغازی:** حضرت عائشہ رضی اللہ عنہا کی روایت میں وصال کے وقت آپ ﷺ کی بیماری اور آخری لمحات کا ذکر ہے۔ بچوں کے متن میں ان جزئیات کی بجائے صرف باادب اور مختصر تعارف رکھا گیا ہے۔
 - **قرآن، سورۃ الأحزاب 33:21:** رسول اللہ ﷺ کو اہلِ ایمان کے لیے بہترین نمونہ قرار دینے کا قرآنی حوالہ۔
+- **قرآن، سورۃ الأحزاب 33:40:** رسول اللہ ﷺ کو رسول اللہ اور خاتم النبیین قرار دینے کا قرآنی حوالہ؛ یہ بچے کے متن میں آخری نبی ہونے کے براہِ راست دعوے کا ماخذ ہے۔
 - **تاریخی تاریخیں:** فتح مکہ اور وصالِ مبارک کے مخصوص دن یا قمری تاریخوں کے تعین میں مختلف تاریخی نقلوں کا تقابل درکار ہے۔ اس لیے اس ابتدائی باب میں غیر ضروری قطعی تاریخیں درج نہیں کی گئیں۔
 - **مشہور عوامی مکالمے:** مشہور جملہ "اذهبوا فأنتم الطلقاء" کو اس باب میں رسول اللہ ﷺ کی طرف لفظ بہ لفظ منسوب نہیں کیا گیا، کیونکہ منتخب بنیادی حدیثی حوالوں میں اس کی یہی لفظی نسبت قائم نہیں کی گئی۔ اسی طرح فتح مکہ کے واقعے کو بلا تفصیل ایک غیر مشروط عمومی اعلانِ معافی کے طور پر پیش نہیں کیا گیا۔
 - یہ باب ابتدائی اداریاتی مسودہ ہے، مکمل ماخذی تصدیق، علماء کی منظوری یا اشاعت کے لیے تیار متن نہیں۔
