@@ -5,7 +5,7 @@
 **Primary language:** Urdu  
 **Log version:** 1.0  
 **Last updated:** 26 December 2026  
-**Status:** PASS 1 IN PROGRESS — CHAPTERS 1–9 / 12 LINE-EDITED
+**Status:** PASS 1 IN PROGRESS — CHAPTERS 1–10 / 12 LINE-EDITED
 
 ## Purpose and limits
 
@@ -26,9 +26,10 @@ A completed line-edit pass is not printed-source collation, Hadith authenticatio
 | 07 — حضرت محمد ﷺ اللہ تعالیٰ کے آخری نبی ہیں | Complete — 26 December 2026 | Rechecked against the separate answer key and non-depictive SVG | PASS 1 COMPLETE |
 | 08 — آخرت اور قیامت پر ایمان | Complete — 26 December 2026 | Rechecked against the separate answer key and non-depictive SVG | PASS 1 COMPLETE |
 | 09 — جنت، جہنم اور اللہ تعالیٰ کا انصاف | Complete — 26 December 2026 | Rechecked against the separate answer key and non-depictive SVG | PASS 1 COMPLETE |
-| 10–12 | Not started | Pending | OPEN |
+| 10 — تقدیر پر ایمان اور ہماری کوشش | Complete — 26 December 2026 | Rechecked against the separate answer key and non-depictive SVG | PASS 1 COMPLETE |
+| 11–12 | Not started | Pending | OPEN |
 
-**Progress:** 9 / 12 chapters line-edited in pass 1 (75%).
+**Progress:** 10 / 12 chapters line-edited in pass 1 (83.3%).
 
 ## Chapter 1 — detailed edit record
 
@@ -281,6 +282,35 @@ These online pages are locator aids for this editorial pass. They do not close t
 - Qur'an 7:42 — https://quran.com/7/42
 - Sahih al-Bukhari 5999 — https://sunnah.com/bukhari:5999
 - Sahih al-Bukhari 5673 — https://sunnah.com/bukhari:5673
+
+These online pages are locator aids for this editorial pass. They do not close the printed-edition register or independently constitute scholarly approval.
+
+## Chapter 10 — تقدیر پر ایمان اور ہماری کوشش
+
+**Manuscript:** `chapters/CHAPTER-10-QADAR-AND-EFFORT.md`  
+**Separate key:** `chapters/answer-keys/CHAPTER-10-ANSWER-KEY.md`  
+**Visual:** `assets/YE04-CH10-QADAR-AND-EFFORT.svg`
+
+### Changes made
+
+1. Simplified the Urdu while preserving a careful, age-appropriate introduction to Qadar and responsibility.
+2. Corrected the Hadith of Jibril's child-friendly meaning: “good and bad decree” is not reduced to whether something merely feels pleasant or unpleasant.
+3. Clarified the short explanation of Qadar without presenting an oversimplified or exhaustive theological definition; the chapter still reserves detailed matters of divine will and human action for qualified scholarly teaching.
+4. Rephrased Qur'an 76:3's meaning to focus on Allah showing the way and the response of gratitude or ingratitude, without claiming to resolve the full philosophical question of human choice.
+5. Added Qur'an 53:39–40 to make the effort teaching explicit and contextualised it with verses 38–41; the text does not promise that worldly effort guarantees a chosen result.
+6. Rechecked Sahih Muslim 8a for belief in divine decree, its good and bad, and Sahih Muslim 2664 for seeking benefit, asking Allah for help and not losing heart.
+7. Clarified that Muslim 2664 does not prohibit calm learning from mistakes or sensible future planning; it cautions against unproductive regret after an event.
+8. Preserved safeguarding guidance: wrongdoing cannot be excused as Qadar, children should not be blamed for every hardship, and an unsafe child should seek help from a trusted adult.
+9. Rechecked the glossary, comprehension questions, true/false answers, matching table, planning activity and separate teacher answer key.
+10. Preserved the non-depictive SVG and relative Markdown embed for GitHub and the future website importer.
+
+### Online locators consulted (navigation only)
+
+- Qur'an 54:49 — https://quran.com/54/49
+- Qur'an 76:3 — https://quran.com/76/3
+- Qur'an 53:39–40 — https://quran.com/53/39-40
+- Sahih Muslim 8a — https://sunnah.com/muslim:8a
+- Sahih Muslim 2664 — https://sunnah.com/muslim:2664
 
 These online pages are locator aids for this editorial pass. They do not close the printed-edition register or independently constitute scholarly approval.
 
