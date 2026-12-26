@@ -63,7 +63,7 @@
 | Prerequisites | Follows YE-03 in the Young Explorers Year One sequence |
 | Primary discipline | Basic Islamic beliefs and introductory religious literacy (child level) |
 | Primary explanatory language | Urdu (Arabic for verified revealed texts; English supplementary) |
-| Current production state | In progress — all twelve chapter first drafts, answer keys and original SVG visuals created; initial cross-chapter editorial consistency review phase 1 complete; detailed Urdu line-edit pass 1 started with Chapter 1/12 complete; exact printed-source editions remain BLOCKED (not identified); qualified scholarly review, independent child-suitability, assessment and safeguarding reviews remain open. |
+| Current production state | In progress — all twelve chapter first drafts, answer keys and original SVG visuals created; initial cross-chapter editorial consistency review phase 1 complete; detailed Urdu line-edit pass 1 complete for Chapters 1–2 (2/12); exact printed-source editions remain BLOCKED (not identified); qualified scholarly review, independent child-suitability, assessment and safeguarding reviews remain open. |
 
 ### Course description (verbatim)
 
@@ -110,7 +110,7 @@ The working chapter numbering follows the book specification's proposed table; i
 | Chapter | Working title (verbatim from the specification) | Current status |
 |---:|---|---|
 | 01 | اسلام کیا ہے اور ایمان کیا ہے؟ | First editorial draft with separate answer key and original SVG; Urdu line-edit pass 1 complete; source edition selection BLOCKED; qualified scholarly and independent child-suitability review remain open |
-| 02 | کلمۂ شہادت: مسلمان ہونے کی گواہی | First editorial draft with separate answer key and original SVG; initial editorial consistency review phase 1 complete; source edition selection BLOCKED (editions not identified); qualified scholarly review not started |
+| 02 | کلمۂ شہادت: مسلمان ہونے کی گواہی | First editorial draft with separate answer key and original SVG; Urdu line-edit pass 1 complete; source edition selection BLOCKED; qualified scholarly and independent child-suitability review remain open |
 | 03 | اللہ تعالیٰ پر ایمان | First editorial draft with separate answer key and original SVG; initial editorial consistency review phase 1 complete; source edition selection BLOCKED (editions not identified); qualified scholarly review not started |
 | 04 | فرشتوں پر ایمان | First editorial draft with separate answer key and original SVG; initial editorial consistency review phase 1 complete; source edition selection BLOCKED (editions not identified); qualified scholarly review not started |
 | 05 | آسمانی کتابوں پر ایمان | First editorial draft with separate answer key and original SVG; initial editorial consistency review phase 1 complete; source edition selection BLOCKED (editions not identified); qualified scholarly review not started |
@@ -218,7 +218,7 @@ No separate planning-level key-question list is recorded for this chapter in the
 - Separate answer key: `courses/YE-04-DISCOVERING-ISLAM-MY-FIRST-ISLAMIC-BELIEFS/chapters/answer-keys/CHAPTER-02-ANSWER-KEY.md`.
 - Edition assignment: single-book edition — *Discovering Islam: My First Islamic Beliefs (Urdu working title: اسلام کی پہچان: میرے پہلے اسلامی عقائد)*.
 - Target learner: 7–10 years.
-- Current chapter status: First editorial draft with separate answer key and original SVG; initial editorial consistency review phase 1 complete; source edition selection BLOCKED (editions not identified); qualified scholarly review not started.
+- Current chapter status: First editorial draft with separate answer key and original SVG; detailed Urdu line-edit pass 1 complete (26 December 2026); source edition selection BLOCKED; qualified scholarly and independent child-suitability review remain open.
 
 **Educational purpose**
 
@@ -228,18 +228,18 @@ Why it belongs here: the chapter carries the book's purpose at its own level wit
 
 **Learning objectives (verbatim from the current draft)**
 
-- بتا سکیں گے کہ شہادت کا آسان مطلب کیا ہے۔
-- کلمۂ شہادت کے دونوں حصے پہچان سکیں گے۔
-- پہلے حصے کا مطلب سمجھ سکیں گے کہ عبادت کے لائق صرف اللہ تعالیٰ ہے۔
-- دوسرے حصے کا مطلب سمجھ سکیں گے کہ حضرت محمد ﷺ اللہ تعالیٰ کے بندے اور رسول ہیں۔
-- بتا سکیں گے کہ کلمۂ شہادت کے مطلب کو اپنی زندگی میں یاد رکھنا کیوں ضروری ہے۔
+- شہادت کا آسان مطلب بیان کر سکیں گے۔
+- کلمۂ شہادت کے دونوں بنیادی حصے پہچان سکیں گے۔
+- سمجھ سکیں گے کہ عبادت صرف اللہ تعالیٰ کے لیے ہے۔
+- بتا سکیں گے کہ حضرت محمد ﷺ اللہ تعالیٰ کے بندے اور رسول ہیں۔
+- کلمۂ شہادت کے مطلب کو اپنی زندگی میں یاد رکھنے کی اہمیت سمجھ سکیں گے۔
 
 **Content structure (as implemented in the current draft; verbatim section headings)**
 
 - کلمۂ شہادت کیا ہے؟
-- کلمۂ شہادت
+- کلمۂ شہادت کے الفاظ
 - پہلی گواہی: اللہ تعالیٰ کے سوا کوئی عبادت کے لائق نہیں
-- دوسری گواہی: حضرت محمد ﷺ اللہ تعالیٰ کے رسول ہیں
+- دوسری گواہی: حضرت محمد ﷺ اللہ تعالیٰ کے بندے اور رسول ہیں
 - شہادت صرف الفاظ یاد کرنے کا نام نہیں
 - دونوں گواہیاں ایک دوسرے سے جڑی ہوئی ہیں
 - بصری خاکہ — کلمۂ شہادت کی دو گواہیاں
