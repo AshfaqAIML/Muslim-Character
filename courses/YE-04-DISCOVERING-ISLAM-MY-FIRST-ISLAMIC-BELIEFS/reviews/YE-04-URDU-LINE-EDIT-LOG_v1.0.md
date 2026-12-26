@@ -5,7 +5,7 @@
 **Primary language:** Urdu  
 **Log version:** 1.0  
 **Last updated:** 26 December 2026  
-**Status:** PASS 1 IN PROGRESS — CHAPTERS 1–4 / 12 LINE-EDITED
+**Status:** PASS 1 IN PROGRESS — CHAPTERS 1–5 / 12 LINE-EDITED
 
 ## Purpose and limits
 
@@ -19,9 +19,53 @@ A completed line-edit pass is not printed-source collation, Hadith authenticatio
 |---:|---|---|---|
 | 01 — اسلام کیا ہے اور ایمان کیا ہے؟ | Complete — 26 December 2026 | Rechecked after edits | PASS 1 COMPLETE |
 | 02 — کلمۂ شہادت: مسلمان ہونے کی گواہی | Complete — 26 December 2026 | Rechecked after edits | PASS 1 COMPLETE |
-| 03 — اللہ تعالیٰ پر ایمان | Complete — 26 December 2026 | Rechecked against the separate answer key and SVG | PASS 1 COMPLETE |\n| 04 — فرشتوں پر ایمان | Complete — 26 December 2026 | Rechecked against the separate answer key and SVG | PASS 1 COMPLETE |\n| 05–12 | Not started | Pending | OPEN |
+| 03 — اللہ تعالیٰ پر ایمان | Complete — 26 December 2026 | Rechecked against the separate answer key and SVG | PASS 1 COMPLETE |
+| 04 — فرشتوں پر ایمان | Complete — 26 December 2026 | Rechecked against the separate answer key and SVG | PASS 1 COMPLETE |
+| 05 — آسمانی کتابوں پر ایمان | Complete — 26 December 2026 | Rechecked against the separate answer key and SVG | PASS 1 COMPLETE |
+| 06–12 | Not started | Pending | OPEN |
 
-**Progress:** 4 / 12 chapters line-edited in pass 1 (33.3%).\n\n## Chapter 3 — اللہ تعالیٰ پر ایمان\n\n- Simplified sentence structure and reduced repetition while preserving the four core teaching points: Allah's oneness, Creator and Lordship, worship belonging to Allah alone, and that nothing is like Him.\n- Clarified the difference between human craftsmanship (rearranging or shaping created materials) and Allah's creation.\n- Kept Qur'anic Arabic separate from the clearly labelled child-friendly explanatory meanings; no Urdu paraphrase is presented as a Kanz-ul-Iman quotation.\n- Added a careful distinction between worship and ordinary respect or practical help from other people.\n- Strengthened the non-anthropomorphic teaching: children are not asked to imagine a form or likeness for Allah; questions should be taken respectfully to a parent or teacher.\n- Preserved and checked the relative Markdown image embed for the non-depictive course SVG.\n- Rechecked the comprehension questions, true/false items, matching exercise and four-box activity against the separate teacher answer key.\n- Printed-Mushaf and Kanz-ul-Iman collation, qualified Aqeedah review, independent child-suitability review and safeguarding approval remain open.
+**Progress:** 5 / 12 chapters line-edited in pass 1 (41.7%).
+
+## Chapter 1 — detailed edit record
+
+**Manuscript:** `chapters/CHAPTER-01-WHAT-IS-ISLAM-AND-IMAN.md`  
+**Separate key:** `chapters/answer-keys/CHAPTER-01-ANSWER-KEY.md`  
+**Visual:** `assets/YE04-CH01-ISLAM-AND-IMAN.svg`
+
+### Changes made
+
+1. Reworded the opening sentence about Islam so it closely reflects Qur'an 3:19: the Qur'an states that the religion with Allah is Islam. Kept the Urdu sentence explicitly as a child-friendly explanation, not a quotation from Kanz-ul-Iman.
+2. Rewrote the Hadith of Jibril introduction to follow the narration: a person came to the Prophet's ﷺ gathering, asked about Islam, Iman and Ihsan, and after he left the Prophet ﷺ identified him as Jibril, who came to teach the people their religion. Removed the more specific wording “in human form” from the learner paraphrase.
+3. Simplified the sixth article to “اچھی اور بری تقدیر پر ایمان” rather than adding an explanatory phrase about decree and command that belongs to a more advanced lesson.
+4. Expanded the Ihsan explanation to preserve both parts of the Hadith: worship Allah as though seeing Him, and if one does not see Him, Allah sees the worshipper. The learner explanation remains non-physical and age-appropriate.
+5. Adjusted the Islam/Iman comparison so the two are presented as related aspects of religion, not as disconnected or competing categories.
+6. Clarified the Hajj pillar as obligatory for a Muslim who has the ability, and added Qur'an 3:97 as the direct locator for that qualification.
+7. Corrected the source distinction: Qur'an 2:285 supports several elements of belief but is not presented as the full six-article enumeration; the complete list is attributed to Hadith Jibril in Sahih Muslim 8a.
+8. Recorded the order difference between the two Hadith locators: Sahih Muslim 8a lists Ramadan fasting before Hajj; Sahih al-Bukhari 8 lists Hajj before Ramadan fasting. Both report the five pillars. The learner list follows the Hadith Jibril order.
+9. Replaced the awkward comprehension question “اسلام ہمارا کیا ہے؟” with “ہمارا دین کون سا ہے؟” and aligned the answer key.
+10. Updated the original non-depictive SVG's Ihsan caption to carry both parts of the Hadith meaning. No people, Prophets, angels or sacred unseen beings are depicted.
+
+### Online locators consulted (navigation only)
+
+- Qur'an 3:19 — https://quran.com/ali-imran/19
+- Qur'an 2:285 — https://quran.com/2:285
+- Qur'an 3:97 — https://quran.com/3:97
+- Sahih Muslim 8a — https://sunnah.com/muslim:8a
+- Sahih al-Bukhari 8 — https://sunnah.com/bukhari:8
+
+These online pages are locator aids for this editorial pass. They do not close the printed-edition register or independently constitute scholarly approval.
+
+
+## Chapter 3 — اللہ تعالیٰ پر ایمان
+
+- Simplified sentence structure and reduced repetition while preserving the four core teaching points: Allah's oneness, Creator and Lordship, worship belonging to Allah alone, and that nothing is like Him.
+- Clarified the difference between human craftsmanship (rearranging or shaping created materials) and Allah's creation.
+- Kept Qur'anic Arabic separate from the clearly labelled child-friendly explanatory meanings; no Urdu paraphrase is presented as a Kanz-ul-Iman quotation.
+- Added a careful distinction between worship and ordinary respect or practical help from other people.
+- Strengthened the non-anthropomorphic teaching: children are not asked to imagine a form or likeness for Allah; questions should be taken respectfully to a parent or teacher.
+- Preserved and checked the relative Markdown image embed for the non-depictive course SVG.
+- Rechecked the comprehension questions, true/false items, matching exercise and four-box activity against the separate teacher answer key.
+- Printed-Mushaf and Kanz-ul-Iman collation, qualified Aqeedah review, independent child-suitability review and safeguarding approval remain open.
 
 ## Chapter 4 — فرشتوں پر ایمان
 
@@ -49,6 +93,39 @@ A completed line-edit pass is not printed-source collation, Hadith authenticatio
 - Qur'an 2:97–98 — https://quran.com/2/97-98
 - Qur'an 82:10–12 — https://quran.com/82/10-12
 - Sahih Muslim 2996 — https://sunnah.com/muslim:2996
+
+These online pages are locator aids for this editorial pass. They do not close the printed-edition register or independently constitute scholarly approval.
+
+## Chapter 5 — آسمانی کتابوں پر ایمان
+
+**Manuscript:** `chapters/CHAPTER-05-REVEALED-BOOKS.md`  
+**Separate key:** `chapters/answer-keys/CHAPTER-05-ANSWER-KEY.md`  
+**Visual:** `assets/YE04-CH05-REVEALED-BOOKS.svg`
+
+### Changes made
+
+1. Simplified the Urdu for ages 7–10 and clarified that books and suhuf were revealed for the guidance of the Prophets and their communities without implying that every Prophet received a named book.
+2. Connected the third article of Iman to Qur'an 2:285 and Sahih Muslim 8a, while keeping the distinction that Qur'an 2:285 does not itself enumerate all six articles in full.
+3. Rechecked the Qur'anic links for the Torah, Zabur, Injil and the suhuf of Ibrahim and Musa.
+4. Strengthened the distinction between belief in the original revelations and claims about the exact wording or textual history of present-day editions of other religious communities.
+5. Clarified Qur'an 5:48 as describing the Qur'an's confirming role and its status as *muhaymin* over previous Scripture; the exact Urdu rendering remains subject to printed translation and tafsir collation.
+6. Refined the finality wording: Qur'an 33:40 explicitly identifies Muhammad ﷺ as Khatam al-Nabiyyin; it does not literally call the Qur'an “the final Book.” The learner lesson connects the Qur'an's final-book status with its revelation to the final Prophet, and points to Chapter 7 for the detailed treatment.
+7. Added a respectful conduct learning outcome and assessment item concerning people of other faiths.
+8. Preserved the original non-depictive SVG and checked the embedded relative Markdown path for GitHub and the website importer.
+9. Updated the teacher key, including question 9, true/false items, activity guidance and source caveats.
+10. Rechecked the chapter summary, assessment, matching activity and four learning cards against the separate answer key.
+
+### Online locators consulted (navigation only)
+
+- Qur'an 2:285 — https://quran.com/2/285
+- Sahih Muslim 8a — https://sunnah.com/muslim:8a
+- Qur'an 3:3 — https://quran.com/3/3
+- Qur'an 5:44 — https://quran.com/5/44
+- Qur'an 17:55 — https://quran.com/17/55
+- Qur'an 5:46 — https://quran.com/5/46
+- Qur'an 5:48 — https://quran.com/5/48
+- Qur'an 33:40 — https://quran.com/33/40
+- Qur'an 87:18–19 — https://quran.com/87/18-19
 
 These online pages are locator aids for this editorial pass. They do not close the printed-edition register or independently constitute scholarly approval.
 
@@ -122,4 +199,4 @@ These online pages are locator aids for this editorial pass. They do not close t
 
 ## Next sequence
 
-Continue the same pass with Chapter 5, then proceed in syllabus order through Chapter 12. Keep every chapter labelled as a first editorial draft until the complete review and approval evidence is recorded.
+Continue the same pass with Chapter 6, then proceed in syllabus order through Chapter 12. Keep every chapter labelled as a first editorial draft until the complete review and approval evidence is recorded.
