@@ -132,3 +132,14 @@ The chapter's Qur'anic locator leads (Al-A'raf 7:180; Ar-Rahman 55:1–2; Al-Ahz
 The Hadith locator leads are Sahih al-Bukhari 2736 and Sahih Muslim 2677a, attributed in the consulted records to Abu Hurairah رضي الله عنه. The cited report texts refer to the virtue connected with Allah's ninety-nine Names; they do not themselves enumerate a complete list. The nine Names in this lesson are a selected child-level sample, not a claim that this is a complete or exclusively fixed list.
 
 No source is promoted to VERIFIED. Printed Mushaf and selected Kanz-ul-Iman edition collation, Hadith printed-edition/matn/variant/grading review, and qualified Sunni Hanafi/Ahl-e-Sunnat review remain outstanding. No scholarly approval or publication clearance is claimed.
+
+## Chapter 06 reference-scope note — 26 December 2026
+
+The chapter's Qur'anic source leads were retained: Az-Zumar 39:62; Al-Anbiya 21:33; Ar-Rahman 55:10; Al-Furqan 25:48; Abasa 80:27–29; Al-An'am 6:38; At-Tin 95:4; Ash-Shura 42:11; Al-Baqarah 2:164; Ali 'Imran 3:190–191; and Al-Ghashiyah 88:17–20. Quran.com online locators were reopened for representative passages including 39:62, 21:33, 25:48, 55:10, 6:38, 95:4, 42:11, 3:190, 2:164, 88:17–20 and 'Abasa 80:27. This is online locator/context checking only, not character-by-character comparison against the selected printed Mushaf. The chapter's easy meanings remain editorial explanations, not Kanz-ul-Iman quotations.
+
+Science-education references checked for the revised explanations:
+- NOAA, [The Water Cycle](https://www.noaa.gov/education/resource-collections/freshwater/water-cycle) — supports the simplified stages while noting the wider water system includes multiple stores and pathways such as evaporation, transpiration, condensation, precipitation, runoff and infiltration.
+- NASA, [Moonlight](https://science.nasa.gov/moon/moonlight/) — confirms that moonlight is reflected sunlight and that the Moon does not produce its own light.
+- NASA, [Facts About Earth](https://science.nasa.gov/earth/facts/) — supports the basic explanation of Earth's rotation and the day/night cycle.
+
+These science references support general educational facts; they do not establish tafsir or prove a theological claim. No Hadith is cited in Chapter 06. No Qur'anic source is promoted to VERIFIED, and no qualified tafsir/Aqeedah approval or publication clearance is claimed.
