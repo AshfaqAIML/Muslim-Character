@@ -26,6 +26,7 @@ YE-04 کا الگ child-level workspace قائم کیا گیا ہے۔ بارہ �
 - [Scope and source plan](./reviews/YE-04-SCOPE-AND-SOURCE-PLAN_v1.0.md)
 - [Source edition lock and printed-collation register](./reviews/YE-04-SOURCE-EDITION-LOCK-AND-COLLATION-REGISTER_v1.0.md)
 - [Initial editorial consistency review](./reviews/YE-04-EDITORIAL-CONSISTENCY-REVIEW_v1.0.md)
+- [Urdu line-edit and child-suitability log](./reviews/YE-04-URDU-LINE-EDIT-LOG_v1.0.md)
 - [Chapter index](./chapters/README.md)
 - [Chapter 1 — اسلام کیا ہے اور ایمان کیا ہے؟](./chapters/CHAPTER-01-WHAT-IS-ISLAM-AND-IMAN.md)
 - [Chapter 1 answer key](./chapters/answer-keys/CHAPTER-01-ANSWER-KEY.md)
@@ -79,4 +80,4 @@ YE-04 کا الگ child-level workspace قائم کیا گیا ہے۔ بارہ �
 
 ## Next production sequence
 
-All twelve chapter manuscripts, separate answer keys and original SVG teaching visuals have now been drafted. The initial cross-chapter editorial audit is recorded in [the review report](./reviews/YE-04-EDITORIAL-CONSISTENCY-REVIEW_v1.0.md). The next stage is printed-source selection and collation, qualified scholarly review, Urdu proofreading, child-suitability review, assessment pilot and reader integration. The draft set is not yet approved for publication.
+All twelve chapter manuscripts, separate answer keys and original SVG teaching visuals have now been drafted. The initial cross-chapter editorial audit is recorded in [the review report](./reviews/YE-04-EDITORIAL-CONSISTENCY-REVIEW_v1.0.md). The detailed Urdu line-edit pass has begun: Chapter 1 is complete (1/12), with its learner manuscript, separate answer key, source plan and SVG aligned. Continue with Chapter 2 in syllabus order. Exact printed-source selection and collation, qualified scholarly review, independent child-suitability review, assessment pilot and final release QA remain open. The draft set is not yet approved for publication.
