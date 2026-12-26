@@ -648,8 +648,8 @@ def section_c(cid, e):
     if obj:
         lines.append(end_sentence(obj))
     elif cid == "YE-02":
-        lines.append("Not recorded in the workspace sources for this edition; none may be invented "
-                     "here. No specification exists; see the commissioning path in Section N.")
+        lines.append("The working specification proposes child-level outcomes; these remain subject "
+                     "to curriculum-owner and qualified scholarly/educational review.")
     else:
         lines.append("Not recorded in the workspace sources for this course; none may be invented here. "
                      "The governing purpose is quoted in Section B, and the chapter-level objectives "
@@ -659,8 +659,7 @@ def section_c(cid, e):
     if out:
         lines.append(end_sentence(out))
     elif cid == "YE-02":
-        lines.append("Not separately recorded in the workspace sources for this edition; none may be "
-                     "invented here. No specification exists; see the commissioning path in Section N.")
+        lines.append("The outcomes in the working specification are proposed and are not yet approved.")
     else:
         lines.append("Not separately recorded in the workspace sources for this course; none may be "
                      "invented here. The chapter-level learning objectives in the current drafts "
@@ -679,13 +678,6 @@ def section_d(cid, e):
     lines = []
     lines.append("## D. Textbook and volume architecture\n")
     n_ch = sum(len(v["outlines"]) for v in e["volumes"])
-    if cid == "YE-02":
-        lines.append("**No book architecture exists for this edition.** No specification, manuscript, "
-                     "chapter list or answer key exists; the age-based pathways document supplies only the "
-                     "title, focus and placement. Nothing in this section may be invented; a qualified "
-                     "specification must be commissioned first (see Section N).")
-        lines.append("")
-        return "\n".join(lines)
     if is_ye:
         lines.append(f"**{cid} is a single-book pathway edition.** The book is one complete edition; "
                      "no multi-volume split is proposed or exists, so no chapter-to-volume allocation "
@@ -769,12 +761,6 @@ def section_e(cid, e):
     is_ye = cid.startswith("YE")
     lines = []
     lines.append("## E. Complete course structure\n")
-    if cid == "YE-02":
-        lines.append("No course structure exists for this edition. No specification, manuscript, chapter "
-                     "list or answer key exists; the pathways document records only the title, focus and "
-                     "placement. No structure may be invented here (see Section N).")
-        lines.append("")
-        return "\n".join(lines)
     parts = []
     if not is_ye and cid != "A02":
         parts = e["architecture"].get("parts") or []
@@ -1171,14 +1157,6 @@ def section_f(cid, e):
     is_ye = cid.startswith("YE")
     lines = []
     lines.append("## F. Complete chapter-by-chapter outline\n")
-    if cid == "YE-02":
-        lines.append("**No chapter list exists for this edition, and none may be invented.** The edition "
-                     "specification records that no specification, manuscript, chapter list or answer key "
-                     "exists; the pathways document supplies only the title, focus and placement. A future "
-                     "chapter list must be produced through the commissioning requirements recorded in "
-                     "Section N, never by invention in a planning document.")
-        lines.append("")
-        return "\n".join(lines)
     all_outlines = sorted([o for v in e["volumes"] for o in v["outlines"]], key=lambda o: o["number"])
     if cid in ("A01", "A03", "A04"):
         lines.append(f"This section consolidates all {len(all_outlines)} planned chapters in their official "
@@ -1347,11 +1325,9 @@ def section_h(cid, e):
                  "The crosswalk is unresolved (decision D-05); neither contradictory code is treated "
                  "as final here")]
     elif cid == "YE-02":
-        rows = [("YE-02", "A07 / A05", "Parent-course crosswalk (Prophetic stories)",
-                 "The parent Seerah/Prophetic-studies course is A07 in the Master Curriculum Catalogue "
-                 "and A05 in the legacy Book Catalogue",
-                 "No parent-course code has been confirmed for this edition; nothing may be asserted "
-                 "until the crosswalk is resolved")]
+        rows = [("YE-02", "A05 / A06 / A07 — D-05 open", "Parent-course crosswalk (Prophetic stories)",
+                 "The Master Curriculum Catalogue and legacy Book Catalogue contain conflicting Seerah/Prophets identities, including A05, A06 and A07 references",
+                 "Do not assign a parent-course code until the curriculum owner resolves the discrepancy")]
     if rows:
         lines.append("| This course | Other course | Shared topic | Difference in purpose | Recommended treatment |")
         lines.append("|---|---|---|---|---|")
@@ -1518,23 +1494,6 @@ def section_m(cid, e):
     is_ye = cid.startswith("YE")
     lines = []
     lines.append("## M. Production checklist (reusable, for every chapter of this course)\n")
-    if cid == "YE-02":
-        lines.append("No production is possible yet. The commissioning path recorded in the edition "
-                     "specification is:\n")
-        lines.append("1. **Commission a qualified specification** defining audience, outcomes and scope, "
-                     "derived from the parent course's architecture (Prophetic stories and lessons).")
-        lines.append("2. **Produce an original chapter outline** appropriate to the pathway age band — "
-                     "pathway editions are new books, not shortened adult manuscripts (pathway editorial "
-                     "rule).")
-        lines.append("3. **Pass the full publication gates** of the Books & Manuscript Catalogue §8 "
-                     "without exception.")
-        lines.append("4. **Replace the placeholder edition specification** with the manuscript workspace's "
-                     "own documents when commissioned; this planning document must then be regenerated.")
-        lines.append("")
-        lines.append("Until then, nothing may be written into this workspace that claims content, sources, "
-                     "review or approval that does not exist.")
-        lines.append("")
-        return "\n".join(lines)
     lines.append("Work through this checklist before, during and after drafting each chapter:\n")
     if cid in ("A01", "A03", "A04"):
         lines.append("1. **Read the exact individual chapter outline** "
@@ -1663,26 +1622,21 @@ def generate(cid, e):
     parts.append(f"# {cid} — Consolidated Chapters Outline\n")
     parts.append(f"## {c['book_title']}\n")
     if cid == "YE-02":
-        ch_line = "**Working chapters:** none — no chapter list exists (none may be invented)"
+        ch_line = f"**Working chapters:** {n_ch} across 1 edition (fresh editorial proposal — owner review pending)"
     elif is_ye:
         ch_line = f"**Working chapters:** {n_ch} across 1 edition (specification proposal — not curriculum-owner approved)"
     else:
         ch_line = f"**Planned core textbook:** {italic(c['book_title'])} (1 planned volume) · **Planned chapters:** {n_ch} across 1 volume(s)"
     parts.append(f"**{'Pathway' if is_ye else 'School'}:** {c['school']} · {ch_line}\n")
-    if cid == "YE-02":
-        ctrl_sentence = ("No chapter list exists for this edition, and none may be invented. ")
-        tail = ("This is the course-level planning reference for this edition; until a qualified "
-                "specification is commissioned (see Section N), no drafting may begin.\n")
-    else:
-        ctrl = ("the Master Curriculum Catalogue v1.0" if not is_ye else
-                "the book specification's proposed chapter table (itself an editorial proposal, not "
-                "curriculum-owner approved)")
-        ctrl_sentence = (f"Chapter titles are quoted verbatim from {ctrl} "
-                         "and are unchanged by this document. ")
-        tail = ("This is the course-level planning reference that a future writing agent must "
-                "consult, together with the course architecture, the book specification, the "
-                "individual chapter outline or current draft, the source framework and the "
-                "pending-work records, before drafting any chapter.\n")
+    ctrl = ("the Master Curriculum Catalogue v1.0" if not is_ye else
+            "the book specification's proposed chapter table (itself an editorial proposal, not "
+            "curriculum-owner approved)")
+    ctrl_sentence = (f"Chapter titles are quoted verbatim from {ctrl} "
+                     "and are unchanged by this document. ")
+    tail = ("This is the course-level planning reference that a future writing agent must "
+            "consult, together with the course architecture, the book specification, the "
+            "individual chapter outline or current draft, the source framework and the "
+            "pending-work records, before drafting any chapter.\n")
     parts.append("> **Status:** consolidated planning document — not a manuscript, not scholarly "
                  "approval, not a publication release. " + ctrl_sentence + tail)
     parts.append("---\n")
@@ -1777,7 +1731,9 @@ def audit_all(root, data):
         if cid in ("A01", "A02", "A03", "A04"):
             expected = cat[cid]["chapters"]
         elif cid == "YE-02":
-            expected = []
+            d = os.path.join(root, "courses", CFG[cid]["dir"])
+            table = ye02_spec_table(os.path.join(d, "BOOK_SPECIFICATION_AND_PROPOSED_TOC_v1.0.md"))
+            expected = [(r["n"], r["title"]) for r in table]
         else:
             d = os.path.join(root, "courses", CFG[cid]["dir"])
             table = ye_spec_table(os.path.join(d, "BOOK_SPECIFICATION_AND_PROPOSED_TOC_v1.0.md"),
@@ -1796,13 +1752,11 @@ def audit_all(root, data):
                        "Detailed content structure", "Key questions", "**Evidence and sources**",
                        "**Teaching method**", "**Assessment**", "**Visual resources**",
                        "**Chapter production requirements**", "Visual 1:", "Visual 2:"]
-        elif cid == "YE-02":
-            needles = []
         else:
             needles = ["**Chapter identity**", "**Educational purpose**",
-                        "Current chapter status", "Learning objectives", "**Evidence and sources**",
-                        "**Teaching method**", "**Assessment**", "**Visual resources**",
-                        "**Chapter production requirements**"]
+                       "Current chapter status", "Learning objectives", "**Evidence and sources**",
+                       "**Teaching method**", "**Assessment**", "**Visual resources**",
+                       "**Chapter production requirements**"]
         for n, _t in expected:
             block = re.search(rf"### Chapter {n:02d} — .*?\n(.*?)(?=\n### Chapter |\n---\n|\Z)",
                               text, re.S)
@@ -1814,13 +1768,6 @@ def audit_all(root, data):
                 if needle not in b:
                     problems.append(f"chapter {n}: '{needle}' missing")
                     break
-        if cid == "YE-02":
-            if heads:
-                problems.append("YE-02 must contain no chapter blocks")
-            if "No chapter list exists" not in text:
-                problems.append("YE-02 no-chapter-list statement missing")
-            if "Planned — no manuscript and no chapter outline exists" not in text:
-                problems.append("YE-02 planned status missing")
         report.append(f"| {cid} | {len(expected)} | {len(heads)} | 1 | "
                       + ("OK" if not problems else "; ".join(problems[:3])
                          + ("…" if len(problems) > 3 else "") + " |"))
