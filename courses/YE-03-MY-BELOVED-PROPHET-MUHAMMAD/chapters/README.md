@@ -1,6 +1,6 @@
 # YE-03 — Chapter Index
 
-**Editorial progress:** Detailed Urdu sentence-level proofreading is complete through Chapter 8 (8/12). Chapter 9 is next. All twelve chapter manuscripts retain their first-editorial-draft status pending source and scholarly review.
+**Editorial progress:** Detailed Urdu sentence-level proofreading is complete through Chapter 9 (9/12). Chapter 10 is next. All twelve chapter manuscripts retain their first-editorial-draft status pending source and scholarly review.
 
 | باب | عنوان | Manuscript | Answer key | Status |
 |---|---|---|---|---|
