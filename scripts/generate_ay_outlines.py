@@ -223,12 +223,22 @@ def count_pattern(paths, pat):
 
 
 def chapter_asset_map(dirpath):
-    """Map chapter number -> asset svg filename within a course assets dir."""
+    """Map chapter number -> one legacy SVG filename (last sorted match)."""
     out = {}
     for p in sorted(glob.glob(os.path.join(dirpath, "*.svg"))):
         m = re.search(r"CH(?:APTER-)?(\d+)", os.path.basename(p))
         if m:
             out[int(m.group(1))] = os.path.basename(p)
+    return out
+
+
+def chapter_asset_list_map(dirpath):
+    """Map chapter number -> every SVG asset filename, preserving the complete set."""
+    out = {}
+    for p in sorted(glob.glob(os.path.join(dirpath, "*.svg"))):
+        m = re.search(r"CH(?:APTER-)?(\d+)", os.path.basename(p))
+        if m:
+            out.setdefault(int(m.group(1)), []).append(os.path.basename(p))
     return out
 
 
@@ -368,7 +378,9 @@ def gather(root):
                           "preliminary source register and two SVG assets; printed-source collation, "
                           "qualified scholarly, educational, Urdu/Arabic, safeguarding and production QA open")
 
-            assets = chapter_asset_map(os.path.join(d, "assets")) if os.path.isdir(os.path.join(d, "assets")) else {}
+            assets_dir = os.path.join(d, "assets")
+            assets = chapter_asset_map(assets_dir) if os.path.isdir(assets_dir) else {}
+            asset_lists = chapter_asset_list_map(assets_dir) if os.path.isdir(assets_dir) else {}
             ms_files = (sorted([p for p in glob.glob(ms_pat)
                                 if re.match(r"CHAPTER-\d+", os.path.basename(p))],
                                key=lambda p: int(re.search(r"CHAPTER-(\d+)", os.path.basename(p)).group(1)))
@@ -394,6 +406,7 @@ def gather(root):
                     "ms_file": os.path.relpath(ms, os.path.join(root, "courses")) if ms else None,
                     "key_file": key_fmt.format(n=n) if key_fmt else None,
                     "visual": assets.get(n),
+                    "visuals": asset_lists.get(n, []),
                     "status": st,
                 })
             spec = {"book_title": CFG[cid]["book_title"],
@@ -405,8 +418,8 @@ def gather(root):
             e["manuscripts"] = len(ms_files)
             e["answer_keys"] = (len(glob.glob(os.path.join(key_dir, "CHAPTER-*-ANSWER-KEY.md")))
                                 if key_dir else 0)
-            e["source_registers"] = 0
-            e["svgs"] = len(assets)
+            e["source_registers"] = len(glob.glob(os.path.join(d, "chapters", "source-registers", "CHAPTER-*-SOURCE-REGISTER.md")))
+            e["svgs"] = len(glob.glob(os.path.join(assets_dir, "*.svg"))) if os.path.isdir(assets_dir) else 0
             data[cid] = e
             continue
 
@@ -1132,9 +1145,13 @@ def chapter_block_m2(cid, e, o, all_outlines):
     lines.append("")
     # Visuals
     lines.append("**Visual resources**\n")
-    if o.get("visual"):
+    if o.get("visuals"):
+        for visual in o["visuals"]:
+            lines.append(f"- Original visual present for this chapter: `assets/{visual}` "
+                         "(original non-depictive SVG; render and accessibility review pending).")
+    elif o.get("visual"):
         lines.append(f"- Original visual present for this chapter: `assets/{o['visual']}` (original "
-                     "non-depictive SVG; accessibility-checked). A further original visual may be added "
+                     "non-depictive SVG; render and accessibility review pending). A further original visual may be added "
                      "where it improves understanding; all visuals follow the non-depictive standard.")
     else:
         lines.append("- No visual exists yet for this chapter. Original non-depictive visuals remain to be "
