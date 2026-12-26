@@ -8,6 +8,15 @@
 - Updated the chapter outline, edited-draft index, completion record, whole-book editorial review, Qur'an/Hadith reference register and progress dashboards.
 - Online locators checked only. Printed-source collation, Kanz-ul-Iman comparison, qualified scholarly review, independent accessibility review and publication clearance remain pending.
 
+## 26 December 2026 — YE-03 Chapter 06 detailed Urdu proofreading resumed
+
+- Completed a detailed sentence-level Urdu editorial pass on **باب ششم — دعوتِ اسلام کا آغاز** for the Young Explorers 7–10 age band; retained the existing first-draft chapter structure and existing non-depictive SVG.
+- Clarified the wording around Qur'an 26:214 without adding an unsupported chronological claim; simplified the caution around different reports on the earliest believers; recast the Mount Safa narration as an indirect retelling rather than verbatim dialogue; and refined several age-level Urdu expressions.
+- Updated the separate teacher answer key to align with the revised learner manuscript and strengthened the guidance against presenting one disputed first-believer sequence as definitive.
+- Recorded the detailed proofread in the YE-03 Urdu Line-Edit Log; updated the completion record, README, consolidated chapter outline, course directory, manuscript catalogue, progress dashboard, architecture notes and outline-generator status.
+- YE-03 detailed sentence-level proofread is now **6/12**; Chapter 7 is next. All twelve chapters and separate keys remain first editorial drafts.
+- Qur'anic Arabic, Hadith locators and historical source caveats were not promoted to source-verified. Printed-edition collation, qualified Seerah/Hadith review, educational, safeguarding, assessment, accessibility and publication gates remain open. The 17 December handover remains a historical pause snapshot, not the current production status.
+
 ## 25 December 2026 — YE-01 Chapter 02 v0.2 editorial refinement
 
 - Refined **اللہ تعالیٰ ہمارے خالق ہیں** in place from its first child-level editorial draft to v0.2. The learner manuscript now makes the chapter boundary explicit (Chapter 01: knowing Allah as Rabb; Chapter 02: creation and Creator/creation distinction; Chapter 03: focused Tawhid; Chapter 06: extended natural-signs/science study), and clarifies human manufacture using child-level examples.
