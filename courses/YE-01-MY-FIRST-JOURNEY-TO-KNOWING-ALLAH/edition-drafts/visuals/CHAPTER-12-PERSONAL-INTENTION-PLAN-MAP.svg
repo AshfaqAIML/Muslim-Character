@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1080" viewBox="0 0 1600 1080" role="img" aria-labelledby="title desc">
+  <title id="title">ذاتی ارادے کو ایک چھوٹے اور قابلِ عمل منصوبے میں بدلنے کا طریقہ</title>
+  <desc id="desc">چار مرحلے دکھائے گئے ہیں: ایک بات سیکھنے کے لیے چننا، ایک چھوٹا قدم منتخب کرنا، محفوظ اور قابلِ اعتماد مدد لینا، اور بعد میں منصوبے کا جائزہ لے کر اسے بدلنا۔ نیچے واضح ہے کہ یہ قسم، مقابلہ یا نمبر لینے کا کام نہیں۔</desc>
+  <defs>
+    <style>
+      .heading{font-family:'Noto Naskh Arabic','Noto Nastaliq Urdu',sans-serif;fill:#162b43;font-size:47px;font-weight:700}
+      .sub{font-family:'Noto Naskh Arabic','Noto Nastaliq Urdu',sans-serif;fill:#42566d;font-size:24px}
+      .num{font-family:Arial,sans-serif;fill:#ffffff;font-size:27px;font-weight:700}
+      .cardhead{font-family:'Noto Naskh Arabic','Noto Nastaliq Urdu',sans-serif;fill:#18324d;font-size:30px;font-weight:700}
+      .cardtext{font-family:'Noto Naskh Arabic','Noto Nastaliq Urdu',sans-serif;fill:#38516b;font-size:23px}
+      .small{font-family:'Noto Naskh Arabic','Noto Nastaliq Urdu',sans-serif;fill:#42566d;font-size:21px}
+      .band{font-family:'Noto Naskh Arabic','Noto Nastaliq Urdu',sans-serif;fill:#ffffff;font-size:26px;font-weight:700}
+    </style>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="8" refY="6" orient="auto">
+      <path d="M0 0L12 6L0 12Z" fill="#58758e"/>
+    </marker>
+  </defs>
+  <rect width="1600" height="1080" rx="34" fill="#f4f7fa"/>
+  <path d="M0 0H1600V175H0Z" fill="#e7eff8"/>
+  <text x="800" y="85" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" class="heading">میرا چھوٹا ذاتی منصوبہ</text>
+  <text x="800" y="132" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" class="sub">ایک وقت میں ایک مناسب قدم؛ ضرورت ہو تو منصوبہ بدل سکتا ہے۔</text>
+
+  <g>
+    <rect x="1210" y="260" width="330" height="260" rx="25" fill="#ffffff" stroke="#b8cde0" stroke-width="4"/>
+    <circle cx="1492" cy="295" r="25" fill="#285477"/><text x="1492" y="304" text-anchor="middle" class="num">1</text>
+    <text x="1375" y="350" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" class="cardhead">ایک بات چنوں</text>
+    <text x="1375" y="405" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" class="cardtext">میں کیا سیکھنا چاہتا/چاہتی ہوں؟</text>
+    <text x="1375" y="455" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" class="small">مثلاً دعا یا نماز کا طریقہ</text>
+
+    <rect x="825" y="260" width="330" height="260" rx="25" fill="#ffffff" stroke="#c6dfd7" stroke-width="4"/>
+    <circle cx="1107" cy="295" r="25" fill="#357766"/><text x="1107" y="304" text-anchor="middle" class="num">2</text>
+    <text x="990" y="350" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" class="cardhead">چھوٹا قدم</text>
+    <text x="990" y="405" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" class="cardtext">ایک مناسب کوشش منتخب کروں</text>
+    <text x="990" y="455" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" class="small">مثلاً سچ بولنے کی مشق</text>
+
+    <rect x="440" y="260" width="330" height="260" rx="25" fill="#ffffff" stroke="#e2d0bf" stroke-width="4"/>
+    <circle cx="722" cy="295" r="25" fill="#875e38"/><text x="722" y="304" text-anchor="middle" class="num">3</text>
+    <text x="605" y="350" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" class="cardhead">مدد حاصل کروں</text>
+    <text x="605" y="405" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" class="cardtext">محفوظ بڑے سے پوچھوں</text>
+    <text x="605" y="455" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" class="small">والدین، سرپرست یا استاد</text>
+
+    <rect x="55" y="260" width="330" height="260" rx="25" fill="#ffffff" stroke="#c9c9e4" stroke-width="4"/>
+    <circle cx="337" cy="295" r="25" fill="#5f6490"/><text x="337" y="304" text-anchor="middle" class="num">4</text>
+    <text x="220" y="350" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" class="cardhead">جائزہ لوں</text>
+    <text x="220" y="405" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" class="cardtext">کیا اسے آسان یا بدلنا ہے؟</text>
+    <text x="220" y="455" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" class="small">نیا قدم چننا بھی ٹھیک ہے</text>
+  </g>
+  <path d="M1200 390H1170" stroke="#58758e" stroke-width="7" marker-end="url(#arrow)" fill="none"/>
+  <path d="M815 390H785" stroke="#58758e" stroke-width="7" marker-end="url(#arrow)" fill="none"/>
+  <path d="M430 390H400" stroke="#58758e" stroke-width="7" marker-end="url(#arrow)" fill="none"/>
+
+  <rect x="85" y="590" width="1430" height="68" rx="20" fill="#285477"/>
+  <text x="800" y="634" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" class="band">چھوٹے قدموں کی چند مثالیں</text>
+  <g>
+    <rect x="1080" y="700" width="435" height="120" rx="20" fill="#ffffff" stroke="#b8cde0" stroke-width="3"/>
+    <text x="1298" y="750" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" class="cardhead">علم اور عبادت</text>
+    <text x="1298" y="790" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" class="small">کسی بات کو درست طریقے سے سیکھنا</text>
+
+    <rect x="583" y="700" width="435" height="120" rx="20" fill="#ffffff" stroke="#c6dfd7" stroke-width="3"/>
+    <text x="800" y="750" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" class="cardhead">شکر اور اچھا کردار</text>
+    <text x="800" y="790" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" class="small">سچ بولنا، سننا یا مناسب مدد کرنا</text>
+
+    <rect x="85" y="700" width="435" height="120" rx="20" fill="#ffffff" stroke="#e2d0bf" stroke-width="3"/>
+    <text x="302" y="750" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" class="cardhead">سوال اور مدد</text>
+    <text x="302" y="790" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" class="small">ضرورت پر محفوظ بڑے سے بات کرنا</text>
+  </g>
+  <rect x="85" y="875" width="1430" height="130" rx="24" fill="#fff3df" stroke="#e1bd82" stroke-width="3"/>
+  <text x="800" y="925" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" class="cardhead">یاد رکھو</text>
+  <text x="800" y="970" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" class="cardtext">یہ ذاتی تعلیمی سرگرمی ہے — قسم نہیں، نذر نہیں، مقابلہ نہیں اور نمبر لینے کا کام نہیں۔</text>
+</svg>
