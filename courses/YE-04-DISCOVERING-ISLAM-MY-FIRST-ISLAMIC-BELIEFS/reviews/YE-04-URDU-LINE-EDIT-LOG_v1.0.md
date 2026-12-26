@@ -5,7 +5,7 @@
 **Primary language:** Urdu  
 **Log version:** 1.0  
 **Last updated:** 26 December 2026  
-**Status:** PASS 1 IN PROGRESS — CHAPTERS 1–3 / 12 LINE-EDITED
+**Status:** PASS 1 IN PROGRESS — CHAPTERS 1–4 / 12 LINE-EDITED
 
 ## Purpose and limits
 
@@ -19,9 +19,38 @@ A completed line-edit pass is not printed-source collation, Hadith authenticatio
 |---:|---|---|---|
 | 01 — اسلام کیا ہے اور ایمان کیا ہے؟ | Complete — 26 December 2026 | Rechecked after edits | PASS 1 COMPLETE |
 | 02 — کلمۂ شہادت: مسلمان ہونے کی گواہی | Complete — 26 December 2026 | Rechecked after edits | PASS 1 COMPLETE |
-| 03 — اللہ تعالیٰ پر ایمان | Complete — 26 December 2026 | Rechecked against the separate answer key and SVG | PASS 1 COMPLETE |\n| 04–12 | Not started | Pending | OPEN |
+| 03 — اللہ تعالیٰ پر ایمان | Complete — 26 December 2026 | Rechecked against the separate answer key and SVG | PASS 1 COMPLETE |\n| 04 — فرشتوں پر ایمان | Complete — 26 December 2026 | Rechecked against the separate answer key and SVG | PASS 1 COMPLETE |\n| 05–12 | Not started | Pending | OPEN |
 
-**Progress:** 3 / 12 chapters line-edited in pass 1 (25%).\n\n## Chapter 3 — اللہ تعالیٰ پر ایمان\n\n- Simplified sentence structure and reduced repetition while preserving the four core teaching points: Allah's oneness, Creator and Lordship, worship belonging to Allah alone, and that nothing is like Him.\n- Clarified the difference between human craftsmanship (rearranging or shaping created materials) and Allah's creation.\n- Kept Qur'anic Arabic separate from the clearly labelled child-friendly explanatory meanings; no Urdu paraphrase is presented as a Kanz-ul-Iman quotation.\n- Added a careful distinction between worship and ordinary respect or practical help from other people.\n- Strengthened the non-anthropomorphic teaching: children are not asked to imagine a form or likeness for Allah; questions should be taken respectfully to a parent or teacher.\n- Preserved and checked the relative Markdown image embed for the non-depictive course SVG.\n- Rechecked the comprehension questions, true/false items, matching exercise and four-box activity against the separate teacher answer key.\n- Printed-Mushaf and Kanz-ul-Iman collation, qualified Aqeedah review, independent child-suitability review and safeguarding approval remain open.
+**Progress:** 4 / 12 chapters line-edited in pass 1 (33.3%).\n\n## Chapter 3 — اللہ تعالیٰ پر ایمان\n\n- Simplified sentence structure and reduced repetition while preserving the four core teaching points: Allah's oneness, Creator and Lordship, worship belonging to Allah alone, and that nothing is like Him.\n- Clarified the difference between human craftsmanship (rearranging or shaping created materials) and Allah's creation.\n- Kept Qur'anic Arabic separate from the clearly labelled child-friendly explanatory meanings; no Urdu paraphrase is presented as a Kanz-ul-Iman quotation.\n- Added a careful distinction between worship and ordinary respect or practical help from other people.\n- Strengthened the non-anthropomorphic teaching: children are not asked to imagine a form or likeness for Allah; questions should be taken respectfully to a parent or teacher.\n- Preserved and checked the relative Markdown image embed for the non-depictive course SVG.\n- Rechecked the comprehension questions, true/false items, matching exercise and four-box activity against the separate teacher answer key.\n- Printed-Mushaf and Kanz-ul-Iman collation, qualified Aqeedah review, independent child-suitability review and safeguarding approval remain open.
+
+## Chapter 4 — فرشتوں پر ایمان
+
+**Manuscript:** `chapters/CHAPTER-04-BELIEF-IN-ANGELS.md`  
+**Separate key:** `chapters/answer-keys/CHAPTER-04-ANSWER-KEY.md`  
+**Visual:** `assets/YE04-CH04-BELIEF-IN-ANGELS.svg`
+
+### Changes made
+
+1. Simplified the Urdu explanations and learning outcomes for ages 7–10 while preserving the chapter's sequence and core beliefs.
+2. Kept the report that angels were created from light tied specifically to Sahih Muslim 2996; avoided adding unsupported descriptions of their form, colour, size or number.
+3. Retained Qur'an 66:6 but made the verse context clearer: its final clause describes the angels appointed over the Fire as obedient to Allah's command.
+4. Rephrased the reference to Qur'an 21:19–20 carefully as the Qur'anic description of those near Allah worshipping and glorifying Him; detailed exegetical identification is left for printed-tafsir collation.
+5. Preserved the clear distinction between Qur'an 2:97, which supports Jibril's bringing the Qur'an by Allah's permission, and Qur'an 2:98, which names Jibril and Mika'il without specifying Mika'il's particular task.
+6. Refined the explanation of Qur'an 82:10–12: the Arabic wording mentions appointed keepers and noble recorders; identifying these as recording angels is marked as a tafsir-based explanation requiring printed-tafsir verification.
+7. Kept the lesson non-depictive and added no invented angelic forms, clothing, gender, number or popular-story details.
+8. Reframed the recording of deeds as a reminder of responsibility, repentance and good conduct rather than a source of fear for children.
+9. Updated the original non-depictive SVG and preserved its relative Markdown image embed for GitHub and the website importer.
+10. Rechecked all comprehension answers, true/false statements, matching pairs and the source-matching activity against the separate teacher key.
+
+### Online locators consulted (navigation only)
+
+- Qur'an 66:6 — https://quran.com/66/6
+- Qur'an 21:19–20 — https://quran.com/21/19-20
+- Qur'an 2:97–98 — https://quran.com/2/97-98
+- Qur'an 82:10–12 — https://quran.com/82/10-12
+- Sahih Muslim 2996 — https://sunnah.com/muslim:2996
+
+These online pages are locator aids for this editorial pass. They do not close the printed-edition register or independently constitute scholarly approval.
 
 ## Chapter 1 — detailed edit record
 
@@ -93,4 +122,4 @@ These online pages are locator aids for this editorial pass. They do not close t
 
 ## Next sequence
 
-Continue the same pass with Chapter 3, then proceed in syllabus order through Chapter 12. Keep every chapter labelled as a first editorial draft until the complete review and approval evidence is recorded.
+Continue the same pass with Chapter 5, then proceed in syllabus order through Chapter 12. Keep every chapter labelled as a first editorial draft until the complete review and approval evidence is recorded.
