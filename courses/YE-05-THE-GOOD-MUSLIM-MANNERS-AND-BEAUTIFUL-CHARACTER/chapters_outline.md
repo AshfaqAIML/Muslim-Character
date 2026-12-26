@@ -1,3 +1,11 @@
+# YE-05 — Chapter 08 production record — 26 December 2026
+
+Chapter 08 — **رحم، مہربانی اور مخلوق کا خیال** — now has an Urdu-first learner manuscript, separate teacher answer key, preliminary source register and original non-depictive SVG embedded in the learner Markdown by a relative path. The chapter covers kindness to people, safe and responsible animal care, planting and protecting vegetation, avoiding waste of food and water, and keeping shared spaces safer. Quran.com online locators were checked for Al-Anbiya 21:107, An-Nahl 16:90 and Al-A'raf 7:31. Sunnah.com online locators were checked for Sahih al-Bukhari 6013 and 2989, and Sahih Muslim 2244 and 1552a. The source register distinguishes the wording and scope of each source from child-level educational examples and safeguarding instructions. All source claims remain UNVERIFIED pending printed-source collation, full Hadith review and qualified scholarly review. Independent SVG/browser/RTL/mobile/print/accessibility QA and Vercel importer testing remain pending.
+
+**Current production count:** 8/12 learner manuscripts, 8/12 separate answer keys, 8 original SVGs; Chapters 06–08 have preliminary source registers. **Next:** Chapter 09 — انصاف، برابری اور دوسروں کے حقوق. Printed-source collation, qualified scholarly review, Urdu proofreading, child-suitability, safeguarding, assessment and reader integration remain OPEN.
+
+---
+
 # YE-05 — Chapter 07 production record — 26 December 2026
 
 Chapter 07 — **دوست، پڑوسی، مہمان اور ملاقات کے آداب** — now has an Urdu-first learner manuscript, separate teacher answer key, preliminary source register and an original non-depictive SVG visual. The learner Markdown embeds the SVG by a chapter-relative path. The lesson covers fair friendship and boundaries, neighbourly kindness, host and guest conduct, permission before entering another household, household privacy and child-safety guidance. Online Quran.com locators were checked for An-Nisa 4:36 and An-Nur 24:27–28; Sunnah.com was checked for Sahih al-Bukhari 6018. Bukhari 6018 is reused for its neighbour and guest clauses after Chapter 06 introduced the same report for good speech; it is not counted as a separate report. All source claims remain UNVERIFIED pending printed-source collation, full Hadith review and qualified scholarly review. The SVG is committed and linked; independent browser/RTL/mobile/print/accessibility QA and the Vercel importer test remain pending.
@@ -733,61 +741,96 @@ The separate answer key provides model answers and acceptable alternatives for a
 
 - Working chapter number: 8 (the sequence is the book specification's editorial proposal, not curriculum-owner approved).
 - Working chapter title: "رحم، مہربانی اور مخلوق کا خیال" (verbatim from the specification's proposed chapter table).
-- Current draft: none yet (planned; see the status line below).
-- Separate answer key: none yet (produced with the manuscript).
+- Learner manuscript: `chapters/CHAPTER-08-MERCY-KINDNESS-CARE-FOR-CREATION.md`.
+- Separate answer key: `chapters/answer-keys/CHAPTER-08-ANSWER-KEY.md`.
+- Preliminary source register: `reviews/CHAPTER-08-SOURCE-REGISTER.md`.
+- Original visual: `assets/YE05-CH08-MERCY-CARE-CREATION.svg`.
 - Edition assignment: single-book edition — *The Good Muslim: Manners and Beautiful Character (Urdu working title: اچھا مسلمان: اخلاق اور بہترین آداب)*.
 - Target learner: 7–10 years.
-- Current chapter status: Planned — no manuscript yet (see the proposed chapter sequence in the book specification).
+- Current chapter status: First Urdu-first editorial draft, separate answer key, preliminary source register and original SVG created; all remain subject to source, educational, language, safeguarding and scholarly review.
 
 **Educational purpose**
 
-Kindness to people, animals and the environment. (verbatim from the specification's proposed chapter table).
-Follows Chapter 7 ("دوست، پڑوسی، مہمان اور ملاقات کے آداب"); prepares the ground for Chapter 9 ("انصاف، برابری اور دوسروں کے حقوق").
-Why it belongs here: the chapter carries the book's purpose at its own level within the parent discipline (B01 — Akhlaq; B02 — Adab (child-level pathway edition; the completion record requires the final parent-course crosswalk to be confirmed)).
+Kindness to people, animals and the environment (verbatim from the specification's proposed chapter table). Follows Chapter 7 ("دوست، پڑوسی، مہمان اور ملاقات کے آداب"); prepares the ground for Chapter 9 ("انصاف، برابری اور دوسروں کے حقوق"). Preserve the boundaries: Chapter 7 carries specific friendship/visiting etiquette; Chapter 8 teaches mercy and safe care; Chapter 9 carries the deeper treatment of justice and rights.
 
-**Learning objectives**
+**Learning objectives (as implemented in the current draft)**
 
-No learning objectives are recorded yet for this chapter in the workspace sources; the specification's standard chapter structure requires them when the chapter is drafted. None may be invented here.
+- رحم اور مہربانی کا آسان مطلب بیان کر سکیں گے۔
+- لوگوں کے ساتھ نرمی اور مدد کی روزمرہ مثالیں دے سکیں گے۔
+- جانوروں کے ساتھ ذمہ دارانہ اور محفوظ برتاؤ کے اصول سمجھ سکیں گے۔
+- پودوں اور درختوں کی دیکھ بھال کی مثالیں بتا سکیں گے۔
+- پانی اور خوراک کو ضائع ہونے سے بچانے کے طریقے پہچان سکیں گے۔
+- خطرے کی صورت میں خود کارروائی کرنے کے بجائے محفوظ بڑے سے مدد لینے کی اہمیت سمجھ سکیں گے۔
 
-**Content structure**
+**Content structure (as implemented in the current draft)**
 
-No chapter content structure exists yet for this chapter; it must be developed under the specification's standard chapter structure when the chapter is drafted. Nothing may be invented here.
+- رحم کیا ہے؟
+- قرآن مجید کی رہنمائی — رحمت کا پیغام
+- لوگوں کے ساتھ مہربانی
+- چھوٹی مدد بھی مہربانی ہے
+- جانوروں کے ساتھ نرمی اور ذمہ داری
+- جانوروں کا خیال کیسے رکھیں؟
+- رسول اللہ ﷺ کی تعلیم — جانور پر رحم
+- پودوں اور درختوں کی دیکھ بھال
+- پانی، خوراک اور نعمتوں کا خیال
+- راستے اور مشترکہ جگہوں کو محفوظ رکھنا
+- دلوں میں رحم، عمل میں حفاظت
+- بصری خاکہ — مخلوق کے ساتھ مہربانی
+- اپنی سمجھ جانچیں
+- سرگرمی — مہربانی کی چار سمتیں
+- چھوٹا سا عملی قدم
+- اہم الفاظ
+- اس باب کا خلاصہ
+- حوالہ جات اور مزید مطالعہ
 
-**Key questions**
+**Key questions (as implemented in the learner manuscript)**
 
-No separate planning-level key-question list is recorded for this chapter in the workspace sources. The current draft's own comprehension questions (with the separate teacher answer key) govern assessment; new key questions may be developed only when the chapter is formally commissioned or reviewed — they may not be invented here.
+- رحم اور مہربانی کا کیا مطلب ہے؟
+- سورۃ الأنبیاء 21:107 سے رحمت کے بارے میں کیا سبق ملتا ہے؟
+- جانوروں کے ساتھ محفوظ مہربانی کی مثالیں کیا ہیں؟
+- صحیح مسلم 2244 کی پیاسے کتے والی روایت سے کیا سیکھتے ہیں؟
+- پودوں اور درختوں کی دیکھ بھال سے دوسروں کو کیا فائدہ ہو سکتا ہے؟
+- پانی اور خوراک کا ضیاع کیسے روکا جا سکتا ہے؟
+- راستے میں شیشہ یا سوئی دیکھیں تو بچے کو کیا کرنا چاہیے؟
 
 **Evidence and sources**
 
-- Qur'anic anchors (course-level leads, not verified chapter citations): Primary Qur'anic references expected across the book (specification): Qur'an 16:90; 17:23–24; 24:27–28; 31:18–19; 33:21; 49:11–13; 68:4. Individual reports must be checked separately for wording, reference, context and grading where relevant.
-- Hadith source areas (course-level leads): Hadith selection will draw from established collections such as Sahih al-Bukhari, Sahih Muslim, Riyad al-Salihin and Al-Adab al-Mufrad (specification); individual reports must be checked separately for wording, reference, context and grading where relevant.
-- Classical and academic leads: The initial course mapping draws on the Master Curriculum Catalogue's B01 and B02 outlines; no book-level scholar list is defined for this child edition. The child edition must not present itself as a completed or approved adult Akhlaq or Adab textbook.
-- These are **source leads, not verified citations**. Before any quotation: select the exact passage, verify against the chosen printed Mushaf and Urdu translation (for the Qur'an), record collection, book/chapter, number, wording and grading (for Hadith), and register the item with an honest evidence-status label. No quotation, hadith number, grading, edition or page reference may be supplied from memory or invented.
+- Qur'an 21:107 — the Messenger ﷺ was sent as a mercy to the worlds.
+- Qur'an 16:90 — Allah commands justice and ihsan.
+- Qur'an 7:31 — eat and drink but avoid waste; classroom resource-saving examples are presented as child-level applications, not as an exhaustive environmental ruling.
+- Sahih al-Bukhari 6013 — showing mercy to others.
+- Sahih Muslim 2244 — the report of a person giving water to a thirsty dog.
+- Sahih Muslim 1552a — planting/cultivating and the benefit received by people, birds and animals.
+- Sahih al-Bukhari 2989 — removing a harmful object from the road as charity; child safety guidance not to touch hazardous objects is clearly identified as safeguarding advice.
+- The preliminary source register records online locators and all evidence states as UNVERIFIED. It does not claim printed-edition collation, grading confirmation or scholarly verification.
+- Do not add animal speech, unsourced stories, or detailed fiqh/environmental rulings. Practical classroom examples and safeguarding advice are not presented as direct revealed wording.
 
 **Teaching method**
 
-- Teach through the current draft's own sequence: introduce the question, define terms in simple Urdu, explain with the recorded evidence and context, apply through everyday examples, clarify misunderstandings, summarise and assess.
-- Examples must suit the target learner (7–10 years); use realistic home, school and community scenarios and label any fictional scenario as a composite teaching example.
-- The chapter's own activity (in the draft) is the applied activity; where it involves personal reflection it remains optional and private.
-- Reflection prompts must invite thought, never shame.
+- Connect mercy to observable, age-appropriate actions with people, animals, plants and shared resources.
+- Use simple fictional situations; do not request disclosure of a child's private family or resource circumstances.
+- Teach safe animal care without encouraging children to approach unfamiliar, wild, injured or frightened animals.
+- Teach planting and gardening only with adult guidance and appropriate species/location.
+- Teach avoidance of waste in food and drink; present other resource habits as educational applications.
+- Distinguish religious evidence, child-friendly explanatory meanings and contemporary safeguarding advice.
 
 **Assessment**
 
-- Knowledge, understanding and application questions come from the current draft's own comprehension questions and the separate teacher answer key; acceptable alternatives are recorded there.
-- One optional reflection prompt connecting the chapter to the learner's life (private; never graded for sincerity).
-- Weightings follow the Master Curriculum Catalogue Part XII recommended model, adjusted for the learner's age by the educational reviewer; do not invent new weightings. A learner's sincerity or spiritual worth is never assessed numerically.
+The separate answer key provides model answers and acceptable alternatives. Assess understanding and safe application only. Do not score a child's sincerity, piety, resources, access to animals/gardens or private reflection.
 
 **Visual resources**
 
-- No visual exists yet for this chapter. Original non-depictive visuals remain to be commissioned per the standard (non-depictive of Allah, the Prophets, angels or the unseen; original or properly licensed; accessibility-checked with Urdu labels and alt-text).
+- Original visual: `assets/YE05-CH08-MERCY-CARE-CREATION.svg`; embedded in the learner Markdown with `../assets/YE05-CH08-MERCY-CARE-CREATION.svg`.
+- The SVG has a title and description, avoids depictions of Prophets, angels and unseen beings, and summarises people, animals, plants and resource care. Independent browser, Urdu/RTL, mobile, print and accessibility review remains pending.
 
 **Chapter production requirements**
 
-- Urdu-first chapter manuscript (Arabic only for verified revealed texts, with the Urdu translation underneath; English sparingly and explained at first use).
-- Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
-- Chapter references registered with honest evidence-status labels (`UNVERIFIED` until checked); printed-source collation before any quotation.
-- Cross-references to preserve: parent-course alignment (B01 — Akhlaq; B02 — Adab (child-level pathway edition; the completion record requires the final parent-course crosswalk to be confirmed)); Young Explorers neighbours per the specification's relationship table.
-- Current production state: Planned — no manuscript yet (see the proposed chapter sequence in the book specification).
+- Urdu-first learner manuscript with selected Arabic excerpts and child-friendly Urdu explanatory meanings underneath.
+- Separate teacher answer key and preliminary claim-to-source register.
+- Original non-depictive SVG embedded in the learner Markdown with a relative path.
+- Keep all source claims UNVERIFIED until printed-source collation and qualified review are evidenced.
+- Preserve child-safety: no handling of unfamiliar animals or hazardous objects; seek help from a safe adult.
+- Current production state: first editorial draft and working files created; all review gates remain open.
 
 ---
 
