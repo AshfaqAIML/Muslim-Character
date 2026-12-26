@@ -1,3 +1,13 @@
+# YE-01 — Chapter 03 v0.2 editorial refinement — 26 December 2026
+
+Chapter 03 — **اللہ تعالیٰ ایک ہیں** — has been refined in place. The Urdu-first learner manuscript and separate answer key are aligned. The revision sharpens the boundary with Chapters 02 and 04, consolidates the distinction between worship and ordinary human help, limits the Ibrahim عليه السلام narrative to the cited Qur'anic passage, and records the textual difference between the Bukhari 2856 and Muslim 30a versions of the Mu'adh report. Personal reflection is optional/private and not graded.
+
+Two original non-depictive SVGs are embedded: a Tawhid concept map and a worship-versus-daily-help comparison. Both were XML-parsed, rendered at 1600 × 1100 with Inkscape and visually inspected. Independent Urdu/RTL, screen-reader, educational and accessibility review remains pending.
+
+Online locators for Qur'an 2:163, 21:22, 21:51–67, 112:1–4 and 1:5, and Bukhari 2856 / Muslim 30a were checked. Printed Mushaf and Kanz-ul-Iman collation, Hadith matn/edition/variant/grading review, qualified Aqeedah/Tafsir/Hadith review and final age-level review remain outstanding. No source is marked VERIFIED, no scholarly approval is claimed and publication remains on HOLD.
+
+---
+
 # E06 — Chapter 10 source, scholarly and production work
 
 **Financial Accountability and Public Resources — مالی جواب دہی اور عوامی وسائل** now has an initial seven-file Urdu-first working package in the proposed E06 Volume I workspace. The learner manuscript embeds the Treasury Categories Chart and Governance Audit Checklist; separate instructor key, preliminary source register, README and pending-work checklist are present.
