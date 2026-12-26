@@ -1,3 +1,11 @@
+# YE-05 — Chapter 07 production record — 26 December 2026
+
+Chapter 07 — **دوست، پڑوسی، مہمان اور ملاقات کے آداب** — has an Urdu-first learner manuscript, separate teacher answer key, preliminary source register and original non-depictive SVG embedded in the learner Markdown by a relative path. The chapter covers fair friendship and boundaries, neighbourly kindness, host and guest conduct, permission before entering another household, household privacy and child-safety guidance. Online Quran.com locators were checked for An-Nisa 4:36 and An-Nur 24:27–28; Sunnah.com was checked for Sahih al-Bukhari 6018. Bukhari 6018 is reused for its neighbour and guest clauses after Chapter 06 introduced the same report for good speech; it is not a separate report or incident. All source claims remain UNVERIFIED pending printed-source collation, full Hadith review and qualified scholarly review. Independent SVG/browser/RTL/mobile/print/accessibility QA and Vercel importer testing remain pending.
+
+**Current production count:** 7/12 learner manuscripts, 7/12 separate answer keys, 7 original SVGs; Chapters 06 and 07 have preliminary source registers. **Next:** Chapter 08 — رحم، مہربانی اور مخلوق کا خیال. Printed-source collation, qualified scholarly review, Urdu proofreading, child-suitability, safeguarding, assessment and reader integration remain OPEN.
+
+---
+
 # YE-05 — Chapter 06 production record — 26 December 2026
 
 ## Chapter 06 production record — 26 December 2026
