@@ -499,3 +499,39 @@ Question 2 was narrowed to match the mosque paragraph. Teacher guidance now expl
 - Printed-edition collation, Arabic/translation comparison against the selected physical editions, qualified Seerah/Hadith assessment, educational review, safeguarding and publication approval remain open. This is not scholarly approval or publication clearance.
 
 **Proofread status: CHAPTER 10 — DETAILED LANGUAGE PASS COMPLETE. Detailed Urdu proofreading: 10/12. Chapter 11 is next.**
+
+
+## Chapter 11 — شمائلِ نبوی ﷺ: رحمت، عبادت اور بہترین اخلاق — detailed sentence-level proofread (26 December 2026)
+
+**Files:**
+- `chapters/CHAPTER-11-SHAMAIL-MERCY-WORSHIP-AND-CHARACTER.md`
+- `chapters/answer-keys/CHAPTER-11-ANSWER-KEY.md`
+
+### Detailed editorial changes
+
+1. Preserved Qur'an 68:4 and 21:107 as the chapter's principal Qur'anic anchors and brought Qur'an 33:21 into the learner text as a clear general principle: the Messenger ﷺ is an excellent example for believers. The verse is not treated as a report of a specific incident.
+2. Checked the attribution in Sahih Muslim 746a. The statement “his character was the Qur'an” is Aisha's answer to Sa'd ibn Hisham within a longer report that also discusses night prayer. The manuscript's teacher note retains that context and does not present the narration as a complete catalogue of the Prophet's ﷺ characteristics.
+3. Checked Bukhari 5997: it directly records the Prophet ﷺ kissing al-Hasan ibn ʿAli and the statement about mercy. The lesson keeps the child-level moral application and does not invent dialogue beyond the narration.
+4. Checked Bukhari 676: ʿA'isha's account says that he served his family at home and went out for prayer when prayer time came. The Urdu now avoids implying that the narration specifies a detailed list of household tasks.
+5. Checked Bukhari 6038: Anas reports ten years of service and that the Prophet ﷺ did not say “uff” or blame him with “why did you do / not do” wording. Removed an added intensifier before “uff” so the sentence follows the narration more closely.
+6. Refined the Muslim 2328a presentation so the exception connected with striving/fighting in Allah's cause is explicitly distinguished rather than casually folded into a sentence that might be misunderstood as an exception involving the treatment of a woman or servant. The teacher key retains the warning that this is not a full treatment of war or fiqh.
+7. Checked Bukhari 3554: Ibn ʿAbbas reports the Prophet's ﷺ general generosity, its increase in Ramadan, and Gabriel's nightly Qur'an review. The chapter avoids replacing the report's wording with a different Bukhari locator.
+8. Checked Bukhari 1130: the report concerns night prayer, the swelling of the feet/legs and the answer about being a grateful servant. The manuscript retains this as an example of worship and gratitude, not a rule requiring children to imitate the physical intensity.
+9. Narrowed the Bukhari 3445 heading and explanation. The narration is specifically about avoiding excessive praise and affirming the Prophet's ﷺ servanthood and messengership; it is not a report about simplicity. The text now separates that direct meaning from the general moral lesson of humility.
+10. Checked Bukhari 6018: the single narration joins the duties not to harm one's neighbour, to honour a guest and to say good or remain silent. The chapter retains these as three related teachings and does not imply they come from separate narrations.
+11. Checked Tirmidhi 1942: the report says Gabriel repeatedly advised the Prophet ﷺ about the neighbour; al-Tirmidhi's own wording grades it Hasan Sahih. The child text reports the meaning and the teacher note accurately identifies the grading as an online locator note pending printed-edition collation.
+12. Tightened the “weak and needy” section so it is presented as a child-level practical application of the chapter's mercy teachings, not as an unreferenced verbatim statement or a distinct historical episode.
+13. Improved Urdu flow, age-level clarity, and the distinction between quoted Qur'anic Arabic, child-friendly meaning, Hadith paraphrase and editorial application. No verbatim Kanz-ul-Iman translation or new historical event was introduced.
+
+### Answer-key alignment
+
+The answer key was aligned with the narrowed Bukhari 3445 scope, the clarified Muslim 2328a exception and the addition of Qur'an 33:21 to the learner text. All ten comprehension questions, nine true/false statements, the weekly activity and teacher notes were checked against the revised manuscript. The answer key remains separate from the learner manuscript.
+
+### Visual and source controls
+
+- The existing non-depictive SVG remains embedded using its chapter-relative path. Its accessible description now accurately names the four illustrated themes: mercy, family care, generosity and worship/gratitude; it does not claim to illustrate neighbourly conduct as an additional panel.
+- Online Qur'an locators were checked for Al-Qalam 68:4, Al-Anbiya 21:107 and Al-Ahzab 33:21.
+- Online Hadith locators were checked for Muslim 746a and 2328a; Bukhari 5997, 676, 6038, 3554, 1130, 3445 and 6018; and Jamiʿ at-Tirmidhi 1942.
+- Printed Mushaf/Hadith editions, exact Arabic/Urdu collation, full scholarly source assessment, child-pedagogy/safeguarding review and publication approval remain open. This is not scholarly approval or publication clearance.
+
+**Proofread status: CHAPTER 11 — DETAILED LANGUAGE PASS COMPLETE. Detailed Urdu proofreading: 11/12. Chapter 12 is next.**
