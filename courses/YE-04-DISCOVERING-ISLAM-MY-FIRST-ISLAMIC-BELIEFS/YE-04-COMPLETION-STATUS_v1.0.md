@@ -63,6 +63,7 @@
 | Chapter 12 manuscript | FIRST EDITORIAL DRAFT — URDU LINE-EDIT PASS 1 COMPLETE | chapters/CHAPTER-12-IMAN-REVISION-LEARNING-PLAN.md |
 | Chapter 12 separate answer key | UPDATED — ALIGNED TO 16-QUESTION ASSESSMENT AND TEACHER NOTES | chapters/answer-keys/CHAPTER-12-ANSWER-KEY.md |
 | Chapter 12 visual | CREATED — ORIGINAL SVG; EMBEDDED IN LEARNER MARKDOWN | assets/YE04-CH12-IMAN-REVISION-AND-FIVE-PILLARS.svg |
+| Chapter 12 Urdu line-edit pass 1 | COMPLETE — 26 December 2026 | reviews/YE-04-URDU-LINE-EDIT-LOG_v1.0.md; learner manuscript, answer key, source note and embedded SVG aligned |
 | Visual asset register | CREATED | assets/README.md (original SVG visual credits and non-depictive policy) |
 | Full 12-chapter first-draft set | COMPLETE | All manuscripts, answer keys and original SVGs created; editorial review pending |
 | Initial cross-chapter editorial consistency audit | PHASE 1 COMPLETE — FOLLOW-UP OPEN | reviews/YE-04-EDITORIAL-CONSISTENCY-REVIEW_v1.0.md |
@@ -74,7 +75,7 @@
 | Urdu line-edit pass 1 | COMPLETE — Chapters 1–12 / 12 (100%) | [Urdu line-edit log](./reviews/YE-04-URDU-LINE-EDIT-LOG_v1.0.md); all 12 learner manuscripts, separate keys and visuals aligned |
 | Independent child-suitability review | NOT STARTED | Requires a separate review after editorial line-edit; not implied by this first pass |
 | Assessment and safeguarding review | NOT STARTED | Required before final release |
-| Digital reader integration | COMPLETE — CAT-04; all 12 chapters seeded as clearly labelled DRAFTs | `../../website/prisma/seed-data/ye04-book.ts`; `../../website/scripts/extract-ye04-book-seed.py`; reader routes `/library/ye-04` and `/read/ye-04/<chapter-slug>`. All 12 learner manuscripts embed their chapter SVG image blocks using relative Markdown paths; Chapter 12's image embed is `../assets/YE04-CH12-IMAN-REVISION-AND-FIVE-PILLARS.svg`. |
+| Digital reader integration | CAT-04 BASELINE COMPLETE; CHAPTER 12 IMAGE-IMPORT REVERIFICATION PENDING RUN #27 | `../../website/prisma/seed-data/ye04-book.ts`; `../../website/scripts/extract-ye04-book-seed.py`; reader routes `/library/ye-04` and `/read/ye-04/<chapter-slug>`. All 12 source manuscripts now embed their chapter SVGs with relative paths, including Chapter 12 at `../assets/YE04-CH12-IMAN-REVISION-AND-FIVE-PILLARS.svg`; the current reader-sync workflow is verifying the regenerated Chapter 12 seed/image import. |
 | Dedicated YE-04 reader-sync CI workflow | RUN #26 COMPLETED SUCCESSFULLY — 26 December 2026 | [Workflow file](../../.github/workflows/sync-ye04-reader.yml) · [GitHub Actions run #26](https://github.com/AshfaqAIML/Muslim-Character/actions/runs/51943864629). All workflow steps passed: seed regeneration, validation of all YE-04 seed blocks, lint, temporary PostgreSQL build/migrate/seed, type-check, production-reader startup, database sync, chapter-route and image verification, planned-catalogue validation and regenerated seed commit. This verifies the previous Chapter 11 learner/SVG state. The Chapter 12 learner manuscript update triggers the next reader-sync run; its result must be checked separately. CI uses temporary PostgreSQL; production deployment is not verified. |
 
 ## Content count
