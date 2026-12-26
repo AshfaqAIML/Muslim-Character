@@ -49,7 +49,7 @@
 | Chapter 11 manuscript | FIRST EDITORIAL DRAFT | chapters/CHAPTER-11-ANGER-FORGIVENESS-AND-REPAIR.md |
 | Chapter 11 separate answer key | FIRST DRAFT | chapters/answer-keys/CHAPTER-11-ANSWER-KEY.md |
 | Chapter 11 preliminary source register | CREATED — UNVERIFIED | reviews/CHAPTER-11-SOURCE-REGISTER.md |
-| Chapter 11 visual | CREATED — ORIGINAL SVG | assets/YE05-CH11-ANGER-FORGIVENESS-REPAIR.svg |
+| Chapter 11 visual | CREATED — ORIGINAL SVG | assets/YE05-CH11-ANGER-FORGIVENESS-REPAIR.svg |\n| Chapter 12 manuscript | FIRST EDITORIAL DRAFT | chapters/CHAPTER-12-DAILY-MANNERS-ONLINE-ETHICS-PRACTICAL-PLAN.md |\n| Chapter 12 separate answer key | FIRST DRAFT | chapters/answer-keys/CHAPTER-12-ANSWER-KEY.md |\n| Chapter 12 preliminary source register | CREATED — UNVERIFIED | reviews/CHAPTER-12-SOURCE-REGISTER.md |\n| Chapter 12 visual | CREATED — ORIGINAL SVG | assets/YE05-CH12-DAILY-MANNERS-ONLINE-ETHICS-PLAN.svg |
 | Chapter 1 visual | CREATED — ORIGINAL SVG | assets/YE05-CH01-AKHLAQ-AND-ADAB.svg |
 | Chapter 2 visual | CREATED — ORIGINAL SVG | assets/YE05-CH02-PROPHET-EXCELLENT-CHARACTER.svg |
 | Chapter 3 visual | CREATED — ORIGINAL SVG | assets/YE05-CH03-TRUTHFULNESS-PROMISES-TRUST.svg |
@@ -67,7 +67,7 @@
 
 ## Content count
 
-**11 / 12** chapter manuscripts drafted; **11 / 12** separate answer keys present; **11** original non-depictive SVG visuals created. Chapters 6–11 have preliminary source registers. One chapter remains planned.
+**12 / 12** chapter manuscripts drafted; **12 / 12** separate answer keys present; **12** original non-depictive SVG visuals created. Chapters 6–12 have preliminary source registers. All chapter first drafts are complete; review and publication gates remain open.
 
 ## Next production sequence
 
@@ -86,4 +86,4 @@
 - [ ] Obtain qualified scholarly review.
 - [ ] Complete Urdu proofreading and child-suitability review.
 - [ ] Complete answer-key, assessment and safeguarding checks.
-- [ ] Define and verify digital reader integration.
+- [ ] Define and verify digital reader integration\n- [ ] Complete all twelve source registers and claim-to-source mapping.
