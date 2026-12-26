@@ -42,7 +42,14 @@ function main() {
   const images = ye04Book.chapters.flatMap((c) =>
     c.blocks.filter((b) => b.type === "image"),
   );
-  check("11 embedded image blocks (chapter 12 has none in the manuscript)", images.length === 11, `${images.length}`);
+  check(
+    "12 embedded image blocks (one in every chapter)",
+    images.length === 12 &&
+      ye04Book.chapters.every((chapter) =>
+        chapter.blocks.some((block) => block.type === "image"),
+      ),
+    `${images.length}`,
+  );
   check(
     "image URLs are https raw-github or wikimedia",
     images.every((b) => {
