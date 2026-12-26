@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+<title id="title">دوست، پڑوسی، مہمان اور ملاقات کے آداب</title>
+<desc id="desc">چار حصوں پر مشتمل تعلیمی خاکہ: دوست کے ساتھ انصاف اور تعاون، پڑوسی کے ساتھ بھلائی، مہمان کی عزت، اور گھر میں داخل ہونے سے پہلے اجازت اور نجی جگہ کا احترام۔ نیچے بچوں کی حفاظت کا یاددہانی پیغام ہے۔</desc>
+<defs>
+  <style>
+    .urdu{font-family:"Noto Nastaliq Urdu","Noto Naskh Arabic","Arial",serif;direction:rtl;unicode-bidi:plaintext}
+    .head{font-size:34px;font-weight:700;fill:#ffffff}
+    .sub{font-size:21px;fill:#dbeafe}
+    .cardhead{font-size:31px;font-weight:700;fill:#17324d}
+    .body{font-size:23px;fill:#25384b}
+    .small{font-size:20px;fill:#334b60}
+  </style>
+</defs>
+<rect width="1200" height="820" rx="32" fill="#f2f6fa"/>
+<rect x="28" y="28" width="1144" height="142" rx="26" fill="#17324d"/>
+<text x="600" y="91" text-anchor="middle" class="urdu head">اچھے تعلقات، اچھے آداب</text>
+<text x="600" y="132" text-anchor="middle" class="urdu sub">دوستی • پڑوسی • مہمان نوازی • ملاقات</text>
+
+<!-- Friendship card -->
+<rect x="55" y="205" width="530" height="235" rx="24" fill="#e2f1ef" stroke="#9fcac4" stroke-width="2"/>
+<circle cx="147" cy="287" r="27" fill="#287c76"/>
+<circle cx="206" cy="287" r="27" fill="#4e9d94"/>
+<path d="M105 366 Q109 319 147 319 Q184 319 188 366 Z" fill="#287c76"/>
+<path d="M166 366 Q170 319 206 319 Q244 319 248 366 Z" fill="#4e9d94"/>
+<path d="M147 305 Q176 329 206 305" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round"/>
+<text x="405" y="275" text-anchor="middle" class="urdu cardhead">اچھا دوست</text>
+<text x="405" y="325" text-anchor="middle" class="urdu body">انصاف اور تعاون</text>
+<text x="405" y="366" text-anchor="middle" class="urdu body">سب کو موقع دو</text>
+<text x="405" y="405" text-anchor="middle" class="urdu small">غلط کام پر مجبور نہ کرو</text>
+
+<!-- Neighbour card -->
+<rect x="615" y="205" width="530" height="235" rx="24" fill="#e8edf9" stroke="#b4c2e2" stroke-width="2"/>
+<path d="M665 303 L744 245 L823 303 V375 H665 Z" fill="#5576b7"/>
+<rect x="696" y="319" width="34" height="56" rx="4" fill="#ffffff"/>
+<rect x="756" y="319" width="42" height="35" rx="4" fill="#dbeafe"/>
+<path d="M824 304 L854 284 L884 304 V375 H824 Z" fill="#7893c8"/>
+<text x="1000" y="275" text-anchor="middle" class="urdu cardhead">اچھا پڑوسی</text>
+<text x="1000" y="325" text-anchor="middle" class="urdu body">بھلائی اور خیال</text>
+<text x="1000" y="366" text-anchor="middle" class="urdu body">شور اور تکلیف سے بچو</text>
+<text x="1000" y="405" text-anchor="middle" class="urdu small">نجی جگہ کا احترام کرو</text>
+
+<!-- Guest card -->
+<rect x="55" y="465" width="530" height="235" rx="24" fill="#fff1dc" stroke="#e7c58e" stroke-width="2"/>
+<path d="M111 570 Q175 630 239 570 L226 610 Q175 654 124 610 Z" fill="#c88736"/>
+<path d="M122 565 Q175 535 228 565" fill="none" stroke="#8d5c24" stroke-width="7" stroke-linecap="round"/>
+<path d="M175 535 C148 511 163 493 181 507 C198 489 218 510 188 535" fill="#dd9c48"/>
+<text x="410" y="535" text-anchor="middle" class="urdu cardhead">مہمان کی عزت</text>
+<text x="410" y="585" text-anchor="middle" class="urdu body">سادہ خوش اخلاقی</text>
+<text x="410" y="626" text-anchor="middle" class="urdu body">میزبان کا شکریہ</text>
+<text x="410" y="665" text-anchor="middle" class="urdu small">چیز لینے سے پہلے پوچھو</text>
+
+<!-- Visiting card -->
+<rect x="615" y="465" width="530" height="235" rx="24" fill="#f4e8f5" stroke="#d4b5d9" stroke-width="2"/>
+<rect x="675" y="525" width="145" height="145" rx="7" fill="#79528c"/>
+<rect x="697" y="550" width="98" height="120" rx="5" fill="#f9f2fb"/>
+<circle cx="776" cy="610" r="6" fill="#79528c"/>
+<path d="M661 531 L747 478 L834 531" fill="none" stroke="#79528c" stroke-width="13" stroke-linejoin="round"/>
+<path d="M842 590 Q873 590 873 621" fill="none" stroke="#79528c" stroke-width="6" stroke-linecap="round"/>
+<circle cx="873" cy="624" r="9" fill="#79528c"/>
+<text x="1000" y="535" text-anchor="middle" class="urdu cardhead">ملاقات کے آداب</text>
+<text x="1000" y="585" text-anchor="middle" class="urdu body">پہلے اجازت لو</text>
+<text x="1000" y="626" text-anchor="middle" class="urdu body">جواب کا انتظار کرو</text>
+<text x="1000" y="665" text-anchor="middle" class="urdu small">کہیں تو واپس آ جاؤ</text>
+
+<rect x="55" y="730" width="1090" height="62" rx="18" fill="#17324d"/>
+<text x="600" y="770" text-anchor="middle" class="urdu" font-size="25" font-weight="700" fill="#ffffff">ادب کے ساتھ اپنی حفاظت بھی ضروری ہے — پریشانی ہو تو محفوظ بڑے کو بتاؤ</text>
+</svg>
