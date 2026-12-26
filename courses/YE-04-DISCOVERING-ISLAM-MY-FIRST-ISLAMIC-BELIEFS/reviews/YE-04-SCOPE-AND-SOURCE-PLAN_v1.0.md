@@ -91,19 +91,19 @@ These are online locators only. Exact Arabic, selected printed Mushaf, Kanz-ul-I
 
 ## Primary locators for Chapter 5
 
-1. **Qur'an 2:285** — names belief in Allah, angels, Books and Messengers among the believers' articles of faith. Online locator: [Qur'an 2:285](https://quran.com/2/285).
-2. **Qur'an 3:3** — states that Allah revealed the Book to Muhammad ﷺ in truth, confirming what came before it, and revealed the Torah and Gospel. Online locator: [Qur'an 3:3](https://quran.com/3/3).
-3. **Qur'an 5:44** — states that Allah revealed the Torah containing guidance and light. Online locator: [Qur'an 5:44](https://quran.com/5/44).
-4. **Qur'an 17:55** — states that Allah gave Dawud the Zabur. Online locator: [Qur'an 17:55](https://quran.com/17/55).
-5. **Qur'an 5:46** — states that Allah gave Isa ibn Maryam the Injil, in which was guidance and light. Online locator: [Qur'an 5:46](https://quran.com/5/46).
-6. **Qur'an 5:48** — describes the Qur'an as confirming earlier Scripture and as a criterion/guardian over it. Online locator: [Qur'an 5:48](https://quran.com/5/48).
-7. **Qur'an 33:40** — identifies Muhammad ﷺ as Khatam al-Nabiyyin. In the chapter's introductory framing, the Qur'an was revealed to the final Prophet and is the final revealed Book. Online locator: [Qur'an 33:40](https://quran.com/33/40).
-8. **Qur'an 87:18–19** — refers to the earlier suhuf and names the suhuf of Ibrahim and Musa. Online locator: [Qur'an 87:18–19](https://quran.com/87/18-19).
-9. **Sahih Muslim 8a (Hadith of Jibril)** — includes belief in Allah's Books in the definition of Iman. Online locator: [Sahih Muslim 8a](https://sunnah.com/muslim:8a).
+1. **Qur'an 2:285** — names belief in Allah, angels, Books and Messengers among the believers' articles of faith. It does not itself enumerate all six articles in full. Online locator: [Qur'an 2:285](https://quran.com/2/285).
+2. **Sahih Muslim 8a (Hadith of Jibril)** — explicitly includes belief in Allah's Books as one of the six articles of Iman. Online locator: [Sahih Muslim 8a](https://sunnah.com/muslim:8a).
+3. **Qur'an 3:3** — states that Allah revealed the Book to Muhammad ﷺ in truth and mentions the revelation of the Torah and Injil. Online locator: [Qur'an 3:3](https://quran.com/3/3).
+4. **Qur'an 5:44** — states that Allah sent down the Torah, in which was guidance and light. Online locator: [Qur'an 5:44](https://quran.com/5/44).
+5. **Qur'an 17:55** — states that Allah gave Dawud the Zabur. Online locator: [Qur'an 17:55](https://quran.com/17/55).
+6. **Qur'an 5:46** — states that Allah gave Isa ibn Maryam the Injil, in which was guidance and light. Online locator: [Qur'an 5:46](https://quran.com/5/46).
+7. **Qur'an 5:48** — describes the Qur'an as confirming previous Scripture and as *muhaymin* over it. Translations render the latter concept with terms such as guardian, authority or criterion; the learner text uses a simple explanatory rendering and must not present a single Urdu word as a verbatim Kanz-ul-Iman quotation. Online locator: [Qur'an 5:48](https://quran.com/5/48).
+8. **Qur'an 33:40** — identifies Muhammad ﷺ as Khatam al-Nabiyyin. The verse establishes the finality of Prophethood; it does not literally use the words “the Qur'an is the final Book.” The chapter connects the established Islamic belief that the Qur'an is the final revealed Book with the fact that it was revealed to the final Prophet, while reserving the detailed treatment of finality for Chapter 7. Online locator: [Qur'an 33:40](https://quran.com/33/40).
+9. **Qur'an 87:18–19** — mentions the earlier Scriptures and names the Scriptures of Ibrahim and Musa. It does not provide their full text or identify them with a particular surviving edition. Online locator: [Qur'an 87:18–19](https://quran.com/87/18-19).
 
-**Editorial decision:** The lesson names Tawrat, Zabur, Injil and the Qur'an using the relevant Qur'anic locators, and mentions the suhuf of Ibrahim and Musa from Qur'an 87:18–19. It explains that Muslims believe in the original revelations from Allah and follow the Qur'an as the final revelation and criterion. It does not make unsupported claims that any present-day edition of another religion's scriptures is identical to the original revelation, and it does not attempt a comparative textual history. The Urdu explanations are labelled as child-friendly explanatory meanings, not Kanz-ul-Iman quotations. The finality link to the Prophet ﷺ is to be developed in Chapter 7. Printed-source collation and qualified scholarly review remain open.
+**Editorial decision:** The lesson names Tawrat, Zabur, Injil and the Qur'an using the relevant Qur'anic locators, and mentions the suhuf of Ibrahim and Musa from Qur'an 87:18–19. It distinguishes belief in the original revelations from claims about the textual history or exact wording of present-day editions of other religious communities. It does not attempt comparative textual history. Qur'an 5:48 is explained simply as the Qur'an being a decisive criterion/authority concerning earlier revelation; the precise translation and tafsir wording must be checked against the selected printed sources. Qur'an 33:40 is used specifically for the finality of Prophethood, not misquoted as directly calling the Qur'an “the final Book.” The child-friendly Urdu explanations are labelled as explanatory meanings, not Kanz-ul-Iman quotations. Printed-source collation and qualified scholarly review remain open.
 
-These are online locators only. Exact Arabic, selected printed Mushaf, Kanz-ul-Iman and Sahih Muslim editions, translation wording and any detailed exegetical explanation must be checked before approval.
+These are online locators only. Exact Arabic, selected printed Mushaf, Kanz-ul-Iman edition, translation wording and any detailed exegetical explanation must be checked before approval.
 
 ## Primary locators for Chapter 6
 
