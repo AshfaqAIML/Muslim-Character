@@ -16,13 +16,13 @@
   <circle class="disc" cx="135" cy="265" r="29"/><text class="number" x="135" y="273" text-anchor="middle">1</text>
   <text class="head" x="525" y="270" text-anchor="end" direction="rtl">جنت</text>
   <text class="body" x="525" y="320" text-anchor="end" direction="rtl">اللہ تعالیٰ کی رحمت اور انعام</text>
-  <text class="ref" x="525" y="355" text-anchor="end" direction="rtl">آل عمران 3:133</text>
+  <text class="ref" x="525" y="355" text-anchor="end" direction="rtl">آل عمران 3:133–135</text>
 
   <rect class="panel" x="625" y="205" width="500" height="175" rx="24"/>
   <circle class="disc" cx="685" cy="265" r="29"/><text class="number" x="685" y="273" text-anchor="middle">2</text>
   <text class="head" x="1075" y="270" text-anchor="end" direction="rtl">جہنم</text>
   <text class="body" x="1075" y="320" text-anchor="end" direction="rtl">برے کاموں سے بچنے کی تنبیہ</text>
-  <text class="ref" x="1075" y="355" text-anchor="end" direction="rtl">آل عمران 3:131</text>
+  <text class="ref" x="1075" y="355" text-anchor="end" direction="rtl">آل عمران 3:131–132</text>
 
   <rect class="panel" x="75" y="420" width="500" height="175" rx="24"/>
   <circle class="disc" cx="135" cy="480" r="29"/><text class="number" x="135" y="488" text-anchor="middle">3</text>
@@ -40,5 +40,6 @@
   <text class="head" x="600" y="690" text-anchor="middle" direction="rtl">ہماری ذمہ داری</text>
   <text class="body" x="600" y="735" text-anchor="middle" direction="rtl">نیکی کریں · غلطی پر توبہ کریں · انصاف کریں · اللہ تعالیٰ سے امید رکھیں</text>
 
-  <text class="foot" x="600" y="830" text-anchor="middle" direction="rtl">غیبی مناظر یا مقدس ہستیوں کی تصویر نہیں — صرف تعلیمی الفاظ اور حوالہ جات</text>
+  <text class="foot" x="600" y="820" text-anchor="middle" direction="rtl">نیک اعمال کریں، مگر اللہ تعالیٰ کے فضل و رحمت کے محتاج رہیں — بخاری 5673</text>
+  <text class="foot" x="600" y="860" text-anchor="middle" direction="rtl">غیبی مناظر یا مقدس ہستیوں کی تصویر نہیں — صرف تعلیمی الفاظ اور حوالہ جات</text>
 </svg>
