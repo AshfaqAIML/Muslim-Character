@@ -1,3 +1,12 @@
+# YE-01 — Chapter 12 v0.2 closing refinement — 26 December 2026
+
+**Chapter:** میرا عہد: اللہ تعالیٰ کے ساتھ میرا تعلق  
+**Status:** Learner manuscript refined to v0.2; aligned teacher answer key updated; two original SVG visuals committed and embedded with relative Markdown paths; edition README, consolidated outline, completion record, alignment plan, reference review and whole-book review updated.
+
+The chapter now closes the twelve-chapter Young Explorers sequence by integrating the earlier lessons. “عہد” is explicitly educational language for a flexible personal intention, not a formal oath, vow, bay'ah or new religious obligation. The learner is not asked to sign or recite a pledge. The assessment measures knowledge only, never iman, sincerity, worship or private spiritual state. Reflection is optional/private and oral, visual, hypothetical and accessible alternatives are available. No new Qur'anic or Hadith quotation was added.
+
+**Next YE-01 work:** independent whole-book educational and age-suitability review; full Urdu copy-edit and RTL proofing; printed Mushaf and Kanz-ul-Iman comparison; full Hadith edition/matn/variant/grading collation; qualified Sunni Hanafi/Ahl-e-Sunnat Aqeedah, Tafsir and Hadith review; independent SVG/browser/screen-reader/accessibility review; then curriculum-owner decision and publication QA. The twelve-chapter writing sequence must not be described as scholarly approved or publication-ready. There is no Chapter 13 in the current twelve-chapter working specification.
+
 # YE-01 — Chapter 11 v0.2 editorial refinement — 26 December 2026
 
 Chapter 11 — **ہم اللہ تعالیٰ کے اچھے بندے کیسے بنیں؟** — has been refined in its Urdu-first learner manuscript and aligned answer key. The lesson develops intention and ikhlas, truthfulness, trust, good speech, justice and ihsan, everyday kindness and responsible correction after wrongdoing. It clarifies that becoming a good servant does not mean never making a mistake.
