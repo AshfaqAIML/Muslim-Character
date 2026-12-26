@@ -1,6 +1,6 @@
 # YE-03 — Chapter Index
 
-**Editorial progress:** Detailed Urdu sentence-level proofreading is complete through Chapter 10 (10/12). Chapter 11 is next. All twelve chapter manuscripts retain their first-editorial-draft status pending source and scholarly review.
+**Editorial progress:** Detailed Urdu sentence-level proofreading is complete through Chapter 11 (11/12). Chapter 12 is next. All twelve chapter manuscripts retain their first-editorial-draft status pending source and scholarly review.
 
 | باب | عنوان | Manuscript | Answer key | Status |
 |---|---|---|---|---|
@@ -14,5 +14,5 @@
 | ہشتم | اسراء و معراج اور مدینہ کی طرف دعوت | [باب ہشتم](./CHAPTER-08-ISRA-MIRAJ-AND-CALL-TO-MADINAH.md) | [جوابی کلید](./answer-keys/CHAPTER-08-ANSWER-KEY.md) | First editorial draft |
 | نہم | ہجرتِ مدینہ | [باب نہم](./CHAPTER-09-HIJRAH-TO-MADINAH.md) | [جوابی کلید](./answer-keys/CHAPTER-09-ANSWER-KEY.md) | First editorial draft |
 | دہم | مدینہ میں زندگی اور اسلامی معاشرہ | [باب دہم](./CHAPTER-10-LIFE-IN-MADINAH-AND-ISLAMIC-SOCIETY.md) | [جوابی کلید](./answer-keys/CHAPTER-10-ANSWER-KEY.md) | First editorial draft — detailed Urdu proofread complete |
-| یازدہم | شمائلِ نبوی ﷺ: رحمت، عبادت اور بہترین اخلاق | [باب یازدہم](./CHAPTER-11-SHAMAIL-MERCY-WORSHIP-AND-CHARACTER.md) | [جوابی کلید](./answer-keys/CHAPTER-11-ANSWER-KEY.md) | First editorial draft |
+| یازدہم | شمائلِ نبوی ﷺ: رحمت، عبادت اور بہترین اخلاق | [باب یازدہم](./CHAPTER-11-SHAMAIL-MERCY-WORSHIP-AND-CHARACTER.md) | [جوابی کلید](./answer-keys/CHAPTER-11-ANSWER-KEY.md) | First editorial draft — detailed Urdu proofread complete |
 | دوازدہم | فتح مکہ، حجۃ الوداع اور آپ ﷺ کی میراث | [باب دوازدہم](./CHAPTER-12-FATH-MAKKAH-FAREWELL-HAJJ-AND-LEGACY.md) | [جوابی کلید](./answer-keys/CHAPTER-12-ANSWER-KEY.md) | First editorial draft |
