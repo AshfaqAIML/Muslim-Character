@@ -5,7 +5,7 @@
 **Pathway:** Young Explorers · Ages 7–10  
 **Review date:** 18 December 2026  
 **Review stage:** Initial cross-chapter editorial and structural audit  
-**Status:** PHASES 1–2 COMPLETE — EDITORIAL/STRUCTURAL CORRECTIONS RECORDED; PRINTED-SOURCE AND SCHOLARLY REVIEW STILL PENDING
+**Status:** PHASES 1–3 PREPARATION COMPLETE — EDITORIAL AUDIT AND CLAIM INVENTORY RECORDED; PRINTED-SOURCE AND SCHOLARLY REVIEW STILL PENDING
 
 ## Executive verdict
 
@@ -106,7 +106,7 @@ This is a selected spot-check, not a claim that every verse, Hadith, translation
 | P0 | Select exact Kanz-ul-Iman edition. | Edition record and verse-by-verse translation comparison. |
 | P0 | Select exact printed Hadith editions for Bukhari, Muslim and Tirmidhi. | Edition record, hadith text/number and page-level collation. |
 | P0 | Obtain qualified scholarly review of all twelve chapters and answer keys. | Named reviewer(s), date, comments, decisions and corrected text references. |
-| P1 | Create a claim-to-source register for every Qur'anic and Hadith claim. | A row for each claim with primary source, locator, checked wording and review status. |
+| P1 | Create a claim-to-source register for every Qur'anic and Hadith claim. | INITIAL INVENTORY COMPLETE — 71 entries across Chapters 1–12; printed wording/context collation remains blocked. See [Claim-to-Source Register](./YE-04-CLAIM-TO-SOURCE-REGISTER_v1.0.md). |
 | P1 | Complete Urdu line edit and age-suitability review. | Proofread manuscript and recorded changes. |
 | P1 | Review safeguarding and Fiqh boundaries in Chapters 9–11. | Recorded review of child sensitivity, fasting health guidance, Zakah conditions and Hajj ability. |
 | P1 | Pilot Chapter 12's assessment and learning plan. | Teacher/learner feedback and documented revisions. |
@@ -145,6 +145,33 @@ This is a selected spot-check, not a claim that every verse, Hadith, translation
 - Production deployment and final release QA have not been demonstrated by the temporary-database CI run.
 
 This phase closes the identified editorial consistency discrepancies only. All twelve chapters remain clearly labelled first editorial drafts; do not describe them as scholar-approved, fully source-verified or publication-ready.
+
+## Phase 3 — claim-to-source inventory prepared
+
+**Audit date:** 26 December 2026  
+**Scope:** The numbered references listed in all twelve learner manuscripts; source-ID mapping; online locator capture; chapter-to-source mapping; printed-edition blockers.  
+**Result:** INITIAL CLAIM INVENTORY COMPLETE — 71 NUMBERED ENTRIES.
+
+### Inventory totals
+
+- 49 Qur'anic reference entries mapped to QUR-01 (Arabic Mushaf) and QUR-02 where a formal Kanz-ul-Iman quotation is used.
+- 20 Hadith/report entries mapped to HAD-01 (Sahih Muslim), HAD-02 (Sahih al-Bukhari), HAD-03 (Jami' al-Tirmidhi) or HAD-04 (the Abu Umamah report whose original print source remains unidentified).
+- 2 internal-course reference entries mapped to INT-01.
+- 69 external entries include the online locator recorded in the learner manuscript.
+- No printed claim row has yet been collated. No scholarly approval has been recorded.
+
+The new [Claim-to-Source Register](./YE-04-CLAIM-TO-SOURCE-REGISTER_v1.0.md) assigns stable IDs from YE04-C01-001 through the chapter-specific C12 entries. Repeated source reports remain separate claim rows when used in different chapters, because their local wording, context and instructional purpose may differ.
+
+### Locator-map corrections
+
+- Chapter 06's Qur'anic map now includes both 4:163 and 4:164; the previous map omitted 4:163 although the learner references included it.
+- Chapter 10's map now records Qur'an 53:39–40, matching the learner manuscript and teacher key instead of truncating the range at 53:39.
+
+### Source-lock decision
+
+The inventory does **not** unlock QUR-01, QUR-02, HAD-01, HAD-02, HAD-03 or HAD-04. Exact printed editions remain unselected; title pages, copyright/imprint pages and relevant source pages have not been inspected. The online locators are navigation aids only. The original printed work for the Abu Umamah report must still be identified rather than inferred from the Sunnah Global page.
+
+**Next dependency:** the selected physical books or verifiable scans and their bibliographic/imprint pages must be supplied before edition locking and page-level collation can begin. Do not invent publisher, printing, year, volume, page or Hadith numbering details.
 
 ## Publication gate
 
