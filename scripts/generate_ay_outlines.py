@@ -39,7 +39,7 @@ PREP_DATE = "19 December 2026"
 ROMAN = {1: "I", 2: "II", 3: "III"}
 
 EXPECTED_CHAPTERS = {"A01": 10, "A02": 12, "A03": 12, "A04": 13,
-                     "YE-01": 12, "YE-02": 0, "YE-03": 12, "YE-04": 12, "YE-05": 12}
+                     "YE-01": 12, "YE-02": 12, "YE-03": 12, "YE-04": 12, "YE-05": 12}
 
 ORDINALS = {"اوّل": 1, "اول": 1, "دوم": 2, "سوم": 3, "چہارم": 4, "چهارم": 4,
             "پنجم": 5, "ششم": 6, "ہفتم": 7, "هفتم": 7, "ہشتم": 8, "هشتم": 8,
@@ -137,6 +137,32 @@ def ye_spec_table(path, numeric):
             n = ORDINALS[cells[0]]
         rows.append({"n": n, "title": cells[1], "focus": cells[2]})
     rows.sort(key=lambda r: r["n"])
+    return rows
+
+
+
+def ye02_spec_table(path):
+    """Parse the four-column YE-02 proposed table: number, Urdu title, focus, anchors."""
+    rows = []
+    if not os.path.exists(path):
+        return rows
+    text = open(path, encoding="utf-8").read()
+    in_table = False
+    for line in text.splitlines():
+        s = line.strip()
+        if s.startswith("| # | Proposed Urdu title |") or s.startswith("| Chapter | Proposed Urdu title |"):
+            in_table = True
+            continue
+        if not in_table or not s.startswith("|") or re.match(r"^\|[\s\-|]+\|$", s):
+            continue
+        cells = [c.strip() for c in s.strip("|").split("|")]
+        if len(cells) != 4:
+            continue
+        m = re.match(r"^(\d{1,2})$", cells[0])
+        if not m:
+            continue
+        rows.append({"n": int(m.group(1)), "title": cells[1], "focus": cells[2], "refs": cells[3]})
+    rows.sort(key=lambda row: row["n"])
     return rows
 
 
@@ -298,10 +324,8 @@ def gather(root):
 
         if cid.startswith("YE"):
             numeric = cid in ("YE-04", "YE-05")
-            table = []
-            if cid != "YE-02":
-                table = ye_spec_table(
-                    os.path.join(d, "BOOK_SPECIFICATION_AND_PROPOSED_TOC_v1.0.md"), numeric)
+            spec_path = os.path.join(d, "BOOK_SPECIFICATION_AND_PROPOSED_TOC_v1.0.md")
+            table = ye02_spec_table(spec_path) if cid == "YE-02" else ye_spec_table(spec_path, numeric)
             if cid == "YE-01":
                 ms_dir = os.path.join(d, "edition-drafts")
                 key_dir = os.path.join(d, "edition-drafts", "answer-keys")
@@ -335,10 +359,14 @@ def gather(root):
                 ms_pat = os.path.join(ms_dir, "CHAPTER-*.md")
                 status = ("First editorial draft with separate answer key and original SVG; "
                           "printed-source selection not started; qualified scholarly review not started")
-            else:  # YE-02
-                ms_dir = key_dir = None
-                key_fmt = ms_pat = None
-                status = None
+            elif cid == "YE-02":
+                ms_dir = os.path.join(d, "chapters")
+                key_dir = os.path.join(d, "chapters", "answer-keys")
+                key_fmt = "chapters/answer-keys/CHAPTER-{n:02d}-ANSWER-KEY.md"
+                ms_pat = os.path.join(ms_dir, "CHAPTER-*.md")
+                status = ("Chapter 01 initial Urdu editorial draft committed with separate instructor key, "
+                          "preliminary source register and two SVG assets; printed-source collation, "
+                          "qualified scholarly, educational, Urdu/Arabic, safeguarding and production QA open")
 
             assets = chapter_asset_map(os.path.join(d, "assets")) if os.path.isdir(os.path.join(d, "assets")) else {}
             ms_files = (sorted([p for p in glob.glob(ms_pat)
