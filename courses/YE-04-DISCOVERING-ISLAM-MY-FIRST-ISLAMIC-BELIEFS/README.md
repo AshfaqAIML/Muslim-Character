@@ -9,7 +9,7 @@
 
 ## موجودہ حیثیت
 
-YE-04 کا الگ child-level workspace قائم کیا گیا ہے۔ بارہ ابواب کا ابتدائی تدریسی خاکہ تیار ہے۔ باب اوّل تا باب دوازدہم کے اداریاتی مسودے، الگ جوابی کلیدیں اور اصل SVG تعلیمی خاکے شامل ہیں۔ پہلے cross-chapter editorial consistency audit کی رپورٹ بھی شامل ہے؛ اس میں چند اصلاحات درج ہیں اور مطبوعہ ماخذ و علمی نظرِ ثانی کے مراحل ابھی باقی ہیں۔
+YE-04 کا الگ child-level workspace قائم کیا گیا ہے۔ بارہ ابواب کا ابتدائی تدریسی خاکہ تیار ہے۔ باب اوّل تا باب دوازدہم کے اداریاتی مسودے، الگ جوابی کلیدیں اور اصل SVG تعلیمی خاکے شامل ہیں۔ دو مرحلوں پر مشتمل editorial consistency review مکمل ہے؛ دوسرے مرحلے میں learner/teacher matching exercises کی تین عدم مطابقتیں درست کی گئیں۔ مطبوعہ ماخذ اور علمی نظرِ ثانی کے مراحل ابھی باقی ہیں۔
 
 یہ ابتدائی مسودہ ہے؛ کتاب کو مطبوعہ مصادر سے مکمل طور پر collate، علماء سے منظور یا اشاعت کے لیے تیار قرار نہیں دیا گیا۔
 
@@ -25,7 +25,7 @@ YE-04 کا الگ child-level workspace قائم کیا گیا ہے۔ بارہ �
 - [Completion status](./YE-04-COMPLETION-STATUS_v1.0.md)
 - [Scope and source plan](./reviews/YE-04-SCOPE-AND-SOURCE-PLAN_v1.0.md)
 - [Source edition lock and printed-collation register](./reviews/YE-04-SOURCE-EDITION-LOCK-AND-COLLATION-REGISTER_v1.0.md)
-- [Initial editorial consistency review](./reviews/YE-04-EDITORIAL-CONSISTENCY-REVIEW_v1.0.md)
+- [Editorial consistency review — Phases 1–2](./reviews/YE-04-EDITORIAL-CONSISTENCY-REVIEW_v1.0.md)
 - [Urdu line-edit and child-suitability log](./reviews/YE-04-URDU-LINE-EDIT-LOG_v1.0.md)
 - [Chapter index](./chapters/README.md)
 - [Chapter 1 — اسلام کیا ہے اور ایمان کیا ہے؟](./chapters/CHAPTER-01-WHAT-IS-ISLAM-AND-IMAN.md)
@@ -80,4 +80,4 @@ YE-04 کا الگ child-level workspace قائم کیا گیا ہے۔ بارہ �
 
 ## Next production sequence
 
-All twelve chapter manuscripts, separate answer keys and original SVG teaching visuals have now been drafted. The initial cross-chapter editorial audit is recorded in [the review report](./reviews/YE-04-EDITORIAL-CONSISTENCY-REVIEW_v1.0.md). The detailed Urdu line-edit pass 1 is complete across Chapters 1–12; learner manuscripts, separate answer keys, source plans and relative SVG embeds have been aligned. The next stage is a cross-chapter consistency audit, followed by exact printed-source selection and collation, qualified scholarly review, independent Urdu and child-suitability review, safeguarding review, assessment pilot and final release QA. The draft set is not yet approved for publication.
+All twelve chapter manuscripts, separate answer keys and original SVG teaching visuals have been drafted. Urdu line-edit pass 1 and the Phase 2 cross-chapter consistency audit are complete; three learner/teacher matching discrepancies were corrected and recorded in [the review report](./reviews/YE-04-EDITORIAL-CONSISTENCY-REVIEW_v1.0.md). The current DRAFT corpus has passed YE-04 reader-sync run #29, including validation of all 12 chapter image blocks. The next stage is exact printed-source selection and collation, followed by a claim-to-source register, qualified scholarly review, independent Urdu and child-suitability review, safeguarding review, assessment pilot and final production QA. The draft set is not yet approved for publication.
