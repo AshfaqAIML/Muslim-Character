@@ -3,7 +3,7 @@
 **Book:** *My Beloved Prophet Muhammad ﷺ — میرے محبوب نبی حضرت محمد ﷺ*  
 **Pathway:** Young Explorers · Ages 7–10  
 **Version:** 1.0  
-**Status:** INITIAL LANGUAGE-EDIT PASS COMPLETE — CHAPTERS 1–12; FINAL PROOFREAD OPEN  
+**Status:** INITIAL LANGUAGE-EDIT PASS COMPLETE — CHAPTERS 1–12; DETAILED PROOFREAD COMPLETE 7/12  
 **Related:** [Whole-Book Structural and Editorial Audit](./YE-03-WHOLE-BOOK-EDITORIAL-AUDIT_v1.0.md) · [Claim-Level Collation Tracker](./YE-03-CLAIM-LEVEL-COLLATION-TRACKER_v1.0.md)
 
 ## Scope
@@ -326,14 +326,14 @@ The eight comprehension questions, six true/false statements and gratitude/coope
 | 04 | Complete | Checked and aligned; rechecked in final pass | COMPLETE |
 | 05 | Complete | Revised and aligned in final pass | COMPLETE |
 | 06 | Complete | Revised; aligned in detailed pass | COMPLETE |
-| 07 | Complete | Checked; no key edit needed | OPEN |
+| 07 | Complete | Revised; aligned in detailed pass | COMPLETE |
 | 08 | Complete | Checked; no key edit needed | OPEN |
 | 09 | Complete | Honorific corrected and aligned | OPEN |
 | 10 | Complete | Checked; no key edit needed | OPEN |
 | 11 | Complete | Definition aligned | OPEN |
 | 12 | Complete | Checked; no key edit needed | OPEN |
 
-**Current progress:** 12 of 12 chapters have received an initial language-edit pass. The second-pass cross-chapter consistency review is recorded. The detailed sentence-level proofread is complete for Chapters 1–6 (6/12); Chapters 7–12 remain open for that final pass. All separate answer keys were checked, with targeted wording/sequence adjustments made where needed. Assessment review, age-suitability, safeguarding and printed-source collation remain open.
+**Current progress:** 12 of 12 chapters have received an initial language-edit pass. The second-pass cross-chapter consistency review is recorded. The detailed sentence-level proofread is complete for Chapters 1–7 (7/12); Chapters 8–12 remain open for that final pass. All separate answer keys were checked, with targeted wording/sequence adjustments made where needed. Assessment review, age-suitability, safeguarding and printed-source collation remain open.
 
 **Do not mark the book fully proofread, academically verified, or publication-ready on the basis of this initial pass.**
 
@@ -384,3 +384,32 @@ The separate answer key was updated to remove repetition in the answer about Qur
 All eight comprehension questions, six true/false statements, four activity scenarios and teacher guidance were checked against the revised chapter. The key remains separate from the learner manuscript.
 
 **Proofread status:** CHAPTER 6 — DETAILED LANGUAGE PASS COMPLETE. Printed-source collation, Arabic/translation comparison, historical-report assessment and qualified Seerah/Hadith review remain separate open tasks.
+
+
+## Chapter 7 — sentence-level proofread
+
+**Files:**
+- `chapters/CHAPTER-07-TRIALS-IN-MAKKAH-AND-MIGRATION-TO-ABYSSINIA.md`
+- `chapters/answer-keys/CHAPTER-07-ANSWER-KEY.md`
+
+### Final-pass corrections
+
+1. Replaced the English word “reconstruction” in the child-facing visual caption with clear Urdu wording explaining that the diagram is symbolic and does not establish the exact route or location of every migrant group.
+2. Refined the opening description of early Muslims facing pressure so family/tribal protection, financial or social vulnerability, and enslavement are described as distinct circumstances rather than one blended category.
+3. Reworded the family-pressure and non-graphic safeguarding sentences for more natural, age-appropriate Urdu.
+4. Simplified the explanation of why the migration to Abyssinia took place and removed repetition between the migration section and the section about the Negus.
+5. Changed the heading to **نجاشی کا انصاف اور مہمان نوازی** and retained the qualification that “نجاشی” is a ruler's title, not a personal name.
+6. Simplified the account of Ja'far ibn Abi Talib's explanation of Islam while preserving its status as a cautious Seerah summary, not a verbatim quotation.
+7. Corrected an important source distinction: the cited Ibn Hisham report describes Ja'far's recitation as an opening portion of Surah Maryam. The lesson's separate reading selection, Surah Maryam 19:16–36, is now explicitly identified as a related study passage, not asserted to be the exact complete passage recited before the Negus.
+8. Rephrased the account of the Quraysh delegation and the Negus's response without adding dialogue or asserting details beyond the cited Seerah narrative.
+9. Refined the closing summary so it says that the ruler's title was al-Najashi, avoiding language that could make “Najashi” sound like his personal name.
+10. Updated the bibliography for Görke and Schoeler with the full book title, publisher, chapter title, print page range and online publication date. The online abstract remains a research lead, not a substitute for reading and collating the full chapter.
+11. Corrected the Master Seerah/Hadith Source Register's Chapter 7 locator count from five to six, matching the six locator links actually listed in the learner manuscript.
+
+### Answer-key alignment
+
+The separate answer key was aligned with the refined description of the early Muslims' circumstances and Ja'far's introduction of Islam. Teacher guidance now explicitly distinguishes the opening portion of Surah Maryam mentioned in the Seerah report from the selected study passage in verses 16–36.
+
+All eight comprehension questions, seven true/false statements, four activity scenarios and teacher guidance were checked against the revised chapter. The answer key remains separate from the learner manuscript.
+
+**Proofread status:** CHAPTER 7 — DETAILED LANGUAGE PASS COMPLETE. The Qur'anic Arabic, verse references and historical source locators were not promoted to printed-source verification. Edition collation, report assessment and qualified Seerah/Hadith review remain open.
