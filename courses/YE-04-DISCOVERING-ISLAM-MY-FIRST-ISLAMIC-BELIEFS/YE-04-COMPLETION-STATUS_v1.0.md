@@ -6,7 +6,7 @@
 **Placement:** Year One · Term Four  
 **Proposed parent-course alignment:** A02 — The Foundations of Iman  
 **Last updated:** 26 December 2026  
-**Overall status:** IN PROGRESS — 12/12 FIRST DRAFTS; CHAPTERS 1–11 URDU LINE-EDIT PASS 1 COMPLETE (11/12)
+**Overall status:** IN PROGRESS — 12/12 FIRST DRAFTS; URDU LINE-EDIT PASS 1 COMPLETE (12/12; 100%)
 
 ## Deliverable status
 
@@ -60,9 +60,9 @@
 | Chapter 11 separate answer key | FIRST DRAFT | chapters/answer-keys/CHAPTER-11-ANSWER-KEY.md |
 | Chapter 11 visual | CREATED — ORIGINAL SVG | assets/YE04-CH11-FIVE-PILLARS-OF-ISLAM.svg |
 | Chapter 11 Urdu line-edit pass 1 | COMPLETE — 26 December 2026 | reviews/YE-04-URDU-LINE-EDIT-LOG_v1.0.md; learner text, separate answer key, source plan and SVG aligned |
-| Chapter 12 manuscript | FIRST EDITORIAL DRAFT | chapters/CHAPTER-12-IMAN-REVISION-LEARNING-PLAN.md |
-| Chapter 12 separate answer key | FIRST DRAFT | chapters/answer-keys/CHAPTER-12-ANSWER-KEY.md |
-| Chapter 12 visual | CREATED — ORIGINAL SVG | assets/YE04-CH12-IMAN-REVISION-AND-FIVE-PILLARS.svg |
+| Chapter 12 manuscript | FIRST EDITORIAL DRAFT — URDU LINE-EDIT PASS 1 COMPLETE | chapters/CHAPTER-12-IMAN-REVISION-LEARNING-PLAN.md |
+| Chapter 12 separate answer key | UPDATED — ALIGNED TO 16-QUESTION ASSESSMENT AND TEACHER NOTES | chapters/answer-keys/CHAPTER-12-ANSWER-KEY.md |
+| Chapter 12 visual | CREATED — ORIGINAL SVG; EMBEDDED IN LEARNER MARKDOWN | assets/YE04-CH12-IMAN-REVISION-AND-FIVE-PILLARS.svg |
 | Visual asset register | CREATED | assets/README.md (original SVG visual credits and non-depictive policy) |
 | Full 12-chapter first-draft set | COMPLETE | All manuscripts, answer keys and original SVGs created; editorial review pending |
 | Initial cross-chapter editorial consistency audit | PHASE 1 COMPLETE — FOLLOW-UP OPEN | reviews/YE-04-EDITORIAL-CONSISTENCY-REVIEW_v1.0.md |
@@ -71,23 +71,23 @@
 
 | Printed-source selection | BLOCKED — exact editions not yet selected | [Source edition lock and collation register](./reviews/YE-04-SOURCE-EDITION-LOCK-AND-COLLATION-REGISTER_v1.0.md); actual publisher, printing and edition details plus inspectable source pages are still required |
 | Qualified scholarly review | NOT STARTED | Requires qualified reviewer and recorded decisions |
-| Urdu line-edit pass 1 | IN PROGRESS — Chapters 1–11 / 12 complete | [Urdu line-edit log](./reviews/YE-04-URDU-LINE-EDIT-LOG_v1.0.md); Chapter 12 remains open |
+| Urdu line-edit pass 1 | COMPLETE — Chapters 1–12 / 12 (100%) | [Urdu line-edit log](./reviews/YE-04-URDU-LINE-EDIT-LOG_v1.0.md); all 12 learner manuscripts, separate keys and visuals aligned |
 | Independent child-suitability review | NOT STARTED | Requires a separate review after editorial line-edit; not implied by this first pass |
 | Assessment and safeguarding review | NOT STARTED | Required before final release |
-| Digital reader integration | COMPLETE — CAT-04; all 12 chapters seeded as clearly labelled DRAFTs | `../../website/prisma/seed-data/ye04-book.ts`; `../../website/scripts/extract-ye04-book-seed.py`; reader routes `/library/ye-04` and `/read/ye-04/<chapter-slug>`. Eleven manuscript chapters embed SVG image blocks; Chapter 12's SVG remains registered as a course asset but is not embedded in its manuscript. |
-| Dedicated YE-04 reader-sync CI workflow | RUN #24 COMPLETED SUCCESSFULLY — 26 December 2026 | [Workflow file](../../.github/workflows/sync-ye04-reader.yml) · [GitHub Actions run #24](https://github.com/AshfaqAIML/Muslim-Character/actions/runs/51941403132). This successful run validated the corrected Chapter 9 source note; all workflow steps completed, including seed validation, lint, build, type-check, reader-route/image verification and planned-catalogue validation. Chapter 9 reader-sync run #21 failed at “Validate all YE-04 seed blocks”. The likely cause was its imported source-caution citation exceeding the reader schema's 1,000-character citationText limit (the note was 1,086 characters); it has been shortened to 635 characters. Reader-sync run #24 completed successfully after the Chapter 9 source-caution note was shortened to 635 characters. All steps passed, including YE-04 seed validation, lint, build, type-check, reader-route/image verification and planned-catalogue validation. This confirmed the Chapter 9 reader-seed correction; production deployment is not verified. Chapter 11 learner/SVG edits triggered reader-sync run #26, which is in progress; its final validation result is not yet known. CI used temporary PostgreSQL; production deployment is not verified. |
+| Digital reader integration | COMPLETE — CAT-04; all 12 chapters seeded as clearly labelled DRAFTs | `../../website/prisma/seed-data/ye04-book.ts`; `../../website/scripts/extract-ye04-book-seed.py`; reader routes `/library/ye-04` and `/read/ye-04/<chapter-slug>`. All 12 learner manuscripts embed their chapter SVG image blocks using relative Markdown paths; Chapter 12's image embed is `../assets/YE04-CH12-IMAN-REVISION-AND-FIVE-PILLARS.svg`. |
+| Dedicated YE-04 reader-sync CI workflow | RUN #26 COMPLETED SUCCESSFULLY — 26 December 2026 | [Workflow file](../../.github/workflows/sync-ye04-reader.yml) · [GitHub Actions run #26](https://github.com/AshfaqAIML/Muslim-Character/actions/runs/51943864629). All workflow steps passed: seed regeneration, validation of all YE-04 seed blocks, lint, temporary PostgreSQL build/migrate/seed, type-check, production-reader startup, database sync, chapter-route and image verification, planned-catalogue validation and regenerated seed commit. This verifies the previous Chapter 11 learner/SVG state. The Chapter 12 learner manuscript update triggers the next reader-sync run; its result must be checked separately. CI uses temporary PostgreSQL; production deployment is not verified. |
 
 ## Content count
 
-**12 / 12** chapter manuscripts drafted; **12 / 12** separate answer keys present; **12** original non-depictive SVG visuals are present. Chapters 1–11 Urdu line-edit pass 1 are complete (**11 / 12; 91.7%**); Chapter 12 remains in that pass. Initial chapter drafting is complete; print collation and specialist review gates remain open.
+**12 / 12** chapter manuscripts drafted; **12 / 12** separate answer keys present; **12** original non-depictive SVG visuals are present and embedded in the learner manuscripts. Urdu line-edit pass 1 is complete across all chapters (**12 / 12; 100%**). Initial chapter drafting and first line-edit are complete; printed-source collation and specialist review gates remain open.
 
 ## Next production sequence
 
-1. Continue the detailed Urdu line-edit and child-level clarity pass with Chapter 12; update the log and separate answer-key alignment after each chapter.
+1. Conduct a final cross-chapter consistency audit of terminology, Qur'anic/Hadith references, answer keys, diagrams, learner ages and safeguarding language across all 12 chapters.
 2. Use the [source edition lock and collation register](./reviews/YE-04-SOURCE-EDITION-LOCK-AND-COLLATION-REGISTER_v1.0.md) to identify and record the actual Mushaf, Kanz-ul-Iman and Hadith editions. This remains blocked until the exact edition details and inspectable source pages are available.
 3. Build the claim-to-source register and collate every Qur'anic and Hadith quotation against the selected printed editions.
-4. Obtain qualified scholarly review of the full course, including Aqeedah wording, Fiqh boundaries, references and teacher answer keys.
-5. Complete independent Urdu proofreading, child-suitability and safeguarding review.
+4. Obtain qualified Sunni scholarly review of the full course, including Aqeedah wording, Fiqh boundaries, references and teacher answer keys.
+5. Complete independent professional Urdu proofreading, child-suitability and safeguarding review.
 6. Pilot the Chapter 12 revision assessment and personal learning plan; after approved manuscript corrections, re-run reader sync, content-fidelity, route and release QA checks.
 
 See [Initial Editorial Consistency Review](./reviews/YE-04-EDITORIAL-CONSISTENCY-REVIEW_v1.0.md) and the [Urdu line-edit log](./reviews/YE-04-URDU-LINE-EDIT-LOG_v1.0.md) for detailed findings and open actions. Do not mark the book publication-ready until all review gates are documented as complete.
