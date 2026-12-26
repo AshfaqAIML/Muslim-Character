@@ -48,6 +48,16 @@ These are online locators only. Printed Mushaf, Kanz-ul-Iman and Hadith edition 
 
 These are online locators only. Exact Arabic text, selected Mushaf, printed Kanz-ul-Iman edition and qualified theological review remain open.
 
+## Primary locators for Chapter 3
+
+1. **Qur'an 6:102** — identifies Allah as the Lord, states that there is no deity except Him, that He is the Creator of everything, and commands worship of Him. Online locator: [Qur'an 6:102](https://quran.com/6/102). It directly supports the chapter's short statement that Allah is Creator and Lord and worship belongs to Him.
+2. **Qur'an 112:1–4 (Surah al-Ikhlas)** — states Allah's oneness, that all depend upon Him, that He neither begets nor is begotten, and that none is comparable to Him. Online locator: [Surah al-Ikhlas](https://quran.com/al-ikhlas). The learner text quotes only verses 1–2.
+3. **Qur'an 42:11** — includes the words “لَيْسَ كَمِثْلِهِ شَيْءٌ” (nothing is like Him). Online locator: [Qur'an 42:11](https://quran.com/42/11). It supports the caution against imagining Allah in the form of any created thing.
+
+**Editorial decision:** Chapter 3 uses Qur'anic evidence only; no Hadith is necessary for this introductory lesson. It briefly recalls the first article of Iman without repeating Chapter 1's full list or Chapter 2's Shahadah lesson. It cross-references YE-01 for the detailed study of creation, gratitude and Allah's Names/Attributes, and avoids advanced Kalam debate. The lesson distinguishes ordinary human respect and assistance from worship. Urdu explanations are explicitly labelled **آسان وضاحتی مفہوم** and are not Kanz-ul-Iman quotations. Printed-source collation and qualified theological review remain open.
+
+These are online locators only. Exact Arabic text, selected Mushaf, printed Kanz-ul-Iman edition and qualified theological review remain open.
+
 ## Planned source families by chapter
 
 | Chapter | Expected primary source families | Verification caution |
