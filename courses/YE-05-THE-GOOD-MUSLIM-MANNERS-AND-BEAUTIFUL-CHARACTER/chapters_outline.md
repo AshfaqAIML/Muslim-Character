@@ -1,3 +1,11 @@
+# YE-05 — Chapter 11 production record — 26 December 2026
+
+Chapter 11 — **غصہ، معافی اور غلطی کی اصلاح** — now has an Urdu-first learner manuscript, separate teacher answer key, preliminary source register and original non-depictive SVG embedded in the learner Markdown using a relative path. The lesson distinguishes the feeling of anger from harmful actions; teaches safe pausing, distance, calm communication and adult help; gives a child-level apology and repair process; and keeps forgiveness separate from compulsory reconciliation. It explicitly states that children must not be forced to forgive, resume friendship, make physical contact or remain near a person who harms them. Quran.com online locators were checked for Al-Imran 3:134–135 and Fussilat 41:34. Sunnah.com online locators were checked for Sahih al-Bukhari 6114 and Sahih Muslim 2609a; these are parallel references to the same well-known saying, not two separate incidents. All source claims remain UNVERIFIED pending printed-source collation, full Hadith review and qualified scholarly review. Independent SVG/browser/RTL/mobile/print/accessibility QA and Vercel importer testing remain pending.
+
+**Current production count:** 11/12 learner manuscripts, 11/12 separate answer keys, 11 original SVGs; Chapters 06–11 have preliminary source registers. **Next:** Chapter 12 — روزمرہ آداب، آن لائن اخلاق اور میرا عملی منصوبہ. Printed-source collation, qualified scholarly review, Urdu proofreading, child-suitability, safeguarding, assessment and reader integration remain OPEN.
+
+---
+
 # YE-05 — Chapter 10 production record — 26 December 2026
 
 Chapter 10 — **صبر، شکر اور عاجزی** — now has an Urdu-first learner manuscript, separate teacher answer key, preliminary source register and original non-depictive SVG embedded in the learner Markdown by a relative path. The chapter teaches steady and safe effort, gratitude through recognition and responsible use of blessings, and humility through respect and willingness to learn. It explicitly distinguishes patience from silence about harm, gratitude from hiding sadness, and humility from self-degradation or surrendering rights. Quran.com online locators were checked for Al-Baqarah 2:153, Ibrahim 14:7 and Luqman 31:18. Sunnah.com online locators were checked for Sahih Muslim 2999 and 2588. All source claims remain UNVERIFIED pending printed-source collation, full Hadith review and qualified scholarly review. Independent SVG/browser/RTL/mobile/print/accessibility QA and Vercel importer testing remain pending.
@@ -1050,11 +1058,11 @@ The separate answer key provides model answers and acceptable alternatives. Asse
 
 - Working chapter number: 11 (the sequence is the book specification's editorial proposal, not curriculum-owner approved).
 - Working chapter title: "غصہ، معافی اور غلطی کی اصلاح" (verbatim from the specification's proposed chapter table).
-- Current draft: none yet (planned; see the status line below).
-- Separate answer key: none yet (produced with the manuscript).
+- Current draft: first Urdu editorial manuscript completed at `chapters/CHAPTER-11-ANGER-FORGIVENESS-AND-REPAIR.md`.
+- Separate answer key: first teacher-facing draft completed at `chapters/answer-keys/CHAPTER-11-ANSWER-KEY.md`.
 - Edition assignment: single-book edition — *The Good Muslim: Manners and Beautiful Character (Urdu working title: اچھا مسلمان: اخلاق اور بہترین آداب)*.
 - Target learner: 7–10 years.
-- Current chapter status: Planned — no manuscript yet (see the proposed chapter sequence in the book specification).
+- Current chapter status: First editorial draft completed; printed-source collation, qualified scholarly review, Urdu proofreading, child-suitability, safeguarding, accessibility and publication gates remain open.
 
 **Educational purpose**
 
@@ -1068,7 +1076,7 @@ No learning objectives are recorded yet for this chapter in the workspace source
 
 **Content structure**
 
-No chapter content structure exists yet for this chapter; it must be developed under the specification's standard chapter structure when the chapter is drafted. Nothing may be invented here.
+First draft structure: (1) recognise anger as an emotion and distinguish it from harmful action; (2) use a safe pause, distance, calming and adult-support steps; (3) understand Qur'anic and Prophetic teaching on controlling anger and choosing a better response; (4) take responsibility, apologise and make proportionate repair; (5) distinguish forgiveness from compulsory reconciliation; and (6) seek safeguarding help when harmed. This is an editorial structure for the first draft, not an approved syllabus change.
 
 **Key questions**
 
