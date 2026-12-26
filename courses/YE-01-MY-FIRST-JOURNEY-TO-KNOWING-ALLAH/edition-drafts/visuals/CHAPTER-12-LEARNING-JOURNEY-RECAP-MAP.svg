@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1200" viewBox="0 0 1600 1200" role="img" aria-labelledby="title desc">
+  <title id="title">بارہ ابواب کے تعلیمی سفر کا خلاصہ</title>
+  <desc id="desc">تین قطاروں میں بارہ ابواب کے بنیادی موضوعات دکھائے گئے ہیں: اللہ تعالیٰ کی معرفت اور توحید، اسماء و صفات اور دعا، پھر امید، مقصد، عبادت اور اچھا کردار۔</desc>
+  <defs>
+    <style>
+      .heading{font-family:'Noto Naskh Arabic','Noto Nastaliq Urdu',sans-serif;fill:#162b43;font-size:48px;font-weight:700}
+      .sub{font-family:'Noto Naskh Arabic','Noto Nastaliq Urdu',sans-serif;fill:#42566d;font-size:25px}
+      .num{font-family:Arial,sans-serif;fill:#ffffff;font-size:27px;font-weight:700}
+      .cardhead{font-family:'Noto Naskh Arabic','Noto Nastaliq Urdu',sans-serif;fill:#18324d;font-size:29px;font-weight:700}
+      .cardtext{font-family:'Noto Naskh Arabic','Noto Nastaliq Urdu',sans-serif;fill:#38516b;font-size:22px}
+      .band{font-family:'Noto Naskh Arabic','Noto Nastaliq Urdu',sans-serif;fill:#ffffff;font-size:25px;font-weight:700}
+      .foot{font-family:'Noto Naskh Arabic','Noto Nastaliq Urdu',sans-serif;fill:#53677c;font-size:21px}
+    </style>
+  </defs>
+  <rect width="1600" height="1200" rx="34" fill="#f3f7fb"/>
+  <path d="M0 0H1600V180H0Z" fill="#e7eff8"/>
+  <text x="800" y="88" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" class="heading">میرا تعلیمی سفر — بارہ ابواب کا خلاصہ</text>
+  <text x="800" y="135" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" class="sub">ہر باب پچھلے سبق کو آگے بڑھاتا ہے؛ یہ کتاب کے موضوعات کا مختصر نقشہ ہے۔</text>
+  <rect x="58" y="205" width="1484" height="46" rx="18" fill="#285477"/>
+  <text x="800" y="237" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" class="band">معرفت، تخلیق، توحید اور ربوبیت</text>
+  <g>
+    <rect x="58" y="270" width="350" height="190" rx="22" fill="#ffffff" stroke="#bfd1e2" stroke-width="3"/>
+    <circle cx="92" cy="306" r="24" fill="#285477"/><text x="92" y="315" text-anchor="middle" class="num">1</text>
+    <text x="233" y="340" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" class="cardhead">اللہ تعالیٰ کی معرفت</text>
+    <text x="233" y="385" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" class="cardtext">ربوبیت، رحمت اور</text>
+    <text x="233" y="417" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" class="cardtext">مخلوق سے بے مثال ہونا</text>
+
+    <rect x="438" y="270" width="350" height="190" rx="22" fill="#ffffff" stroke="#bfd1e2" stroke-width="3"/>
+    <circle cx="472" cy="306" r="24" fill="#285477"/><text x="472" y="315" text-anchor="middle" class="num">2</text>
+    <text x="613" y="340" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" class="cardhead">خالق اور مخلوق</text>
+    <text x="613" y="385" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" class="cardtext">اللہ تعالیٰ خالقِ حقیقی؛</text>
+    <text x="613" y="417" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" class="cardtext">ساری کائنات اس کی مخلوق</text>
+
+    <rect x="818" y="270" width="350" height="190" rx="22" fill="#ffffff" stroke="#bfd1e2" stroke-width="3"/>
+    <circle cx="852" cy="306" r="24" fill="#285477"/><text x="852" y="315" text-anchor="middle" class="num">3</text>
+    <text x="993" y="340" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" class="cardhead">توحید</text>
+    <text x="993" y="385" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" class="cardtext">اللہ تعالیٰ ایک ہیں؛</text>
+    <text x="993" y="417" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" class="cardtext">عبادت صرف اسی کے لیے</text>
+
+    <rect x="1198" y="270" width="344" height="190" rx="22" fill="#ffffff" stroke="#bfd1e2" stroke-width="3"/>
+    <circle cx="1232" cy="306" r="24" fill="#285477"/><text x="1232" y="315" text-anchor="middle" class="num">4</text>
+    <text x="1370" y="340" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" class="cardhead">ربوبیت اور رزق</text>
+    <text x="1370" y="385" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" class="cardtext">نعمتوں کا شکر،</text>
+    <text x="1370" y="417" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" class="cardtext">درست کوشش اور توکل</text>
+  </g>
+  <rect x="58" y="485" width="1484" height="46" rx="18" fill="#357766"/>
+  <text x="800" y="517" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" class="band">اسماء و صفات، نشانیاں، دعا اور محبت</text>
+  <g>
+    <rect x="58" y="550" width="350" height="190" rx="22" fill="#ffffff" stroke="#c6dfd7" stroke-width="3"/>
+    <circle cx="92" cy="586" r="24" fill="#357766"/><text x="92" y="595" text-anchor="middle" class="num">5</text>
+    <text x="233" y="620" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" class="cardhead">اسماء و صفات</text>
+    <text x="233" y="665" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" class="cardtext">منتخب نام اور صفات؛</text>
+    <text x="233" y="697" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" class="cardtext">مخلوق سے تشبیہ نہیں</text>
+
+    <rect x="438" y="550" width="350" height="190" rx="22" fill="#ffffff" stroke="#c6dfd7" stroke-width="3"/>
+    <circle cx="472" cy="586" r="24" fill="#357766"/><text x="472" y="595" text-anchor="middle" class="num">6</text>
+    <text x="613" y="620" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" class="cardhead">تخلیق کی نشانیاں</text>
+    <text x="613" y="665" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" class="cardtext">کائنات کا مشاہدہ،</text>
+    <text x="613" y="697" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" class="cardtext">غور و فکر اور احتیاط</text>
+
+    <rect x="818" y="550" width="350" height="190" rx="22" fill="#ffffff" stroke="#c6dfd7" stroke-width="3"/>
+    <circle cx="852" cy="586" r="24" fill="#357766"/><text x="852" y="595" text-anchor="middle" class="num">7</text>
+    <text x="993" y="620" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" class="cardhead">علمِ الٰہی اور دعا</text>
+    <text x="993" y="665" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" class="cardtext">اللہ تعالیٰ کا کامل علم؛</text>
+    <text x="993" y="697" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" class="cardtext">دعا اور اس کے آداب</text>
+
+    <rect x="1198" y="550" width="344" height="190" rx="22" fill="#ffffff" stroke="#c6dfd7" stroke-width="3"/>
+    <circle cx="1232" cy="586" r="24" fill="#357766"/><text x="1232" y="595" text-anchor="middle" class="num">8</text>
+    <text x="1370" y="620" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" class="cardhead">محبت اور شکر</text>
+    <text x="1370" y="665" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" class="cardtext">اتباعِ رسول ﷺ،</text>
+    <text x="1370" y="697" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" class="cardtext">عبادت اور نیک اعمال</text>
+  </g>
+  <rect x="58" y="765" width="1484" height="46" rx="18" fill="#875e38"/>
+  <text x="800" y="797" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" class="band">امید، مقصد، کردار اور آگے کا سفر</text>
+  <g>
+    <rect x="58" y="830" width="350" height="190" rx="22" fill="#ffffff" stroke="#e2d0bf" stroke-width="3"/>
+    <circle cx="92" cy="866" r="24" fill="#875e38"/><text x="92" y="875" text-anchor="middle" class="num">9</text>
+    <text x="233" y="900" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" class="cardhead">خوف، امید اور توکل</text>
+    <text x="233" y="945" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" class="cardtext">توبہ، ذمہ داری اور</text>
+    <text x="233" y="977" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" class="cardtext">درست کوشش</text>
+
+    <rect x="438" y="830" width="350" height="190" rx="22" fill="#ffffff" stroke="#e2d0bf" stroke-width="3"/>
+    <circle cx="472" cy="866" r="24" fill="#875e38"/><text x="472" y="875" text-anchor="middle" class="num">10</text>
+    <text x="613" y="900" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" class="cardhead">مقصد اور عبادت</text>
+    <text x="613" y="945" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" class="cardtext">اللہ تعالیٰ کی یاد،</text>
+    <text x="613" y="977" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" class="cardtext">وقت اور صلاحیتوں کا استعمال</text>
+
+    <rect x="818" y="830" width="350" height="190" rx="22" fill="#ffffff" stroke="#e2d0bf" stroke-width="3"/>
+    <circle cx="852" cy="866" r="24" fill="#875e38"/><text x="852" y="875" text-anchor="middle" class="num">11</text>
+    <text x="993" y="900" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" class="cardhead">اخلاص اور اچھا کردار</text>
+    <text x="993" y="945" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" class="cardtext">سچائی، امانت، ادب</text>
+    <text x="993" y="977" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" class="cardtext">اور مناسب اصلاح</text>
+
+    <rect x="1198" y="830" width="344" height="190" rx="22" fill="#ffffff" stroke="#e2d0bf" stroke-width="3"/>
+    <circle cx="1232" cy="866" r="24" fill="#875e38"/><text x="1232" y="875" text-anchor="middle" class="num">12</text>
+    <text x="1370" y="900" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" class="cardhead">آگے کا سفر</text>
+    <text x="1370" y="945" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" class="cardtext">اعادہ، ذاتی ارادہ،</text>
+    <text x="1370" y="977" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" class="cardtext">سیکھنا اور بہتر ہونا</text>
+  </g>
+  <text x="800" y="1090" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" class="foot">یہ بچوں کی کتاب کے موضوعات کا خلاصہ ہے؛ مکمل نصاب یا دینی علم کا متبادل نہیں۔</text>
+</svg>
