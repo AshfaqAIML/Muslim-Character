@@ -48,6 +48,7 @@ YE-05 کا الگ child-level workspace قائم کیا گیا ہے۔ اس کت�
 
 - [YE-05 Full-Course Editorial Audit — Round 01](./reviews/YE-05-FULL-COURSE-EDITORIAL-AUDIT-ROUND-01.md)
 - [YE-05 Religious Source Locator Check — Round 01](./reviews/YE-05-SOURCE-LOCATOR-CHECK-ROUND-01.md)
+- [YE-05 Source Edition Lock and Collation Register](./reviews/YE-05-SOURCE-EDITION-LOCK-AND-COLLATION-REGISTER_v1.0.md)
 
 ## Editorial rules
 
