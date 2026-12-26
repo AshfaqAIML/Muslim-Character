@@ -1,5 +1,15 @@
 
 
+## Chapter 04 v0.2 editorial refinement — 26 December 2026
+
+- Chapter 04 **اللہ تعالیٰ ہمارے مالک اور پروردگار ہیں** is refined in place to v0.2, with an aligned separate answer key.
+- The teaching scope is focused on Rububiyyah, ownership, Rizq, Shukr and Tawakkul. The chapter's boundaries with Chapters 02 (creation) and 03 (Tawhid) are explicit.
+- The provision passage clarifies that hunger and hardship do occur and that a child's need must not be blamed on ingratitude. Shukr does not replace asking for food, care, treatment or protection. Food-sharing considers adult permission, allergy and dietary needs; food etiquette is taught without shaming disability or illness. Gratitude reflection and the seven-day exercise are optional and adaptable.
+- Hadith locators are expanded: Bukhari 5376 (Book 70, Hadith 4) and Muslim 2022a (Book 36, Hadith 143), both reporting the advice to Umar ibn Abi Salama. Printed-edition collation remains pending.
+- Two original non-depictive SVGs are embedded: [Rizq and the means](./visuals/CHAPTER-04-RIZQ-AND-MEANS-MAP.svg) and [Shukr and Tawakkul](./visuals/CHAPTER-04-SHUKR-AND-TAWAKKUL-MAP.svg). Both were XML-parsed, rendered at 1600 × 1100 with Inkscape and visually inspected; independent Urdu/RTL, screen-reader and accessibility review remains pending.
+- Online Qur'an/Hadith locators were checked. Printed Mushaf, Kanz-ul-Iman and Hadith edition collation and qualified scholarly review remain open.
+
+
 ## Chapter 03 v0.2 editorial refinement — 26 December 2026
 
 - Chapter 03 **اللہ تعالیٰ ایک ہیں** is refined in place to v0.2, with an aligned separate answer key.
@@ -26,7 +36,7 @@ See the repository-level [PENDING-WORK.md](../../../progress-status/09-progress-
 | 1 | اللہ تعالیٰ کون ہیں؟ | [Chapter 1 v0.2](./CHAPTER-01-ALLAH-TAALA-KON-HAIN.md) | [Answer key v0.2](./answer-keys/CHAPTER-01-ANSWER-KEY.md) | First editorial refinement complete; two SVGs embedded; independent review pending |
 | 2 | اللہ تعالیٰ ہمارے خالق ہیں | [Chapter 2 v0.2](./CHAPTER-02-ALLAH-TAALA-HAMARE-KHALIQ-HAIN.md) | [Answer key v0.2](./answer-keys/CHAPTER-02-ANSWER-KEY.md) | First editorial refinement complete; two SVGs embedded; independent review pending |
 | 3 | اللہ تعالیٰ ایک ہیں | [Chapter 3 v0.2](./CHAPTER-03-ALLAH-TAALA-EK-HAIN.md) | [Answer key v0.2](./answer-keys/CHAPTER-03-ANSWER-KEY.md) | Refined draft; two SVGs embedded; internal visual QA complete; independent review pending |
-| 4 | اللہ تعالیٰ ہمارے مالک اور پروردگار ہیں | [Chapter 4](./CHAPTER-04-ALLAH-TAALA-HAMARE-MALIK-AUR-PARWARDIGAR-HAIN.md) | [Answer key](./answer-keys/CHAPTER-04-ANSWER-KEY.md) | First Urdu-first editorial rewrite completed; review pending |
+| 4 | اللہ تعالیٰ ہمارے مالک اور پروردگار ہیں | [Chapter 4 v0.2](./CHAPTER-04-ALLAH-TAALA-HAMARE-MALIK-AUR-PARWARDIGAR-HAIN.md) | [Answer key v0.2](./answer-keys/CHAPTER-04-ANSWER-KEY.md) | Refined draft; two SVGs embedded; internal visual QA complete; independent review pending |
 | 5 | اللہ تعالیٰ کے خوبصورت نام اور صفات | [Chapter 5](./CHAPTER-05-ALLAH-TAALA-KI-KHUBSOORAT-SIFAAT.md) | [Answer key](./answer-keys/CHAPTER-05-ANSWER-KEY.md) | First Urdu-first editorial rewrite completed; review pending |
 | 6 | اللہ تعالیٰ کی تخلیق میں نشانیاں | [Chapter 6](./CHAPTER-06-ALLAH-TAALA-KI-TASNEEQ-MEIN-NISHANIYAN.md) | [Answer key](./answer-keys/CHAPTER-06-ANSWER-KEY.md) | First Urdu-first editorial rewrite completed; review pending |
 | 7 | اللہ تعالیٰ ہمیں دیکھتے اور ہماری دعائیں سنتے ہیں | [Chapter 7](./CHAPTER-07-ALLAH-TAALA-HAMEIN-DEKHTE-AUR-DUA-SUNTE-HAIN.md) | [Answer key](./answer-keys/CHAPTER-07-ANSWER-KEY.md) | First Urdu-first editorial rewrite completed; review pending |
