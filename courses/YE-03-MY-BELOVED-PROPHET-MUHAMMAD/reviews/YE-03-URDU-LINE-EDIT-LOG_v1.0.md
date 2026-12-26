@@ -3,7 +3,7 @@
 **Book:** *My Beloved Prophet Muhammad ﷺ — میرے محبوب نبی حضرت محمد ﷺ*  
 **Pathway:** Young Explorers · Ages 7–10  
 **Version:** 1.0  
-**Status:** INITIAL LANGUAGE-EDIT PASS COMPLETE — CHAPTERS 1–12; DETAILED PROOFREAD COMPLETE 8/12  
+**Status:** INITIAL LANGUAGE-EDIT PASS COMPLETE — CHAPTERS 1–12; DETAILED PROOFREAD COMPLETE 9/12  
 **Related:** [Whole-Book Structural and Editorial Audit](./YE-03-WHOLE-BOOK-EDITORIAL-AUDIT_v1.0.md) · [Claim-Level Collation Tracker](./YE-03-CLAIM-LEVEL-COLLATION-TRACKER_v1.0.md)
 
 ## Scope
@@ -333,7 +333,7 @@ The eight comprehension questions, six true/false statements and gratitude/coope
 | 11 | Complete | Definition aligned | OPEN |
 | 12 | Complete | Checked; no key edit needed | OPEN |
 
-**Current progress:** 12 of 12 chapters have received an initial language-edit pass. The second-pass cross-chapter consistency review is recorded. The detailed sentence-level proofread is complete for Chapters 1–8 (8/12); Chapters 9–12 remain open for that final pass. All separate answer keys were checked, with targeted wording/sequence adjustments made where needed. Assessment review, age-suitability, safeguarding and printed-source collation remain open.
+**Current progress:** 12 of 12 chapters have received an initial language-edit pass. The second-pass cross-chapter consistency review is recorded. The detailed sentence-level proofread is complete for Chapters 1–9 (9/12); Chapters 10–12 remain open for that final pass. All separate answer keys were checked, with targeted wording/sequence adjustments made where needed. Assessment review, age-suitability, safeguarding and printed-source collation remain open.
 
 **Do not mark the book fully proofread, academically verified, or publication-ready on the basis of this initial pass.**
 
@@ -439,3 +439,32 @@ All eight comprehension questions, seven true/false statements, four activity sc
 - Exact printed-edition collation, full variant assessment and qualified Seerah/Hadith review remain open. This is not scholarly approval or publication clearance.
 
 **Detailed proofreading status: COMPLETE — 8/12. Chapter 9 is next.**
+
+
+## Chapter 9 — ہجرتِ مدینہ — detailed sentence-level proofread
+
+**Files:**
+- `chapters/CHAPTER-09-HIJRAH-TO-MADINAH.md`
+- `chapters/answer-keys/CHAPTER-09-ANSWER-KEY.md`
+
+### Detailed editorial changes
+
+1. Clarified the chronology: the Muslims began migrating to Madinah after the Yathrib pledges; the Prophet ﷺ later migrated with Abu Bakr رضی اللہ عنہ after receiving permission. This prevents the companions’ earlier departures from being merged with the Prophet’s own journey.
+2. Replaced the vague phrase “several months” with the four-month period stated in Sahih al-Bukhari 3905 for Abu Bakr’s feeding/preparing the two she-camels.
+3. Clarified ʿAbd Allah ibn Abi Bakr’s role: he remained in Makkah during the day and brought information to the cave after nightfall. This is more precise than saying only that he brought news “at night”.
+4. Retained the separate roles of Asma bint Abi Bakr, ʿAbd Allah ibn Abi Bakr, ʿAmir ibn Fuhayrah and the hired guide. The guide remains unnamed because the cited Bukhari report gives his tribal affiliation and role, but not his personal name.
+5. Kept the distinction between Qur'an 9:40 and Sahih al-Bukhari 3653: the Qur'anic verse refers to the companion without naming him in that verse; the Hadith report identifies Abu Bakr as the speaker in the cave.
+6. Checked the arrival sequence against Sahih al-Bukhari 428: fourteen nights among Banu ʿAmr ibn ʿAwf, then the arrival with Banu Najjar and the stay at Abu Ayyub’s courtyard; the land and mosque-building account is kept within the report’s scope.
+7. Narrowed the mosque’s explanatory sentence to its role as a place of worship and a centre of communal life, avoiding an over-expanded list of functions not directly established by the cited narration in this lesson.
+8. Aligned the separate answer key’s preparation answer and teacher notes with the revised learner chapter.
+
+### Source and editorial controls
+
+- Sahih al-Bukhari 3905 has been read in full context for the distinction between Abu Bakr’s earlier attempted departure for Abyssinia and the later Hijrah to Madinah, and for the four-month camel preparation, cave stay, family/support roles, hired guide and route along the seashore.
+- Sahih al-Bukhari 3653 supports Abu Bakr’s statement in the cave and the Prophet’s ﷺ reassurance.
+- Qur'an 9:40 remains the Qur'anic locator for the companion and the cave; its wording does not name Abu Bakr or identify the cave as Thawr. Those identifications are supported by the Hadith/Seerah sources, not inserted into the verse.
+- Sahih al-Bukhari 428 directly supports fourteen nights, the Banu Najjar arrival, Abu Ayyub’s courtyard and the mosque site/land account. The identification of the Banu ʿAmr ibn ʿAwf location as Quba remains tied to Seerah/historical identification and is not presented as a word in the Hadith itself.
+- Ibn Hisham remains a separate Seerah locator; the incompletely named transmitter in the displayed report is still flagged for source-critical review.
+- Exact printed-edition collation, full historical-report variant assessment and qualified Seerah/Hadith review remain open. This is not scholarly approval or publication clearance.
+
+**Detailed proofreading status: COMPLETE — 9/12. Chapter 10 is next.**
