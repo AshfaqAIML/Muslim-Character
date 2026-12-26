@@ -3,7 +3,7 @@
 **Book:** *My Beloved Prophet Muhammad ﷺ — میرے محبوب نبی حضرت محمد ﷺ*  
 **Pathway:** Young Explorers · Ages 7–10  
 **Version:** 1.0  
-**Status:** INITIAL LANGUAGE-EDIT PASS COMPLETE — CHAPTERS 1–12; DETAILED PROOFREAD COMPLETE 7/12  
+**Status:** INITIAL LANGUAGE-EDIT PASS COMPLETE — CHAPTERS 1–12; DETAILED PROOFREAD COMPLETE 8/12  
 **Related:** [Whole-Book Structural and Editorial Audit](./YE-03-WHOLE-BOOK-EDITORIAL-AUDIT_v1.0.md) · [Claim-Level Collation Tracker](./YE-03-CLAIM-LEVEL-COLLATION-TRACKER_v1.0.md)
 
 ## Scope
@@ -333,7 +333,7 @@ The eight comprehension questions, six true/false statements and gratitude/coope
 | 11 | Complete | Definition aligned | OPEN |
 | 12 | Complete | Checked; no key edit needed | OPEN |
 
-**Current progress:** 12 of 12 chapters have received an initial language-edit pass. The second-pass cross-chapter consistency review is recorded. The detailed sentence-level proofread is complete for Chapters 1–7 (7/12); Chapters 8–12 remain open for that final pass. All separate answer keys were checked, with targeted wording/sequence adjustments made where needed. Assessment review, age-suitability, safeguarding and printed-source collation remain open.
+**Current progress:** 12 of 12 chapters have received an initial language-edit pass. The second-pass cross-chapter consistency review is recorded. The detailed sentence-level proofread is complete for Chapters 1–8 (8/12); Chapters 9–12 remain open for that final pass. All separate answer keys were checked, with targeted wording/sequence adjustments made where needed. Assessment review, age-suitability, safeguarding and printed-source collation remain open.
 
 **Do not mark the book fully proofread, academically verified, or publication-ready on the basis of this initial pass.**
 
@@ -413,3 +413,29 @@ The separate answer key was aligned with the refined description of the early Mu
 All eight comprehension questions, seven true/false statements, four activity scenarios and teacher guidance were checked against the revised chapter. The answer key remains separate from the learner manuscript.
 
 **Proofread status:** CHAPTER 7 — DETAILED LANGUAGE PASS COMPLETE. The Qur'anic Arabic, verse references and historical source locators were not promoted to printed-source verification. Edition collation, report assessment and qualified Seerah/Hadith review remain open.
+
+
+## Chapter 8 — اسراء و معراج اور مدینہ کی طرف دعوت — detailed sentence-level proofread
+
+**Files:**
+- `chapters/CHAPTER-08-ISRA-MIRAJ-AND-CALL-TO-MADINAH.md`
+- `chapters/answer-keys/CHAPTER-08-ANSWER-KEY.md`
+
+### Detailed editorial changes
+
+1. Rechecked the distinction between **Isra** (the night journey from al-Masjid al-Haram to al-Masjid al-Aqsa, named in Qur'an 17:1) and the **Mi'raj** details narrated in Hadith. The child text does not imply that Qur'an 17:1 itself narrates the ascent through the heavens.
+2. Added a child-accessible date caution: the exact date of Isra and Mi'raj is disputed; 27 Rajab is not presented as a unanimously established date.
+3. Rewrote the Aqabah passage to distinguish the first pledge's basic faith and moral commitments from the later pledge's protection and support commitment. The text now says plainly that Sahih al-Bukhari 3893 is a locator for certain pledge commitments, not a complete account of both historical pledges.
+4. Preserved the distinction between the Ibn Hisham Seerah report about the first Aqabah and Mus'ab ibn Umayr's teaching mission and Sahih al-Bukhari 3925, which directly reports Mus'ab and Ibn Umm Maktum teaching Qur'an to people in Madinah.
+5. Improved sentence flow, reduced repeated wording and adjusted the description of Aws and Khazraj for simple Urdu.
+6. Aligned the separate answer key's answer to Question 6 and strengthened the teacher note on the different scopes of the two Aqabah pledges.
+
+### Source and editorial controls
+
+- Qur'an 17:1 remains the Qur'anic locator for Isra; Sahih Muslim 162a and Sahih al-Bukhari 3887 remain Hadith locators for Mi'raj details.
+- Sahih Muslim 162a directly describes the initial fifty prayers, their reduction to five, and the reward being equivalent to fifty.
+- Sahih al-Bukhari 3893 is used only for the pledge commitments it actually records. Ibn Hisham remains a Seerah locator for the first Aqabah and Mus'ab's mission; it is not relabelled as a Sahih Hadith.
+- Sahih al-Bukhari 3925 directly supports the early Qur'an-teaching role of Mus'ab ibn Umayr and Ibn Umm Maktum in Madinah.
+- Exact printed-edition collation, full variant assessment and qualified Seerah/Hadith review remain open. This is not scholarly approval or publication clearance.
+
+**Detailed proofreading status: COMPLETE — 8/12. Chapter 9 is next.**
