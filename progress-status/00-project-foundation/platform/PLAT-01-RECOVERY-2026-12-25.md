@@ -30,4 +30,20 @@
 
 The scheduled retry job is set once more (2026-12-26 16:35 IST) to re-check `9f5177f4`'s commit status, re-run the live verifiers, and close the pipeline question when evidence exists.
 
+## Postscript — 2026-12-26 rechecks (job 580907 wrap-up + follow-up job 586575)
+
+Morning (~10:55 IST, job 580907 wrap-up):
+
+- Production re-verified with the current main verifier (`website/scripts/verify-planned-live.py`, blob `e50f6774`, byte-identical to the copy that ran): **38 passed, 0 failed**.
+- `9f5177f4` (touches `website/`, ~27 h after its push) still carried zero status contexts; the then-newest main commit `c16b5467` (owner push 2026-12-25 21:01 UTC) also carried none; the deployments list remained empty.
+- `ADMIN_ACCESS_KEY` remained unavailable to the ops sandbox (`.env` holds only `DATABASE_URL`), so `verify-phase8-live.py` stayed unrun.
+- Sandbox housekeeping: the four unpushed local commits from the 2026-12-20 token-less runs were disposed — their verifier refresh was already superseded by `9f5177f4`; the two scripts unique to them (`scripts/validate_a01_delivery.py`, `scripts/count_master_manuscripts.py`, both absent from remote main) were archived in the ops sandbox only, deliberately not pushed; the sandbox branch was reset to origin/main.
+
+16:35 IST follow-up (cron job 586575; evidence file `PLAT-01-FOLLOWUP-2026-12-26.md`, commit `e09c03a8`):
+
+- Production re-verified again: **38 passed, 0 failed**.
+- Combined status of the main tip `361258ff9` (owner push 2026-12-26 11:06 UTC) and of `9f5177f4` (~33 h after its push): zero status contexts on both; the GitHub deployments list is still empty. **No Vercel context exists on any commit checked after `ef13576`** (2026-12-18, FAILED `dpl_Uu587CvWGfGud8b1jrJMJYmRRwz5`).
+- Sandbox credentials remain absent (no `cache/github-pat`, `.git-credentials`, `cache/vercel-token` or `cache/admin-env.txt`; no `ADMIN_ACCESS_KEY` / `VERCEL_TOKEN` env vars), so the Vercel API could not be queried directly and phase 8 live admin verification remains pending.
+- Conclusion unchanged: push-to-deploy automation appears disconnected and needs owner action (Vercel dashboard → project `muslim-character`, team `ai-ml-eng`; reconnect the Vercel GitHub App and/or restore a sandbox token). One FINAL scheduled recheck is set (cron id 587603, 2027-01-02 16:35 IST); if it also finds no contexts, rescheduling stops and the item remains a documented owner action.
+
 *Live verification confirms editorial-draft states only; first-draft completion remains not publication — every workstream still owes printed-source collation and its scholarly, educational, editorial, accessibility and safeguarding review gates.*
