@@ -387,4 +387,4 @@ These online pages are locator aids for this editorial pass. They do not close t
 
 ## Next sequence
 
-The detailed Urdu line-edit pass 1 is complete for Chapters 1–12. The next stage is a full cross-chapter consistency review, printed-source collation, qualified scholarly review, independent Urdu proofreading, child-suitability and safeguarding review, followed by an assessment pilot. Keep every chapter labelled as a first editorial draft until all separate review and approval evidence is recorded.
+The detailed Urdu line-edit pass 1 and Phase 2 cross-chapter consistency audit are complete for Chapters 1–12. The next stage is exact printed-source selection and collation, followed by qualified scholarly review, independent Urdu proofreading, child-suitability and safeguarding review, and assessment piloting. Keep every chapter labelled as a first editorial draft until all separate review and approval evidence is recorded.
