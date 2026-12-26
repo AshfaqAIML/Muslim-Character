@@ -23,7 +23,8 @@ It should cover Islam/Iman/Ihsan, the Five Pillars of Islam and the Six Articles
 1. **Qur'an 3:19** — states that the religion with Allah is Islam. Online locator: [Qur'an 3:19](https://quran.com/ali-imran/19). It supports the introductory statement that Islam is the deen; the child's Urdu sentence is an editorial explanation, not a quoted Kanz-ul-Iman translation.
 2. **Qur'an 2:285** — believers affirm belief in Allah, His angels, His Books and His Messengers, and the final return. Online locator: [Qur'an 2:285](https://quran.com/2:285). This verse is a source for part of the belief list; the complete six-item enumeration is taken from the Hadith of Jibril.
 3. **Sahih Muslim 8a** — the Hadith of Jibril describes Islam, Iman and Ihsan. The answer for Iman includes belief in Allah, angels, Books, Messengers, the Last Day and Divine Decree. Online locator: [Sahih Muslim 8a](https://sunnah.com/muslim:8a).
-4. **Sahih al-Bukhari 8** — Islam is built upon five: Shahadah, Salah, Zakah, fasting in Ramadan and Hajj for those able. Online locator: [Sahih al-Bukhari 8](https://sunnah.com/bukhari:8).
+4. **Sahih al-Bukhari 8** — lists the five pillars as Shahadah, Salah, Zakah, Hajj and Ramadan fasting, in that order. It does not itself add the ability clause to the Hajj item. Online locator: [Sahih al-Bukhari 8](https://sunnah.com/bukhari:8).
+5. **Qur'an 3:97** — states the obligation of Hajj for those who are able to find a way to the House. This is the direct Qur'anic locator for the Chapter 1 ability qualification. Online locator: [Qur'an 3:97](https://quran.com/3:97).
 
 These are online locators only. The exact Arabic text, context, numbering, selected Urdu translation and printed page must be collated after the project identifies the actual source editions.
 
@@ -51,7 +52,7 @@ These are online locators only. Exact Arabic text, selected Mushaf, printed Kanz
 
 | Chapter | Expected primary source families | Verification caution |
 |---:|---|---|
-| 01 | Qur'an 2:285; Sahih Muslim 8a; Sahih al-Bukhari 8 | Distinguish the Hadith's descriptions of Islam, Iman and Ihsan. |
+| 01 | Qur'an 3:19, 2:285 and 3:97; Sahih Muslim 8a; Sahih al-Bukhari 8 | Qur'an 2:285 supports part, not the full six-article list; use Muslim 8a for the complete list. Muslim 8a lists Ramadan before Hajj and includes ability; Bukhari 8 lists Hajj before Ramadan and does not state the ability clause. Qur'an 3:97 directly supports Hajj for those able. |
 | 02 | Qur'an 3:18 and 48:29; Sahih Muslim 16c | Keep the first and second testimony distinct; label the child Urdu meaning as paraphrase; do not use Bukhari 25 without its wider legal/historical context. |
 | 03 | Qur'an 6:102; Surah al-Ikhlas 112:1–4; Qur'an 42:11; cross-reference YE-01 | Keep the lesson introductory; do not repeat detailed Names/Attributes or use anthropomorphic language. Distinguish Qur'anic text from child-friendly paraphrase. |
 | 04 | Qur'an 66:6; 21:19–20; 2:97–98; 82:10–12; Sahih Muslim 2996 | Distinguish what a verse explicitly states from later explanatory details. Do not infer Mika'il's specific duties from 2:98 alone. Avoid depictions and invented descriptions. |
