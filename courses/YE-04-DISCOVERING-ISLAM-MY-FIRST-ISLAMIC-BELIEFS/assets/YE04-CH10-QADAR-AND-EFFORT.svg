@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
   <title id="title">تقدیر پر ایمان اور ہماری کوشش</title>
-  <desc id="desc">منصوبہ بنانے، دعا کرنے، کوشش کرنے، اللہ تعالیٰ پر بھروسہ رکھنے اور نتیجے پر صبر و شکر کرنے کا غیر تصویری تعلیمی خاکہ۔</desc>
+  <desc id="desc">تقدیر، اللہ تعالیٰ کے کامل علم، منصوبہ بندی، دعا، کوشش، توکل اور نتیجے پر صبر و شکر کا غیر تصویری تعلیمی خاکہ۔</desc>
   <defs>
     <style>
       .bg{fill:#f7f4ed}.panel{fill:#ffffff;stroke:#c9c2b3;stroke-width:2}
@@ -20,7 +20,7 @@
 
   <rect class="panel" x="82" y="170" width="1036" height="128" rx="22"/>
   <text class="ink body" x="600" y="221" text-anchor="middle" direction="rtl">اللہ تعالیٰ کا علم کامل ہے</text>
-  <text class="ink small" x="600" y="260" text-anchor="middle" direction="rtl">کوئی بات ان سے پوشیدہ نہیں — سورۃ القمر 54:49</text>
+  <text class="ink small" x="600" y="260" text-anchor="middle" direction="rtl">ہر چیز کو مقرر انداز سے پیدا فرمایا — سورۃ القمر 54:49</text>
 
   <path class="arrow" d="M600 300 V340" marker-end="url(#arrowhead)"/>
 
