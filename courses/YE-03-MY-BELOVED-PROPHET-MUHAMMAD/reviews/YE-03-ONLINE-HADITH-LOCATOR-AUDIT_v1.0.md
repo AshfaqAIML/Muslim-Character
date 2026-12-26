@@ -67,3 +67,15 @@ This pass checked 33 distinct Hadith locators used in the twelve chapter drafts 
 - **Scholarly status:** NOT APPROVED. A qualified Seerah/Hadith reviewer must evaluate report relevance, interpretation, variants and any grading not already established by the compiler.
 
 **Do not use this document to advertise the book as fully source-verified or publication-ready.**
+
+
+## Chapter 9 — full-context reread (26 December 2026)
+
+The Chapter 9 locators were re-opened and checked against their visible report contents:
+
+- **Sahih al-Bukhari 3905 — MATCH, FULL CONTEXT READ.** The long report begins with Abu Bakr’s earlier attempted departure towards Abyssinia, which was stopped under Ibn al-Daghina’s protection. It then separately describes the Prophet’s ﷺ statement that he hoped for permission to migrate, Abu Bakr’s four-month preparation of the two she-camels, the Prophet’s ﷺ arrival to announce permission, Asma’s belt used to tie the food-bag, the three nights at Thawr, ʿAbd Allah’s daytime presence in Makkah and return after dark with news, ʿAmir ibn Fuhayrah’s milch flock, the hired guide from Banu al-Dil, and the guide’s route along the seashore. The chapter keeps the two Abu Bakr migration episodes separate and does not invent the guide’s personal name. [Online report](https://sunnah.com/bukhari:3905).
+- **Sahih al-Bukhari 3653 — MATCH.** Abu Bakr explicitly says that he feared that if one of the pursuers looked beneath his feet, they would be seen; the Prophet ﷺ reassured him by referring to the two with Allah as the third. This report supports Abu Bakr’s identity in the cave; Qur'an 9:40 itself does not state his name. [Online report](https://sunnah.com/bukhari:3653).
+- **Sahih al-Bukhari 428 — MATCH.** Anas’s report specifies fourteen nights among Banu ʿAmr ibn ʿAwf, the arrival of Banu Najjar, the Prophet’s ﷺ arrival at Abu Ayyub’s courtyard, the request to buy the walled land and the mosque construction. It does not itself use the place-name “Quba”; that identification must remain attributed to historical/Seerah geography. [Online report](https://sunnah.com/bukhari:428).
+- **Qur'an 9:40 — MATCH, LIMITED SCOPE.** The verse names “his companion” and mentions the cave; it does not name Abu Bakr or call the cave Thawr. The child text keeps the simplified phrase as a selected portion and separately identifies the companion through Hadith. [Verse](https://quran.com/at-tawbah/40).
+
+The online check confirms locator and claim fit only. It does not replace printed-edition Arabic/Urdu collation, hadith numbering comparison, variant assessment or a qualified Seerah/Hadith review.
