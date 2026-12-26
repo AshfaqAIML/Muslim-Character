@@ -1,5 +1,7 @@
 # YE-03 — Chapter Index
 
+**Editorial progress:** Detailed Urdu sentence-level proofreading is complete through Chapter 8 (8/12). Chapter 9 is next. All twelve chapter manuscripts retain their first-editorial-draft status pending source and scholarly review.
+
 | باب | عنوان | Manuscript | Answer key | Status |
 |---|---|---|---|---|
 | اوّل | عرب کا تعارف اور مکہ مکرمہ | [باب اوّل](./CHAPTER-01-ARAB-AND-MAKKAH.md) | [جوابی کلید](./answer-keys/CHAPTER-01-ANSWER-KEY.md) | First editorial draft |
