@@ -1,3 +1,14 @@
+## 26 December 2026 — YE-02 The Beautiful Stories of the Prophets: commissioned working book and Chapter 01
+
+- Replaced the former placeholder-only YE-02 state with an Urdu-first Young Explorers book specification and a fresh proposed 12-chapter contents sequence for ages 7–10 (Year One, Term Two). The sequence remains an editorial proposal pending owner review; it is not a recovered or approved contents list.
+- Added the preliminary chapter-to-Qur'an source map, source hierarchy, interpretation cautions, non-depictive visual requirements and child safeguarding/assessment standards. Online Qur'anic locators remain UNVERIFIED pending printed Mushaf, Urdu translation and tafsir collation.
+- Added Chapter 01 — **حضرت آدم علیہ السلام: علم، آزمائش اور توبہ** — as a v0.1 Urdu-first learner draft, separate instructor/parent answer key, eight-entry preliminary source register, chapter pending-work record, package README and two original non-depictive SVGs.
+- The Chapter 01 manuscript uses a child-friendly paraphrase, not verbatim Qur'anic or Urdu translation text. It avoids naming the tree/fruit, distinguishes the Qur'anic identification of Iblis as jinn, and flags the commanded prostration and related theological wording for qualified review. No Hadith is used in this chapter.
+- Updated the consolidated outline, chapter index, workspace README, former placeholder edition specification, outline-generator configuration and parser, course directory, Books & Manuscript Catalogue, architecture tracker and course-status dashboard.
+- YE-02 current draft count: **1/12 learner manuscripts, 1/12 separate keys, 1/12 preliminary source registers and 2 original SVG assets; 0 sources VERIFIED, 0 scholarly approvals and 0 publication approvals.**
+- D-05 parent-course mapping remains unresolved: current and legacy catalogues contain conflicting A05/A06/A07 references; no permanent parent-course ID is assigned to YE-02.
+- Static read-back confirms the 12 proposed titles align between the specification and consolidated outline and all 12 chapter blocks contain their required planning fields. The repository generator has been updated but was **not run as a full repository audit** in this pass. SVG XML presence and accessibility labels were checked; visual rendering, Urdu/RTL inspection, independent accessibility review, printed-source collation, specialist review and publication remain open.
+
 ## 26 December 2026 — YE-01 Chapter 03 v0.2 editorial refinement
 
 - Refined **اللہ تعالیٰ ایک ہیں** in place to v0.2; aligned the separate answer key with the learner assessment.
