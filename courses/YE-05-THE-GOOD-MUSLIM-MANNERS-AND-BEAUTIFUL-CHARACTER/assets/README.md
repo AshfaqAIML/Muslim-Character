@@ -13,14 +13,13 @@
 | [YE05-CH03-TRUTHFULNESS-PROMISES-TRUST.svg](./YE05-CH03-TRUTHFULNESS-PROMISES-TRUST.svg) | 3 | Shows three linked habits: speak truthfully, make and keep sensible promises, and protect entrusted items and responsibilities. | Original project-created SVG. |
 | [YE05-CH04-RESPECT-PARENTS-ELDERS-FAMILY.svg](./YE05-CH04-RESPECT-PARENTS-ELDERS-FAMILY.svg) | 4 | Summarises respectful speech, helpful cooperation, permission and care for others' belongings, and seeking safe help. | Original project-created SVG. |
 | [YE05-CH05-TEACHERS-KNOWLEDGE-SCHOOL-MANNERS.svg](./YE05-CH05-TEACHERS-KNOWLEDGE-SCHOOL-MANNERS.svg) | 5 | Shows attentive learning, asking questions politely, cooperating with classmates, and caring for school resources. | Original project-created SVG. |
-
 | [YE05-CH06-GREETING-SPEECH-GUARDING-TONGUE.svg](./YE05-CH06-GREETING-SPEECH-GUARDING-TONGUE.svg) | 6 | Shows salam, thoughtful speech, attentive listening and avoiding hurtful talk; includes a safety reminder. | Original project-created SVG. |
 | [YE05-CH07-FRIENDS-NEIGHBOURS-GUESTS-VISITING.svg](./YE05-CH07-FRIENDS-NEIGHBOURS-GUESTS-VISITING.svg) | 7 | Summarises fair friendship, neighbourly kindness, guest hospitality and permission before visiting; includes a child-safety reminder. | Original project-created SVG. |
 | [YE05-CH08-MERCY-CARE-CREATION.svg](./YE05-CH08-MERCY-CARE-CREATION.svg) | 8 | Summarises kindness to people, safe animal care, plant protection and avoiding waste of resources. | Original project-created SVG. |
 | [YE05-CH09-JUSTICE-EQUALITY-RIGHTS.svg](./YE05-CH09-JUSTICE-EQUALITY-RIGHTS.svg) | 9 | Summarises equal dignity, fair rules, respect for rights and seeking safe help when injustice occurs. | Original project-created SVG. |
 | [YE05-CH10-PATIENCE-GRATITUDE-HUMILITY.svg](./YE05-CH10-PATIENCE-GRATITUDE-HUMILITY.svg) | 10 | Summarises patience as safe effort, gratitude for blessings and humility through respect and learning. | Original project-created SVG. |
-
 | [YE05-CH11-ANGER-FORGIVENESS-REPAIR.svg](./YE05-CH11-ANGER-FORGIVENESS-REPAIR.svg) | 11 | Shows safe anger responses, taking responsibility and making repair, and seeking a safe adult when harmed; does not depict people. | Original project-created SVG. |
+| [YE05-CH12-DAILY-MANNERS-ONLINE-ETHICS-PLAN.svg](./YE05-CH12-DAILY-MANNERS-ONLINE-ETHICS-PLAN.svg) | 12 | Shows everyday manners, respectful online communication, personal-information protection, help-seeking and a seven-day habit plan. | Original project-created SVG. |
 
 ## Visual quality notes
 
