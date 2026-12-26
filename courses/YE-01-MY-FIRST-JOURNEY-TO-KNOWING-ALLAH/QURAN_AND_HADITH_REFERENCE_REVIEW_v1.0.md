@@ -211,3 +211,29 @@ The chapter's Qur'anic locator leads were reopened on Quran.com on 26 December 2
 No Hadith is quoted or relied on in Chapter 10 v0.2. If a Hadith is added in a later revision, it must first meet the project's full reference-register and qualified-review requirements.
 
 These are online locator and context checks only. They do not establish character-by-character accuracy against the selected printed Mushaf, verify the child's Urdu wording against the selected Kanz-ul-Iman edition, or provide a tafsir verdict. The Arabic quotations and all child-friendly explanatory meanings remain **UNVERIFIED** pending printed-source collation and qualified Sunni Hanafi/Ahl-e-Sunnat (Barelvi) review. No source is promoted to VERIFIED; no scholarly approval or publication clearance is claimed.
+
+
+## Chapter 11 v0.2 reference-scope note — 26 December 2026
+
+The Qur'anic passage locators were checked online on 26 December 2026:
+
+| Passage | Online locator | Scope confirmed on the consulted page |
+|---|---|---|
+| An-Nahl 16:90 | https://quran.com/an-nahl/90 | Commands justice, ihsan and giving relatives their due; prohibits indecency, wrongdoing and transgression. The child lesson must not reduce this to general friendliness alone. |
+| Al-'Asr 103:1–3 | https://quran.com/al-asr/1-3 | Full three-verse passage: faith, righteous deeds, mutual counsel to truth and mutual counsel to patience. |
+
+Hadith locator checks:
+
+| Collection reference | Online locator | Narrator / scope note |
+|---|---|---|
+| Sahih al-Bukhari 1 | https://sunnah.com/bukhari:1 | Narrated from Umar ibn al-Khattab; actions are judged by intentions. |
+| Sahih Muslim 1907a | https://sunnah.com/muslim:1907a | Reported on the authority of Umar ibn al-Khattab; same central intention teaching, with the migration example included in this wording. |
+| Sahih al-Bukhari 6094 | https://sunnah.com/bukhari:6094 | Narrated by Abdullah; truthfulness leads to righteousness and lying leads to wrongdoing. The consulted page displays Book 78, Hadith 121. |
+| Sahih Muslim 2607c | https://sunnah.com/muslim:2607c | Reported by Abdullah; parallel truthfulness teaching with wording differences. The consulted page displays Book 45, Hadith 136. |
+| Sahih al-Bukhari 6018 | https://sunnah.com/bukhari:6018 | Narrated by Abu Hurairah; includes not harming one's neighbour, honouring a guest, and speaking good or remaining silent. The consulted page displays Book 78, Hadith 49. |
+| Sahih Muslim 47a | https://sunnah.com/muslim/1/80 | Reported by Abu Hurairah; includes speaking good or remaining silent, treating neighbours kindly and showing hospitality to guests. The consulted page displays Book 1, Hadith 80. |
+| Sahih Muslim 2626 | https://sunnah.com/muslim:2626 | Reported by Abu Dharr; do not belittle any good deed, including meeting another with a cheerful face. The consulted page displays Book 45, Hadith 187. |
+
+The Bukhari/Muslim pairs above are parallel collection references to related narrations and teachings, not separate events to be counted as separate incidents. The child manuscript uses concise easy meanings and identifies when it excerpts only one clause from a wider Hadith. These are locator and displayed-text checks, not final Hadith scholarship.
+
+The Arabic Qur'anic quotations, their selected Urdu translation and all child-friendly meanings remain **UNVERIFIED** pending character-by-character collation against the chosen printed Mushaf and Kanz-ul-Iman edition. Hadith Arabic matn, full context, narrators, routes/variants, edition-specific numbering, grading and the named grading authority require qualified review. Qualified Sunni Hanafi/Ahl-e-Sunnat (Barelvi) review, Urdu proofreading, child-age suitability and safeguarding review also remain required. No source is promoted to VERIFIED; no scholarly approval or publication clearance is claimed.
