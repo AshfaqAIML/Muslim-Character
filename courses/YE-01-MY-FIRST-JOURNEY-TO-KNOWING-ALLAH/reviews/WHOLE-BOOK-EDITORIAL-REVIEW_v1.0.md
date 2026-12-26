@@ -1,3 +1,14 @@
+
+
+## Chapter 03 v0.2 editorial refinement — 26 December 2026
+
+Chapter 03 — **اللہ تعالیٰ ایک ہیں** — has been refined in place. Its learning outcomes are observable and age-bounded: explain Allah's oneness in simple words, give the basic meaning of Tawhid, identify worship as belonging only to Allah, recall the four core messages of Surah al-Ikhlas, state the lesson from Ibrahim عليه السلام's Qur'anic invitation, and distinguish worship from ordinary permissible human help and relationships.
+
+The chapter boundary is now explicit: Chapter 02 covers creation and the Creator/creation distinction; Chapter 03 focuses on Tawhid and exclusive worship; Chapter 04 develops Rububiyyah, provision and gratitude. The earlier repeated section on human help has been consolidated. The explanation of shirk is limited to a basic definition, and children are not asked to label or judge other people's faith. The Ibrahim narrative is constrained to Qur'an 21:51–67, without unsupported dialogue or embellishment. The Mu'adh report is labelled as a child-friendly summary; the text notes that the Bukhari 2856 page includes a caution about relying on the glad tidings, while the Muslim 30a text has a shorter wording. These remain locator-level observations, not scholarly Hadith analysis.
+
+The separate answer key is aligned to the new learner assessment. Two non-depictive SVGs are embedded: a Tawhid concept map and a comparison of worship with ordinary permissible human help. Both SVGs were parsed, rendered at 1600 × 1100 with Inkscape and visually inspected. This is internal visual QA only; independent Urdu/RTL, screen-reader and accessibility review remains open. Private reflection is optional and is not graded.
+
+The online references for Qur'an 2:163, 21:22, 21:51–67, 112:1–4 and 1:5, and the Hadith locators Bukhari 2856 and Muslim 30a were checked. Selected printed Mushaf and Kanz-ul-Iman collation, printed Hadith edition/matn/variant/grading checks, and qualified Aqeedah/Tafsir/Hadith review remain pending. No source is advanced to VERIFIED, no scholarly approval is claimed and publication remains on HOLD.
 # YE-01 — Whole-Book Editorial Consistency Review
 
 **Book:** میرا پہلا سفر: اللہ تعالیٰ کی معرفت  
