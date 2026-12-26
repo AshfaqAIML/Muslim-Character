@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" aria-labelledby="title desc">
+<title id="title">توبہ اور اصلاح کے قدم — اللہ تعالیٰ کی طرف رجوع</title>
+<desc id="desc">An Urdu educational process diagram for children showing how to stop wrongdoing, feel genuine regret, seek Allah's forgiveness, restore people's rights where applicable, and make a better effort. Private reflection is optional and children should not be forced to confess personal mistakes. Accidental mishaps are distinguished from deliberate wrongdoing.</desc>
+<defs><style>
+.bg{fill:#f6f5ef}.title{font-family:'Noto Naskh Arabic','Amiri',serif;font-size:48px;font-weight:700;fill:#19354b}
+.sub{font-family:'Noto Naskh Arabic','Amiri',serif;font-size:24px;fill:#526778}
+.card{fill:#fff;stroke:#9eafb5;stroke-width:3;rx:24}.step{fill:#e8f0e9;stroke:#789886;stroke-width:3;rx:24}
+.h{font-family:'Noto Naskh Arabic','Amiri',serif;font-size:32px;font-weight:700;fill:#19354b}.t{font-family:'Noto Naskh Arabic','Amiri',serif;font-size:24px;fill:#40586a}
+.note{fill:#edf0f4;stroke:#8196a3;stroke-width:3;rx:24}.arrow{stroke:#8299a1;stroke-width:5;fill:none;marker-end:url(#arr)}
+.small{font-family:'Noto Naskh Arabic','Amiri',serif;font-size:22px;fill:#526778}
+</style><marker id="arr" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M0 0 L12 6 L0 12 z" fill="#8299a1"/></marker></defs>
+<rect class="bg" width="1600" height="1100"/>
+<text class="title" x="800" y="78" text-anchor="middle" direction="rtl">توبہ — غلطی کے بعد اصلاح کا راستہ</text>
+<text class="sub" x="800" y="126" text-anchor="middle" direction="rtl">اللہ تعالیٰ کی رحمت سے امید رکھو اور اپنی اصلاح کی کوشش کرو</text>
+<rect class="step" x="90" y="200" width="430" height="185"/>
+<text class="h" x="305" y="260" text-anchor="middle" direction="rtl">غلط کام چھوڑو</text>
+<text class="t" x="305" y="315" text-anchor="middle" direction="rtl">جو غلط عمل جاری ہے، اسے روکو</text>
+<text class="small" x="305" y="355" text-anchor="middle" direction="rtl">اور دوبارہ اس سے بچنے کی کوشش کرو</text>
+<path class="arrow" d="M525 290 L585 290"/>
+<rect class="step" x="600" y="200" width="430" height="185"/>
+<text class="h" x="815" y="260" text-anchor="middle" direction="rtl">ندامت اور ارادہ</text>
+<text class="t" x="815" y="315" text-anchor="middle" direction="rtl">غلطی پر سچی ندامت</text>
+<text class="small" x="815" y="355" text-anchor="middle" direction="rtl">آئندہ بچنے کا پختہ ارادہ</text>
+<path class="arrow" d="M1035 290 L1095 290"/>
+<rect class="step" x="1110" y="200" width="400" height="185"/>
+<text class="h" x="1310" y="260" text-anchor="middle" direction="rtl">استغفار</text>
+<text class="t" x="1310" y="315" text-anchor="middle" direction="rtl">اللہ تعالیٰ سے معافی مانگو</text>
+<text class="small" x="1310" y="355" text-anchor="middle" direction="rtl">أَسْتَغْفِرُ اللَّهَ</text>
+<path class="arrow" d="M1310 395 L1310 465 L815 465 L815 520"/>
+<rect class="card" x="380" y="535" width="870" height="185"/>
+<text class="h" x="815" y="595" text-anchor="middle" direction="rtl">لوگوں کے حقوق درست کرو</text>
+<text class="t" x="815" y="650" text-anchor="middle" direction="rtl">کسی کی چیز لی ہو تو واپس کرو؛ نقصان ہو تو بڑے کی مدد سے تلافی کرو</text>
+<text class="small" x="815" y="690" text-anchor="middle" direction="rtl">مناسب صورت میں معافی مانگو؛ اپنی حفاظت کا خیال رکھو</text>
+<path class="arrow" d="M815 730 L815 785"/>
+<rect class="step" x="280" y="805" width="1070" height="165"/>
+<text class="h" x="815" y="865" text-anchor="middle" direction="rtl">بہتر کوشش جاری رکھو</text>
+<text class="t" x="815" y="920" text-anchor="middle" direction="rtl">نیک عادت اپناؤ، مدد مانگو اور اللہ تعالیٰ کی رحمت سے امید رکھو</text>
+<rect class="note" x="95" y="995" width="1410" height="82"/>
+<text class="small" x="800" y="1030" text-anchor="middle" direction="rtl">ہر حادثاتی نقصان جان بوجھ کر کیا گیا گناہ نہیں؛ بچے کو عوامی اعتراف پر مجبور نہ کریں</text>
+<text class="small" x="800" y="1065" text-anchor="middle" direction="rtl">یہ تعلیمی رہنمائی ہے؛ مخصوص فقہی احکام مستند اہلِ علم سے سیکھیں</text>
+</svg>
