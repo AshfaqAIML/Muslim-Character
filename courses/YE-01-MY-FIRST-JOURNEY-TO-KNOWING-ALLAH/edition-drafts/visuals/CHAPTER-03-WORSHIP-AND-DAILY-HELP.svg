@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" aria-labelledby="title desc">
+  <title id="title">عبادت اور عام انسانی مدد میں فرق</title>
+  <desc id="desc">A non-depictive Urdu comparison chart. Worship belongs only to Allah. Ordinary permitted help, care, learning and treatment may be sought from people who can provide them; this is not worship.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbfcff"/><stop offset="1" stop-color="#eef4f6"/></linearGradient>
+  </defs>
+  <rect width="1600" height="1100" rx="38" fill="url(#bg)"/>
+  <rect x="42" y="42" width="1516" height="1016" rx="30" fill="none" stroke="#d4dfec" stroke-width="3"/>
+  <text x="800" y="132" text-anchor="middle" font-family="Noto Naskh Arabic, Amiri, serif" font-size="52" font-weight="700" fill="#203b63" direction="rtl">عبادت اور عام انسانی مدد میں فرق</text>
+  <text x="800" y="184" text-anchor="middle" font-family="Noto Sans Arabic, sans-serif" font-size="25" fill="#52677f" direction="rtl">ہر مدد عبادت نہیں؛ عبادت اللہ تعالیٰ ہی کا حق ہے</text>
+  <rect x="95" y="245" width="650" height="590" rx="28" fill="#fff" stroke="#90a8c4" stroke-width="4"/>
+  <rect x="855" y="245" width="650" height="590" rx="28" fill="#fff" stroke="#9ebfae" stroke-width="4"/>
+  <rect x="95" y="245" width="650" height="110" rx="26" fill="#203b63"/>
+  <rect x="855" y="245" width="650" height="110" rx="26" fill="#376b58"/>
+  <text x="420" y="316" text-anchor="middle" font-family="Noto Naskh Arabic, Amiri, serif" font-size="46" font-weight="700" fill="#fff" direction="rtl">عبادت — صرف اللہ کے لیے</text>
+  <text x="1180" y="316" text-anchor="middle" font-family="Noto Naskh Arabic, Amiri, serif" font-size="46" font-weight="700" fill="#fff" direction="rtl">عام جائز مدد اور تعلقات</text>
+  <g fill="#203b63" font-family="Noto Naskh Arabic, Amiri, serif" direction="rtl" text-anchor="middle">
+    <text x="420" y="445" font-size="38" font-weight="700">نماز اور سجدہ</text>
+    <text x="420" y="535" font-size="34">اللہ تعالیٰ کی بندگی</text>
+    <text x="420" y="625" font-size="34">اللہ تعالیٰ سے دعا</text>
+    <text x="420" y="715" font-size="34">روزہ اور دوسری عبادتیں</text>
+  </g>
+  <g fill="#315b4c" font-family="Noto Naskh Arabic, Amiri, serif" direction="rtl" text-anchor="middle">
+    <text x="1180" y="445" font-size="38" font-weight="700">استاد سے سبق سمجھنا</text>
+    <text x="1180" y="535" font-size="34">ڈاکٹر سے علاج لینا</text>
+    <text x="1180" y="625" font-size="34">والدین اور سرپرستوں کا احترام</text>
+    <text x="1180" y="715" font-size="34">دوست کی جائز مدد کرنا</text>
+  </g>
+  <g fill="#b8c9d9"><circle cx="420" cy="393" r="9"/><circle cx="420" cy="483" r="9"/><circle cx="420" cy="573" r="9"/><circle cx="420" cy="663" r="9"/></g>
+  <g fill="#bfd5c9"><circle cx="1180" cy="393" r="9"/><circle cx="1180" cy="483" r="9"/><circle cx="1180" cy="573" r="9"/><circle cx="1180" cy="663" r="9"/></g>
+  <rect x="757" y="500" width="86" height="82" rx="18" fill="#e5edf5" stroke="#c2d3e4" stroke-width="2"/>
+  <text x="800" y="550" text-anchor="middle" font-family="Noto Naskh Arabic, Amiri, serif" font-size="25" font-weight="700" fill="#203b63" direction="rtl">فرق</text>
+  <rect x="170" y="900" width="1260" height="100" rx="22" fill="#e5edf5" stroke="#c2d3e4" stroke-width="2"/>
+  <text x="800" y="944" text-anchor="middle" font-family="Noto Naskh Arabic, Amiri, serif" font-size="31" font-weight="700" fill="#203b63" direction="rtl">لوگ ان کاموں میں مدد کرتے ہیں جن کی انہیں صلاحیت دی گئی ہے۔</text>
+  <text x="800" y="982" text-anchor="middle" font-family="Noto Naskh Arabic, Amiri, serif" font-size="29" fill="#203b63" direction="rtl">ہم ان کا شکریہ ادا کرتے ہیں، اور عبادت صرف اللہ تعالیٰ کے لیے رکھتے ہیں۔</text>
+</svg>
