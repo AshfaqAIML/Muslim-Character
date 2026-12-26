@@ -208,15 +208,17 @@ async function main() {
     ),
   );
 
-  // YE-04 likewise: eleven chapters embed their original SVG teaching
-  // visuals (chapter 12's manuscript carries no inline image reference —
-  // its visual lives in the assets register).
+  // YE-04: all twelve chapters embed their original SVG teaching visuals
+  // directly in their learner Markdown, with repository-relative source paths.
   const ye04ImageBlocks = ye04Book.chapters.flatMap((chapter) =>
     chapter.blocks.filter((block) => block.type === "image"),
   );
   check(
-    "YE-04 contains the expected chapter image blocks",
-    ye04ImageBlocks.length === 11,
+    "YE-04 contains one embedded chapter image block in every chapter",
+    ye04ImageBlocks.length === 12 &&
+      ye04Book.chapters.every((chapter) =>
+        chapter.blocks.some((block) => block.type === "image"),
+      ),
     `${ye04ImageBlocks.length} image blocks`,
   );
   check(
