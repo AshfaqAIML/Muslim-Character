@@ -65,6 +65,7 @@
 | Chapter 4 preliminary source register | CREATED — UNVERIFIED | reviews/CHAPTER-04-SOURCE-REGISTER.md |
 | Chapter 5 preliminary source register | CREATED — UNVERIFIED | reviews/CHAPTER-05-SOURCE-REGISTER.md |
 | Full-course editorial audit Round 01 | COMPLETED — OPEN FINDINGS RECORDED | reviews/YE-05-FULL-COURSE-EDITORIAL-AUDIT-ROUND-01.md |
+| Religious source locator check Round 01 | COMPLETED — ONLINE LOCATORS ONLY | reviews/YE-05-SOURCE-LOCATOR-CHECK-ROUND-01.md |
 | Visual asset register | CREATED | assets/README.md |
 | Printed-source selection | NOT STARTED | Exact Mushaf, Kanz-ul-Iman and Hadith editions not selected |
 | Qualified scholarly review | NOT STARTED | Requires qualified reviewer and recorded decisions |
@@ -80,12 +81,13 @@
 
 - Full-course editorial audit Round 01: COMPLETED; findings YE05-AUD-01 to YE05-AUD-09 recorded in the audit report.
 - Separate preliminary source registers: 12 / 12 present; all entries remain UNVERIFIED.
+- Online locator screening Round 01: 24 Qur'anic locators (27 verse numbers) and 22 Hadith collection references screened; this does not constitute printed-source verification or scholarly approval.
 - Minor wording/typography corrections: 3 applied.
 - Religious source verification, full Urdu line-edit, qualified scholarly review and rendering QA: OPEN.
 
 ## Next production sequence
 
-1. Verify all Qur'anic and Hadith citations against selected printed editions and record claim-to-source decisions in all twelve registers.
+1. Select exact printed editions, then verify all Qur'anic and Hadith citations against those editions and record claim-to-source decisions in all twelve registers.
 2. Obtain qualified scholarly review of the citations and child-level explanations.
 3. Standardise metadata and teacher-key templates, then complete a sentence-by-sentence Urdu line-edit.
 4. Complete age-suitability, assessment and formal safeguarding review.
