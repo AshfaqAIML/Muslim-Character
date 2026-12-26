@@ -3,7 +3,7 @@
 **Book:** *My Beloved Prophet Muhammad ﷺ — میرے محبوب نبی حضرت محمد ﷺ*  
 **Pathway:** Young Explorers · Ages 7–10  
 **Version:** 1.0  
-**Status:** INITIAL LANGUAGE-EDIT PASS COMPLETE — CHAPTERS 1–12; DETAILED PROOFREAD COMPLETE 9/12  
+**Status:** INITIAL LANGUAGE-EDIT PASS COMPLETE — CHAPTERS 1–12; DETAILED PROOFREAD COMPLETE 11/12  
 **Related:** [Whole-Book Structural and Editorial Audit](./YE-03-WHOLE-BOOK-EDITORIAL-AUDIT_v1.0.md) · [Claim-Level Collation Tracker](./YE-03-CLAIM-LEVEL-COLLATION-TRACKER_v1.0.md)
 
 ## Scope
@@ -535,3 +535,31 @@ The answer key was aligned with the narrowed Bukhari 3445 scope, the clarified M
 - Printed Mushaf/Hadith editions, exact Arabic/Urdu collation, full scholarly source assessment, child-pedagogy/safeguarding review and publication approval remain open. This is not scholarly approval or publication clearance.
 
 **Proofread status: CHAPTER 11 — DETAILED LANGUAGE PASS COMPLETE. Detailed Urdu proofreading: 11/12. Chapter 12 is next.**
+
+
+## Chapter 12 — فتح مکہ، حجۃ الوداع اور آپ ﷺ کی میراث — detailed sentence-level proofread (26 December 2026)
+
+**Files:**
+- `chapters/CHAPTER-12-FATH-MAKKAH-FAREWELL-HAJJ-AND-LEGACY.md`
+- `chapters/answer-keys/CHAPTER-12-ANSWER-KEY.md`
+
+### Detailed editorial changes
+
+1. Rechecked Bukhari 4287–4288. The learner text now describes the Prophet's ﷺ recitation at the Conquest of Makkah as the Qur'anic words about truth arriving and falsehood vanishing, and does not imply that the Hadith's wording is a verbatim quotation of the entire Mushaf verse 17:81. The distinction between the idols around the Ka'bah in Bukhari 4287 and removal of the idols/images from inside the Ka'bah in Bukhari 4288 remains clear.
+2. Removed the unsupported motive statement that the large group accompanying the Prophet ﷺ at the Farewell Hajj did so specifically in order to learn the rites. The sentence now says that many Muslims accompanied him and that Jabir narrated the Hajj in detail.
+3. Corrected the Arafat sermon attribution: Sahih Muslim 1218a explicitly describes the sanctity of blood and property, along with the abolition of pre-Islamic blood-revenge and usury and instructions concerning women. The chapter no longer attributes the word/claim about honour to that specific Arafat passage.
+4. Kept Sahih al-Bukhari 1739 distinct: it records a separate address on Yawm al-Nahr (the Day of Sacrifice), and it explicitly includes the sanctity of blood, property and honour. The question and teacher answer now explain both occasions without conflating them.
+5. Added Qur'an 33:40 as the direct Qur'anic source for the statement that the Prophet ﷺ is خاتم النبیین (the Seal of the Prophets/last Prophet). The line is not left as an uncited theological assertion.
+6. Rechecked Bukhari 45: the narration reports the revelation of Qur'an 5:3 on Friday while the Prophet ﷺ stood at Arafat. The learner text keeps this as a report about the verse's revelation, not as a claim that the whole long verse concerns only Hajj.
+7. Rechecked Bukhari 1387 and 4449 separately: Bukhari 1387 supplies the explicit Monday statement; Bukhari 4449 supplies details of the final illness and passing in ʿA'isha's house. The child text continues to avoid asserting a disputed lunar date.
+8. Improved Urdu flow, simplified the answer to Question 1, and checked all ten comprehension answers, eight true/false statements, activity wording and teacher cautions against the revised learner manuscript.
+
+### Source and pedagogical controls
+
+- Online source context was rechecked for Bukhari 4287–4288, Muslim 1218a, Bukhari 1739, Bukhari 45, Bukhari 1387 and Bukhari 4449.
+- Qur'anic online locators were checked for al-Isra 17:81, an-Nasr 110:1–3, al-Ma'idah 5:3, al-Ahzab 33:21 and al-Ahzab 33:40.
+- Popular wording “اذهبوا فأنتم الطلقاء” remains unquoted and is not attributed to Bukhari 4287–4288. The conquest is not retold as an unqualified blanket amnesty.
+- The existing non-depictive SVG and the current-place photographs remain; their captions continue to distinguish modern views from historical scenes.
+- Printed Mushaf/Hadith edition selection and collation, Arabic/Urdu comparison, qualified Seerah/Hadith and Aqidah review, educational and safeguarding review and publication approval remain open. This is not scholarly approval or publication clearance.
+
+**Proofread status: CHAPTER 12 — DETAILED LANGUAGE PASS COMPLETE. Detailed Urdu proofreading: 12/12. No further chapter remains in this book. The whole-book source, scholarly, educational and safeguarding gates remain open.**
