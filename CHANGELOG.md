@@ -1,3 +1,13 @@
+## 26 December 2026 — YE-01 Chapter 03 v0.2 editorial refinement
+
+- Refined **اللہ تعالیٰ ایک ہیں** in place to v0.2; aligned the separate answer key with the learner assessment.
+- Clarified scope between Chapter 02 (creation) and Chapter 04 (Rabb, provision and gratitude); strengthened the distinction between worship and ordinary permissible human assistance, love and respect.
+- Constrained the Ibrahim عليه السلام account to Qur'an 21:51–67 and recorded the difference in the displayed Bukhari 2856 and Muslim 30a wordings for the Mu'adh report.
+- Made private reflection optional/non-graded and added accessible alternatives for the Surah al-Ikhlas practice.
+- Added two original non-depictive SVG visuals; both parsed, rendered at 1600 × 1100 and visually inspected.
+- Updated the chapter outline, edited-draft index, completion record, whole-book editorial review, Qur'an/Hadith reference register and progress dashboards.
+- Online locators checked only. Printed-source collation, Kanz-ul-Iman comparison, qualified scholarly review, independent accessibility review and publication clearance remain pending.
+
 ## 25 December 2026 — YE-01 Chapter 02 v0.2 editorial refinement
 
 - Refined **اللہ تعالیٰ ہمارے خالق ہیں** in place from its first child-level editorial draft to v0.2. The learner manuscript now makes the chapter boundary explicit (Chapter 01: knowing Allah as Rabb; Chapter 02: creation and Creator/creation distinction; Chapter 03: focused Tawhid; Chapter 06: extended natural-signs/science study), and clarifies human manufacture using child-level examples.
