@@ -5,7 +5,7 @@
 **Primary language:** Urdu  
 **Log version:** 1.0  
 **Last updated:** 26 December 2026  
-**Status:** PASS 1 IN PROGRESS — CHAPTERS 1–2 / 12 LINE-EDITED
+**Status:** PASS 1 IN PROGRESS — CHAPTERS 1–3 / 12 LINE-EDITED
 
 ## Purpose and limits
 
@@ -19,9 +19,9 @@ A completed line-edit pass is not printed-source collation, Hadith authenticatio
 |---:|---|---|---|
 | 01 — اسلام کیا ہے اور ایمان کیا ہے؟ | Complete — 26 December 2026 | Rechecked after edits | PASS 1 COMPLETE |
 | 02 — کلمۂ شہادت: مسلمان ہونے کی گواہی | Complete — 26 December 2026 | Rechecked after edits | PASS 1 COMPLETE |
-| 03–12 | Not started | Pending | OPEN |
+| 03 — اللہ تعالیٰ پر ایمان | Complete — 26 December 2026 | Rechecked against the separate answer key and SVG | PASS 1 COMPLETE |\n| 04–12 | Not started | Pending | OPEN |
 
-**Progress:** 2 / 12 chapters line-edited in pass 1.
+**Progress:** 3 / 12 chapters line-edited in pass 1 (25%).\n\n## Chapter 3 — اللہ تعالیٰ پر ایمان\n\n- Simplified sentence structure and reduced repetition while preserving the four core teaching points: Allah's oneness, Creator and Lordship, worship belonging to Allah alone, and that nothing is like Him.\n- Clarified the difference between human craftsmanship (rearranging or shaping created materials) and Allah's creation.\n- Kept Qur'anic Arabic separate from the clearly labelled child-friendly explanatory meanings; no Urdu paraphrase is presented as a Kanz-ul-Iman quotation.\n- Added a careful distinction between worship and ordinary respect or practical help from other people.\n- Strengthened the non-anthropomorphic teaching: children are not asked to imagine a form or likeness for Allah; questions should be taken respectfully to a parent or teacher.\n- Preserved and checked the relative Markdown image embed for the non-depictive course SVG.\n- Rechecked the comprehension questions, true/false items, matching exercise and four-box activity against the separate teacher answer key.\n- Printed-Mushaf and Kanz-ul-Iman collation, qualified Aqeedah review, independent child-suitability review and safeguarding approval remain open.
 
 ## Chapter 1 — detailed edit record
 
