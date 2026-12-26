@@ -17,6 +17,7 @@
 | Scope and source plan | INITIAL DRAFT | reviews/YE-04-SCOPE-AND-SOURCE-PLAN_v1.0.md |
 | Claim-to-source inventory | CREATED — 71 numbered reference entries across all 12 chapters; print collation not started | reviews/YE-04-CLAIM-TO-SOURCE-REGISTER_v1.0.md |
 | Online locator audit | COMPLETE — 58 unique external pages checked (46 Qur'an.com, 11 Sunnah.com, 1 Sunnah Global); 69 external claim rows marked online-checked; print collation remains blocked | reviews/YE-04-CLAIM-TO-SOURCE-REGISTER_v1.0.md — Phase 4 |
+| Complete printed-source collation worksheet | CREATED — all 71 Claim IDs operationalised; 69 external rows remain edition-blocked and 2 internal rows are routed to link checks only | reviews/YE-04-PRINT-COLLATION-WORKSHEET_v1.0.md — Phase 5 preparation |
 | Chapter index | CREATED | chapters/README.md |
 | Chapter 1 manuscript | FIRST EDITORIAL DRAFT | chapters/CHAPTER-01-WHAT-IS-ISLAM-AND-IMAN.md |
 | Chapter 1 separate answer key | FIRST DRAFT | chapters/answer-keys/CHAPTER-01-ANSWER-KEY.md |
@@ -87,8 +88,8 @@
 
 ## Next production sequence
 
-1. Identify and record the exact Mushaf, Kanz-ul-Iman, Hadith and relevant Tafsir editions in the [source edition lock and collation register](./reviews/YE-04-SOURCE-EDITION-LOCK-AND-COLLATION-REGISTER_v1.0.md). Online-locator audit is complete, but printed collation remains blocked until edition details and inspectable pages are available.
-2. Use the [71-entry claim-to-source inventory](./reviews/YE-04-CLAIM-TO-SOURCE-REGISTER_v1.0.md) to collate every Qur'anic and Hadith quotation, translation and doctrinal paraphrase against the selected printed editions, recording exact page/volume, Arabic wording, Urdu translation status and context.
+1. Identify and record the exact Mushaf, Kanz-ul-Iman, Hadith and relevant Tafsir editions in the [source edition lock and collation register](./reviews/YE-04-SOURCE-EDITION-LOCK-AND-COLLATION-REGISTER_v1.0.md), following the scan intake protocol in the [complete printed-collation worksheet](./reviews/YE-04-PRINT-COLLATION-WORKSHEET_v1.0.md). Online-locator audit is complete, but printed collation remains blocked until edition details and inspectable pages are available.
+2. Use the [Complete Printed-Source Collation Worksheet](./reviews/YE-04-PRINT-COLLATION-WORKSHEET_v1.0.md), keyed to the [71-entry claim-to-source inventory](./reviews/YE-04-CLAIM-TO-SOURCE-REGISTER_v1.0.md), to collate each external claim against the selected printed editions, recording exact page/volume, Arabic wording, Urdu translation status, context and discrepancies.
 3. Obtain qualified Sunni scholarly review of the full course, including Aqeedah wording, Fiqh boundaries, references and teacher answer keys.
 4. Complete independent professional Urdu proofreading, child-suitability and safeguarding review.
 5. Pilot the Chapter 12 revision assessment and personal learning plan; document teacher/learner feedback and revisions.
