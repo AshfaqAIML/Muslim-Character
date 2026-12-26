@@ -1,3 +1,12 @@
+
+
+## Chapter 03 v0.2 reference-scope note — 26 December 2026
+
+The v0.2 child manuscript retains these Qur'anic locator leads: Al-Baqarah 2:163; Al-Anbiya 21:22 and 21:51–67; Al-Ikhlas 112:1–4; and Al-Fatihah 1:5. The online Quran.com pages were opened to check the verse locations and visible Arabic passage. This is an online locator/text display check only; it does not establish character-by-character verification against the selected printed Mushaf or validate the child-friendly Urdu explanations. The easy meanings are explicitly labelled as editorial explanations, not Kanz-ul-Iman.
+
+The Hadith passage is based on the Mu'adh ibn Jabal report located at **Sahih al-Bukhari 2856** and **Sahih Muslim 30a**. The consulted Bukhari record identifies Book 56, Hadith 72; the consulted Muslim record identifies Book 1, Hadith 50 (its deprecated English numbering shows Book 1, Hadith 46). The pages share the central teaching that Allah's right is that people worship Him and associate none with Him. The Bukhari text at 2856 additionally carries Mu'adh's question about sharing the glad tidings and the Prophet's caution against people relying on it; the displayed Muslim 30a wording does not include that additional exchange. The child manuscript states this distinction and summarises the report rather than quoting it as a word-for-word translation.
+
+The Arabic matn must still be collated with the selected printed editions. Narrator details, all routes/variants, edition-specific numbering, grading and the named grading authority require a qualified Hadith scholar. The Aqeedah explanation, Ibrahim narrative summary and child-level teaching also require qualified Sunni Hanafi/Ahl-e-Sunnat review. No reference is promoted to VERIFIED; no scholarly approval is claimed.
 # YE-01 — Qur'an and Hadith Reference Review
 
 **Version:** 1.0  
