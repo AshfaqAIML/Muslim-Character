@@ -67,6 +67,7 @@
 | Full-course editorial audit Round 01 | COMPLETED — OPEN FINDINGS RECORDED | reviews/YE-05-FULL-COURSE-EDITORIAL-AUDIT-ROUND-01.md |
 | Religious source locator check Round 01 | COMPLETED — ONLINE LOCATORS ONLY | reviews/YE-05-SOURCE-LOCATOR-CHECK-ROUND-01.md |
 | Source edition lock and printed-collation register | CREATED — EDITION-PENDING | reviews/YE-05-SOURCE-EDITION-LOCK-AND-COLLATION-REGISTER_v1.0.md |
+| Chapter-to-register traceability audit Round 01 | COMPLETED — TWO REGISTER METADATA CORRECTIONS APPLIED | reviews/YE-05-CHAPTER-TO-REGISTER-TRACEABILITY-AUDIT-ROUND-01.md |
 | Visual asset register | CREATED | assets/README.md |
 | Printed-source selection | EDITION-PENDING | Edition-lock register prepared; exact Mushaf, Kanz-ul-Iman and Hadith copies not identified or selected |
 | Qualified scholarly review | NOT STARTED | Requires qualified reviewer and recorded decisions |
@@ -81,6 +82,7 @@
 ## Audit status
 
 - Full-course editorial audit Round 01: COMPLETED; findings YE05-AUD-01 to YE05-AUD-09 recorded in the audit report.
+- Chapter-to-register traceability audit Round 01: COMPLETED for 12 learner manuscripts, 12 teacher keys and 12 source registers; two source-register locator/normalisation issues corrected. This is an internal reference-consistency check only.
 - Separate preliminary source registers: 12 / 12 present; all entries remain UNVERIFIED.
 - Online locator screening Round 01: 24 Qur'anic locators (27 verse numbers) and 22 Hadith collection references screened; this does not constitute printed-source verification or scholarly approval.
 - Source edition lock register v1.0: CREATED; 24 Qur'anic rows and 22 Hadith rows recorded. Exact copies remain EDITION-PENDING; no text has been compared against a selected printed edition.
@@ -108,4 +110,5 @@
 - [ ] Complete Urdu proofreading and child-suitability review.
 - [ ] Standardise answer-key structure and complete answer-key, assessment and safeguarding checks.
 - [ ] Define and verify digital reader integration
-- [ ] Complete all twelve source registers and claim-to-source mapping
+- [x] Complete an initial chapter-to-register identifier traceability pass across all twelve learner manuscripts, answer keys and source registers; printed collation and qualified review remain open.
+- [ ] Complete claim-by-claim printed-source mapping and scholarly review
