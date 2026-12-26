@@ -79,3 +79,17 @@ The Chapter 9 locators were re-opened and checked against their visible report c
 - **Qur'an 9:40 — MATCH, LIMITED SCOPE.** The verse names “his companion” and mentions the cave; it does not name Abu Bakr or call the cave Thawr. The child text keeps the simplified phrase as a selected portion and separately identifies the companion through Hadith. [Verse](https://quran.com/at-tawbah/40).
 
 The online check confirms locator and claim fit only. It does not replace printed-edition Arabic/Urdu collation, hadith numbering comparison, variant assessment or a qualified Seerah/Hadith review.
+
+
+## Chapter 10 — full-context reread (26 December 2026)
+
+The four Hadith locators used in Chapter 10 were reopened and checked against the complete visible report text:
+
+- **Sahih al-Bukhari 3780 — MATCH, FULL CONTEXT READ.** The report identifies the Prophet's ﷺ bond of fraternity between ʿAbd al-Rahman ibn ʿAwf and Sa'd ibn al-Rabi'. Sa'd offers to share his property and describes his family circumstances; ʿAbd al-Rahman responds with a prayer for blessing and asks to be shown the market. He visits the Qaynuqa' market and returns with profit. The child lesson retains the fraternity, generosity, prayer and work example but deliberately omits the marriage-related details. [Online report](https://sunnah.com/bukhari:3780).
+- **Sahih Muslim 377 — MATCH, FULL CONTEXT READ.** The narration describes the Muslims in Madinah gathering to establish prayer times, their discussion of a bell or horn, ʿUmar's suggestion to appoint a caller and the Prophet's ﷺ instruction to Bilal to summon people to prayer. It does not narrate the separate dream of ʿAbd Allah ibn Zayd, nor does it provide the full wording/formula of the Adhan. The chapter does not attribute either of those details to Muslim 377. [Online report](https://sunnah.com/muslim:377).
+- **Sahih al-Bukhari 399 — MATCH, FULL CONTEXT READ.** The report states that the Prophet ﷺ faced Bait al-Maqdis for sixteen or seventeen months, then describes the change to the Ka'bah and the Anṣar group turning during the ʿAsr prayer after receiving the news. The chapter correctly avoids fixing the variant duration as one certain number and gives the change in direction only. [Online report](https://sunnah.com/bukhari:399).
+- **Sahih al-Bukhari 428 — MATCH, FULL CONTEXT READ.** The report describes fourteen nights among Banu ʿAmr ibn ʿAwf, the arrival with Banu Najjar, Abu Ayyub's courtyard, the request to determine the price of the walled land and Banu Najjar's response that they sought its reward from Allah, followed by preparation and construction of the mosque with the companions' participation. It supports the site/construction account. It is not used after this edit to claim detailed teaching, Qur'an-class or administrative functions. [Online report](https://sunnah.com/bukhari:428).
+
+**Claim-fit controls:** Qur'an 2:144 is the verse locator for facing al-Masjid al-Haram; Qur'an 59:9 gives a general description of love and preference for those who migrated; Qur'an 3:103 gives general guidance on unity; Qur'an 5:1 commands fulfilment of covenants. None of these verses is presented as a verbatim Madinah treaty, and the named historical pair in Bukhari 3780 is not attributed specifically to Qur'an 59:9.
+
+These online checks establish locator and visible-claim fit only. They do not replace collation against the selected printed editions, numbering comparison, translation review, historical-variant assessment or qualified Seerah/Hadith review.
