@@ -86,7 +86,7 @@ Chapter 10's v0.2 package adds two embedded visuals and strengthens Qur'anic con
 | Chapter 9 editing | Drafted | Urdu-first taqwa, reverence, hope, repentance and rights-restoration chapter with answer key; editorial, educational and scholarly review pending |
 | Chapter 10 editing | v0.2 refined | Learner manuscript and aligned answer key updated; two SVGs embedded; independent educational, Urdu/RTL, accessibility, printed-source and scholarly review pending |
 | Chapter 11 | v0.2 refined | Learner manuscript, aligned answer key and two SVGs updated; independent educational, safeguarding, Urdu/RTL, accessibility, source and scholarly review pending |
-| Chapter 12 | Drafted | Final chapter draft and answer key; editorial, source, age-suitability and scholarly review pending |
+| Chapter 12 | v0.2 refined | Closing synthesis manuscript, aligned answer key and two embedded SVGs; independent educational, Urdu/RTL, source-collation, safeguarding, accessibility and qualified scholarly review pending |
 | Hadith references | Initial locator checks complete for selected references | Full narrator, Arabic matn, chain/variant, edition and grading register; qualified Hadith review |
 | Qur'anic text and translation | Not complete | Verify Arabic against the declared Mushaf; compare Urdu text with Kanz-ul-Iman and label editorial explanations. Chapter 9 At-Talaq 65:3 and Chapter 10 Ar-Ra'd 13:28 were added in the editorial pass but still require printed-edition collation. |
 | Aqeedah and Divine attributes | Not complete | Qualified review of Tawhid, Names, Attributes, hearing, seeing, knowledge and mercy |
