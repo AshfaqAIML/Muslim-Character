@@ -3,7 +3,7 @@
 **Book:** *The Good Muslim: Manners and Beautiful Character*  
 **Urdu working title:** اچھا مسلمان: اخلاق اور بہترین آداب  
 **Pathway:** Young Explorers · Ages 7–10  
-**Status:** 10 / 12 first editorial drafts
+**Status:** 11 / 12 first editorial drafts
 
 | Chapter | Title | Manuscript | Answer key | Status |
 |---:|---|---|---|---|
@@ -17,7 +17,7 @@
 | 08 | رحم، مہربانی اور مخلوق کا خیال | [Chapter 8](./CHAPTER-08-MERCY-KINDNESS-CARE-FOR-CREATION.md) | [Answer key](./answer-keys/CHAPTER-08-ANSWER-KEY.md) | First editorial draft; source register and original SVG added |
 | 09 | انصاف، برابری اور دوسروں کے حقوق | [Chapter 9](./CHAPTER-09-JUSTICE-EQUALITY-AND-RIGHTS.md) | [Answer key](./answer-keys/CHAPTER-09-ANSWER-KEY.md) | First editorial draft; source register and original SVG added |
 | 10 | صبر، شکر اور عاجزی | [Chapter 10](./CHAPTER-10-PATIENCE-GRATITUDE-HUMILITY.md) | [Answer key](./answer-keys/CHAPTER-10-ANSWER-KEY.md) | First editorial draft; source register and original SVG added |
-| 11 | غصہ، معافی اور غلطی کی اصلاح | Planned | Planned | Not started |
+| 11 | غصہ، معافی اور غلطی کی اصلاح | [Chapter 11](./CHAPTER-11-ANGER-FORGIVENESS-AND-REPAIR.md) | [Answer key](./answer-keys/CHAPTER-11-ANSWER-KEY.md) | First editorial draft; source register and original SVG added |
 | 12 | روزمرہ آداب، آن لائن اخلاق اور میرا عملی منصوبہ | Planned | Planned | Not started |
 
 ## Chapter production rule
