@@ -5,7 +5,7 @@
 **Primary language:** Urdu  
 **Log version:** 1.0  
 **Last updated:** 26 December 2026  
-**Status:** PASS 1 IN PROGRESS — CHAPTERS 1–5 / 12 LINE-EDITED
+**Status:** PASS 1 IN PROGRESS — CHAPTERS 1–6 / 12 LINE-EDITED
 
 ## Purpose and limits
 
@@ -22,9 +22,10 @@ A completed line-edit pass is not printed-source collation, Hadith authenticatio
 | 03 — اللہ تعالیٰ پر ایمان | Complete — 26 December 2026 | Rechecked against the separate answer key and SVG | PASS 1 COMPLETE |
 | 04 — فرشتوں پر ایمان | Complete — 26 December 2026 | Rechecked against the separate answer key and SVG | PASS 1 COMPLETE |
 | 05 — آسمانی کتابوں پر ایمان | Complete — 26 December 2026 | Rechecked against the separate answer key and SVG | PASS 1 COMPLETE |
-| 06–12 | Not started | Pending | OPEN |
+| 06 — انبیاء اور رسولوں پر ایمان | Complete — 26 December 2026 | Rechecked against the separate answer key and SVG | PASS 1 COMPLETE |
+| 07–12 | Not started | Pending | OPEN |
 
-**Progress:** 5 / 12 chapters line-edited in pass 1 (41.7%).
+**Progress:** 6 / 12 chapters line-edited in pass 1 (50%).
 
 ## Chapter 1 — detailed edit record
 
@@ -187,6 +188,39 @@ These online pages are locator aids for this editorial pass. They do not close t
 These online pages are locator aids for this editorial pass. They do not close the printed-edition register or independently constitute scholarly approval.
 
 
+## Chapter 6 — انبیاء اور رسولوں پر ایمان
+
+**Manuscript:** `chapters/CHAPTER-06-BELIEF-IN-PROPHETS.md`  
+**Separate key:** `chapters/answer-keys/CHAPTER-06-ANSWER-KEY.md`  
+**Visual:** `assets/YE04-CH06-BELIEF-IN-PROPHETS.svg`
+
+### Changes made
+
+1. Simplified Urdu learning outcomes and explanatory sentences for ages 7–10 while preserving the chapter's place as the fourth article of Iman.
+2. Kept the technical distinction between Nabi and Rasul out of the child-level definition; the manuscript and teacher key explicitly reserve detailed terminology for qualified scholarly guidance.
+3. Expanded the quoted excerpt from Qur'an 16:36 to include both parts of the messenger's call: worship Allah and avoid false deities.
+4. Refined Qur'an 21:25 to emphasise the shared foundation of the messengers' call: worship Allah alone.
+5. Added Qur'an 4:163 as a locator for several named Prophets in the chapter table; stated clearly that the examples are not a complete list.
+6. Retained Qur'an 4:164 to teach that the Qur'an tells the Prophet ﷺ about some messengers and not others, so Muslims believe in all Prophets even when their names or stories are not known to us.
+7. Clarified the wording of Qur'an 2:136 and 2:285: Muslims do not reject any of Allah's Messengers; this does not mean all Prophets had identical circumstances or ranks.
+8. Kept the report about Adam's Prophethood narrowly described. The online locator's classification and attribution are recorded, but the original source, Arabic text, chain and grading remain open for specialist review. Other numerical details from that report are not taught.
+9. Updated the non-depictive SVG to show four core points: messengers were sent, their call to Tawhid, belief in all messengers, and the fact that not all stories are narrated in the Qur'an.
+10. Preserved the relative Markdown SVG embed and aligned the answer key, assessment questions, activity, glossary and source notes.
+
+### Online locators consulted (navigation only)
+
+- Qur'an 16:36 — https://quran.com/16/36
+- Qur'an 21:25 — https://quran.com/21/25
+- Qur'an 4:163 — https://quran.com/4/163
+- Qur'an 4:164 — https://quran.com/4/164
+- Qur'an 2:136 — https://quran.com/2/136
+- Qur'an 2:285 — https://quran.com/2/285
+- Qur'an 33:40 — https://quran.com/33/40
+- Sahih Muslim 8a — https://sunnah.com/muslim:8a
+- Sunnah Global — Hadith 10858 — https://sunnah.global/hadeeth/en/show/10858
+
+These online pages are locator aids for this editorial pass. They do not close the printed-edition register or independently constitute scholarly approval.
+
 ## Open review gates
 
 - [ ] Identify and lock the actual Arabic Mushaf edition; inspect its title/imprint and cited ayah pages.
@@ -199,4 +233,4 @@ These online pages are locator aids for this editorial pass. They do not close t
 
 ## Next sequence
 
-Continue the same pass with Chapter 6, then proceed in syllabus order through Chapter 12. Keep every chapter labelled as a first editorial draft until the complete review and approval evidence is recorded.
+Continue the same pass with Chapter 7, then proceed in syllabus order through Chapter 12. Keep every chapter labelled as a first editorial draft until the complete review and approval evidence is recorded.
