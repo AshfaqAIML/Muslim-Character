@@ -131,7 +131,7 @@ The descriptions below are short identifiers of what each chapter currently clai
 | YE04-C09-004 | Allah does not wrong anyone by an atom's weight and multiplies good — Qur'an 4:40 | QUR-01; QUR-02 if quoted | https://quran.com/4/40 | ONLINE LOCATOR PAGE CHECKED — PRINT COLLATION PENDING |
 | YE04-C09-005 | Belief and good deeds, Paradise and the burden not exceeding capacity — Qur'an 7:42 | QUR-01; QUR-02 if quoted | https://quran.com/7/42 | ONLINE LOCATOR PAGE CHECKED — PRINT COLLATION PENDING |
 | YE04-C09-006 | Allah's mercy compared with a mother's compassion for her child — Sahih al-Bukhari 5999 | HAD-02 | https://sunnah.com/bukhari:5999 | ONLINE LOCATOR PAGE CHECKED — PRINT COLLATION PENDING |
-| YE04-C09-007 | Entry into Paradise through Allah's favour and mercy; deeds remain important — Sahih al-Bukhari 5673 | HAD-02 | https://sunnah.com/bukhari:5673 | LOCATOR ONLY — PRINT CONTEXT CHECK PENDING |
+| YE04-C09-007 | Entry into Paradise through Allah's favour and mercy; deeds remain important — Sahih al-Bukhari 5673 | HAD-02 | https://sunnah.com/bukhari:5673 | ONLINE LOCATOR PAGE CHECKED — PRINT CONTEXT COLLATION PENDING |
 
 ### Chapter 10 — تقدیر پر ایمان اور ہماری کوشش
 
@@ -185,12 +185,12 @@ The 47 Qur'anic and 22 Hadith/report counts describe the current numbered refere
 ## Phase 4 — Online locator audit
 
 **Audit date:** 26 December 2026  
-**Result:** 69 external locator pages opened and checked against the short claim description in the corresponding numbered learner reference; 2 internal-course references checked against the current chapter sequence. No printed editions were used.
+**Result:** 58 unique external locator pages opened (46 Qur'an.com, 11 Sunnah.com and 1 Sunnah Global), supporting 69 external claim entries; 2 internal-course references checked against the current chapter sequence. No printed editions were used.
 
 ### Result summary
 
-- **Qur'an:** 49 chapter-reference entries have online pages that resolve to the expected Surah and ayah/range. This confirms page identity and broad subject fit only; it does not collate Uthmani script, qira'ah/riwayah, diacritics, verse boundaries or printed page details.
-- **Hadith/report:** 20 entries have online pages that resolve to the cited collection/report and broad subject. This does not authenticate a report independently, establish a preferred print numbering, or validate a published Urdu translation.
+- **Qur'an:** all 46 distinct Qur'an.com locator URLs represented in the 49 chapter-reference entries were opened; each resolved to the intended Surah and ayah/range and had broad subject fit. This does not collate the Uthmani script, qira'ah/riwayah, diacritics, verse boundaries or printed page details.
+- **Hadith/report:** all 12 distinct Hadith/report locator URLs represented in the 20 claim entries were opened (11 Sunnah.com and 1 Sunnah Global) and resolved to the named collection/report and broad subject. This does not authenticate a report independently, establish a preferred print numbering, or validate a published Urdu translation.
 - **Internal references:** 2 cross-chapter references resolve to the intended YE-04 learning sequence.
 - **Failed or dead external pages in the audited set:** none observed.
 - **Printed-edition collation:** 0 rows complete.
