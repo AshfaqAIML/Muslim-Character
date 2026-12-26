@@ -246,7 +246,7 @@ CFG = {
         "prereq": "Follows YE-02 in the Young Explorers Year One sequence",
         "discipline": "Introductory Seerah and Shama'il (child level)",
         "parent": "A07 — The Life of Prophet Muhammad ﷺ in the Master Curriculum Catalogue; A05 in the separate legacy Book Catalogue — the crosswalk is unresolved (decision D-05); the working crosswalk is YE-03 → A07 (master architecture)",
-        "status": "In progress — all twelve chapter manuscripts and separate answer keys are committed as first editorial drafts; the generated digital-reader seed has all twelve as DRAFT and passed CI; initial Urdu line edit 12/12 with detailed sentence-level proofread 8/12; Chapter 9 is next. Printed-source collation, qualified review, safeguarding, assessment and production deployment remain open; the 17 December handover is retained as a historical pause snapshot.",
+        "status": "In progress — all twelve chapter manuscripts and separate answer keys are committed as first editorial drafts; the generated digital-reader seed has all twelve as DRAFT and passed CI; initial Urdu line edit 12/12 with detailed sentence-level proofread 9/12; Chapter 10 is next. Printed-source collation, qualified review, safeguarding, assessment and production deployment remain open; the 17 December handover is retained as a historical pause snapshot.",
         "identity_src": "spec",
         "desc_src": "spec",
         "obj_src": "spec",
