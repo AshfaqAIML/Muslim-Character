@@ -1642,7 +1642,7 @@ The B06 chapter index and course README link the complete package. Qualified Sun
 | Chapters not yet drafted across these seventeen workspaces | — | Aggregate remaining-chapter count is not restated here; existing per-workspace totals require a separate reconciliation audit. |
 | Books ready for publication | 0 | All draft-bearing workspaces still have open source, scholarly, educational, editorial or publication gates |
 
-**Important:** The 194 drafted manuscripts represent first-draft work across seventeen course/edition workspaces, including one YE-02 chapter package; YE-05 has now completed its 12-chapter first-draft sequence; draft counts do not imply source verification, scholarly approval or publication readiness.
+**Important:** The 201 drafted manuscripts represent first-draft work across seventeen course/edition workspaces, including one YE-02 chapter package; YE-05 has now completed its 12-chapter first-draft sequence; draft counts do not imply source verification, scholarly approval or publication readiness.
 
 ---
 
@@ -1959,6 +1959,8 @@ The table below follows the current Master Curriculum Catalogue. A course marked
 | 12 | روزمرہ آداب، آن لائن اخلاق اور میرا عملی منصوبہ | [Chapter 12](../../courses/YE-05-THE-GOOD-MUSLIM-MANNERS-AND-BEAUTIFUL-CHARACTER/chapters/CHAPTER-12-DAILY-MANNERS-ONLINE-ETHICS-PRACTICAL-PLAN.md) | [Key](../../courses/YE-05-THE-GOOD-MUSLIM-MANNERS-AND-BEAUTIFUL-CHARACTER/chapters/answer-keys/CHAPTER-12-ANSWER-KEY.md) | First editorial draft |
 
 **YE-05 first-draft content count:** 12 / 12 chapter manuscripts, 12 / 12 separate answer keys and 12 original non-depictive SVGs present. Twelve separate preliminary source registers also exist; all remain UNVERIFIED. Round 01 screened 24 Qur'anic locators (covering 27 verse numbers) and 22 Hadith collection locators online. The source edition lock/collation register is prepared, but the exact printed Mushaf, Kanz-ul-Iman and Hadith editions are still EDITION-PENDING; no printed comparison or scholarly approval is claimed. The proposed B01/B02 mapping is a pathway crosswalk, not approval or completion of the full parent courses.
+
+**YE-05 traceability update — 26 December 2026:** Round 01 compared the 12 learner manuscripts, 12 teacher keys and 12 chapter source registers. Two source-register metadata issues were corrected (Muslim 2609a direct locator in Chapter 11; Muslim 47a checklist normalisation in Chapter 12). This is an internal identifier-consistency check only; all religious-source entries remain UNVERIFIED pending exact printed-edition collation and qualified review.
 
 
 ---
