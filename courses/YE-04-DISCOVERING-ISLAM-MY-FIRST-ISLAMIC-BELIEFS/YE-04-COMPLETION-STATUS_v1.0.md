@@ -6,7 +6,7 @@
 **Placement:** Year One · Term Four  
 **Proposed parent-course alignment:** A02 — The Foundations of Iman  
 **Last updated:** 26 December 2026  
-**Overall status:** IN PROGRESS — 12/12 FIRST DRAFTS; CHAPTERS 1–10 URDU LINE-EDIT PASS 1 COMPLETE (10/12)
+**Overall status:** IN PROGRESS — 12/12 FIRST DRAFTS; CHAPTERS 1–11 URDU LINE-EDIT PASS 1 COMPLETE (11/12)
 
 ## Deliverable status
 
@@ -59,6 +59,7 @@
 | Chapter 11 manuscript | FIRST EDITORIAL DRAFT | chapters/CHAPTER-11-FIVE-PILLARS-OF-ISLAM.md |
 | Chapter 11 separate answer key | FIRST DRAFT | chapters/answer-keys/CHAPTER-11-ANSWER-KEY.md |
 | Chapter 11 visual | CREATED — ORIGINAL SVG | assets/YE04-CH11-FIVE-PILLARS-OF-ISLAM.svg |
+| Chapter 11 Urdu line-edit pass 1 | COMPLETE — 26 December 2026 | reviews/YE-04-URDU-LINE-EDIT-LOG_v1.0.md; learner text, separate answer key, source plan and SVG aligned |
 | Chapter 12 manuscript | FIRST EDITORIAL DRAFT | chapters/CHAPTER-12-IMAN-REVISION-LEARNING-PLAN.md |
 | Chapter 12 separate answer key | FIRST DRAFT | chapters/answer-keys/CHAPTER-12-ANSWER-KEY.md |
 | Chapter 12 visual | CREATED — ORIGINAL SVG | assets/YE04-CH12-IMAN-REVISION-AND-FIVE-PILLARS.svg |
@@ -70,19 +71,19 @@
 
 | Printed-source selection | BLOCKED — exact editions not yet selected | [Source edition lock and collation register](./reviews/YE-04-SOURCE-EDITION-LOCK-AND-COLLATION-REGISTER_v1.0.md); actual publisher, printing and edition details plus inspectable source pages are still required |
 | Qualified scholarly review | NOT STARTED | Requires qualified reviewer and recorded decisions |
-| Urdu line-edit pass 1 | IN PROGRESS — Chapters 1–10 / 12 complete | [Urdu line-edit log](./reviews/YE-04-URDU-LINE-EDIT-LOG_v1.0.md); Chapters 11–12 remain open |
+| Urdu line-edit pass 1 | IN PROGRESS — Chapters 1–11 / 12 complete | [Urdu line-edit log](./reviews/YE-04-URDU-LINE-EDIT-LOG_v1.0.md); Chapter 12 remains open |
 | Independent child-suitability review | NOT STARTED | Requires a separate review after editorial line-edit; not implied by this first pass |
 | Assessment and safeguarding review | NOT STARTED | Required before final release |
 | Digital reader integration | COMPLETE — CAT-04; all 12 chapters seeded as clearly labelled DRAFTs | `../../website/prisma/seed-data/ye04-book.ts`; `../../website/scripts/extract-ye04-book-seed.py`; reader routes `/library/ye-04` and `/read/ye-04/<chapter-slug>`. Eleven manuscript chapters embed SVG image blocks; Chapter 12's SVG remains registered as a course asset but is not embedded in its manuscript. |
-| Dedicated YE-04 reader-sync CI workflow | RUN #19 COMPLETED SUCCESSFULLY — 26 December 2026 | [Workflow file](../../.github/workflows/sync-ye04-reader.yml) · [GitHub Actions run #19](https://github.com/AshfaqAIML/Muslim-Character/actions/runs/51937703137). This successful run included the Chapter 8 learner manuscript and non-depictive SVG update; all workflow steps completed, including seed validation, lint, build, type-check, reader route/image verification and planned-catalogue validation. Chapter 8 learner/SVG changes were validated successfully by reader-sync run #19. Chapter 9 reader-sync run #21 failed at “Validate all YE-04 seed blocks”. The likely cause was its imported source-caution citation exceeding the reader schema's 1,000-character citationText limit (the note was 1,086 characters); it has been shortened to 635 characters. Reader-sync run #24 is now in progress to retest this correction and the latest manuscript state. Run #23, triggered by Chapter 10 learner/SVG changes, was superseded and cancelled under the workflow's concurrency rule. CI used temporary PostgreSQL; production deployment is not verified. |
+| Dedicated YE-04 reader-sync CI workflow | RUN #24 COMPLETED SUCCESSFULLY — 26 December 2026 | [Workflow file](../../.github/workflows/sync-ye04-reader.yml) · [GitHub Actions run #24](https://github.com/AshfaqAIML/Muslim-Character/actions/runs/51941403132). This successful run validated the corrected Chapter 9 source note; all workflow steps completed, including seed validation, lint, build, type-check, reader-route/image verification and planned-catalogue validation. Chapter 9 reader-sync run #21 failed at “Validate all YE-04 seed blocks”. The likely cause was its imported source-caution citation exceeding the reader schema's 1,000-character citationText limit (the note was 1,086 characters); it has been shortened to 635 characters. Reader-sync run #24 completed successfully after the Chapter 9 source-caution note was shortened to 635 characters. All steps passed, including YE-04 seed validation, lint, build, type-check, reader-route/image verification and planned-catalogue validation. This confirmed the Chapter 9 reader-seed correction; production deployment is not verified. CI used temporary PostgreSQL; production deployment is not verified. |
 
 ## Content count
 
-**12 / 12** chapter manuscripts drafted; **12 / 12** separate answer keys present; **12** original non-depictive SVG visuals are present. Chapters 1–10 Urdu line-edit pass 1 are complete (**10 / 12; 83.3%**); Chapters 11–12 remain in that pass. Initial chapter drafting is complete; print collation and specialist review gates remain open.
+**12 / 12** chapter manuscripts drafted; **12 / 12** separate answer keys present; **12** original non-depictive SVG visuals are present. Chapters 1–11 Urdu line-edit pass 1 are complete (**11 / 12; 91.7%**); Chapter 12 remains in that pass. Initial chapter drafting is complete; print collation and specialist review gates remain open.
 
 ## Next production sequence
 
-1. Continue the detailed Urdu line-edit and child-level clarity pass with Chapter 11, then proceed in syllabus order through Chapter 12; update the log and separate answer-key alignment after each chapter.
+1. Continue the detailed Urdu line-edit and child-level clarity pass with Chapter 12; update the log and separate answer-key alignment after each chapter.
 2. Use the [source edition lock and collation register](./reviews/YE-04-SOURCE-EDITION-LOCK-AND-COLLATION-REGISTER_v1.0.md) to identify and record the actual Mushaf, Kanz-ul-Iman and Hadith editions. This remains blocked until the exact edition details and inspectable source pages are available.
 3. Build the claim-to-source register and collate every Qur'anic and Hadith quotation against the selected printed editions.
 4. Obtain qualified scholarly review of the full course, including Aqeedah wording, Fiqh boundaries, references and teacher answer keys.
