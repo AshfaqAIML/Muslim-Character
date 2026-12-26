@@ -5,13 +5,13 @@
 **Placement:** Year One · Term Four  
 **Proposed parent-course alignment:** B01 — Akhlaq and B02 — Adab (child-level pathway edition)  
 **Primary language:** Urdu  
-**Current stage:** 9 / 12 chapter first drafts created
+**Current stage:** 10 / 12 chapter first drafts created
 
 ## موجودہ حیثیت
 
 YE-05 کا الگ child-level workspace قائم کیا گیا ہے۔ اس کتاب کا مقصد بچوں کو اچھے اخلاق، روزمرہ آداب، احترام، سچائی، امانت داری، انصاف، رحم اور ذمہ دارانہ رویے کی بنیادی تعلیم دینا ہے۔
 
-باب اوّل سے باب نہم تک کے اداریاتی مسودے، الگ استاد کی جوابی کلیدیں اور اصل غیر تصویری SVG خاکے شامل ہیں۔ باب ششم تا نہم کے ابتدائی ماخذی رجسٹر بھی شامل ہیں۔ بارہ ابواب کا ابتدائی نصاب درج ہے؛ باقی تین ابواب تیار ہونا ہیں۔
+باب اوّل سے باب دہم تک کے اداریاتی مسودے، الگ استاد کی جوابی کلیدیں اور اصل غیر تصویری SVG خاکے شامل ہیں۔ باب ششم تا دہم کے ابتدائی ماخذی رجسٹر بھی شامل ہیں۔ بارہ ابواب کا ابتدائی نصاب درج ہے؛ باقی دو ابواب تیار ہونا ہیں۔
 
 یہ کتاب ابتدائی مسودہ ہے؛ اسے اہلِ علم یا ماہرینِ تعلیم سے منظور شدہ یا اشاعت کے لیے تیار قرار نہیں دیا گیا۔
 
@@ -56,6 +56,10 @@ YE-05 کا الگ child-level workspace قائم کیا گیا ہے۔ اس کت�
 - [Chapter 9 answer key](./chapters/answer-keys/CHAPTER-09-ANSWER-KEY.md)
 - [Chapter 9 preliminary source register](./reviews/CHAPTER-09-SOURCE-REGISTER.md)
 - [Chapter 9 visual — Justice, Equality and Rights](./assets/YE05-CH09-JUSTICE-EQUALITY-RIGHTS.svg)
+- [Chapter 10 — صبر، شکر اور عاجزی](./chapters/CHAPTER-10-PATIENCE-GRATITUDE-HUMILITY.md)
+- [Chapter 10 answer key](./chapters/answer-keys/CHAPTER-10-ANSWER-KEY.md)
+- [Chapter 10 preliminary source register](./reviews/CHAPTER-10-SOURCE-REGISTER.md)
+- [Chapter 10 visual — Patience, Gratitude and Humility](./assets/YE05-CH10-PATIENCE-GRATITUDE-HUMILITY.svg)
 - [Visual assets and credits](./assets/README.md)
 
 ## Editorial rules
@@ -73,4 +77,4 @@ YE-05 کا الگ child-level workspace قائم کیا گیا ہے۔ اس کت�
 
 ## Next production sequence
 
-Continue Chapter 10 — صبر، شکر اور عاجزی — with its complete Urdu lesson, separate answer key, preliminary source register and original non-depictive visual.
+Continue Chapter 11 — غصہ، معافی اور غلطی کی اصلاح — with its complete Urdu lesson, separate answer key, preliminary source register and original non-depictive visual.
