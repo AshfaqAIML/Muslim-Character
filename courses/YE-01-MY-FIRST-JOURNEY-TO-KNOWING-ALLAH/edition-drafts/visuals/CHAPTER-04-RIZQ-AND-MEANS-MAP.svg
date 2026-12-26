@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" aria-labelledby="title desc">
+<title id="title">رزق کا سفر: اللہ تعالیٰ کی عطا اور انسانی اسباب</title>
+<desc id="desc">Urdu educational flow map distinguishing Allah as the Provider from the created means through which food reaches people: natural resources, human work, and responsible gratitude. Non-depictive shapes and text only.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8fbff"/><stop offset="1" stop-color="#eaf2f4"/></linearGradient>
+ <linearGradient id="top" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#203b63"/><stop offset="1" stop-color="#356180"/></linearGradient>
+ <marker id="arr" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1 1 L11 6 L1 11 Z" fill="#758ba3"/></marker>
+</defs>
+<rect width="1600" height="1100" rx="36" fill="url(#bg)"/><rect x="38" y="38" width="1524" height="1024" rx="28" fill="none" stroke="#cedbe6" stroke-width="3"/>
+<text x="800" y="125" text-anchor="middle" font-family="Noto Naskh Arabic" font-size="54" font-weight="700" fill="#203b63" direction="rtl">رزق کا سفر: اللہ تعالیٰ کی عطا اور اسباب</text>
+<text x="800" y="180" text-anchor="middle" font-family="Noto Naskh Arabic" font-size="27" fill="#536b82" direction="rtl">اللہ تعالیٰ رزّاق ہیں؛ زمین، وسائل اور انسانوں کی محنت رزق کے اسباب ہیں</text>
+<rect x="390" y="225" width="820" height="145" rx="26" fill="url(#top)"/>
+<text x="800" y="286" text-anchor="middle" font-family="Noto Naskh Arabic" font-size="48" font-weight="700" fill="#ffffff" direction="rtl">اللّٰهُ الرَّزَّاقُ</text>
+<text x="800" y="335" text-anchor="middle" font-family="Noto Naskh Arabic" font-size="31" fill="#ffffff" direction="rtl">اللہ تعالیٰ ہی رزق عطا فرمانے والے ہیں</text>
+<path d="M800 370 V423" stroke="#758ba3" stroke-width="5" fill="none" marker-end="url(#arr)"/>
+<rect x="85" y="440" width="430" height="310" rx="24" fill="#ffffff" stroke="#a8bfd3" stroke-width="3"/><rect x="585" y="440" width="430" height="310" rx="24" fill="#ffffff" stroke="#a8bfd3" stroke-width="3"/><rect x="1085" y="440" width="430" height="310" rx="24" fill="#ffffff" stroke="#a8bfd3" stroke-width="3"/>
+<rect x="85" y="440" width="430" height="82" rx="22" fill="#dce9f3"/><rect x="585" y="440" width="430" height="82" rx="22" fill="#dcefe8"/><rect x="1085" y="440" width="430" height="82" rx="22" fill="#f1ead8"/>
+<text x="300" y="495" text-anchor="middle" font-family="Noto Naskh Arabic" font-size="38" font-weight="700" fill="#203b63" direction="rtl">قدرتی وسائل</text><text x="800" y="495" text-anchor="middle" font-family="Noto Naskh Arabic" font-size="38" font-weight="700" fill="#315b4c" direction="rtl">انسانی محنت</text><text x="1300" y="495" text-anchor="middle" font-family="Noto Naskh Arabic" font-size="38" font-weight="700" fill="#6b5631" direction="rtl">ہماری ذمہ داری</text>
+<g font-family="Noto Naskh Arabic" text-anchor="middle" direction="rtl" fill="#40586e">
+<text x="300" y="594" font-size="34">زمین، پانی اور ہوا</text><text x="300" y="655" font-size="34">بیج اور دھوپ</text><text x="300" y="712" font-size="28">اگنے اور بڑھنے کے اسباب</text>
+<text x="800" y="594" font-size="34">کسان، مزدور اور کاریگر</text><text x="800" y="655" font-size="34">پیسنے، پکانے اور پہنچانے والے</text><text x="800" y="712" font-size="28">ہر کام کی محنت قابلِ احترام</text>
+<text x="1300" y="594" font-size="34">جائز کوشش کرنا</text><text x="1300" y="655" font-size="34">اسراف سے بچنا</text><text x="1300" y="712" font-size="28">ضرورت مند کی مدد کرنا</text></g>
+<path d="M515 595 H585 M1015 595 H1085" fill="none" stroke="#758ba3" stroke-width="5" marker-end="url(#arr)"/>
+<rect x="220" y="810" width="1160" height="100" rx="22" fill="#203b63"/><text x="800" y="872" text-anchor="middle" font-family="Noto Naskh Arabic" font-size="38" font-weight="700" fill="#ffffff" direction="rtl">نعمت ملنے پر: الحمدللہ — قدر، حفاظت اور شکر</text>
+<rect x="220" y="940" width="1160" height="74" rx="18" fill="#e2ebf2" stroke="#c7d5e1" stroke-width="2"/><text x="800" y="988" text-anchor="middle" font-family="Noto Naskh Arabic" font-size="29" fill="#203b63" direction="rtl">کسی کی ضرورت یا مشکل دیکھیں تو صرف نصیحت نہیں، مناسب عملی مدد بھی کریں۔</text>
+</svg>
