@@ -164,7 +164,7 @@ These are online locators only. Exact Arabic, selected printed Mushaf, Kanz-ul-I
 
 1. **Qur'an 54:49** — states that Allah created everything according to a measure/decree. Online locator: [Qur'an 54:49](https://quran.com/54/49). This is the principal Qur'anic locator for the lesson's introductory definition of Qadar.
 2. **Qur'an 76:3** — states that Allah guided the human being to the way, whether grateful or ungrateful. Online locator: [Qur'an 76:3](https://quran.com/76/3). It supports the child's introduction to guidance and human response; it is not used to make a detailed philosophical claim about free will.
-3. **Qur'an 53:39** — states that a human being has what he strives for. Online locator: [Qur'an 53:39](https://quran.com/53/39). It supports the importance of human effort and responsibility.
+3. **Qur'an 53:39–40** — states that a human being has what he strives for and that his striving will be seen. Online locator: [Qur'an 53:39–40](https://quran.com/53/39-40). It supports the importance and accounting of effort, not a promise of a specific worldly result.
 4. **Sahih Muslim 8a — Hadith of Jibril** — in its definition of Iman, includes belief in Divine Decree, its good and its bad. Online locator: [Sahih Muslim 8a](https://sunnah.com/muslim:8a).
 5. **Sahih Muslim 2664** — instructs the believer to pursue what benefits, seek Allah's help and not give up; it also teaches how to respond to an unwelcome outcome without becoming trapped in regret. Online locator: [Sahih Muslim 2664](https://sunnah.com/muslim:2664).
 
