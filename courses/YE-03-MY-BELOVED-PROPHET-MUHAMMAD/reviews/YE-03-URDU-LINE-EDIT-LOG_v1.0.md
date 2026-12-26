@@ -325,7 +325,7 @@ The eight comprehension questions, six true/false statements and gratitude/coope
 | 03 | Complete | Checked and aligned; rechecked in final pass | COMPLETE |
 | 04 | Complete | Checked and aligned; rechecked in final pass | COMPLETE |
 | 05 | Complete | Revised and aligned in final pass | COMPLETE |
-| 06 | Complete | Checked; no key edit needed | OPEN |
+| 06 | Complete | Revised; aligned in detailed pass | COMPLETE |
 | 07 | Complete | Checked; no key edit needed | OPEN |
 | 08 | Complete | Checked; no key edit needed | OPEN |
 | 09 | Complete | Honorific corrected and aligned | OPEN |
@@ -333,7 +333,7 @@ The eight comprehension questions, six true/false statements and gratitude/coope
 | 11 | Complete | Definition aligned | OPEN |
 | 12 | Complete | Checked; no key edit needed | OPEN |
 
-**Current progress:** 12 of 12 chapters have received an initial language-edit pass. The second-pass cross-chapter consistency review is recorded. The detailed sentence-level proofread is complete for Chapters 1–5 (5/12); Chapters 6–12 remain open for that final pass. All separate answer keys were checked, with targeted wording/sequence adjustments made where needed. Assessment review, age-suitability, safeguarding and printed-source collation remain open.
+**Current progress:** 12 of 12 chapters have received an initial language-edit pass. The second-pass cross-chapter consistency review is recorded. The detailed sentence-level proofread is complete for Chapters 1–6 (6/12); Chapters 7–12 remain open for that final pass. All separate answer keys were checked, with targeted wording/sequence adjustments made where needed. Assessment review, age-suitability, safeguarding and printed-source collation remain open.
 
 **Do not mark the book fully proofread, academically verified, or publication-ready on the basis of this initial pass.**
 
@@ -359,3 +359,28 @@ The eight comprehension questions, six true/false statements and gratitude/coope
 All nine comprehension questions, six true/false statements, the activity and the teacher guidance were checked against the revised manuscript. The separate answer key remains aligned.
 
 **Proofread status:** CHAPTER 5 — DETAILED LANGUAGE PASS COMPLETE. Printed-source collation, Arabic/translation comparison and qualified Seerah/Hadith review remain separate open tasks.
+
+
+## Chapter 6 — detailed sentence-level proofread
+
+**Files:**
+- `chapters/CHAPTER-06-BEGINNING-OF-ISLAMIC-CALL.md`
+- `chapters/answer-keys/CHAPTER-06-ANSWER-KEY.md`
+
+### Final-pass corrections
+
+1. Refined the explanation of Qur'an 26:214 so it says that the verse directs attention to warning close relatives, without adding an unsupported claim that this must be the first chronological step in every act of da'wah.
+2. Simplified the note about the first people to accept Islam. The wording now refers to differing reports about the earliest believers in different groups without presenting overlapping categories as a fixed classification or imposing one definitive order.
+3. Recast the Mount Safa illustration as indirect narration so a child does not mistake the Urdu retelling for a verbatim quotation. The underlying reference remains Sahih al-Bukhari 4770.
+4. Replaced the vague expression “کچھ لوگ راضی ہوئے” with “کچھ لوگوں نے حق کی دعوت قبول کی” for a clearer description of the response to the message.
+5. Simplified the glossary definition of ایمان.
+6. Reworded the younger-sibling activity scenario in more natural, inclusive Urdu.
+7. Kept the Qur'anic Arabic excerpts, verse references, Hadith locator, historical names and evidence-status caveats unchanged. No new date, chronology, quotation, grading or source claim was introduced.
+
+### Answer-key alignment
+
+The separate answer key was updated to remove repetition in the answer about Qur'an 26:214, align the wording of Question 4 with the manuscript, and strengthen the teacher note that the earliest-believer sequence should not be presented as a single definitive list.
+
+All eight comprehension questions, six true/false statements, four activity scenarios and teacher guidance were checked against the revised chapter. The key remains separate from the learner manuscript.
+
+**Proofread status:** CHAPTER 6 — DETAILED LANGUAGE PASS COMPLETE. Printed-source collation, Arabic/translation comparison, historical-report assessment and qualified Seerah/Hadith review remain separate open tasks.
