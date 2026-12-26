@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" aria-labelledby="title desc">
+<title id="title">اللہ تعالیٰ کے محبوب بندوں کی چار صفات — تعلیمی نقشہ</title>
+<desc id="desc">A non-depictive Urdu chart showing four qualities mentioned in selected Quranic passages: repentance, purification, perseverance and excellence. It notes the context of verses 2:222, 3:146 and 2:195, and explains that patience does not mean silently enduring abuse or danger.</desc>
+<defs><style>
+.bg{fill:#f6f5ef}.title{font-family:'Noto Naskh Arabic','Amiri',serif;font-size:47px;font-weight:700;fill:#19354b}
+.subtitle{font-family:'Noto Naskh Arabic','Amiri',serif;font-size:24px;fill:#536777}
+.card{fill:#fff;stroke:#9babb1;stroke-width:3;rx:26}.h{font-family:'Noto Naskh Arabic','Amiri',serif;font-size:39px;font-weight:700;fill:#19354b}
+.ref{font-family:'Noto Naskh Arabic','Amiri',serif;font-size:23px;fill:#426078}.t{font-family:'Noto Naskh Arabic','Amiri',serif;font-size:25px;fill:#40586a}
+.note{fill:#e8efeb;stroke:#7f9b8b;stroke-width:3;rx:25}.small{font-family:'Noto Naskh Arabic','Amiri',serif;font-size:21px;fill:#526676}
+</style></defs>
+<rect class="bg" width="1600" height="1100"/>
+<text class="title" x="800" y="78" text-anchor="middle" direction="rtl">اللہ تعالیٰ کن لوگوں سے محبت فرماتے ہیں؟</text>
+<text class="subtitle" x="800" y="126" text-anchor="middle" direction="rtl">قرآنِ پاک میں بیان کردہ چند صفات — یہ مکمل فہرست نہیں</text>
+<rect class="card" x="75" y="190" width="690" height="290"/>
+<text class="h" x="420" y="255" text-anchor="middle" direction="rtl">توبہ کرنے والے</text>
+<text class="ref" x="420" y="310" text-anchor="middle" direction="rtl">إِنَّ اللَّهَ يُحِبُّ التَّوَّابِينَ</text>
+<text class="ref" x="420" y="352" text-anchor="middle" direction="rtl">البقرہ 2:222</text>
+<text class="t" x="420" y="415" text-anchor="middle" direction="rtl">غلطی ماننا، معافی مانگنا اور اصلاح کرنا</text>
+<rect class="card" x="835" y="190" width="690" height="290"/>
+<text class="h" x="1180" y="255" text-anchor="middle" direction="rtl">پاکیزگی اختیار کرنے والے</text>
+<text class="ref" x="1180" y="310" text-anchor="middle" direction="rtl">وَيُحِبُّ الْمُتَطَهِّرِينَ</text>
+<text class="ref" x="1180" y="352" text-anchor="middle" direction="rtl">البقرہ 2:222</text>
+<text class="t" x="1180" y="415" text-anchor="middle" direction="rtl">طہارت اور صفائی کے احکام اہلِ علم سے سیکھنا</text>
+<rect class="card" x="75" y="520" width="690" height="290"/>
+<text class="h" x="420" y="585" text-anchor="middle" direction="rtl">صبر کرنے والے</text>
+<text class="ref" x="420" y="640" text-anchor="middle" direction="rtl">وَاللَّهُ يُحِبُّ الصَّابِرِينَ</text>
+<text class="ref" x="420" y="682" text-anchor="middle" direction="rtl">آل عمران 3:146</text>
+<text class="t" x="420" y="745" text-anchor="middle" direction="rtl">مشکل میں صحیح کام پر ثابت قدم رہنا</text>
+<rect class="card" x="835" y="520" width="690" height="290"/>
+<text class="h" x="1180" y="585" text-anchor="middle" direction="rtl">نیکی کرنے والے</text>
+<text class="ref" x="1180" y="640" text-anchor="middle" direction="rtl">إِنَّ اللَّهَ يُحِبُّ الْمُحْسِنِينَ</text>
+<text class="ref" x="1180" y="682" text-anchor="middle" direction="rtl">البقرہ 2:195</text>
+<text class="t" x="1180" y="745" text-anchor="middle" direction="rtl">نیکی، خلوص اور مخلوق کے حقوق</text>
+<rect class="note" x="110" y="850" width="1380" height="150"/>
+<text class="h" x="800" y="910" text-anchor="middle" direction="rtl">یاد رکھو</text>
+<text class="t" x="800" y="955" text-anchor="middle" direction="rtl">صبر کا مطلب ظلم یا خطرے کو خاموشی سے برداشت کرنا نہیں؛ محفوظ بڑے سے مدد مانگو</text>
+<text class="small" x="800" y="1035" text-anchor="middle" direction="rtl">آیات کے اقتباسات اپنے پورے قرآنی سیاق میں سمجھے جائیں؛ یہ نقشہ منتخب مثالیں دکھاتا ہے</text>
+</svg>
