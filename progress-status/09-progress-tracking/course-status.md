@@ -1636,7 +1636,7 @@ The B06 chapter index and course README link the complete package. Qualified Sun
 | Planned core textbook volumes | 50 | Planned programme scope |
 | Pathway-specific book titles | 59 | Five pathway series |
 | Supplementary resources | 15 | Separate supporting products |
-| Manuscript workspaces with chapter drafts | 16 | A03, A05, A06, A07, A08, YE-01, A02, YE-03, YE-04, YE-05, B01, B02, B03, B04, B05 and B06; A03 and YE-03 are paused |
+| Manuscript workspaces with chapter drafts | 16 | A03, A05, A06, A07, A08, YE-01, A02, YE-03, YE-04, YE-05, B01, B02, B03, B04, B05 and B06; A03 remains paused; YE-03 detailed proofreading is active again (6/12) |
 | Chapter manuscripts across these workspaces | 193 | 10 A03 + 13 A05 + 14 A06 + 16 A07 + 15 A08 + 12 YE-01 + 12 A02 + 12 YE-03 + 12 YE-04 + 5 YE-05 + 14 B01 + 13 B02 + 14 B03 + 12 B04 + 12 B05 + 5 B06 |
 | Separate chapter answer keys | 193 | One separate teacher key per drafted chapter; B04 and B05 first-draft sets are complete, and B06 Chapters 01–05 each have a separate key |
 | Chapters not yet drafted in these sixteen workspaces | 14 | A03 has 10 / 12; YE-05 has 5 / 12; B06 has 7 / 12; B05 and B04 have 12 / 12 each; the other tracked workspaces retain their recorded draft states |
@@ -1660,7 +1660,7 @@ The table below follows the current Master Curriculum Catalogue. A course marked
 | [A04 — Qur'anic Sciences](../../courses/A04-THE-QURAN-REVELATION-RECITATION-AND-SCIENCES/README.md) | 1 | Dedicated A04 workspace; Volume I Chapters 01–12 Urdu-first manuscripts, separate answer keys, chapter source registers and completion record committed | 12 / 13 | First drafts; printed-source collation, specialist tafsir/usul review, education and language review pending |
 | [A05 — Tafsir and Thematic Study](../../courses/A05-UNDERSTANDING-THE-QURAN-TAFSIR-AND-THEMATIC-STUDY/README.md) | 3 | Volume I Chapters 01–04, Volume II Chapters 05–08 and Volume III Chapters 09–13 drafts, separate answer keys, source registers and twenty-six original SVGs | 13 / 13 | First-draft set complete; source and specialist review required |
 | [A06 — Hadith and Sunnah](../../courses/A06-UNDERSTANDING-HADITH-AND-THE-SUNNAH/README.md) | 2 | Volume I Chapters 01–06 and Volume II Chapters 07–14 manuscripts, separate keys, source registers and twenty-eight original SVGs | 14 / 14 | First-draft set complete; print collation and specialist review pending |
-| [A07 — The Life of Prophet Muhammad ﷺ: Seerah and Shama'il](../../courses/A07-THE-LIFE-OF-PROPHET-MUHAMMAD-SEERAH-AND-SHAMAIL/README.md) | 3 | Parent course: 16 outlines; Chapters 01–15 manuscripts, separate keys, initial source registers and thirty SVG visuals. YE-03 remains a separate child edition (12/12 first drafts, paused). | 15 / 16 parent-course chapters | Chapters 01–15 first editorial drafts; D-03/D-04 remain open; printed-source and specialist review required |
+| [A07 — The Life of Prophet Muhammad ﷺ: Seerah and Shama'il](../../courses/A07-THE-LIFE-OF-PROPHET-MUHAMMAD-SEERAH-AND-SHAMAIL/README.md) | 3 | Parent course: 16 outlines; Chapters 01–15 manuscripts, separate keys, initial source registers and thirty SVG visuals. YE-03 remains a separate child edition (12/12 first drafts; detailed proofreading resumed, 6/12 complete). | 15 / 16 parent-course chapters | Chapters 01–15 first editorial drafts; D-03/D-04 remain open; printed-source and specialist review required |
 | [A08 — Hanafi Fiqh: Worship and Everyday Muslim Practice](../../courses/A08-HANAFI-FIQH-WORSHIP-AND-EVERYDAY-MUSLIM-PRACTICE/README.md) | 3 | Volume I Chapters 01–10, Volume II Chapters 09–11 and Volume III Chapters 12–15 have first Urdu editorial drafts, separate keys, preliminary source registers and two original SVGs each | 15 / 15 | Initial first-draft pass complete; printed-source collation, specialist Hanafi review, comparative review, educational and publication gates remain open |
 
 ### A08 — Hanafi Fiqh: Worship and Everyday Muslim Practice
@@ -2016,7 +2016,7 @@ The Master Curriculum Catalogue lists 15 supporting resources. They remain plann
 2. Select and record the exact printed Mushaf, approved Urdu translation, Hadith editions and classical works needed for B05 Chapters 01–07. Online locators remain discovery aids, not printed-source verification.
 3. Obtain qualified Sunni Hanafi/Ahl-e-Sunnat, Tafsir, Hadith and relevant D07 fiqh review only within each specialist's competence; no author or coding process may self-approve religious content.
 4. Complete Urdu/Arabic proofreading, educational and career-guidance review, assessment checks, accessibility and safeguarding review before any publication gate can be marked complete.
-5. Preserve A03's owner-directed pause at 10/12, YE-03's saved pause, and the current draft/review distinctions for A05, A06, YE-04 and YE-05.
+5. Preserve A03's owner-directed pause at 10/12; record YE-03's resumed detailed proofreading at 6/12, with Chapter 7 next; and retain the current draft/review distinctions for A05, A06, YE-04 and YE-05.
 
 ## 8. Repository navigation and update policy
 
