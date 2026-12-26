@@ -14,7 +14,7 @@ The programme contains five schools and 36 permanent parent courses. The core pl
 
 | ID | Course | Planned volumes | Current content status | Course workspace / next step |
 |---|---|---:|---|---|
-| A01 | Knowing Allah | 1 | Core textbook: Chapters 01–10/10 Urdu-first manuscripts, answer keys and preliminary source registers; Chapters 02–10 have two visuals each; YE-01 child edition: 12/12 drafts, with Chapters 01–02 refined to v0.2 and four visuals; all review pending | [A01 core](A01-KNOWING-ALLAH/README.md) · [YE-01](YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/edition-drafts/README.md) |
+| A01 | Knowing Allah | 1 | Core textbook: Chapters 01–10/10 Urdu-first manuscripts, answer keys and preliminary source registers; Chapters 02–10 have two visuals each; YE-01 child edition: 12/12 drafts, with Chapters 01–03 refined to v0.2 and six visuals; all review pending | [A01 core](A01-KNOWING-ALLAH/README.md) · [YE-01](YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/edition-drafts/README.md) |
 | A02 | Foundations of Iman | 1 | 12/12 chapters and answer keys drafted; review pending | [A02](A02-FOUNDATIONS-OF-IMAN/README.md) |
 | A03 | Understanding Islam | 1 | Chapters 1–12 Urdu first drafts and separate answer keys committed; 14 original SVGs; 12/12. Next: course-level review and assessment. | [A03](A03-UNDERSTANDING-ISLAM/README.md) |
 | A04 | Qur'anic Sciences | 1 | Initial drafting complete: 13/13 Urdu-first learner manuscripts, 13 separate answer keys and 13 preliminary source registers; source collation, scholarly/educational review and publication gates remain open | [A04](A04-THE-QURAN-REVELATION-RECITATION-AND-SCIENCES/README.md) |
