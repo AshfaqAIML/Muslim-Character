@@ -20,6 +20,8 @@
 | [YE05-CH09-JUSTICE-EQUALITY-RIGHTS.svg](./YE05-CH09-JUSTICE-EQUALITY-RIGHTS.svg) | 9 | Summarises equal dignity, fair rules, respect for rights and seeking safe help when injustice occurs. | Original project-created SVG. |
 | [YE05-CH10-PATIENCE-GRATITUDE-HUMILITY.svg](./YE05-CH10-PATIENCE-GRATITUDE-HUMILITY.svg) | 10 | Summarises patience as safe effort, gratitude for blessings and humility through respect and learning. | Original project-created SVG. |
 
+| [YE05-CH11-ANGER-FORGIVENESS-REPAIR.svg](./YE05-CH11-ANGER-FORGIVENESS-REPAIR.svg) | 11 | Shows safe anger responses, taking responsibility and making repair, and seeking a safe adult when harmed; does not depict people. | Original project-created SVG. |
+
 ## Visual quality notes
 
 - Use simple text, shapes, everyday objects and neutral symbols.
