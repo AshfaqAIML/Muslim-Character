@@ -1,3 +1,11 @@
+# YE-05 — Chapter 10 production record — 26 December 2026
+
+Chapter 10 — **صبر، شکر اور عاجزی** — now has an Urdu-first learner manuscript, separate teacher answer key, preliminary source register and original non-depictive SVG embedded in the learner Markdown by a relative path. The chapter teaches steady and safe effort, gratitude through recognition and responsible use of blessings, and humility through respect and willingness to learn. It explicitly distinguishes patience from silence about harm, gratitude from hiding sadness, and humility from self-degradation or surrendering rights. Quran.com online locators were checked for Al-Baqarah 2:153, Ibrahim 14:7 and Luqman 31:18. Sunnah.com online locators were checked for Sahih Muslim 2999 and 2588. All source claims remain UNVERIFIED pending printed-source collation, full Hadith review and qualified scholarly review. Independent SVG/browser/RTL/mobile/print/accessibility QA and Vercel importer testing remain pending.
+
+**Current production count:** 10/12 learner manuscripts, 10/12 separate answer keys, 10 original SVGs; Chapters 06–10 have preliminary source registers. **Next:** Chapter 11 — غصہ، معافی اور غلطی کی اصلاح. Printed-source collation, qualified scholarly review, Urdu proofreading, child-suitability, safeguarding, assessment and reader integration remain OPEN.
+
+---
+
 # YE-05 — Chapter 09 production record — 26 December 2026
 
 Chapter 09 — **انصاف، برابری اور دوسروں کے حقوق** — now has an Urdu-first learner manuscript, separate teacher answer key, preliminary source register and original non-depictive SVG embedded in the learner Markdown by a relative path. The chapter covers fair procedures, equal dignity, differences in individual needs, turns and shared resources, property, privacy and bodily boundaries, and safe adult support when harm or unfairness occurs. Quran.com online locators were checked for An-Nahl 16:90 and Al-Hujurat 49:13. Sunnah.com was checked for Sahih al-Bukhari 2442. The manuscript keeps the hadith's Muslim-to-Muslim context distinct from the Qur'an's address to all humanity, and does not equate fairness with identical treatment. All source claims remain UNVERIFIED pending printed-source collation, full Hadith review and qualified scholarly review. Independent SVG/browser/RTL/mobile/print/accessibility QA and Vercel importer testing remain pending.
@@ -946,61 +954,93 @@ The separate answer key provides model answers and acceptable alternatives. Asse
 
 - Working chapter number: 10 (the sequence is the book specification's editorial proposal, not curriculum-owner approved).
 - Working chapter title: "صبر، شکر اور عاجزی" (verbatim from the specification's proposed chapter table).
-- Current draft: none yet (planned; see the status line below).
-- Separate answer key: none yet (produced with the manuscript).
+- Learner manuscript: `chapters/CHAPTER-10-PATIENCE-GRATITUDE-HUMILITY.md`.
+- Separate answer key: `chapters/answer-keys/CHAPTER-10-ANSWER-KEY.md`.
+- Preliminary source register: `reviews/CHAPTER-10-SOURCE-REGISTER.md`.
+- Original visual: `assets/YE05-CH10-PATIENCE-GRATITUDE-HUMILITY.svg`.
 - Edition assignment: single-book edition — *The Good Muslim: Manners and Beautiful Character (Urdu working title: اچھا مسلمان: اخلاق اور بہترین آداب)*.
 - Target learner: 7–10 years.
-- Current chapter status: Planned — no manuscript yet (see the proposed chapter sequence in the book specification).
+- Current chapter status: First Urdu-first editorial draft, separate answer key, preliminary source register and original SVG created; all remain subject to source, educational, language, safeguarding and scholarly review.
 
 **Educational purpose**
 
-Patience, gratitude, humility and contentment. (verbatim from the specification's proposed chapter table).
-Follows Chapter 9 ("انصاف، برابری اور دوسروں کے حقوق"); prepares the ground for Chapter 11 ("غصہ، معافی اور غلطی کی اصلاح").
-Why it belongs here: the chapter carries the book's purpose at its own level within the parent discipline (B01 — Akhlaq; B02 — Adab (child-level pathway edition; the completion record requires the final parent-course crosswalk to be confirmed)).
+Patience, gratitude, humility and contentment (verbatim from the specification's proposed chapter table). Follows Chapter 9 ("انصاف، برابری اور دوسروں کے حقوق"); prepares the ground for Chapter 11 ("غصہ، معافی اور غلطی کی اصلاح"). Keep the chapter on foundational habits and do not duplicate Chapter 11's detailed anger, apology and forgiveness work.
 
-**Learning objectives**
+**Learning objectives (as implemented in the current draft)**
 
-No learning objectives are recorded yet for this chapter in the workspace sources; the specification's standard chapter structure requires them when the chapter is drafted. None may be invented here.
+- صبر، شکر اور عاجزی کے آسان مطلب بیان کر سکیں گے۔
+- مشکل کام یا انتظار کے وقت صبر کی مثالیں دے سکیں گے۔
+- نعمتوں پر اللہ تعالیٰ کا شکر ادا کرنے کے طریقے پہچان سکیں گے۔
+- دوسروں کی مدد اور احسان پر شکریہ ادا کرنے کی اہمیت سمجھ سکیں گے۔
+- عاجزی اور تکبر کے فرق کو روزمرہ مثالوں سے سمجھ سکیں گے۔
+- مشکل، دکھ یا ناانصافی کی صورت میں مدد مانگنے کی اہمیت سمجھ سکیں گے۔
 
-**Content structure**
+**Content structure (as implemented in the current draft)**
 
-No chapter content structure exists yet for this chapter; it must be developed under the specification's standard chapter structure when the chapter is drafted. Nothing may be invented here.
+- صبر — کوشش جاری رکھنا اور درست مدد لینا
+- قرآن مجید کی رہنمائی — صبر اور نماز سے مدد
+- شکر — نعمت کو پہچاننا اور اچھا استعمال کرنا
+- شکر کیسے ادا کریں؟
+- قرآن مجید کی رہنمائی — شکر
+- خوشی اور مشکل دونوں وقتوں میں شکر اور صبر
+- عاجزی — اپنی جگہ پہچاننا اور دوسروں کی عزت کرنا
+- قرآن مجید کی رہنمائی — تکبر سے بچنا
+- رسول اللہ ﷺ کی تعلیم — عاجزی
+- صبر، شکر اور عاجزی — تین خوبیاں، روزمرہ زندگی
+- بصری خاکہ — تین اچھی عادتیں
+- اپنی سمجھ جانچیں
+- سرگرمی — تین خوبیوں کی پہچان
+- چھوٹا سا عملی قدم
+- اہم الفاظ
+- اس باب کا خلاصہ
 
-**Key questions**
+**Key questions (as implemented in the learner manuscript)**
 
-No separate planning-level key-question list is recorded for this chapter in the workspace sources. The current draft's own comprehension questions (with the separate teacher answer key) govern assessment; new key questions may be developed only when the chapter is formally commissioned or reviewed — they may not be invented here.
+- صبر کا آسان مطلب کیا ہے؟
+- کیا صبر کا مطلب ظلم یا خطرہ خاموشی سے برداشت کرنا ہے؟
+- شکر ادا کرنے کے کون سے طریقے ہیں؟
+- سورۃ ابراہیم 14:7 سے شکر کے بارے میں کیا سبق ملتا ہے؟
+- کیا اداسی یا مدد مانگنے کے ساتھ شکر ممکن ہے؟
+- عاجزی اور خود کو بے قدر سمجھنے میں کیا فرق ہے؟
+- صحیح مسلم 2999 میں آسانی اور مشکل کے وقت کون سے دو رویے بیان ہوئے ہیں؟
+- کامیابی پر عاجزی کے ساتھ خوشی کیسے منائی جا سکتی ہے؟
 
 **Evidence and sources**
 
-- Qur'anic anchors (course-level leads, not verified chapter citations): Primary Qur'anic references expected across the book (specification): Qur'an 16:90; 17:23–24; 24:27–28; 31:18–19; 33:21; 49:11–13; 68:4. Individual reports must be checked separately for wording, reference, context and grading where relevant.
-- Hadith source areas (course-level leads): Hadith selection will draw from established collections such as Sahih al-Bukhari, Sahih Muslim, Riyad al-Salihin and Al-Adab al-Mufrad (specification); individual reports must be checked separately for wording, reference, context and grading where relevant.
-- Classical and academic leads: The initial course mapping draws on the Master Curriculum Catalogue's B01 and B02 outlines; no book-level scholar list is defined for this child edition. The child edition must not present itself as a completed or approved adult Akhlaq or Adab textbook.
-- These are **source leads, not verified citations**. Before any quotation: select the exact passage, verify against the chosen printed Mushaf and Urdu translation (for the Qur'an), record collection, book/chapter, number, wording and grading (for Hadith), and register the item with an honest evidence-status label. No quotation, hadith number, grading, edition or page reference may be supplied from memory or invented.
+- Qur'an 2:153 — seeking help through patience and prayer.
+- Qur'an 14:7 — gratitude; only the gratitude clause is quoted and is not presented as a guarantee of every material wish.
+- Qur'an 31:18 — Luqman's advice against arrogance and contemptuous conduct.
+- Sahih Muslim 2999 — gratitude in ease and patience in hardship.
+- Sahih Muslim 2588 — humility for Allah and its honourable outcome.
+- The preliminary source register records online locators and all evidence states as UNVERIFIED. It does not claim printed-edition collation, full hadith review, grading confirmation or scholarly verification.
+- The chapter explicitly distinguishes patience from silence about harm, gratitude from hiding sadness, and humility from self-degradation or surrendering rights.
 
 **Teaching method**
 
-- Teach through the current draft's own sequence: introduce the question, define terms in simple Urdu, explain with the recorded evidence and context, apply through everyday examples, clarify misunderstandings, summarise and assess.
-- Examples must suit the target learner (7–10 years); use realistic home, school and community scenarios and label any fictional scenario as a composite teaching example.
-- The chapter's own activity (in the draft) is the applied activity; where it involves personal reflection it remains optional and private.
-- Reflection prompts must invite thought, never shame.
+- Use age-appropriate examples from learning, waiting, everyday gratitude and accepting help.
+- Explain patience as steady, safe effort; encourage questions, rest and support where needed.
+- Teach gratitude through recognition, words and responsible use of blessings; avoid materialistic guarantees.
+- Teach humility through respect and willingness to learn, without lowering self-worth.
+- Distinguish religious evidence, child-friendly explanatory meanings and safeguarding guidance.
+- Use fictional examples and accessible oral, visual and written responses.
 
 **Assessment**
 
-- Knowledge, understanding and application questions come from the current draft's own comprehension questions and the separate teacher answer key; acceptable alternatives are recorded there.
-- One optional reflection prompt connecting the chapter to the learner's life (private; never graded for sincerity).
-- Weightings follow the Master Curriculum Catalogue Part XII recommended model, adjusted for the learner's age by the educational reviewer; do not invent new weightings. A learner's sincerity or spiritual worth is never assessed numerically.
+The separate answer key provides model answers and acceptable alternatives. Assess knowledge and safe application only. Do not score a child's sincerity, piety, gratitude, patience, tawakkul, private religious feelings or willingness to disclose personal circumstances.
 
 **Visual resources**
 
-- No visual exists yet for this chapter. Original non-depictive visuals remain to be commissioned per the standard (non-depictive of Allah, the Prophets, angels or the unseen; original or properly licensed; accessibility-checked with Urdu labels and alt-text).
+- Original visual: `assets/YE05-CH10-PATIENCE-GRATITUDE-HUMILITY.svg`; embedded in the learner Markdown with `../assets/YE05-CH10-PATIENCE-GRATITUDE-HUMILITY.svg`.
+- The SVG has a title and description and does not depict Prophets, angels or unseen beings. Independent browser, Urdu/RTL, mobile, print and accessibility review remains pending.
 
 **Chapter production requirements**
 
-- Urdu-first chapter manuscript (Arabic only for verified revealed texts, with the Urdu translation underneath; English sparingly and explained at first use).
-- Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
-- Chapter references registered with honest evidence-status labels (`UNVERIFIED` until checked); printed-source collation before any quotation.
-- Cross-references to preserve: parent-course alignment (B01 — Akhlaq; B02 — Adab (child-level pathway edition; the completion record requires the final parent-course crosswalk to be confirmed)); Young Explorers neighbours per the specification's relationship table.
-- Current production state: Planned — no manuscript yet (see the proposed chapter sequence in the book specification).
+- Urdu-first learner manuscript with selected Arabic excerpts and child-friendly Urdu explanatory meanings underneath.
+- Separate teacher answer key and preliminary claim-to-source register.
+- Original non-depictive SVG embedded in the learner Markdown with a relative path.
+- Keep all source claims UNVERIFIED until printed-source collation and qualified review are evidenced.
+- Preserve safeguarding: patience must never silence reports of harm; gratitude must not shame distress; humility must not encourage self-degradation or unsafe obedience.
+- Current production state: first editorial draft and working files created; all review gates remain open.
 
 ---
 
