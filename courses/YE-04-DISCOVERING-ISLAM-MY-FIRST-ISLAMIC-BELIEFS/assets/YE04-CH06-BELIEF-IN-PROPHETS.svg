@@ -1,34 +1,41 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
-  <title id="title">انبیاء اور رسولوں پر ایمان — تعلیمی خاکہ</title>
-  <desc id="desc">غیر تصویری flow diagram جس میں دکھایا گیا ہے کہ اللہ تعالیٰ نے رسول بھیجے، رسولوں نے لوگوں کو توحید اور نیکی کی دعوت دی، اور لوگوں کو اللہ تعالیٰ کی عبادت اور اچھے عمل کی رہنمائی ملی۔ کوئی نبی یا رسول دکھایا نہیں گیا۔</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="880" viewBox="0 0 1200 880" role="img" aria-labelledby="title desc">
+  <title id="title">انبیاء اور رسولوں پر ایمان — چار بنیادی باتیں</title>
+  <desc id="desc">A non-depictive Urdu teaching diagram showing four points: Allah sent messengers to nations; their central call was to worship Allah alone; Muslims believe in all Allah's messengers without rejecting any; and the Quran says that some messengers' stories were told and others were not. No Prophet or Messenger is depicted.</desc>
   <defs>
     <style>
-      .bg{fill:#f5f7fb}.panel{fill:#fff;stroke:#d6deea;stroke-width:2}.header{fill:#183b56}.title{font:700 42px sans-serif;fill:#fff}.sub{font:400 22px sans-serif;fill:#e8f1f8}.head{font:700 30px sans-serif;fill:#183b56}.body{font:400 24px sans-serif;fill:#263747}.small{font:400 19px sans-serif;fill:#536477}.arrow{stroke:#2f6d77;stroke-width:5;fill:none;stroke-linecap:round;stroke-linejoin:round}.foot{font:400 18px sans-serif;fill:#536477}
+      .bg{fill:#f5f7fb}.panel{fill:#fff;stroke:#d6deea;stroke-width:2}.header{fill:#183b56}.title{font:700 42px sans-serif;fill:#fff}.sub{font:400 22px sans-serif;fill:#e8f1f8}.head{font:700 29px sans-serif;fill:#183b56}.body{font:400 23px sans-serif;fill:#263747}.small{font:400 18px sans-serif;fill:#536477}.num{font:700 25px sans-serif;fill:#fff}.disc{fill:#2f6d77}
     </style>
-    <marker id="arr" markerWidth="12" markerHeight="12" refX="8" refY="6" orient="auto"><path d="M1,1 L10,6 L1,11" fill="none" stroke="#2f6d77" stroke-width="2"/></marker>
   </defs>
-  <rect class="bg" width="1200" height="900"/>
+  <rect class="bg" width="1200" height="880"/>
   <rect class="header" width="1200" height="160"/>
   <text class="title" x="600" y="75" text-anchor="middle" direction="rtl">انبیاء اور رسولوں پر ایمان</text>
-  <text class="sub" x="600" y="120" text-anchor="middle" direction="rtl">اللہ تعالیٰ نے انسانوں کی رہنمائی کے لیے رسول بھیجے</text>
-
-  <rect class="panel" x="270" y="205" width="660" height="130" rx="24"/>
-  <text class="head" x="600" y="258" text-anchor="middle" direction="rtl">اللہ تعالیٰ کی طرف سے ہدایت</text>
-  <text class="small" x="600" y="300" text-anchor="middle" direction="rtl">وحی اور پیغام</text>
-
-  <path class="arrow" d="M600 340 L600 390" marker-end="url(#arr)"/>
-
-  <rect class="panel" x="270" y="400" width="660" height="135" rx="24"/>
-  <text class="head" x="600" y="455" text-anchor="middle" direction="rtl">انبیاء اور رسول علیہم السلام</text>
-  <text class="small" x="600" y="495" text-anchor="middle" direction="rtl">اللہ تعالیٰ کے چنے ہوئے بندے — پیغام پہنچانے والے</text>
-
-  <path class="arrow" d="M600 540 L600 590" marker-end="url(#arr)"/>
-
-  <rect class="panel" x="140" y="600" width="920" height="135" rx="24"/>
-  <text class="head" x="600" y="650" text-anchor="middle" direction="rtl">لوگوں کو دعوت اور رہنمائی</text>
-  <text class="body" x="600" y="700" text-anchor="middle" direction="rtl">اللہ تعالیٰ کی عبادت · سچائی · نیکی · انصاف · اچھے اخلاق</text>
-
-  <text class="foot" x="600" y="800" text-anchor="middle" direction="rtl">تمام انبیاء و رسل علیہم السلام پر ایمان اور ان کا احترام</text>
-  <text class="foot" x="600" y="840" text-anchor="middle" direction="rtl">یہ علامتی خاکہ ہے — کسی نبی یا رسول کی تصویر یا نمائندگی نہیں</text>
+  <text class="sub" x="600" y="120" text-anchor="middle" direction="rtl">ایمان کے چھ بنیادی عقائد میں چوتھا عقیدہ</text>
+  <rect class="panel" x="65" y="205" width="510" height="225" rx="24"/>
+  <circle class="disc" cx="125" cy="265" r="30"/><text class="num" x="125" y="274" text-anchor="middle">1</text>
+  <text class="head" x="535" y="275" text-anchor="end" direction="rtl">اللہ تعالیٰ نے رسول بھیجے</text>
+  <text class="body" x="535" y="330" text-anchor="end" direction="rtl">اللہ تعالیٰ نے امتوں کی رہنمائی کے لیے</text>
+  <text class="body" x="535" y="365" text-anchor="end" direction="rtl">رسول بھیجے۔</text>
+  <text class="small" x="535" y="405" text-anchor="end" direction="rtl">النحل 16:36</text>
+  <rect class="panel" x="625" y="205" width="510" height="225" rx="24"/>
+  <circle class="disc" cx="685" cy="265" r="30"/><text class="num" x="685" y="274" text-anchor="middle">2</text>
+  <text class="head" x="1095" y="275" text-anchor="end" direction="rtl">رسولوں کی بنیادی دعوت</text>
+  <text class="body" x="1095" y="330" text-anchor="end" direction="rtl">صرف اللہ تعالیٰ کی عبادت کرنا</text>
+  <text class="body" x="1095" y="365" text-anchor="end" direction="rtl">اور باطل معبودوں سے بچنا۔</text>
+  <text class="small" x="1095" y="405" text-anchor="end" direction="rtl">النحل 16:36 · الانبیاء 21:25</text>
+  <rect class="panel" x="65" y="465" width="510" height="225" rx="24"/>
+  <circle class="disc" cx="125" cy="525" r="30"/><text class="num" x="125" y="534" text-anchor="middle">3</text>
+  <text class="head" x="535" y="535" text-anchor="end" direction="rtl">تمام رسولوں پر ایمان</text>
+  <text class="body" x="535" y="590" text-anchor="end" direction="rtl">ہم کسی سچے رسول کو نہیں جھٹلاتے</text>
+  <text class="body" x="535" y="625" text-anchor="end" direction="rtl">اور سب کا احترام کرتے ہیں۔</text>
+  <text class="small" x="535" y="665" text-anchor="end" direction="rtl">البقرۃ 2:136، 2:285</text>
+  <rect class="panel" x="625" y="465" width="510" height="225" rx="24"/>
+  <circle class="disc" cx="685" cy="525" r="30"/><text class="num" x="685" y="534" text-anchor="middle">4</text>
+  <text class="head" x="1095" y="535" text-anchor="end" direction="rtl">سب کے حالات بیان نہیں ہوئے</text>
+  <text class="body" x="1095" y="590" text-anchor="end" direction="rtl">قرآن مجید میں بعض رسولوں کے حالات</text>
+  <text class="body" x="1095" y="625" text-anchor="end" direction="rtl">بیان ہوئے اور بعض کے نہیں۔</text>
+  <text class="small" x="1095" y="665" text-anchor="end" direction="rtl">النساء 4:164</text>
+  <rect x="160" y="735" width="880" height="82" rx="18" fill="#e8eef4" stroke="#d6deea" stroke-width="2"/>
+  <text class="body" x="600" y="770" text-anchor="middle" direction="rtl">ہم تمام انبیاء و رسل علیہم السلام پر ایمان رکھتے ہیں</text>
+  <text class="small" x="600" y="800" text-anchor="middle" direction="rtl">یہ غیر تصویری خاکہ ہے — کسی نبی یا رسول کی تصویر یا نمائندگی نہیں</text>
 </svg>
