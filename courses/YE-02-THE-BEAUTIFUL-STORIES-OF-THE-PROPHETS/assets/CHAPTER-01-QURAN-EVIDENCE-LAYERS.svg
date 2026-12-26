@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+<title id="title">قرآن، تفسیر اور تعلیمی خلاصے میں فرق</title>
+<desc id="desc">تین الگ سطحوں کا تعلیمی خاکہ: قرآن کا اصل متن، تفسیر کی علمی وضاحت، اور بچوں کے لیے تعلیمی paraphrase۔ ان کی شناخت الگ رکھی جاتی ہے۔</desc>
+<rect width="1600" height="1000" fill="#fbfaf6"/>
+<text x="800" y="88" text-anchor="middle" font-family="Noto Nastaliq Urdu, Noto Naskh Arabic, serif" font-size="45" fill="#183247">قرآن، تفسیر اور تعلیمی خلاصہ</text>
+<text x="800" y="145" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" fill="#52616b">Keep source layers distinct · do not attribute a paraphrase to revelation</text>
+<g font-family="Noto Nastaliq Urdu, Noto Naskh Arabic, serif" text-anchor="middle">
+ <rect x="200" y="220" width="1200" height="185" rx="28" fill="#e6f0f2" stroke="#37677a" stroke-width="4"/>
+ <text x="800" y="285" font-size="36" fill="#183247">قرآنِ کریم کا اصل متن</text><text x="800" y="345" font-size="27" fill="#334b59">منتخب مطبوعہ مصحف سے حرف بہ حرف تصدیق</text><text x="800" y="390" font-size="22" fill="#334b59">Exact verse locator · Arabic text</text>
+ <rect x="200" y="450" width="1200" height="185" rx="28" fill="#f4eddb" stroke="#8c6b2e" stroke-width="4"/>
+ <text x="800" y="515" font-size="36" fill="#5a431d">تفسیر کی علمی وضاحت</text><text x="800" y="575" font-size="27" fill="#5a431d">مفسر، ایڈیشن، آیت اور سیاق درج کریں</text><text x="800" y="620" font-size="22" fill="#5a431d">Commentary is not Qur'anic wording</text>
+ <rect x="200" y="680" width="1200" height="185" rx="28" fill="#e5efe5" stroke="#47734d" stroke-width="4"/>
+ <text x="800" y="745" font-size="36" fill="#285332">بچوں کے لیے تعلیمی خلاصہ</text><text x="800" y="805" font-size="27" fill="#285332">آسان اردو میں وضاحت؛ اسے ترجمہ یا آیت نہ کہیں</text><text x="800" y="850" font-size="22" fill="#285332">Clearly label original paraphrase</text>
+</g>
+<g stroke="#52616b" stroke-width="6" fill="none" stroke-linecap="round"><path d="M800 410 V440 M785 425 L800 445 L815 425"/><path d="M800 640 V670 M785 655 L800 675 L815 655"/></g>
+<text x="800" y="930" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#52616b">Source status stays UNVERIFIED until printed collation and qualified review</text>
+</svg>
