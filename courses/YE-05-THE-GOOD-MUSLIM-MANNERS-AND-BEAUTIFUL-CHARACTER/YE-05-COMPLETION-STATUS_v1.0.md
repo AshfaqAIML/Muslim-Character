@@ -66,8 +66,9 @@
 | Chapter 5 preliminary source register | CREATED — UNVERIFIED | reviews/CHAPTER-05-SOURCE-REGISTER.md |
 | Full-course editorial audit Round 01 | COMPLETED — OPEN FINDINGS RECORDED | reviews/YE-05-FULL-COURSE-EDITORIAL-AUDIT-ROUND-01.md |
 | Religious source locator check Round 01 | COMPLETED — ONLINE LOCATORS ONLY | reviews/YE-05-SOURCE-LOCATOR-CHECK-ROUND-01.md |
+| Source edition lock and printed-collation register | CREATED — EDITION-PENDING | reviews/YE-05-SOURCE-EDITION-LOCK-AND-COLLATION-REGISTER_v1.0.md |
 | Visual asset register | CREATED | assets/README.md |
-| Printed-source selection | NOT STARTED | Exact Mushaf, Kanz-ul-Iman and Hadith editions not selected |
+| Printed-source selection | EDITION-PENDING | Edition-lock register prepared; exact Mushaf, Kanz-ul-Iman and Hadith copies not identified or selected |
 | Qualified scholarly review | NOT STARTED | Requires qualified reviewer and recorded decisions |
 | Urdu line-edit and child-suitability review | NOT STARTED | Required after draft set |
 | Assessment and safeguarding review | NOT STARTED | Required before final release |
@@ -82,12 +83,13 @@
 - Full-course editorial audit Round 01: COMPLETED; findings YE05-AUD-01 to YE05-AUD-09 recorded in the audit report.
 - Separate preliminary source registers: 12 / 12 present; all entries remain UNVERIFIED.
 - Online locator screening Round 01: 24 Qur'anic locators (27 verse numbers) and 22 Hadith collection references screened; this does not constitute printed-source verification or scholarly approval.
+- Source edition lock register v1.0: CREATED; 24 Qur'anic rows and 22 Hadith rows recorded. Exact copies remain EDITION-PENDING; no text has been compared against a selected printed edition.
 - Minor wording/typography corrections: 3 applied.
 - Religious source verification, full Urdu line-edit, qualified scholarly review and rendering QA: OPEN.
 
 ## Next production sequence
 
-1. Select exact printed editions, then verify all Qur'anic and Hadith citations against those editions and record claim-to-source decisions in all twelve registers.
+1. Identify and lock the exact printed Mushaf, Kanz-ul-Iman, Sahih al-Bukhari and Sahih Muslim copies from their title/imprint pages; then collate each citation against the selected edition and record evidence in all twelve registers.
 2. Obtain qualified scholarly review of the citations and child-level explanations.
 3. Standardise metadata and teacher-key templates, then complete a sentence-by-sentence Urdu line-edit.
 4. Complete age-suitability, assessment and formal safeguarding review.
@@ -97,6 +99,7 @@
 ## Current review gates
 
 - [ ] Confirm the final parent-course crosswalk for the child-level B01/B02 edition.
+- [x] Create source edition lock and printed-collation register; exact editions remain EDITION-PENDING.
 - [ ] Select and record exact Mushaf and Kanz-ul-Iman editions.
 - [ ] Select and record exact Hadith editions.
 - [x] Create separate preliminary source registers for all twelve chapters; entries remain UNVERIFIED.
