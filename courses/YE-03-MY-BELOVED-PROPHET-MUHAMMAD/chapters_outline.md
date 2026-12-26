@@ -30,7 +30,7 @@
 - `courses/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/chapters/README.md` (chapter index)
 - courses/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/YE-03-COMPLETION-STATUS_v1.0.md (current production state)
 - courses/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/reviews/YE-03-HANDOVER-AND-PAUSE-POINT-2026-12-17.md (exact pause point and resume sequence)
-- courses/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/reviews/YE-03-MASTER-SOURCE-REGISTER_v1.0.md (78 online locators)
+- courses/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/reviews/YE-03-MASTER-SOURCE-REGISTER_v1.0.md (79 online locators)
 - courses/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/reviews/YE-03-QURAN-LOCATOR-AUDIT_v1.0.md, reviews/YE-03-ONLINE-HADITH-LOCATOR-AUDIT_v1.0.md and reviews/YE-03-HISTORICAL-REPORT-LOCATOR-AUDIT_v1.0.md
 - courses/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/reviews/YE-03-CLAIM-LEVEL-COLLATION-TRACKER_v1.0.md and reviews/YE-03-PRINTED-EDITION-SELECTION-PROPOSAL_v1.0.md
 - courses/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/reviews/YE-03-URDU-LINE-EDIT-LOG_v1.0.md, reviews/YE-03-CROSS-CHAPTER-CONSISTENCY-REVIEW_v1.0.md and reviews/YE-03-WHOLE-BOOK-EDITORIAL-AUDIT_v1.0.md
@@ -65,7 +65,7 @@
 | Prerequisites | Follows YE-02 in the Young Explorers Year One sequence |
 | Primary discipline | Introductory Seerah and Shama'il (child level) |
 | Primary explanatory language | Urdu (Arabic for verified revealed texts; English supplementary) |
-| Current production state | In progress — all twelve chapter manuscripts and separate answer keys remain first editorial drafts; the generated digital-reader seed has all twelve as DRAFT and passed CI; initial Urdu line edit 12/12 and detailed sentence-level proofread 11/12, with Chapter 12 next. Printed-source collation, qualified review, safeguarding, assessment and production deployment remain open. The 17 December handover is retained as a historical pause snapshot. |
+| Current production state | In progress — all twelve chapter manuscripts and separate answer keys remain first editorial drafts; the generated digital-reader seed has all twelve as DRAFT and passed CI; initial Urdu line edit 12/12 and detailed sentence-level proofread 12/12 complete for all chapters. Printed-source collation, qualified review, safeguarding, assessment and production deployment remain open. The 17 December handover is retained as a historical pause snapshot. |
 
 ### Course description (verbatim)
 
