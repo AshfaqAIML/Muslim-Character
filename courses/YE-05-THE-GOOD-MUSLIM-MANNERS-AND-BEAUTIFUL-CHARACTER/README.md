@@ -11,7 +11,7 @@
 
 YE-05 کا الگ child-level workspace قائم کیا گیا ہے۔ اس کتاب کا مقصد بچوں کو اچھے اخلاق، روزمرہ آداب، احترام، سچائی، امانت داری، انصاف، رحم اور ذمہ دارانہ رویے کی بنیادی تعلیم دینا ہے۔
 
-باب اوّل سے باب دوازدہم تک کے ابتدائی اداریاتی مسودے اور الگ استاد کی جوابی کلیدیں مکمل ہیں۔ تمام بارہ ابواب کے لیے اصل غیر تصویری SVG خاکے اور الگ ابتدائی ماخذی رجسٹر شامل ہیں۔ تمام ماخذی اندراجات UNVERIFIED ہیں؛ انہیں مطبوعہ نسخوں سے ملانا اور اہلِ علم سے جانچنا باقی ہے۔ YE-05 کا Full-Course Editorial Audit Round 01 ریکارڈ کیا گیا ہے؛ اس کے کھلے نکات audit report میں درج ہیں۔ تمام ابواب کی ابتدائی مسودہ نویسی مکمل ہے؛ علمی، لسانی، حفاظتی اور اشاعتی جائزے ابھی باقی ہیں۔
+باب اوّل سے باب دوازدہم تک کے ابتدائی اداریاتی مسودے اور الگ استاد کی جوابی کلیدیں مکمل ہیں۔ تمام بارہ ابواب کے لیے اصل غیر تصویری SVG خاکے اور الگ ابتدائی ماخذی رجسٹر شامل ہیں۔ تمام ماخذی اندراجات UNVERIFIED ہیں؛ انہیں مطبوعہ نسخوں سے ملانا اور اہلِ علم سے جانچنا باقی ہے۔ YE-05 کا Full-Course Editorial Audit Round 01 اور Chapter-to-Register Traceability Audit Round 01 ریکارڈ کیے گئے ہیں؛ ان کے نتائج اور کھلے نکات متعلقہ audit reports میں درج ہیں۔ تمام ابواب کی ابتدائی مسودہ نویسی مکمل ہے؛ علمی، لسانی، حفاظتی اور اشاعتی جائزے ابھی باقی ہیں۔
 
 یہ کتاب ابتدائی مسودہ ہے؛ اسے اہلِ علم یا ماہرینِ تعلیم سے منظور شدہ یا اشاعت کے لیے تیار قرار نہیں دیا گیا۔
 
@@ -49,6 +49,7 @@ YE-05 کا الگ child-level workspace قائم کیا گیا ہے۔ اس کت�
 - [YE-05 Full-Course Editorial Audit — Round 01](./reviews/YE-05-FULL-COURSE-EDITORIAL-AUDIT-ROUND-01.md)
 - [YE-05 Religious Source Locator Check — Round 01](./reviews/YE-05-SOURCE-LOCATOR-CHECK-ROUND-01.md)
 - [YE-05 Source Edition Lock and Collation Register](./reviews/YE-05-SOURCE-EDITION-LOCK-AND-COLLATION-REGISTER_v1.0.md)
+- [YE-05 Chapter-to-Register Traceability Audit — Round 01](./reviews/YE-05-CHAPTER-TO-REGISTER-TRACEABILITY-AUDIT-ROUND-01.md)
 
 ## Editorial rules
 
