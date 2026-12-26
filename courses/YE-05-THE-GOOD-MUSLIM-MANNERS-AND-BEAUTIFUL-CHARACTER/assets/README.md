@@ -14,6 +14,8 @@
 | [YE05-CH04-RESPECT-PARENTS-ELDERS-FAMILY.svg](./YE05-CH04-RESPECT-PARENTS-ELDERS-FAMILY.svg) | 4 | Summarises respectful speech, helpful cooperation, permission and care for others' belongings, and seeking safe help. | Original project-created SVG. |
 | [YE05-CH05-TEACHERS-KNOWLEDGE-SCHOOL-MANNERS.svg](./YE05-CH05-TEACHERS-KNOWLEDGE-SCHOOL-MANNERS.svg) | 5 | Shows attentive learning, asking questions politely, cooperating with classmates, and caring for school resources. | Original project-created SVG. |
 
+| [YE05-CH06-GREETING-SPEECH-GUARDING-TONGUE.svg](./YE05-CH06-GREETING-SPEECH-GUARDING-TONGUE.svg) | 6 | Shows salam, thoughtful speech, attentive listening and avoiding hurtful talk; includes a safety reminder. | Original project-created SVG. |
+
 ## Visual quality notes
 
 - Use simple text, shapes, everyday objects and neutral symbols.
