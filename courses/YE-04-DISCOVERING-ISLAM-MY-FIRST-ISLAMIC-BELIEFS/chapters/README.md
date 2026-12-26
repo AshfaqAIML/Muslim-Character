@@ -21,4 +21,4 @@
 
 ## Chapter production rule
 
-Every chapter is authored as a complete Urdu lesson, followed by a separate answer key. Include references and further reading at the end of the lesson. Chapters 1–12 have completed their first detailed Urdu line-edit pass. A language edit is not source verification. A language edit is not source verification. A draft is not source-verified until its exact claims have been checked against selected printed editions and reviewed.
+Every chapter is authored as a complete Urdu lesson, followed by a separate answer key. Include references and further reading at the end of the lesson. Chapters 1–12 have completed their first detailed Urdu line-edit pass. A language edit is not source verification. A draft is not source-verified until its exact claims have been checked against selected printed editions and reviewed.
