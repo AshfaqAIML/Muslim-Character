@@ -1,28 +1,23 @@
-# YE-02 Edition Specification — v1.0
+# YE-02 Edition Specification — Current Workspace Record
 
-**Status: Planned — no manuscript and no chapter outline exists.**
+**Edition ID:** YE-02  
+**Title:** The Beautiful Stories of the Prophets  
+**Proposed Urdu title:** انبیائے کرام کے خوبصورت قصے  
+**Pathway:** Young Explorers (7–10)  
+**Placement:** Year One · Term Two  
+**Status:** Working specification and proposed 12-chapter sequence now exist in the dedicated workspace. Owner, scholarly, educational and safeguarding review remain pending.
 
-## Edition Identity
+## Superseding workspace records
 
-- **Edition ID:** YE-02
-- **Proposed textbook:** The Beautiful Stories of the Prophets
-- **Pathway:** Young Explorers (7–10)
-- **Placement:** Year One · Term Two
-- **Source parent course(s):** Prophetic stories and lessons
+The former placeholder statement that no specification or chapter sequence existed is now historical and superseded by the current working files:
 
-## What Exists
+- [Book specification and proposed table of contents](../../../courses/YE-02-THE-BEAUTIFUL-STORIES-OF-THE-PROPHETS/BOOK_SPECIFICATION_AND_PROPOSED_TOC_v1.0.md)
+- [Consolidated chapters outline](../../../courses/YE-02-THE-BEAUTIFUL-STORIES-OF-THE-PROPHETS/chapters_outline.md)
+- [Preliminary source plan](../../../courses/YE-02-THE-BEAUTIFUL-STORIES-OF-THE-PROPHETS/YE-02-SCOPE-AND-SOURCE-PLAN_v1.0.md)
+- [Pending work and review record](../../../courses/YE-02-THE-BEAUTIFUL-STORIES-OF-THE-PROPHETS/YE-02-PENDING-WORK_v1.0.md)
 
-Only this catalogue entry. The age-based pathways document supplies the title, focus and
-placement above. **No specification, manuscript, chapter list or answer key exists yet.**
-The library carries this title as a placeholder with no readable chapters.
+## Current production state
 
-## Commissioning Requirements
+Chapter 01 has a first Urdu learner draft, separate instructor answer key, preliminary source register, chapter pending-work record and two non-depictive SVG assets. Chapters 02–12 are outline proposals only. All Qur'anic locators remain UNVERIFIED pending printed Mushaf/translation/tafsir collation. No reviewer has approved the material and publication is not authorised.
 
-1. A qualified specification defining audience, outcomes and scope, derived from the
-   parent course's architecture (Prophetic stories and lessons).
-2. An original chapter outline appropriate to the pathway age band — pathway editions are
-   new books, not shortened adult manuscripts (pathway editorial rule).
-3. The full publication gates of the Books & Manuscript Catalogue §8.
-
-This specification deliberately claims nothing further. When a real specification is
-commissioned, this file must be replaced by the manuscript workspace's documents.
+The parent-course crosswalk remains D-05 OPEN because the current and legacy catalogues contain conflicting A05/A06/A07 references. No parent-course code is assigned to YE-02 until the curriculum owner resolves the conflict.
