@@ -1,3 +1,13 @@
+# YE-01 — Chapter 04 v0.2 editorial refinement — 26 December 2026
+
+Chapter 04 — **اللہ تعالیٰ ہمارے مالک اور پروردگار ہیں** — has been refined in place. The Urdu-first learner manuscript and separate answer key are aligned; two original non-depictive SVGs are embedded and internally rendered/inspected. The revision focuses on Rububiyyah, ownership, Rizq, Shukr and Tawakkul, with clear boundaries from Chapter 02 (creation) and Chapter 03 (Tawhid).
+
+Safeguards clarify that hunger and hardship still occur, and illness, disability, poverty or difficulty are not evidence of ingratitude or divine displeasure. Gratitude does not replace asking for food, treatment, protection or practical help. Food-sharing accounts for adult permission, allergies and dietary needs; food etiquette is taught without shaming physical difficulty. The blessings diary and seven-day activity are optional, private and adaptable to each learner.
+
+The online Qur'an locators and Hadith locations Bukhari 5376 (Book 70, Hadith 4) / Muslim 2022a (Book 36, Hadith 143) were checked. Printed Mushaf and Kanz-ul-Iman collation, complete Hadith edition/matn/variant/grading review, qualified scholarly review, independent Urdu/RTL and accessibility review remain pending. No source is marked VERIFIED and no publication clearance is claimed.
+
+---
+
 # YE-01 — Chapter 03 v0.2 editorial refinement — 26 December 2026
 
 Chapter 03 — **اللہ تعالیٰ ایک ہیں** — has been refined in place. The Urdu-first learner manuscript and separate answer key are aligned. The revision sharpens the boundary with Chapters 02 and 04, consolidates the distinction between worship and ordinary human help, limits the Ibrahim عليه السلام narrative to the cited Qur'anic passage, and records the textual difference between the Bukhari 2856 and Muslim 30a versions of the Mu'adh report. Personal reflection is optional/private and not graded.
