@@ -59,6 +59,12 @@
 | Chapter 3 visual | CREATED — ORIGINAL SVG | assets/YE05-CH03-TRUTHFULNESS-PROMISES-TRUST.svg |
 | Chapter 4 visual | CREATED — ORIGINAL SVG | assets/YE05-CH04-RESPECT-PARENTS-ELDERS-FAMILY.svg |
 | Chapter 5 visual | CREATED — ORIGINAL SVG | assets/YE05-CH05-TEACHERS-KNOWLEDGE-SCHOOL-MANNERS.svg |
+| Chapter 1 preliminary source register | CREATED — UNVERIFIED | reviews/CHAPTER-01-SOURCE-REGISTER.md |
+| Chapter 2 preliminary source register | CREATED — UNVERIFIED | reviews/CHAPTER-02-SOURCE-REGISTER.md |
+| Chapter 3 preliminary source register | CREATED — UNVERIFIED | reviews/CHAPTER-03-SOURCE-REGISTER.md |
+| Chapter 4 preliminary source register | CREATED — UNVERIFIED | reviews/CHAPTER-04-SOURCE-REGISTER.md |
+| Chapter 5 preliminary source register | CREATED — UNVERIFIED | reviews/CHAPTER-05-SOURCE-REGISTER.md |
+| Full-course editorial audit Round 01 | COMPLETED — OPEN FINDINGS RECORDED | reviews/YE-05-FULL-COURSE-EDITORIAL-AUDIT-ROUND-01.md |
 | Visual asset register | CREATED | assets/README.md |
 | Printed-source selection | NOT STARTED | Exact Mushaf, Kanz-ul-Iman and Hadith editions not selected |
 | Qualified scholarly review | NOT STARTED | Requires qualified reviewer and recorded decisions |
@@ -68,24 +74,32 @@
 
 ## Content count
 
-**12 / 12** chapter manuscripts drafted; **12 / 12** separate answer keys present; **12** original non-depictive SVG visuals created. Chapters 6–12 have preliminary source registers. All chapter first drafts are complete; review and publication gates remain open.
+**12 / 12** chapter manuscripts drafted; **12 / 12** separate answer keys present; **12** original non-depictive SVG visuals created. Chapters 1–12 have preliminary source registers; all are UNVERIFIED. All chapter first drafts are complete; review and publication gates remain open.
+
+## Audit status
+
+- Full-course editorial audit Round 01: COMPLETED; findings YE05-AUD-01 to YE05-AUD-09 recorded in the audit report.
+- Separate preliminary source registers: 12 / 12 present; all entries remain UNVERIFIED.
+- Minor wording/typography corrections: 3 applied.
+- Religious source verification, full Urdu line-edit, qualified scholarly review and rendering QA: OPEN.
 
 ## Next production sequence
 
-1. Complete a consolidated Urdu consistency and line-edit pass across all twelve learner manuscripts and answer keys.
-2. Collate every Qur'anic and Hadith quotation against selected printed editions and record exact edition details.
-3. Obtain qualified scholarly review, age-suitability and safeguarding review, and assessment review.
-4. Verify all SVGs in browser, RTL, mobile and print layouts; test the Vercel importer's relative-path handling.
-5. Do not mark the book publication-ready until all review gates are documented as complete.
+1. Verify all Qur'anic and Hadith citations against selected printed editions and record claim-to-source decisions in all twelve registers.
+2. Obtain qualified scholarly review of the citations and child-level explanations.
+3. Standardise metadata and teacher-key templates, then complete a sentence-by-sentence Urdu line-edit.
+4. Complete age-suitability, assessment and formal safeguarding review.
+5. Verify SVGs in browser, RTL, mobile and print layouts; test the Vercel importer's relative-path handling.
+6. Do not mark the book publication-ready until all review gates are documented as complete.
 
 ## Current review gates
 
 - [ ] Confirm the final parent-course crosswalk for the child-level B01/B02 edition.
 - [ ] Select and record exact Mushaf and Kanz-ul-Iman editions.
 - [ ] Select and record exact Hadith editions.
-- [ ] Create a claim-to-source register for all chapters.
+- [x] Create separate preliminary source registers for all twelve chapters; entries remain UNVERIFIED.\n- [ ] Verify each citation and claim against selected printed sources.
 - [ ] Obtain qualified scholarly review.
 - [ ] Complete Urdu proofreading and child-suitability review.
-- [ ] Complete answer-key, assessment and safeguarding checks.
+- [ ] Standardise answer-key structure and complete answer-key, assessment and safeguarding checks.
 - [ ] Define and verify digital reader integration
 - [ ] Complete all twelve source registers and claim-to-source mapping
