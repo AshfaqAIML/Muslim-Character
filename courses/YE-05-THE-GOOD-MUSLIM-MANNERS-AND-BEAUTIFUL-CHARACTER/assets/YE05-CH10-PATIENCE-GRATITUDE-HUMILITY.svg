@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+<title id="title">صبر، شکر اور عاجزی</title>
+<desc id="desc">تین حصوں کا تعلیمی خاکہ: صبر میں درست کوشش اور مدد لینا، شکر میں نعمتوں کی قدر اور اچھا استعمال، اور عاجزی میں دوسروں کی عزت اور سیکھنے کی آمادگی۔ نیچے یاد دہانی کہ دکھ یا خطرہ ہو تو خاموش نہ رہیں بلکہ محفوظ بڑے سے مدد لیں۔</desc>
+<defs>
+  <style>
+    .urdu{font-family:"Noto Nastaliq Urdu","Noto Naskh Arabic","Arial",serif;direction:rtl;unicode-bidi:plaintext}
+    .head{font-size:35px;font-weight:700;fill:#ffffff}
+    .sub{font-size:21px;fill:#dbeafe}
+    .cardhead{font-size:31px;font-weight:700;fill:#17324d}
+    .body{font-size:23px;fill:#25384b}
+    .small{font-size:20px;fill:#334b60}
+  </style>
+</defs>
+<rect width="1200" height="820" rx="32" fill="#f2f6fa"/>
+<rect x="28" y="28" width="1144" height="142" rx="26" fill="#17324d"/>
+<text x="600" y="91" text-anchor="middle" class="urdu head">صبر، شکر اور عاجزی</text>
+<text x="600" y="132" text-anchor="middle" class="urdu sub">درست کوشش • نعمت کی قدر • دوسروں کی عزت</text>
+
+<!-- Patience -->
+<rect x="55" y="205" width="345" height="465" rx="24" fill="#e2f1ef" stroke="#9fcac4" stroke-width="2"/>
+<circle cx="228" cy="315" r="67" fill="#287c76"/>
+<path d="M196 315 L218 337 L262 285" fill="none" stroke="#ffffff" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="228" y="430" text-anchor="middle" class="urdu cardhead">صبر</text>
+<text x="228" y="485" text-anchor="middle" class="urdu body">درست کوشش جاری رکھو</text>
+<text x="228" y="530" text-anchor="middle" class="urdu body">ضرورت ہو تو مدد لو</text>
+<text x="228" y="592" text-anchor="middle" class="urdu small">مشکل چھپانا صبر نہیں</text>
+
+<!-- Gratitude -->
+<rect x="428" y="205" width="345" height="465" rx="24" fill="#fff1dc" stroke="#e7c58e" stroke-width="2"/>
+<path d="M600 255 C570 290 548 315 548 348 C548 381 571 405 600 405 C629 405 652 381 652 348 C652 315 630 290 600 255 Z" fill="#c88736"/>
+<path d="M580 354 Q600 376 622 349" fill="none" stroke="#fff7e9" stroke-width="8" stroke-linecap="round"/>
+<text x="600" y="470" text-anchor="middle" class="urdu cardhead">شکر</text>
+<text x="600" y="525" text-anchor="middle" class="urdu body">نعمت کی قدر کرو</text>
+<text x="600" y="570" text-anchor="middle" class="urdu body">اچھا استعمال کرو</text>
+<text x="600" y="622" text-anchor="middle" class="urdu small">الحمد للہ کہو</text>
+
+<!-- Humility -->
+<rect x="800" y="205" width="345" height="465" rx="24" fill="#e8edf9" stroke="#b4c2e2" stroke-width="2"/>
+<circle cx="935" cy="315" r="38" fill="#5576b7"/>
+<circle cx="1030" cy="315" r="38" fill="#7893c8"/>
+<path d="M875 392 Q880 345 935 345 Q990 345 995 392 Z" fill="#5576b7"/>
+<path d="M970 392 Q975 345 1030 345 Q1085 345 1090 392 Z" fill="#7893c8"/>
+<path d="M963 365 L1000 365" stroke="#ffffff" stroke-width="8" stroke-linecap="round"/>
+<text x="972" y="470" text-anchor="middle" class="urdu cardhead">عاجزی</text>
+<text x="972" y="525" text-anchor="middle" class="urdu body">دوسروں کی عزت کرو</text>
+<text x="972" y="570" text-anchor="middle" class="urdu body">سیکھنے کے لیے تیار رہو</text>
+<text x="972" y="622" text-anchor="middle" class="urdu small">تکبر سے بچو</text>
+
+<rect x="55" y="700" width="1090" height="92" rx="18" fill="#17324d"/>
+<text x="600" y="741" text-anchor="middle" class="urdu" font-size="24" font-weight="700" fill="#ffffff">دکھ یا خطرہ ہو تو خاموش نہ رہو — محفوظ بڑے سے مدد لو</text>
+<text x="600" y="775" text-anchor="middle" class="urdu" font-size="18" fill="#dbeafe">صبر کا مطلب نقصان برداشت کرنا، اور عاجزی کا مطلب خود کو بے قدر سمجھنا نہیں</text>
+</svg>
