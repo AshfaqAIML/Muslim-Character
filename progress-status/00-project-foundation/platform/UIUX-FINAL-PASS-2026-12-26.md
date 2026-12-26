@@ -15,7 +15,7 @@ Final visual refinement of the public website, requested by the owner after a li
 
 ## Files changed
 
-Commits `1af0863a` (foundations) and this commit (surfaces):
+Commits `1af0863a` (foundations), `76bcb0f` (card choreography + this record), `6cecb8cb` (page surfaces) and `a4839ab` (restores the dynamic slug interpolation in the Start-reading link after a transcription slip):
 
 - `website/src/app/globals.css` — new "final UI/UX pass" layers
 - `website/src/components/site/site-header.tsx`, `site-footer.tsx`, `section-heading.tsx`, `page-header.tsx`
@@ -34,3 +34,10 @@ Commits `1af0863a` (foundations) and this commit (surfaces):
 ## Deployment note (honest)
 
 The Vercel↔GitHub status integration has been silent since 2026-12-18 (`ef13576`, FAILED deployment; see `PLAT-01-RECOVERY-2026-12-25.md` and `PLAT-01-FOLLOWUP-2026-12-26.md`). Whether this push triggers a production build cannot be observed from the repository side. If the integration is still disconnected, the owner should redeploy manually from the Vercel dashboard (project `muslim-character`, team `ai-ml-eng`) and then re-run `website/scripts/verify-planned-live.py` (expect 38 passed, 0 failed).
+
+## Update — deployment retrigger (2026-12-26, later session)
+
+- All four commits verified present on `main`; file set and diffs match the plan, and `a4839ab` correctly restores the dynamic slug interpolation in the book page Start-reading link.
+- Production confirmed still serving the pre-pass build: the live homepage HTML contains none of the new markers (`hero-atmosphere`, `reveal`, header gold hairline), the served CSS bundle contains none of the new rules, and the edge response was ~31 hours old — no Vercel build ran for any of the four commits.
+- The owner reconnected the GitHub integration on 2026-12-26; this documentation update is pushed to trigger a fresh production build of `main`.
+- If production still serves the old CSS bundle after this push, redeploy the latest `main` commit manually from the Vercel dashboard (project `muslim-character`, team `ai-ml-eng`), then re-run `website/scripts/verify-planned-live.py` (expect 38 passed, 0 failed).
