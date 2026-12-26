@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" aria-labelledby="title desc">
+<title id="title">شکر اور توکل: دل، زبان، عمل اور کوشش</title>
+<desc id="desc">Urdu concept diagram. Gratitude is learned through recognising blessings, saying Alhamdulillah and using blessings well. Tawakkul combines responsibility, lawful effort, supplication and trust. Hardship is not proof of ingratitude; gratitude does not replace asking for help.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fafcff"/><stop offset="1" stop-color="#eff4f3"/></linearGradient><marker id="arr" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1 1 L11 6 L1 11 Z" fill="#7188a0"/></marker></defs>
+<rect width="1600" height="1100" rx="36" fill="url(#bg)"/><rect x="38" y="38" width="1524" height="1024" rx="28" fill="none" stroke="#d2dfe5" stroke-width="3"/>
+<text x="800" y="126" text-anchor="middle" font-family="Noto Naskh Arabic" font-size="54" font-weight="700" fill="#203b63" direction="rtl">شکر اور توکل</text>
+<text x="800" y="180" text-anchor="middle" font-family="Noto Naskh Arabic" font-size="27" fill="#536b82" direction="rtl">نعمت کی قدر بھی، ذمہ دارانہ کوشش بھی، اور اللہ تعالیٰ پر بھروسا بھی</text>
+<rect x="90" y="235" width="680" height="500" rx="28" fill="#ffffff" stroke="#91b4a4" stroke-width="3"/><rect x="830" y="235" width="680" height="500" rx="28" fill="#ffffff" stroke="#a2b8ce" stroke-width="3"/>
+<rect x="90" y="235" width="680" height="92" rx="25" fill="#376b58"/><rect x="830" y="235" width="680" height="92" rx="25" fill="#203b63"/>
+<text x="430" y="296" text-anchor="middle" font-family="Noto Naskh Arabic" font-size="45" font-weight="700" fill="#ffffff" direction="rtl">شکر — نعمت کی قدر</text><text x="1170" y="296" text-anchor="middle" font-family="Noto Naskh Arabic" font-size="45" font-weight="700" fill="#ffffff" direction="rtl">توکل — کوشش کے ساتھ بھروسا</text>
+<g font-family="Noto Naskh Arabic" text-anchor="middle" direction="rtl">
+<rect x="155" y="378" width="550" height="84" rx="18" fill="#e5f0eb"/><text x="430" y="432" font-size="37" font-weight="700" fill="#315b4c">دل: نعمت کو پہچاننا</text><path d="M430 462 V492" stroke="#7188a0" stroke-width="4" marker-end="url(#arr)"/>
+<rect x="155" y="500" width="550" height="84" rx="18" fill="#e5f0eb"/><text x="430" y="554" font-size="37" font-weight="700" fill="#315b4c">زبان: الحمدللہ کہنا</text><path d="M430 584 V614" stroke="#7188a0" stroke-width="4" marker-end="url(#arr)"/>
+<rect x="155" y="622" width="550" height="84" rx="18" fill="#e5f0eb"/><text x="430" y="676" font-size="37" font-weight="700" fill="#315b4c">عمل: نعمت کو بھلائی میں لگانا</text>
+<rect x="895" y="378" width="550" height="62" rx="16" fill="#e8eef4"/><text x="1170" y="420" font-size="32" fill="#203b63">ذمہ داری سمجھنا</text><path d="M1170 440 V463" stroke="#7188a0" stroke-width="4" marker-end="url(#arr)"/>
+<rect x="895" y="470" width="550" height="62" rx="16" fill="#e8eef4"/><text x="1170" y="512" font-size="32" fill="#203b63">جائز اسباب اور محنت</text><path d="M1170 532 V555" stroke="#7188a0" stroke-width="4" marker-end="url(#arr)"/>
+<rect x="895" y="562" width="550" height="62" rx="16" fill="#e8eef4"/><text x="1170" y="604" font-size="32" fill="#203b63">دعا اور اللہ تعالیٰ پر بھروسا</text><path d="M1170 624 V647" stroke="#7188a0" stroke-width="4" marker-end="url(#arr)"/>
+<rect x="895" y="654" width="550" height="52" rx="16" fill="#e8eef4"/><text x="1170" y="690" font-size="29" fill="#203b63">نتیجہ: سیکھنا، صبر اور دوبارہ کوشش</text>
+</g>
+<rect x="155" y="790" width="1290" height="92" rx="20" fill="#f5efdf" stroke="#ddcfab" stroke-width="2"/><text x="800" y="846" text-anchor="middle" font-family="Noto Naskh Arabic" font-size="33" font-weight="700" fill="#68522e" direction="rtl">شکر کا مطلب یہ نہیں کہ ضرورت یا مدد مانگنا چھوڑ دیں۔</text>
+<rect x="155" y="902" width="1290" height="92" rx="20" fill="#e9edf4" stroke="#c5d1df" stroke-width="2"/><text x="800" y="958" text-anchor="middle" font-family="Noto Naskh Arabic" font-size="32" font-weight="700" fill="#203b63" direction="rtl">بیماری، غربت یا مشکل کسی کی ناشکری یا کم قدری کا ثبوت نہیں۔</text>
+</svg>
