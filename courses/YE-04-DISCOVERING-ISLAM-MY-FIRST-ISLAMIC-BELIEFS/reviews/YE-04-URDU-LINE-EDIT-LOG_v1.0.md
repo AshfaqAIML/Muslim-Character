@@ -5,7 +5,7 @@
 **Primary language:** Urdu  
 **Log version:** 1.0  
 **Last updated:** 26 December 2026  
-**Status:** PASS 1 IN PROGRESS — CHAPTERS 1–10 / 12 LINE-EDITED
+**Status:** PASS 1 IN PROGRESS — CHAPTERS 1–11 / 12 LINE-EDITED
 
 ## Purpose and limits
 
@@ -27,9 +27,10 @@ A completed line-edit pass is not printed-source collation, Hadith authenticatio
 | 08 — آخرت اور قیامت پر ایمان | Complete — 26 December 2026 | Rechecked against the separate answer key and non-depictive SVG | PASS 1 COMPLETE |
 | 09 — جنت، جہنم اور اللہ تعالیٰ کا انصاف | Complete — 26 December 2026 | Rechecked against the separate answer key and non-depictive SVG | PASS 1 COMPLETE |
 | 10 — تقدیر پر ایمان اور ہماری کوشش | Complete — 26 December 2026 | Rechecked against the separate answer key and non-depictive SVG | PASS 1 COMPLETE |
-| 11–12 | Not started | Pending | OPEN |
+| 11 — اسلام کے پانچ ستون | Complete — 26 December 2026 | Rechecked against the separate answer key and non-depictive SVG | PASS 1 COMPLETE |
+| 12 | Not started | Pending | OPEN |
 
-**Progress:** 10 / 12 chapters line-edited in pass 1 (83.3%).
+**Progress:** 11 / 12 chapters line-edited in pass 1 (91.7%).
 
 ## Chapter 1 — detailed edit record
 
@@ -311,6 +312,38 @@ These online pages are locator aids for this editorial pass. They do not close t
 - Qur'an 53:39–40 — https://quran.com/53/39-40
 - Sahih Muslim 8a — https://sunnah.com/muslim:8a
 - Sahih Muslim 2664 — https://sunnah.com/muslim:2664
+
+These online pages are locator aids for this editorial pass. They do not close the printed-edition register or independently constitute scholarly approval.
+
+## Chapter 11 — اسلام کے پانچ ستون
+
+**Manuscript:** `chapters/CHAPTER-11-FIVE-PILLARS-OF-ISLAM.md`  
+**Separate key:** `chapters/answer-keys/CHAPTER-11-ANSWER-KEY.md`  
+**Visual:** `assets/YE04-CH11-FIVE-PILLARS-OF-ISLAM.svg`
+
+### Changes made
+
+1. Simplified child-level Urdu for the five pillars while keeping the difference between the five pillars of Islam and six articles of Iman explicit.
+2. Rechecked the Arabic text and order of the five pillars in Sahih al-Bukhari 8; preserved the note that Sahih Muslim 8a places fasting before Hajj, so the learner's memorisation order is not misrepresented as a verbatim Hadith sequence.
+3. Clarified the five obligatory daily and nightly prayers with Sahih Muslim 11a.
+4. Kept Zakah conditional on its legal requirements, retained Qur'an 9:60 as the source for its eight recipient categories, and avoided teaching children to calculate Zakah or judge an individual's eligibility.
+5. Refined the distinction between obligatory Zakah and voluntary charity; limited “ordinary sadaqah” in the child lesson to voluntary giving and recorded that the term has other legal uses.
+6. Rechecked Qur'an 2:183–185 for fasting and illness/travel concessions, and Qur'an 2:187 for the dawn-to-night fasting interval; strengthened guidance against forcing children or risking their health.
+7. Rechecked Qur'an 3:97 for Hajj and its connection with ability.
+8. Retained the non-depictive five-pillar SVG and the relative Markdown embed for GitHub and the future website importer.
+9. Rechecked comprehension answers, true/false key, matching activity, teacher guidance, age-appropriate practice and source caution against the revised learner text.
+10. Kept the chapter as an introductory overview, not a substitute for detailed Fiqh teaching on Salah, Zakah, fasting or Hajj.
+
+### Online locators consulted (navigation only)
+
+- Sahih al-Bukhari 8 — https://sunnah.com/bukhari:8
+- Sahih Muslim 8a — https://sunnah.com/muslim:8a
+- Sahih Muslim 11a — https://sunnah.com/muslim:11a
+- Qur'an 2:43 — https://quran.com/2/43
+- Qur'an 2:183–185 — https://quran.com/2/183-185
+- Qur'an 2:187 — https://quran.com/2/187
+- Qur'an 3:97 — https://quran.com/3/97
+- Qur'an 9:60 — https://quran.com/9/60
 
 These online pages are locator aids for this editorial pass. They do not close the printed-edition register or independently constitute scholarly approval.
 
