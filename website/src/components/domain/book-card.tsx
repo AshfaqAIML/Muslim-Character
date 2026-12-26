@@ -52,8 +52,8 @@ export function BookCard({
   const body = (
     <Card
       className={cn(
-        "flex h-full flex-row items-center gap-6 p-6 transition-all duration-200",
-        (href && !isPlanned && "group hover:-translate-y-0.5 hover:shadow-md") ||
+        "flex h-full flex-row items-center gap-6 p-6 transition-all duration-300 ease-out-expo",
+        (href && !isPlanned && "group-hover:-translate-y-1 group-hover:border-gold-300/60 group-hover:shadow-lg") ||
           (isPlanned && "border-dashed"),
         className,
       )}
@@ -79,7 +79,7 @@ export function BookCard({
           lang={titleLang}
           dir={titleLang === "ur" || titleLang === "ar" ? "rtl" : "ltr"}
           className={cn(
-            "break-words font-urdu text-2xl leading-[2] text-foreground",
+            "break-words font-urdu text-2xl leading-[2] text-foreground transition-colors duration-300 group-hover:text-primary",
             titleLang !== "ur" && titleLang !== "ar" && "font-serif",
           )}
         >

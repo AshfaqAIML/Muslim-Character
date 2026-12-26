@@ -51,7 +51,7 @@ export function CourseCard({
   return (
     <Card
       className={cn(
-        "group flex h-full flex-col transition-shadow hover:shadow-md",
+        "group flex h-full flex-col transition-all duration-300 ease-out-expo hover:-translate-y-1 hover:border-gold-300/60 hover:shadow-lg",
         isPlanned && "border-dashed",
         className,
       )}

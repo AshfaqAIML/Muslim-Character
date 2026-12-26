@@ -45,7 +45,7 @@ export function SchoolCard({
     <Link href={href} className="group block h-full rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring">
       <Card
         className={cn(
-          "flex h-full flex-col transition-all duration-200 group-hover:-translate-y-0.5 group-hover:shadow-md",
+          "flex h-full flex-col transition-all duration-300 ease-out-expo group-hover:-translate-y-1 group-hover:border-gold-300/60 group-hover:shadow-lg",
           className,
         )}
       >
