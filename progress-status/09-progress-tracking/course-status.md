@@ -1636,7 +1636,7 @@ The B06 chapter index and course README link the complete package. Qualified Sun
 | Planned core textbook volumes | 50 | Planned programme scope |
 | Pathway-specific book titles | 59 | Five pathway series |
 | Supplementary resources | 15 | Separate supporting products |
-| Manuscript workspaces with chapter drafts | 17 | A03, A05, A06, A07, A08, YE-01, YE-02, A02, YE-03, YE-04, YE-05, B01, B02, B03, B04, B05 and B06; YE-02 has 1/12 first-draft package; A03 remains paused; YE-03 detailed Urdu proofreading is complete (12/12); whole-book source and review gates remain open |
+| Manuscript workspaces with chapter drafts | 17 | A03, A05, A06, A07, A08, YE-01, YE-02, A02, YE-03, YE-04, YE-05, B01, B02, B03, B04, B05 and B06; YE-02 has 1/12 first-draft package; A03 remains paused; YE-03 detailed Urdu proofreading is complete (12/12); YE-04 detailed Urdu line-edit pass 1 has begun (Chapter 1/12); whole-book source and review gates remain open |
 | Chapter manuscripts across these workspaces | 194 | 10 A03 + 13 A05 + 14 A06 + 16 A07 + 15 A08 + 12 YE-01 + 1 YE-02 + 12 A02 + 12 YE-03 + 12 YE-04 + 5 YE-05 + 14 B01 + 13 B02 + 14 B03 + 12 B04 + 12 B05 + 5 B06 |
 | Separate chapter answer keys | 194 | One separate teacher key per drafted chapter; YE-02 Chapter 01 and B04/B05 first-draft sets are present, and B06 Chapters 01–05 each have a separate key |
 | Chapters not yet drafted across these seventeen workspaces | — | Aggregate remaining-chapter count is not restated here; existing per-workspace totals require a separate reconciliation audit. |
@@ -1910,10 +1910,11 @@ The table below follows the current Master Curriculum Catalogue. A course marked
 - [Open YE-04 chapter index](../../courses/YE-04-DISCOVERING-ISLAM-MY-FIRST-ISLAMIC-BELIEFS/chapters/README.md)
 - [Open YE-04 completion status](../../courses/YE-04-DISCOVERING-ISLAM-MY-FIRST-ISLAMIC-BELIEFS/YE-04-COMPLETION-STATUS_v1.0.md)
 - [Open YE-04 scope and source plan](../../courses/YE-04-DISCOVERING-ISLAM-MY-FIRST-ISLAMIC-BELIEFS/reviews/YE-04-SCOPE-AND-SOURCE-PLAN_v1.0.md)
+- [Open YE-04 Urdu line-edit log](../../courses/YE-04-DISCOVERING-ISLAM-MY-FIRST-ISLAMIC-BELIEFS/reviews/YE-04-URDU-LINE-EDIT-LOG_v1.0.md)
 
 | Chapter | Urdu title | Manuscript | Separate answer key | Content status |
 |---:|---|---|---|---|
-| 01 | اسلام کیا ہے اور ایمان کیا ہے؟ | [Chapter 1](../../courses/YE-04-DISCOVERING-ISLAM-MY-FIRST-ISLAMIC-BELIEFS/chapters/CHAPTER-01-WHAT-IS-ISLAM-AND-IMAN.md) | [Key](../../courses/YE-04-DISCOVERING-ISLAM-MY-FIRST-ISLAMIC-BELIEFS/chapters/answer-keys/CHAPTER-01-ANSWER-KEY.md) | First editorial draft |
+| 01 | اسلام کیا ہے اور ایمان کیا ہے؟ | [Chapter 1](../../courses/YE-04-DISCOVERING-ISLAM-MY-FIRST-ISLAMIC-BELIEFS/chapters/CHAPTER-01-WHAT-IS-ISLAM-AND-IMAN.md) | [Key](../../courses/YE-04-DISCOVERING-ISLAM-MY-FIRST-ISLAMIC-BELIEFS/chapters/answer-keys/CHAPTER-01-ANSWER-KEY.md) | First editorial draft; Urdu line-edit pass 1 complete |
 | 02 | کلمۂ شہادت: مسلمان ہونے کی گواہی | [Chapter 2](../../courses/YE-04-DISCOVERING-ISLAM-MY-FIRST-ISLAMIC-BELIEFS/chapters/CHAPTER-02-SHAHADAH-WITNESS-OF-ISLAM.md) | [Key](../../courses/YE-04-DISCOVERING-ISLAM-MY-FIRST-ISLAMIC-BELIEFS/chapters/answer-keys/CHAPTER-02-ANSWER-KEY.md) | First editorial draft |
 | 03 | اللہ تعالیٰ پر ایمان | [Chapter 3](../../courses/YE-04-DISCOVERING-ISLAM-MY-FIRST-ISLAMIC-BELIEFS/chapters/CHAPTER-03-BELIEF-IN-ALLAH.md) | [Key](../../courses/YE-04-DISCOVERING-ISLAM-MY-FIRST-ISLAMIC-BELIEFS/chapters/answer-keys/CHAPTER-03-ANSWER-KEY.md) | First editorial draft |
 | 04 | فرشتوں پر ایمان | [Chapter 4](../../courses/YE-04-DISCOVERING-ISLAM-MY-FIRST-ISLAMIC-BELIEFS/chapters/CHAPTER-04-BELIEF-IN-ANGELS.md) | [Key](../../courses/YE-04-DISCOVERING-ISLAM-MY-FIRST-ISLAMIC-BELIEFS/chapters/answer-keys/CHAPTER-04-ANSWER-KEY.md) | First editorial draft |
@@ -1926,7 +1927,7 @@ The table below follows the current Master Curriculum Catalogue. A course marked
 | 11 | اسلام کے پانچ ستون | [Chapter 11](../../courses/YE-04-DISCOVERING-ISLAM-MY-FIRST-ISLAMIC-BELIEFS/chapters/CHAPTER-11-FIVE-PILLARS-OF-ISLAM.md) | [Key](../../courses/YE-04-DISCOVERING-ISLAM-MY-FIRST-ISLAMIC-BELIEFS/chapters/answer-keys/CHAPTER-11-ANSWER-KEY.md) | First editorial draft |
 | 12 | ایمان کے چھ بنیادی عقائد — دہرائی اور میرا تعلیمی منصوبہ | [Chapter 12](../../courses/YE-04-DISCOVERING-ISLAM-MY-FIRST-ISLAMIC-BELIEFS/chapters/CHAPTER-12-IMAN-REVISION-LEARNING-PLAN.md) | [Key](../../courses/YE-04-DISCOVERING-ISLAM-MY-FIRST-ISLAMIC-BELIEFS/chapters/answer-keys/CHAPTER-12-ANSWER-KEY.md) | First editorial draft |
 
-**YE-04 content count:** 12 / 12 chapter manuscripts drafted; 12 / 12 separate answer keys present; 12 original non-depictive SVG visuals present (eleven embedded in the chapter manuscripts). Reader integration is complete (CAT-04): all twelve chapters are seeded in the digital library as IN_PROGRESS public editorial drafts. Printed-source collation, qualified scholarly review, Urdu proofreading, child-suitability, safeguarding and assessment gates remain open.
+**YE-04 content count:** 12 / 12 chapter manuscripts drafted; 12 / 12 separate answer keys present; 12 original non-depictive SVG visuals present (eleven embedded in the chapter manuscripts). Reader integration is complete (CAT-04): all twelve chapters are seeded in the digital library as IN_PROGRESS public editorial drafts. Detailed Urdu line-edit pass 1 is underway: Chapter 1/12 complete. Printed-source collation, qualified scholarly review, independent child-suitability, safeguarding and assessment gates remain open.
 
 ---
 
