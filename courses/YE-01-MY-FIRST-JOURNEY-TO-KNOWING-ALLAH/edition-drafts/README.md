@@ -1,3 +1,12 @@
+## Chapter 12 v0.2 editorial refinement — 26 December 2026
+
+- Chapter 12 **میرا عہد: اللہ تعالیٰ کے ساتھ میرا تعلق** has been refined as the closing synthesis chapter for the 7–10 age pathway.
+- The title is retained from the controlling working specification, but the learner text now states clearly that “عہد” is used only as an educational metaphor for a personal intention. The activity does not constitute or request an oath, vow, bay'ah, new religious obligation or public pledge.
+- The chapter now recaps all eleven preceding learning themes, clarifies the difference between a flexible learning plan and prescribed worship, and offers a small, adaptable next-step template with trusted-adult support.
+- The assessment checks observable knowledge only. Personal intentions, worship, sincerity, private reflections and spiritual standing are not graded or collected. Oral, visual, hypothetical and accessible response routes are permitted.
+- Two original SVGs are embedded in the learner Markdown with relative links: [12-chapter learning journey recap](./visuals/CHAPTER-12-LEARNING-JOURNEY-RECAP-MAP.svg) and [personal intention plan](./visuals/CHAPTER-12-PERSONAL-INTENTION-PLAN-MAP.svg). Each includes title and description metadata; independent Urdu/RTL, browser rendering, screen-reader and accessibility review remains pending.
+- No new Qur'anic quotation or Hadith is introduced in this closing chapter. The existing source register remains subject to printed-edition collation, translation review and qualified scholarly review. YE-01 remains on publication HOLD.
+
 
 
 ## Chapter 04 v0.2 editorial refinement — 26 December 2026
@@ -44,7 +53,7 @@ See the repository-level [PENDING-WORK.md](../../../progress-status/09-progress-
 | 9 | اللہ تعالیٰ سے ڈرنا اور اس سے امید رکھنا | [Chapter 9](./CHAPTER-09-ALLAH-TAALA-SE-DARNA-AUR-UMEED-RAKHNA.md) | [Answer key](./answer-keys/CHAPTER-09-ANSWER-KEY.md) | First Urdu-first editorial rewrite completed; review pending |
 | 10 | اللہ تعالیٰ نے ہمیں ایک مقصد کے لیے پیدا کیا ہے | [Chapter 10 v0.2](./CHAPTER-10-ALLAH-TAALA-NE-HAMEIN-EK-MAQSOOD-KE-LIYE-PAIDA-KIYA.md) | [Answer key v0.2](./answer-keys/CHAPTER-10-ANSWER-KEY.md) | v0.2 refined; two SVGs embedded; independent review pending |
 | 11 | ہم اللہ تعالیٰ کے اچھے بندے کیسے بنیں؟ | [Chapter 11 v0.2](./CHAPTER-11-HOW-TO-BECOME-A-GOOD-SERVANT.md) | [Answer key v0.2](./answer-keys/CHAPTER-11-ANSWER-KEY.md) | v0.2 refined; two SVGs embedded; independent review pending |
-| 12 | میرا عہد: اللہ تعالیٰ کے ساتھ میرا تعلق | [New editorial draft](./CHAPTER-12-MY-PROMISE-WITH-ALLAH.md) | [Answer key](./answer-keys/CHAPTER-12-ANSWER-KEY.md) | Drafted; review pending |
+| 12 | میرا عہد: اللہ تعالیٰ کے ساتھ میرا تعلق | [Chapter 12 v0.2](./CHAPTER-12-MY-PROMISE-WITH-ALLAH.md) | [Answer key v0.2](./answer-keys/CHAPTER-12-ANSWER-KEY.md) | v0.2 refined; two SVGs embedded; independent, source and scholarly review pending |
 
 ## Whole-book editorial review
 
