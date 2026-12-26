@@ -1519,3 +1519,13 @@ This is a planning release. No textbook manuscripts are marked complete or schol
 - YE-03 detailed proofreading is now **8/12**, with Chapter 9 next. Canonical completion and course README records have been updated.
 - Reader sync workflow [run #67](https://github.com/AshfaqAIML/Muslim-Character/actions/runs/51917809752) passed seed regeneration, lint, build and test-database migration/seed, TypeScript, reader startup, database/chapter-route/image verification and regenerated-seed commit. This was a CI test database; production deployment is not confirmed.
 - Printed-edition collation, qualified Seerah/Hadith review, child-pedagogy and safeguarding review remain open; this is not scholarly approval or publication clearance.
+
+
+## Unreleased — YE-03 Chapter 9: Hijrah to Madinah (26 December 2026)
+
+- Completed detailed Urdu sentence-level proofreading of Chapter 9 and aligned its separate teacher answer key.
+- Clarified that the companions’ migration to Madinah began before the Prophet’s ﷺ own migration, which followed the permission described in Sahih al-Bukhari 3905.
+- Replaced vague “several months” with the four-month camel preparation stated in Bukhari 3905; clarified ʿAbd Allah ibn Abi Bakr’s daytime presence in Makkah and his return after dark with news.
+- Preserved the separate scopes of Qur'an 9:40, Bukhari 3653 and Bukhari 428; clarified the Quba identification as a historical/Seerah identification rather than a place-name stated in Bukhari 428.
+- Updated the Urdu proofread log, online Hadith locator audit, completion record, course README, outline, chapter index, central dashboard, book catalogue, generator and curriculum architecture records. Detailed Urdu proofreading is now 9/12; Chapter 10 is next.
+- Printed-edition collation, full report-variant assessment, qualified Seerah/Hadith review, child-pedagogy and safeguarding reviews remain open. This is not scholarly approval or publication clearance.
