@@ -222,3 +222,19 @@ Do not use “scholar-approved”, “fully source-verified”, “final” or �
 ## Review record
 
 This document records an initial editorial and structural audit carried out on 18 December 2026. It is not a fatwa, a scholarly endorsement, a certification of the translations, or a substitute for checking selected printed sources. Future revisions should append dated findings and cite the exact file paths and reviewer evidence rather than silently replacing unresolved points.
+
+
+## Phase 5 — Printed-collation readiness preparation (26 December 2026)
+
+**Outcome: PRE-COLLATION WORKSHEET CREATED; PRINTED COLLATION STILL BLOCKED.**
+
+A complete [Printed-Source Collation Worksheet](./YE-04-PRINT-COLLATION-WORKSHEET_v1.0.md) has been added and linked from the source edition register. It operationalises all 71 stable reference IDs from the claim inventory: 49 Qur'anic entries, 20 Hadith/report entries and 2 internal-course references. The worksheet keeps the 69 external rows in **BLOCKED — EDITION NOT SELECTED** status and routes the two internal rows to link checks only.
+
+The preparation package adds:
+- a minimum evidence checklist for QUR-01, QUR-02, HAD-01, HAD-02, HAD-03 and HAD-04;
+- a scan intake and filename convention that distinguishes printed page numbers from PDF page indexes;
+- claim-level fields for printed location, Arabic wording, Urdu translation status, context/variants, grading, discrepancy, reviewer and decision;
+- a high-attention queue for Tafsir, the Abu Umamah report, the Tirmidhi grading, Qadar and Chapter 11 Hanafi Fiqh;
+- explicit status vocabulary separating text collation from qualified scholarly review.
+
+**Verification boundary:** no scan or printed edition was supplied in this phase. No edition metadata was filled, no Arabic or Urdu text was compared with print, no hadith grade was independently assessed, and no scholar approval was granted. The worksheet is workflow preparation, not a source-verification result. Next dependency remains exact source editions and inspectable title/imprint/source pages.
