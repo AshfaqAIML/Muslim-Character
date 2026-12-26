@@ -1,5 +1,14 @@
 
 
+## Chapter 04 v0.2 reference-scope note — 26 December 2026
+
+The v0.2 child manuscript retains these Qur'anic locator leads: Al-Baqarah 2:284 (opening ownership clause only) and 2:195 (final ihsan clause within the verse's broader context); Al-Fatihah 1:2; Hud 11:6 (opening provision clause); Adh-Dhariyat 51:58; Ibrahim 14:7 (gratitude clause) and 14:34 (the clause on the impossibility of counting Allah's blessings). Quran.com online pages were opened to check verse locations and visible Arabic excerpts. This is locator/text-display checking only, not character-by-character verification against the approved printed Mushaf, a Tafsir review, or a validation of child-level Urdu wording. Every simplified meaning is labelled as an editorial explanation, not Kanz-ul-Iman.
+
+The food-etiquette report from Umar ibn Abi Salama is located in **Sahih al-Bukhari 5376** and **Sahih Muslim 2022a**. The consulted Sunnah.com pages identify Bukhari as Book 70, Hadith 4 and Muslim as Book 36, Hadith 143 (deprecated English numbering Book 23, Hadith 5012). The visible Arabic core wording is the instruction to mention Allah's name, eat with the right hand and eat from what is near. Both are parallel collection locations for the same narrated advice, not two separate events. The child manuscript quotes the short Arabic instruction and uses a child-friendly explanation.
+
+The Arabic matn, full context, narrator and chain details, printed editions, variant routes, edition-specific numbering and any grading required by the project standard must still be collated by a qualified Hadith reviewer. The child-level interpretation of Rizq, Rububiyyah, Shukr and Tawakkul and the selected Qur'anic explanations require qualified Sunni Hanafi/Ahl-e-Sunnat scholarly review. No reference is advanced to VERIFIED; no scholarly approval is claimed.
+
+
 ## Chapter 03 v0.2 reference-scope note — 26 December 2026
 
 The v0.2 child manuscript retains these Qur'anic locator leads: Al-Baqarah 2:163; Al-Anbiya 21:22 and 21:51–67; Al-Ikhlas 112:1–4; and Al-Fatihah 1:5. The online Quran.com pages were opened to check the verse locations and visible Arabic passage. This is an online locator/text display check only; it does not establish character-by-character verification against the selected printed Mushaf or validate the child-friendly Urdu explanations. The easy meanings are explicitly labelled as editorial explanations, not Kanz-ul-Iman.
