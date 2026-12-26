@@ -51,7 +51,7 @@ The active A01 / YE-01 tasks are maintained in the repository-level [PENDING-WOR
 - Chapter 10 has received a v0.2 editorial refinement in its Urdu-first learner manuscript and aligned answer key. It more clearly distinguishes prescribed worship from everyday lawful good deeds, explains that good intention does not legalise an unlawful act or replace obligatory worship, clarifies that Allah's test is not for acquiring new knowledge, and adds surrounding context for the cited Qur'anic passages. Ar-Ra'd 13:28 is now quoted in full. Two original SVG visuals are embedded with relative paths; activities and personal intention reflections are optional/private and adaptable. Printed-source collation and qualified review remain pending.
 - Separate answer keys were added for Chapters 1, 2, 3, 4, 5, 6, 7, 8, 9 and 10.
 - The 12-chapter child-edition map remains a working editorial plan against the 10 A01 learning themes.
-- New editorial drafts for proposed YE-01 Chapters 11 and 12 remain in the repository with separate answer keys.
+- YE-01 Chapter 11 has now been refined to v0.2 with an aligned answer key and two embedded SVGs. Chapter 12 remains the final first-draft chapter with a separate answer key.
 
 - A first whole-book consistency pass was recorded in [WHOLE-BOOK-EDITORIAL-REVIEW_v1.0.md](./reviews/WHOLE-BOOK-EDITORIAL-REVIEW_v1.0.md). It standardised Chapters 11–12 metadata/headings, added a child-level tawakkul section to Chapter 9 and a dhikr section to Chapter 10, and reconciled the book specification with the current working chapter sequence. The report lists the remaining copy-edit, source, educational and scholarly gates.
 
@@ -76,7 +76,8 @@ Chapter 10's v0.2 package adds two embedded visuals and strengthens Qur'anic con
 | Chapter 8 editing | Drafted | Urdu-first love, gratitude, prophetic following, repentance and good conduct chapter with answer key; editorial, educational and scholarly review pending |
 | Chapter 9 editing | Drafted | Urdu-first taqwa, reverence, hope, repentance and rights-restoration chapter with answer key; editorial, educational and scholarly review pending |
 | Chapter 10 editing | v0.2 refined | Learner manuscript and aligned answer key updated; two SVGs embedded; independent educational, Urdu/RTL, accessibility, printed-source and scholarly review pending |
-| Chapters 11–12 | Drafted | Editorial review and source check; first-pass Urdu metadata/headings normalised |
+| Chapter 11 | v0.2 refined | Learner manuscript, aligned answer key and two SVGs updated; independent educational, safeguarding, Urdu/RTL, accessibility, source and scholarly review pending |
+| Chapter 12 | Drafted | Final chapter draft and answer key; editorial, source, age-suitability and scholarly review pending |
 | Hadith references | Initial locator checks complete for selected references | Full narrator, Arabic matn, chain/variant, edition and grading register; qualified Hadith review |
 | Qur'anic text and translation | Not complete | Verify Arabic against the declared Mushaf; compare Urdu text with Kanz-ul-Iman and label editorial explanations. Chapter 9 At-Talaq 65:3 and Chapter 10 Ar-Ra'd 13:28 were added in the editorial pass but still require printed-edition collation. |
 | Aqeedah and Divine attributes | Not complete | Qualified review of Tawhid, Names, Attributes, hearing, seeing, knowledge and mercy |
@@ -143,3 +144,14 @@ Selected Qur'anic passages are accompanied by contextual notes: Adh-Dhariyat 51:
 Two original non-depictive SVGs are embedded in the learner Markdown with chapter-relative image paths. The answer key confines assessment to understanding and hypothetical application; private intention, faith, sincerity and spiritual worth are not graded. Activities and suggested weekly actions are adaptable and optional, with oral/visual/adult-scribing alternatives.
 
 Quran.com online locators were checked on 26 December 2026. Printed Mushaf and Kanz-ul-Iman collation, qualified tafsir/Aqeedah review, Urdu proofreading, independent RTL/mobile/print/screen-reader QA, child-pilot and safeguarding review remain outstanding. The SVGs have not yet received independent browser or accessibility certification. The overall book remains on HOLD for publication.
+
+
+## Chapter 11 v0.2 refinement — 26 December 2026
+
+Chapter 11 — **ہم اللہ تعالیٰ کے اچھے بندے کیسے بنیں؟** — has been refined in its learner manuscript and aligned answer key. The revision explains that a good servant is not a person who never makes a mistake; it is a person who continues to seek good conduct and makes appropriate corrections. The lesson develops niyyah and ikhlas, truthfulness, trust, good speech, justice and ihsan, everyday kindness, and responsible repair after wrongdoing.
+
+The Qur'anic anchors are An-Nahl 16:90 and Al-'Asr 103:1–3. The learner manuscript includes Arabic passages with separately labelled child-friendly meanings. Hadith locator leads include Bukhari 1 / Muslim 1907a (intentions), Bukhari 6094 / Muslim 2607c (truthfulness), Bukhari 6018 / Muslim 47a (good speech and related neighbour/guest rights), and Muslim 2626 (not belittling good deeds). No Hadith is presented as a verbatim child translation.
+
+Child-safeguarding language clarifies that speaking well or remaining silent does not mean concealing harm, bullying, threats or danger. Respect for adults does not require unsafe obedience or secrecy. Children should seek safe, trusted adult help; children who are harmed are not blamed or forced to forgive or reconcile. Activities and private reflection remain optional and are not graded for sincerity or spiritual worth.
+
+Two original non-depictive SVGs are embedded via chapter-relative Markdown links. Online Quran.com and Sunnah.com locators were checked on 26 December 2026. Printed Mushaf/Kanz-ul-Iman collation, Hadith printed-edition/matn/variant/grading review, qualified Sunni Hanafi/Ahl-e-Sunnat scholarly review, Urdu proofreading, independent RTL/accessibility QA, safeguarding review and child-pilot review remain outstanding. The overall book remains on HOLD for publication.
