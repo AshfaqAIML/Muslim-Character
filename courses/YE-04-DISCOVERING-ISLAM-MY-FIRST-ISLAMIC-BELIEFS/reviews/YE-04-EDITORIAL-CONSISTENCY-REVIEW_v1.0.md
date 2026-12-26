@@ -5,7 +5,7 @@
 **Pathway:** Young Explorers · Ages 7–10  
 **Review date:** 18 December 2026  
 **Review stage:** Initial cross-chapter editorial and structural audit  
-**Status:** PHASE 1 COMPLETED — CORRECTIONS RECORDED; SCHOLARLY AND PRINTED-SOURCE REVIEW STILL PENDING
+**Status:** PHASES 1–2 COMPLETE — EDITORIAL/STRUCTURAL CORRECTIONS RECORDED; PRINTED-SOURCE AND SCHOLARLY REVIEW STILL PENDING
 
 ## Executive verdict
 
@@ -112,6 +112,40 @@ This is a selected spot-check, not a claim that every verse, Hadith, translation
 | P1 | Pilot Chapter 12's assessment and learning plan. | Teacher/learner feedback and documented revisions. |
 | P2 | Integrate approved manuscripts and assets into the digital reader. | Verified reader routes, asset rendering and content checks. |
 
+## Phase 2 — Full cross-chapter consistency audit
+
+**Audit date:** 26 December 2026  
+**Scope:** All 12 learner manuscripts, all 12 separate teacher answer keys, all matching exercises, assessment sequences, source-caution notes, embedded SVG paths, chapter index, course README, source plan, line-edit log, completion tracker and current YE-04 reader-sync verification.  
+**Verdict:** STRUCTURAL AND EDITORIAL CONSISTENCY CHECKS PASSED AFTER THREE ALIGNMENT CORRECTIONS. This does not constitute theological approval or printed-source verification.
+
+### Checks completed
+
+1. **Course sequence and creed terminology:** confirmed the six articles of Iman are introduced in Chapter 1 and developed in sequence in Chapters 3–10: Allah, angels, revealed Books, Messengers, the Last Day and Qadar. Chapter 7 develops finality of Prophethood within the Messenger chapter sequence. Chapter 11 treats the Five Pillars separately. Chapter 12 revises both lists and retains Ihsan as a separate concept in the Hadith of Jibril, not a seventh article of Iman.
+2. **Five Pillars order:** retained the explicit note that Sahih Muslim 8a lists fasting before Hajj, while Sahih al-Bukhari 8 lists Hajj before fasting. The lesson's memorisation order must not be described as the verbatim sequence of both reports.
+3. **Learner/key assessment alignment:** compared numbered short-answer and true/false sections across Chapters 1–11. The learner and key counts align: C1 (5+5), C2 (5+5), C3 (6+6), C4 (6+6), C5 (9+8), C6 (8+8), C7 (7+7), C8 (8+7), C9 (9+7), C10 (9+8), C11 (10+9). Chapter 12's 16-part assessment (6 multiple-choice, 5 true/false, 4 short answers, 1 reflective response) aligns with its 20-mark answer key.
+4. **Matching exercises:** compared the learner matching tables with their separate answer keys. The pairs matched in Chapters 1–3 and 5–9. Three discrepancies were corrected: Chapter 4's key now reproduces the five source-to-claim pairs in the learner worksheet; Chapter 10's learner row now cites Qur'an 53:39–40 and uses the same effort wording as the key; Chapter 11's learner row now states “دن اور رات میں پانچ فرض نمازیں”, matching the key and the stated scope of Sahih Muslim 11a. Chapter 12 has no matching exercise.
+5. **SVG embeds and reader path:** confirmed that all 12 learner Markdown files contain their own chapter SVG via a repository-relative image path. The corrected verifier scripts now require 12 image blocks and confirm that every chapter has one.
+6. **Reader verification:** YE-04 reader-sync [run #29](https://github.com/AshfaqAIML/Muslim-Character/actions/runs/51947618734) completed successfully. Seed regeneration, all-block Zod validation, lint, temporary-PostgreSQL build/migrate/seed, type-check, production-reader startup, database sync, chapter routes and image checks, planned-catalogue validation and generated-seed commit all passed. This tests the draft reader in CI; it does not prove production deployment.
+7. **Source-caution limits:** all 12 closing source-caution notes remain within the reader schema's 1,000-character citation limit. Run #29 passed validation of all imported blocks.
+8. **Age and safeguarding boundaries:** retained the age range 7–10, non-depictive visuals, child-friendly paraphrase labels, teacher-only guidance, non-judgmental assessment language, sensitive bereavement handling in Chapter 8, no individual eternal-outcome judgments in Chapter 9, trusted-adult help in Chapter 10 and health-sensitive fasting guidance in Chapter 11.
+
+### Corrections committed in Phase 2
+
+- `chapters/answer-keys/CHAPTER-04-ANSWER-KEY.md` — corrected the matching table to align with the learner's five source-to-claim pairs.
+- `chapters/CHAPTER-10-QADAR-AND-EFFORT.md` — aligned the matching reference to Qur'an 53:39–40 and the teacher-key wording.
+- `chapters/CHAPTER-11-FIVE-PILLARS-OF-ISLAM.md` — aligned the Salah matching description with five obligatory prayers during the day and night.
+- The chapter index's duplicated source-verification sentence was removed during this audit.
+
+### Remaining limitations and release gates
+
+- The audit has not collated every Arabic quotation, ayah boundary, Hadith matn, numbering, grading, Urdu translation or tafsir claim against selected printed editions.
+- The edition-lock register still needs the exact Mushaf, Kanz-ul-Iman, Hadith and relevant Tafsir edition details and inspectable pages.
+- Qualified Sunni scholarly review of all Aqeedah and Fiqh wording is still required. The previous Adam report, finality wording, Qadar/responsibility discussion, angels' descriptions and Fiqh boundaries remain explicit review targets.
+- Independent professional Urdu proofreading, child-suitability and safeguarding review, and classroom piloting of Chapter 12's test and learning plan remain open.
+- Production deployment and final release QA have not been demonstrated by the temporary-database CI run.
+
+This phase closes the identified editorial consistency discrepancies only. All twelve chapters remain clearly labelled first editorial drafts; do not describe them as scholar-approved, fully source-verified or publication-ready.
+
 ## Publication gate
 
 The course remains a set of **first editorial drafts**. None of the following gates is marked complete by this review:
@@ -120,7 +154,7 @@ The course remains a set of **first editorial drafts**. None of the following ga
 - Qualified scholarly approval.
 - Urdu proofreading and child-suitability approval.
 - Assessment and safeguarding review.
-- Final reader integration and release QA.
+- Final production deployment and release QA.
 
 Do not use “scholar-approved”, “fully source-verified”, “final” or “publication-ready” in course metadata until the relevant review evidence is recorded.
 
