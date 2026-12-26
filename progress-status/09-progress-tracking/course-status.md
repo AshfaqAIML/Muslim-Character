@@ -1636,13 +1636,13 @@ The B06 chapter index and course README link the complete package. Qualified Sun
 | Planned core textbook volumes | 50 | Planned programme scope |
 | Pathway-specific book titles | 59 | Five pathway series |
 | Supplementary resources | 15 | Separate supporting products |
-| Manuscript workspaces with chapter drafts | 16 | A03, A05, A06, A07, A08, YE-01, A02, YE-03, YE-04, YE-05, B01, B02, B03, B04, B05 and B06; A03 remains paused; YE-03 detailed proofreading is active again (6/12) |
-| Chapter manuscripts across these workspaces | 193 | 10 A03 + 13 A05 + 14 A06 + 16 A07 + 15 A08 + 12 YE-01 + 12 A02 + 12 YE-03 + 12 YE-04 + 5 YE-05 + 14 B01 + 13 B02 + 14 B03 + 12 B04 + 12 B05 + 5 B06 |
-| Separate chapter answer keys | 193 | One separate teacher key per drafted chapter; B04 and B05 first-draft sets are complete, and B06 Chapters 01–05 each have a separate key |
-| Chapters not yet drafted in these sixteen workspaces | 14 | A03 has 10 / 12; YE-05 has 5 / 12; B06 has 7 / 12; B05 and B04 have 12 / 12 each; the other tracked workspaces retain their recorded draft states |
+| Manuscript workspaces with chapter drafts | 17 | A03, A05, A06, A07, A08, YE-01, YE-02, A02, YE-03, YE-04, YE-05, B01, B02, B03, B04, B05 and B06; YE-02 has 1/12 first-draft package; A03 remains paused; YE-03 detailed proofreading is active again (6/12) |
+| Chapter manuscripts across these workspaces | 194 | 10 A03 + 13 A05 + 14 A06 + 16 A07 + 15 A08 + 12 YE-01 + 1 YE-02 + 12 A02 + 12 YE-03 + 12 YE-04 + 5 YE-05 + 14 B01 + 13 B02 + 14 B03 + 12 B04 + 12 B05 + 5 B06 |
+| Separate chapter answer keys | 194 | One separate teacher key per drafted chapter; YE-02 Chapter 01 and B04/B05 first-draft sets are present, and B06 Chapters 01–05 each have a separate key |
+| Chapters not yet drafted in these seventeen workspaces | 25 | Includes the 11 remaining YE-02 chapters; prior tracked gaps remain: A03 10 / 12, YE-05 5 / 12, B06 5 / 12 and other recorded draft states |
 | Books ready for publication | 0 | All draft-bearing workspaces still have open source, scholarly, educational, editorial or publication gates |
 
-**Important:** The 193 drafted manuscripts represent first-draft work across sixteen course/edition workspaces; draft counts do not imply source verification, scholarly approval or publication readiness.
+**Important:** The 194 drafted manuscripts represent first-draft work across seventeen course/edition workspaces, including one YE-02 chapter package; draft counts do not imply source verification, scholarly approval or publication readiness.
 
 ---
 
@@ -1829,6 +1829,21 @@ The table below follows the current Master Curriculum Catalogue. A course marked
 **Still open:** Full Urdu proofread; source DOCX semantic restoration; confirm 12-chapter alignment; printed Mushaf and Kanz-ul-Iman collation; full Hadith register; qualified Aqeedah/Hadith review; age-level review; final assessment and publication package.
 
 **Do not count** the recovered source chapters 1–11 and 13–21 as additional completed chapters in the 12-chapter edited child edition. They are source material, transfer candidates, a missing-body record or an outline, as documented in the recovery inventory.
+
+### YE-02 — The Beautiful Stories of the Prophets
+
+**Pathway:** Young Explorers · **Age:** 7–10 · **Placement:** Year One, Term Two · **Language:** Urdu-first · **Proposed chapter sequence:** 12 (owner review pending).
+
+- [Open YE-02 workspace README](../../courses/YE-02-THE-BEAUTIFUL-STORIES-OF-THE-PROPHETS/README.md)
+- [Open book specification and proposed contents](../../courses/YE-02-THE-BEAUTIFUL-STORIES-OF-THE-PROPHETS/BOOK_SPECIFICATION_AND_PROPOSED_TOC_v1.0.md)
+- [Open consolidated 12-chapter outline](../../courses/YE-02-THE-BEAUTIFUL-STORIES-OF-THE-PROPHETS/chapters_outline.md)
+- [Open chapter production index](../../courses/YE-02-THE-BEAUTIFUL-STORIES-OF-THE-PROPHETS/chapters/README.md)
+
+**Chapter 01 — حضرت آدم علیہ السلام: علم، آزمائش اور توبہ** has an initial Urdu-first learner draft, separate instructor answer key, preliminary eight-entry source register, chapter pending-work record and two original non-depictive SVG assets. **Progress: 1/12 learner manuscripts, 1/12 keys, 1/12 source registers; 0 approved.** All source locators remain UNVERIFIED; printed Mushaf/translation/tafsir collation, qualified scholarly review, child pedagogy, Urdu/Arabic, safeguarding and SVG/accessibility QA remain open. The parent-course crosswalk is unresolved (D-05; no parent code assigned).
+
+**Next YE-02 chapter:** Chapter 02 — حضرت نوح علیہ السلام — صبر، دعوت اور کشتی.
+
+---
 
 ### A02 — The Foundations of Iman: What Muslims Believe
 
