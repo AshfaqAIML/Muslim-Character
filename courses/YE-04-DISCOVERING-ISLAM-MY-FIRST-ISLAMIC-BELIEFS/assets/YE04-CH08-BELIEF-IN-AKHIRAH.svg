@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
   <title id="title">آخرت اور قیامت پر ایمان — تعلیمی خاکہ</title>
-  <desc id="desc">غیر تصویری خاکہ جس میں دنیا کی زندگی، موت، قیامت کے دن دوبارہ زندہ کیا جانا، اعمال کا حساب اور اللہ تعالیٰ کے انصاف کا ذکر ہے۔ کوئی قبر، موت یا آخرت کا غیبی منظر دکھایا نہیں گیا۔</desc>
+  <desc id="desc">غیر تصویری خاکہ جس میں دنیا کی زندگی، موت، قیامت کے دن دوبارہ زندہ کیا جانا، اعمال کا حساب، اللہ تعالیٰ کے انصاف اور قیامت کے وقت کے علم کا ذکر ہے۔ کوئی قبر، موت یا آخرت کا غیبی منظر دکھایا نہیں گیا۔</desc>
   <defs>
     <style>
       .bg{fill:#f5f7fb}.header{fill:#183b56}.panel{fill:#fff;stroke:#d6deea;stroke-width:2}.title{font:700 42px sans-serif;fill:#fff}.sub{font:400 22px sans-serif;fill:#e8f1f8}.head{font:700 28px sans-serif;fill:#183b56}.body{font:400 23px sans-serif;fill:#263747}.ref{font:400 18px sans-serif;fill:#536477}.disc{fill:#2f6d77}.number{font:700 23px sans-serif;fill:#fff}.arrow{stroke:#2f6d77;stroke-width:5;fill:none;stroke-linecap:round;stroke-linejoin:round}.foot{font:400 18px sans-serif;fill:#536477}
@@ -45,4 +45,5 @@
   <text class="ref" x="975" y="765" text-anchor="end" direction="rtl">الانبیاء 21:47</text>
 
   <text class="foot" x="600" y="840" text-anchor="middle" direction="rtl">ہم نیکی، امید، ذمہ داری اور انصاف کے ساتھ زندگی گزارتے ہیں۔</text>
+  <text class="foot" x="600" y="875" text-anchor="middle" direction="rtl">قیامت کے وقت کا علم اللہ تعالیٰ ہی کو ہے — الاعراف 7:187</text>
 </svg>
