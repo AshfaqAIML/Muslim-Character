@@ -1,6 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
 <title id="title">اللہ تعالیٰ پر ایمان — چار بنیادی باتیں</title>
-<desc id="desc">A non-depictive text diagram showing four introductory beliefs: Allah is One, Allah is the Creator and Lord, worship belongs to Allah alone, and nothing is like Allah. No divine or unseen being is depicted.</desc>
+<desc id="desc">A non-depictive educational diagram with four text panels: Allah is One; Allah is the Creator and Lord; worship belongs to Allah alone; nothing is like Allah. No divine, prophetic, angelic or unseen being is depicted.</desc>
 <rect width="1200" height="760" rx="30" fill="#f5f7f3"/>
 <text x="600" y="72" text-anchor="middle" font-family="Arial, sans-serif" font-size="38" font-weight="700" fill="#26384a">اللہ تعالیٰ پر ایمان</text>
 <text x="600" y="118" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#687781">چار بنیادی باتیں — الفاظ اور سادہ تعلیمی علامتوں کے ذریعے</text>
@@ -10,20 +11,17 @@
   <circle cx="160" cy="270" r="25" fill="none" stroke="#57785f" stroke-width="6"/>
   <text x="350" y="255" text-anchor="middle" font-size="34" font-weight="700" fill="#26384a">اللہ تعالیٰ ایک ہیں</text>
   <text x="350" y="305" text-anchor="middle" font-size="22" fill="#61727a">ان کا کوئی شریک نہیں</text>
-
   <rect x="640" y="175" width="480" height="205" rx="24" fill="#ffffff" stroke="#d7ded7" stroke-width="3"/>
   <circle cx="720" cy="270" r="46" fill="#e7edf3"/>
   <path d="M695 282L720 232L745 282Z" fill="none" stroke="#5f7e99" stroke-width="6" stroke-linejoin="round"/>
   <path d="M704 290H736" stroke="#5f7e99" stroke-width="6" stroke-linecap="round"/>
   <text x="915" y="255" text-anchor="middle" font-size="34" font-weight="700" fill="#26384a">خالق اور رب</text>
   <text x="915" y="305" text-anchor="middle" font-size="22" fill="#61727a">ہر چیز کے پیدا فرمانے والے</text>
-
   <rect x="80" y="420" width="480" height="205" rx="24" fill="#ffffff" stroke="#d7ded7" stroke-width="3"/>
   <circle cx="160" cy="515" r="46" fill="#f2eadc"/>
   <path d="M136 515H184M160 491V539" stroke="#9c7a43" stroke-width="7" stroke-linecap="round"/>
   <text x="350" y="500" text-anchor="middle" font-size="34" font-weight="700" fill="#26384a">عبادت صرف اللہ کی</text>
   <text x="350" y="550" text-anchor="middle" font-size="22" fill="#61727a">بندگی کا حق صرف انہی کو ہے</text>
-
   <rect x="640" y="420" width="480" height="205" rx="24" fill="#ffffff" stroke="#d7ded7" stroke-width="3"/>
   <circle cx="720" cy="515" r="46" fill="#f0e7e4"/>
   <path d="M695 515H745" stroke="#9a6a58" stroke-width="6" stroke-linecap="round"/>
