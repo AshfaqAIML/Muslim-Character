@@ -36,6 +36,7 @@ This is **not** a printed Mushaf collation, a Kanz-ul-Iman translation audit, ta
 | 11 | Al-Qalam 68:4 | MATCH | The verse describes the Prophet ﷺ as being upon tremendous/excellent character. It directly supports the moral theme of the chapter. [Qur'an 68:4](https://quran.com/al-qalam/4) |
 | 11 | Al-Anbiya 21:107 | MATCH | The verse describes the sending of the Prophet ﷺ as mercy to the worlds. It supports the chapter's mercy theme; explain the verse in its theological scope and do not reduce it to a single anecdote. [Qur'an 21:107](https://quran.com/al-anbya/107) |
 | 11, 12 | Al-Ahzab 33:21 | MATCH — GENERAL EXEMPLARY MODEL | The verse states that the Messenger of Allah ﷺ is an excellent example for believers. It supports following his example; it is not itself a specific historical event report. Its repetition in Chapters 11 and 12 is thematically justified, but the surrounding examples should not be duplicated unnecessarily. [Qur'an 33:21](https://quran.com/al-ahzab/21) |
+| 12 | Al-Ahzab 33:40 | MATCH — FINALITY OF PROPHETHOOD | The verse identifies Muhammad ﷺ as the Messenger of Allah and خاتم النبيين. It directly supports the child text's statement that he ﷺ is the last Prophet; the child-friendly Urdu rendering must remain labelled as a paraphrase, not a Kanz-ul-Iman quotation. [Qur'an 33:40](https://quran.com/al-ahzab/40) |
 | 12 | Al-Isra 17:81 | MATCH | The verse declares the arrival of truth and the vanishing of falsehood. Bukhari 4287 reports the Prophet ﷺ reciting this verse at the Conquest of Makkah. The Qur'anic verse is the text; the event association is supplied by the Hadith. [Qur'an 17:81](https://quran.com/al-isra/81) |
 | 12 | An-Nasr 110:1–3 | MATCH | The Surah speaks of Allah's help and victory, people entering the religion in groups, and the instruction to glorify Allah and seek forgiveness. It supports the lesson of gratitude after victory; it should not be used alone to assign a precise date or prove every detail of the Conquest. [Qur'an 110:1–3](https://quran.com/an-nasr) |
 | 12 | Al-Ma'idah 5:3 | MATCH — VERSE CONTEXT MUST BE PRESERVED | The verse includes the statement about the completion of religion and the completion of Allah's favour, within a longer verse that also contains dietary/legal rulings. Bukhari 45 supplies the report of its revelation on Friday at Arafat. Do not extract the phrase as if the whole verse only concerns the Farewell Hajj. [Qur'an 5:3](https://quran.com/al-maidah/3) |
@@ -53,7 +54,7 @@ This is **not** a printed Mushaf collation, a Kanz-ul-Iman translation audit, ta
 
 ## Result
 
-- **24 unique Qur'anic locator groups** occur across the twelve chapters.
+- **25 unique Qur'anic locator groups** occur across the twelve chapters.
 - The online references point to the intended verse/surah ranges in this first pass.
 - The key claim-fit limits above are now explicit; several verses supply general principles rather than direct historical evidence.
 - **Printed Mushaf status:** NOT COLLATED against the exact physical edition.
