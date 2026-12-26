@@ -8,7 +8,7 @@
 
 ## موجودہ حیثیت
 
-**IN PROGRESS — DETAILED PROOFREAD RESUMED.** بارہ ابواب اور بارہ الگ جوابی کلیدیں پہلے اداریاتی مسودے کی صورت میں موجود ہیں۔ ابتدائی Urdu line-edit اور cross-chapter consistency review درج ہیں؛ تفصیلی sentence-level proofread 11/12 مکمل ہے، اور اگلا کام باب دوازدہم ہے۔ 78 source locators، Qur'an/Hadith/Seerah online audits، بارہ ابواب کے SVG visuals اور reader CI verification محفوظ ہیں۔ 17 دسمبر کا handover تاریخی pause record کے طور پر برقرار ہے؛ موجودہ پیش رفت completion status اور Urdu line-edit log میں درج ہے۔
+**IN PROGRESS — DETAILED URDU PROOFREAD COMPLETE (12/12).** بارہ ابواب اور بارہ الگ جوابی کلیدوں کا sentence-level proofread مکمل ہے۔ 79 source locators، 25 Qur'anic locator groups، Hadith/Seerah online audits، بارہ ابواب کے SVG visuals اور reader CI verification محفوظ ہیں۔ تاہم تمام ابواب اب بھی پہلے اداریاتی مسودے ہیں؛ منتخب مطبوعہ مصادر سے مقابلہ، اہلِ علم کا جائزہ، تعلیمی و حفاظتی جائزہ اور اشاعتی منظوری باقی ہیں۔ 17 دسمبر کا handover تاریخی pause record کے طور پر برقرار ہے۔
 
 یہ ابتدائی مسودات ہیں۔ کتاب کو مکمل، مطبوعہ مصادر سے تصدیق شدہ، علماء سے منظور شدہ یا اشاعت کے لیے تیار قرار نہیں دیا گیا۔
 
@@ -45,7 +45,7 @@
 - [Claim-Level Printed-Source Collation Tracker](./reviews/YE-03-CLAIM-LEVEL-COLLATION-TRACKER_v1.0.md)
 - [Printed Edition Selection Proposal — candidate shortlist](./reviews/YE-03-PRINTED-EDITION-SELECTION-PROPOSAL_v1.0.md)
 - [Online Hadith Locator Audit — first pass, 33 references](./reviews/YE-03-ONLINE-HADITH-LOCATOR-AUDIT_v1.0.md)
-- [Qur'anic Locator and Claim-Fit Audit — 24 verse groups](./reviews/YE-03-QURAN-LOCATOR-AUDIT_v1.0.md)
+- [Qur'anic Locator and Claim-Fit Audit — 25 verse groups](./reviews/YE-03-QURAN-LOCATOR-AUDIT_v1.0.md)
 - [Early Seerah and Historical-Report Locator Audit](./reviews/YE-03-HISTORICAL-REPORT-LOCATOR-AUDIT_v1.0.md)
 - [Source Collation Workflow Diagram](./assets/YE-03-SOURCE-COLLATION-WORKFLOW.svg)
 - [Whole-Book Structural and Editorial Audit](./reviews/YE-03-WHOLE-BOOK-EDITORIAL-AUDIT_v1.0.md)
