@@ -5,13 +5,13 @@
 **Placement:** Year One · Term Four  
 **Proposed parent-course alignment:** B01 — Akhlaq and B02 — Adab (child-level pathway edition)  
 **Primary language:** Urdu  
-**Current stage:** 10 / 12 chapter first drafts created
+**Current stage:** 11 / 12 chapter first drafts created
 
 ## موجودہ حیثیت
 
 YE-05 کا الگ child-level workspace قائم کیا گیا ہے۔ اس کتاب کا مقصد بچوں کو اچھے اخلاق، روزمرہ آداب، احترام، سچائی، امانت داری، انصاف، رحم اور ذمہ دارانہ رویے کی بنیادی تعلیم دینا ہے۔
 
-باب اوّل سے باب دہم تک کے اداریاتی مسودے، الگ استاد کی جوابی کلیدیں اور اصل غیر تصویری SVG خاکے شامل ہیں۔ باب ششم تا دہم کے ابتدائی ماخذی رجسٹر بھی شامل ہیں۔ بارہ ابواب کا ابتدائی نصاب درج ہے؛ باقی دو ابواب تیار ہونا ہیں۔
+باب اوّل سے باب یازدہم تک کے اداریاتی مسودے، الگ استاد کی جوابی کلیدیں اور اصل غیر تصویری SVG خاکے شامل ہیں۔ باب ششم تا یازدہم کے ابتدائی ماخذی رجسٹر بھی شامل ہیں۔ بارہ ابواب کے ابتدائی نصاب میں اب صرف باب دوازدہم تیار ہونا باقی ہے۔
 
 یہ کتاب ابتدائی مسودہ ہے؛ اسے اہلِ علم یا ماہرینِ تعلیم سے منظور شدہ یا اشاعت کے لیے تیار قرار نہیں دیا گیا۔
 
@@ -60,6 +60,12 @@ YE-05 کا الگ child-level workspace قائم کیا گیا ہے۔ اس کت�
 - [Chapter 10 answer key](./chapters/answer-keys/CHAPTER-10-ANSWER-KEY.md)
 - [Chapter 10 preliminary source register](./reviews/CHAPTER-10-SOURCE-REGISTER.md)
 - [Chapter 10 visual — Patience, Gratitude and Humility](./assets/YE05-CH10-PATIENCE-GRATITUDE-HUMILITY.svg)
+
+- [Chapter 11 — غصہ، معافی اور غلطی کی اصلاح](./chapters/CHAPTER-11-ANGER-FORGIVENESS-AND-REPAIR.md)
+- [Chapter 11 answer key](./chapters/answer-keys/CHAPTER-11-ANSWER-KEY.md)
+- [Chapter 11 preliminary source register](./reviews/CHAPTER-11-SOURCE-REGISTER.md)
+- [Chapter 11 visual — Anger, Forgiveness and Repair](./assets/YE05-CH11-ANGER-FORGIVENESS-REPAIR.svg)
+
 - [Visual assets and credits](./assets/README.md)
 
 ## Editorial rules
