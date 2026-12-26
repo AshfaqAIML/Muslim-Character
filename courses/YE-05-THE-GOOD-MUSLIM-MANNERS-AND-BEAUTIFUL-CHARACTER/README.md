@@ -5,13 +5,13 @@
 **Placement:** Year One · Term Four  
 **Proposed parent-course alignment:** B01 — Akhlaq and B02 — Adab (child-level pathway edition)  
 **Primary language:** Urdu  
-**Current stage:** 8 / 12 chapter first drafts created
+**Current stage:** 9 / 12 chapter first drafts created
 
 ## موجودہ حیثیت
 
 YE-05 کا الگ child-level workspace قائم کیا گیا ہے۔ اس کتاب کا مقصد بچوں کو اچھے اخلاق، روزمرہ آداب، احترام، سچائی، امانت داری، انصاف، رحم اور ذمہ دارانہ رویے کی بنیادی تعلیم دینا ہے۔
 
-باب اوّل سے باب ہشتم تک کے اداریاتی مسودے، الگ استاد کی جوابی کلیدیں اور اصل غیر تصویری SVG خاکے شامل ہیں۔ باب ششم، ہفتم اور ہشتم کے ابتدائی ماخذی رجسٹر بھی شامل ہیں۔ بارہ ابواب کا ابتدائی نصاب درج ہے؛ باقی چار ابواب تیار ہونا ہیں۔
+باب اوّل سے باب نہم تک کے اداریاتی مسودے، الگ استاد کی جوابی کلیدیں اور اصل غیر تصویری SVG خاکے شامل ہیں۔ باب ششم تا نہم کے ابتدائی ماخذی رجسٹر بھی شامل ہیں۔ بارہ ابواب کا ابتدائی نصاب درج ہے؛ باقی تین ابواب تیار ہونا ہیں۔
 
 یہ کتاب ابتدائی مسودہ ہے؛ اسے اہلِ علم یا ماہرینِ تعلیم سے منظور شدہ یا اشاعت کے لیے تیار قرار نہیں دیا گیا۔
 
@@ -52,6 +52,10 @@ YE-05 کا الگ child-level workspace قائم کیا گیا ہے۔ اس کت�
 - [Chapter 8 answer key](./chapters/answer-keys/CHAPTER-08-ANSWER-KEY.md)
 - [Chapter 8 preliminary source register](./reviews/CHAPTER-08-SOURCE-REGISTER.md)
 - [Chapter 8 visual — Mercy and Care for Creation](./assets/YE05-CH08-MERCY-CARE-CREATION.svg)
+- [Chapter 9 — انصاف، برابری اور دوسروں کے حقوق](./chapters/CHAPTER-09-JUSTICE-EQUALITY-AND-RIGHTS.md)
+- [Chapter 9 answer key](./chapters/answer-keys/CHAPTER-09-ANSWER-KEY.md)
+- [Chapter 9 preliminary source register](./reviews/CHAPTER-09-SOURCE-REGISTER.md)
+- [Chapter 9 visual — Justice, Equality and Rights](./assets/YE05-CH09-JUSTICE-EQUALITY-RIGHTS.svg)
 - [Visual assets and credits](./assets/README.md)
 
 ## Editorial rules
@@ -69,4 +73,4 @@ YE-05 کا الگ child-level workspace قائم کیا گیا ہے۔ اس کت�
 
 ## Next production sequence
 
-Continue Chapter 9 — انصاف، برابری اور دوسروں کے حقوق — with its complete Urdu lesson, separate answer key, preliminary source register and original non-depictive visual.
+Continue Chapter 10 — صبر، شکر اور عاجزی — with its complete Urdu lesson, separate answer key, preliminary source register and original non-depictive visual.
