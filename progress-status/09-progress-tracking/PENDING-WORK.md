@@ -1,3 +1,13 @@
+# YE-01 — Chapter 10 v0.2 editorial refinement — 26 December 2026
+
+Chapter 10 — **اللہ تعالیٰ نے ہمیں ایک مقصد کے لیے پیدا کیا ہے** — has been refined in place with an aligned answer key. The chapter distinguishes prescribed worship from everyday lawful good deeds; good intention does not make an unlawful act permissible or replace obligatory worship. The life-as-test analogy avoids implying that Allah acquires new knowledge. Qur'anic context notes cover Adh-Dhariyat 51:56–58, Al-Baqarah 2:21–22, Al-Mulk 67:1–4, Al-'Asr 103:1–3, Ar-Ra'd 13:27–29 and Al-An'am 6:161–164. Ar-Ra'd 13:28 is quoted in full.
+
+Two original non-depictive SVGs are embedded through relative Markdown links. The answer key assesses understanding only, not faith, sincerity, private intention or spiritual worth. Reflection and suggested actions are optional and adaptable, with non-writing alternatives.
+
+**Still pending:** printed Mushaf and Kanz-ul-Iman collation; qualified tafsir/Aqeedah review; Urdu proofreading; independent RTL/mobile/print/screen-reader and SVG accessibility QA; age-suitability, safeguarding and child-pilot review. Online locator checks are not scholarly verification. No source is promoted to VERIFIED and no publication clearance is claimed.
+
+---
+
 # YE-01 — Chapter 04 v0.2 editorial refinement — 26 December 2026
 
 Chapter 04 — **اللہ تعالیٰ ہمارے مالک اور پروردگار ہیں** — has been refined in place. The Urdu-first learner manuscript and separate answer key are aligned; two original non-depictive SVGs are embedded and internally rendered/inspected. The revision focuses on Rububiyyah, ownership, Rizq, Shukr and Tawakkul, with clear boundaries from Chapter 02 (creation) and Chapter 03 (Tawhid).

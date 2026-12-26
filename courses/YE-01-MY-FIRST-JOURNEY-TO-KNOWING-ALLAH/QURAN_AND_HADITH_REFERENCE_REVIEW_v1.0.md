@@ -193,3 +193,21 @@ Hadith locator and numbering checks:
 - Sahih Muslim 2766b — https://sunnah.com/muslim:2766b. The online page identifies the current in-book locator as Book 50, Hadith 55; the older USC-MSA locator is Book 37, Hadith 6663.
 
 The three references above are variant narrations of one repentance account, not three separate events. The underlying account includes severe violence; the child-level manuscript intentionally omits graphic details. These are online locator and numbering checks only, not printed-source verification or independent isnad/matn/grading review. The selected printed Bukhari and Muslim editions must be identified and their numbering and wording collated. Qur'anic Arabic must be collated against the selected printed Mushaf, and the child-friendly Urdu meanings are editorial explanations, not Kanz-ul-Iman quotations. No source is promoted to VERIFIED. Qualified Sunni Hanafi/Ahl-e-Sunnat (Barelvi) Aqeedah and fiqh review, independent Urdu RTL/accessibility review and child-pilot review remain mandatory. No scholarly approval or publication clearance is claimed.
+
+
+## Chapter 10 v0.2 reference-scope note — 26 December 2026
+
+The chapter's Qur'anic locator leads were reopened on Quran.com on 26 December 2026. The online pages confirm the displayed verse locations and provide useful immediate context:
+
+| Passage | Online locator | Context preserved in the child manuscript |
+|---|---|---|
+| Adh-Dhariyat 51:56–58 | https://quran.com/adh-dhariyat/56 and https://quran.com/adh-dhariyat/57-58 | 51:56 identifies the worship purpose; 51:57–58 immediately clarify that Allah seeks no provision from creation and is the Provider. The three verses are treated together. |
+| Al-Baqarah 2:21–22 | https://quran.com/al-baqarah/21-22 | 2:21 calls people to worship their Creator; 2:22 names provisions such as earth, sky, rain and fruits and warns against setting up equals with Allah. |
+| Al-Mulk 67:2 | https://quran.com/al-mulk/2 | The verse is read in the passage beginning with Allah's dominion (67:1) and continuing into the signs in creation (67:3–4). The school-exam comparison is explicitly limited; it must not suggest Allah learns something new. |
+| Al-'Asr 103:1–3 | https://quran.com/al-asr | All three verses are retained: faith, righteous deeds, mutual counsel to truth and mutual counsel to patience. The passage is not reduced to a time-management slogan. |
+| Ar-Ra'd 13:28 | https://quran.com/ar-rad/28 | The complete verse begins with believers whose hearts find comfort in Allah's remembrance. The preceding and following verses (13:27 and 13:29) are noted. The meaning does not promise that every hardship disappears immediately or discourage practical help. |
+| Al-An'am 6:162–163 | https://quran.com/al-anam/162-163 | The verses are placed after 6:161's straight-path context and before 6:164's reminder of individual accountability. |
+
+No Hadith is quoted or relied on in Chapter 10 v0.2. If a Hadith is added in a later revision, it must first meet the project's full reference-register and qualified-review requirements.
+
+These are online locator and context checks only. They do not establish character-by-character accuracy against the selected printed Mushaf, verify the child's Urdu wording against the selected Kanz-ul-Iman edition, or provide a tafsir verdict. The Arabic quotations and all child-friendly explanatory meanings remain **UNVERIFIED** pending printed-source collation and qualified Sunni Hanafi/Ahl-e-Sunnat (Barelvi) review. No source is promoted to VERIFIED; no scholarly approval or publication clearance is claimed.
