@@ -1,3 +1,11 @@
+# YE-05 — Chapter 09 production record — 26 December 2026
+
+Chapter 09 — **انصاف، برابری اور دوسروں کے حقوق** — now has an Urdu-first learner manuscript, separate teacher answer key, preliminary source register and original non-depictive SVG embedded in the learner Markdown by a relative path. The chapter covers fair procedures, equal dignity, differences in individual needs, turns and shared resources, property, privacy and bodily boundaries, and safe adult support when harm or unfairness occurs. Quran.com online locators were checked for An-Nahl 16:90 and Al-Hujurat 49:13. Sunnah.com was checked for Sahih al-Bukhari 2442. The manuscript keeps the hadith's Muslim-to-Muslim context distinct from the Qur'an's address to all humanity, and does not equate fairness with identical treatment. All source claims remain UNVERIFIED pending printed-source collation, full Hadith review and qualified scholarly review. Independent SVG/browser/RTL/mobile/print/accessibility QA and Vercel importer testing remain pending.
+
+**Current production count:** 9/12 learner manuscripts, 9/12 separate answer keys, 9 original SVGs; Chapters 06–09 have preliminary source registers. **Next:** Chapter 10 — صبر، شکر اور عاجزی. Printed-source collation, qualified scholarly review, Urdu proofreading, child-suitability, safeguarding, assessment and reader integration remain OPEN.
+
+---
+
 # YE-05 — Chapter 08 production record — 26 December 2026
 
 Chapter 08 — **رحم، مہربانی اور مخلوق کا خیال** — now has an Urdu-first learner manuscript, separate teacher answer key, preliminary source register and original non-depictive SVG embedded in the learner Markdown by a relative path. The chapter covers kindness to people, safe and responsible animal care, planting and protecting vegetation, avoiding waste of food and water, and keeping shared spaces safer. Quran.com online locators were checked for Al-Anbiya 21:107, An-Nahl 16:90 and Al-A'raf 7:31. Sunnah.com online locators were checked for Sahih al-Bukhari 6013 and 2989, and Sahih Muslim 2244 and 1552a. The source register distinguishes the wording and scope of each source from child-level educational examples and safeguarding instructions. All source claims remain UNVERIFIED pending printed-source collation, full Hadith review and qualified scholarly review. Independent SVG/browser/RTL/mobile/print/accessibility QA and Vercel importer testing remain pending.
@@ -840,61 +848,95 @@ The separate answer key provides model answers and acceptable alternatives. Asse
 
 - Working chapter number: 9 (the sequence is the book specification's editorial proposal, not curriculum-owner approved).
 - Working chapter title: "انصاف، برابری اور دوسروں کے حقوق" (verbatim from the specification's proposed chapter table).
-- Current draft: none yet (planned; see the status line below).
-- Separate answer key: none yet (produced with the manuscript).
+- Learner manuscript: `chapters/CHAPTER-09-JUSTICE-EQUALITY-AND-RIGHTS.md`.
+- Separate answer key: `chapters/answer-keys/CHAPTER-09-ANSWER-KEY.md`.
+- Preliminary source register: `reviews/CHAPTER-09-SOURCE-REGISTER.md`.
+- Original visual: `assets/YE05-CH09-JUSTICE-EQUALITY-RIGHTS.svg`.
 - Edition assignment: single-book edition — *The Good Muslim: Manners and Beautiful Character (Urdu working title: اچھا مسلمان: اخلاق اور بہترین آداب)*.
 - Target learner: 7–10 years.
-- Current chapter status: Planned — no manuscript yet (see the proposed chapter sequence in the book specification).
+- Current chapter status: First Urdu-first editorial draft, separate answer key, preliminary source register and original SVG created; all remain subject to source, educational, language, safeguarding and scholarly review.
 
 **Educational purpose**
 
-Fairness, dignity, inclusion and respect for differences. (verbatim from the specification's proposed chapter table).
-Follows Chapter 8 ("رحم، مہربانی اور مخلوق کا خیال"); prepares the ground for Chapter 10 ("صبر، شکر اور عاجزی").
-Why it belongs here: the chapter carries the book's purpose at its own level within the parent discipline (B01 — Akhlaq; B02 — Adab (child-level pathway edition; the completion record requires the final parent-course crosswalk to be confirmed)).
+Fairness, dignity, inclusion and respect for differences (verbatim from the specification's proposed chapter table). Follows Chapter 8 ("رحم، مہربانی اور مخلوق کا خیال"); prepares the ground for Chapter 10 ("صبر، شکر اور عاجزی"). Preserve the difference between Chapter 8's general mercy/care and this chapter's explicit focus on justice, equal dignity, fair procedure and rights.
 
-**Learning objectives**
+**Learning objectives (as implemented in the current draft)**
 
-No learning objectives are recorded yet for this chapter in the workspace sources; the specification's standard chapter structure requires them when the chapter is drafted. None may be invented here.
+- انصاف اور برابری کا آسان مطلب بیان کر سکیں گے۔
+- زبان، رنگ، خاندان، معذوری یا علاقے کے فرق کے باوجود سب کی عزت کی اہمیت سمجھ سکیں گے۔
+- انصاف اور ہر شخص کو عین ایک جیسی چیز دینے کے فرق کی مثال دے سکیں گے۔
+- وقت، سامان، جسمانی حدود اور نجی باتوں کے احترام کی مثالیں بتا سکیں گے۔
+- کھیل اور جماعت میں منصفانہ اصول پہچان سکیں گے۔
+- ناانصافی یا نقصان کی صورت میں محفوظ بڑے سے مدد لینے کا طریقہ سمجھ سکیں گے۔
 
-**Content structure**
+**Content structure (as implemented in the current draft)**
 
-No chapter content structure exists yet for this chapter; it must be developed under the specification's standard chapter structure when the chapter is drafted. Nothing may be invented here.
+- انصاف کیا ہے؟
+- قرآن مجید کی رہنمائی — انصاف اور احسان
+- انسانوں میں فرق — عزت سب کے لیے
+- کسی کی تضحیک کیوں غلط ہے؟
+- برابری اور انصاف — کیا دونوں ہمیشہ ایک جیسے ہیں؟
+- ایک مثال
+- دوسروں کے حقوق — ہماری روزمرہ ذمہ داری
+- وقت اور باری کا حق
+- سامان اور ملکیت کا حق
+- جسمانی حدود اور ذاتی جگہ
+- نجی باتوں اور راز داری کا حق
+- کھیل اور جماعت میں انصاف
+- رسول اللہ ﷺ کی تعلیم — ظلم نہ کرو
+- ناانصافی دیکھیں تو کیا کریں؟
+- بصری خاکہ — انصاف کے چار قدم
+- اپنی سمجھ جانچیں
+- سرگرمی — انصاف یا ناانصافی؟
+- چھوٹا سا عملی قدم
+- اہم الفاظ
+- اس باب کا خلاصہ
 
-**Key questions**
+**Key questions (as implemented in the learner manuscript)**
 
-No separate planning-level key-question list is recorded for this chapter in the workspace sources. The current draft's own comprehension questions (with the separate teacher answer key) govern assessment; new key questions may be developed only when the chapter is formally commissioned or reviewed — they may not be invented here.
+- انصاف کا آسان مطلب کیا ہے؟
+- سورۃ النحل 16:90 میں اللہ تعالیٰ کن دو اہم باتوں کا حکم دیتے ہیں؟
+- سورۃ الحجرات 49:13 میں انسانوں کے فرق اور تعارف کا کیا ذکر ہے؟
+- کیا انصاف کا مطلب ہر شخص کو ہر وقت بالکل ایک جیسی مدد دینا ہے؟
+- دوسروں کے سامان اور ذاتی حدود کا احترام کیسے کیا جائے؟
+- ناانصافی، دھمکی یا نقصان دیکھیں تو بچے کو کیا کرنا چاہیے؟
+- نقصان یا خطرے کی بات چھپانے کو کہا جائے تو کس سے مدد لینی چاہیے؟
 
 **Evidence and sources**
 
-- Qur'anic anchors (course-level leads, not verified chapter citations): Primary Qur'anic references expected across the book (specification): Qur'an 16:90; 17:23–24; 24:27–28; 31:18–19; 33:21; 49:11–13; 68:4. Individual reports must be checked separately for wording, reference, context and grading where relevant.
-- Hadith source areas (course-level leads): Hadith selection will draw from established collections such as Sahih al-Bukhari, Sahih Muslim, Riyad al-Salihin and Al-Adab al-Mufrad (specification); individual reports must be checked separately for wording, reference, context and grading where relevant.
-- Classical and academic leads: The initial course mapping draws on the Master Curriculum Catalogue's B01 and B02 outlines; no book-level scholar list is defined for this child edition. The child edition must not present itself as a completed or approved adult Akhlaq or Adab textbook.
-- These are **source leads, not verified citations**. Before any quotation: select the exact passage, verify against the chosen printed Mushaf and Urdu translation (for the Qur'an), record collection, book/chapter, number, wording and grading (for Hadith), and register the item with an honest evidence-status label. No quotation, hadith number, grading, edition or page reference may be supplied from memory or invented.
+- Qur'an 16:90 — Allah commands justice (al-'adl) and ihsan.
+- Qur'an 49:13 — address to humanity; peoples and tribes made for mutual recognition; honour before Allah associated with taqwa.
+- Sahih al-Bukhari 2442 — the Muslim should not oppress another Muslim or abandon him to oppression. The hadith's Muslim-to-Muslim context is kept distinct from the broader address of Qur'an 49:13.
+- The preliminary source register records online locators and all evidence states as UNVERIFIED. It does not claim printed-edition collation, full hadith review, grading confirmation or scholarly verification.
+- Educational examples about turns, property, privacy and access are clearly distinguished from direct source wording.
+- Do not use concealment language to silence disclosure of harm, abuse, threats or bullying. Do not force forgiveness, apology or reconciliation.
 
 **Teaching method**
 
-- Teach through the current draft's own sequence: introduce the question, define terms in simple Urdu, explain with the recorded evidence and context, apply through everyday examples, clarify misunderstandings, summarise and assess.
-- Examples must suit the target learner (7–10 years); use realistic home, school and community scenarios and label any fictional scenario as a composite teaching example.
-- The chapter's own activity (in the draft) is the applied activity; where it involves personal reflection it remains optional and private.
-- Reflection prompts must invite thought, never shame.
+- Explain justice through observable situations: turns, fair rules, belongings and privacy.
+- Distinguish equal dignity from identical treatment; reasonable support can create a fair opportunity to participate.
+- Include children with different language, disability, learning pace or resources without stereotyping or labelling.
+- Use fictional scenarios only; never ask a child to disclose a private case or identify a peer.
+- Make clear that children should not investigate, confront alleged wrongdoers, collect evidence or mediate harmful situations.
+- Reporting harm to a safe adult is not gossip or betrayal.
 
 **Assessment**
 
-- Knowledge, understanding and application questions come from the current draft's own comprehension questions and the separate teacher answer key; acceptable alternatives are recorded there.
-- One optional reflection prompt connecting the chapter to the learner's life (private; never graded for sincerity).
-- Weightings follow the Master Curriculum Catalogue Part XII recommended model, adjusted for the learner's age by the educational reviewer; do not invent new weightings. A learner's sincerity or spiritual worth is never assessed numerically.
+The separate answer key provides model answers and acceptable alternatives. Assess knowledge and safe application only. Do not score a child's sincerity, piety, private history, willingness to disclose, or personal circumstances.
 
 **Visual resources**
 
-- No visual exists yet for this chapter. Original non-depictive visuals remain to be commissioned per the standard (non-depictive of Allah, the Prophets, angels or the unseen; original or properly licensed; accessibility-checked with Urdu labels and alt-text).
+- Original visual: `assets/YE05-CH09-JUSTICE-EQUALITY-RIGHTS.svg`; embedded in the learner Markdown with `../assets/YE05-CH09-JUSTICE-EQUALITY-RIGHTS.svg`.
+- The SVG has a title and description and does not depict Prophets, angels or unseen beings. Independent browser, Urdu/RTL, mobile, print and accessibility review remains pending.
 
 **Chapter production requirements**
 
-- Urdu-first chapter manuscript (Arabic only for verified revealed texts, with the Urdu translation underneath; English sparingly and explained at first use).
-- Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
-- Chapter references registered with honest evidence-status labels (`UNVERIFIED` until checked); printed-source collation before any quotation.
-- Cross-references to preserve: parent-course alignment (B01 — Akhlaq; B02 — Adab (child-level pathway edition; the completion record requires the final parent-course crosswalk to be confirmed)); Young Explorers neighbours per the specification's relationship table.
-- Current production state: Planned — no manuscript yet (see the proposed chapter sequence in the book specification).
+- Urdu-first learner manuscript with selected Arabic excerpts and child-friendly Urdu explanatory meanings underneath.
+- Separate teacher answer key and preliminary claim-to-source register.
+- Original non-depictive SVG embedded in the learner Markdown with a relative path.
+- Keep all source claims UNVERIFIED until printed-source collation and qualified review are evidenced.
+- Preserve safeguarding: do not require a child to investigate, confront, mediate, forgive or keep harmful secrets; use safe adult support.
+- Current production state: first editorial draft and working files created; all review gates remain open.
 
 ---
 
