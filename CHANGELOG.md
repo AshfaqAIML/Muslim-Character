@@ -1510,3 +1510,12 @@ This is a planning release. No textbook manuscripts are marked complete or schol
 - Updated the Chapter 14 outline status, Volume I chapter index, E06 course README, progress dashboard and changelog.
 - E06 repository first-draft count after Chapter 14: **13/16 learner manuscripts, 13/16 instructor keys, 13/16 preliminary source registers and 26 SVG working assets; 0 approved manuscripts.** Chapter 01 remains excluded until its earlier package is integrated and read back.
 - Qualified Sunni Hanafi/Ahl-e-Sunnat, Islamic governance, youth safeguarding, privacy, educational, Urdu, SVG rendering/accessibility and publication review remain open. D-03 and D-04 remain curriculum-owner decisions. DOCX/PDF and CMS integration are not claimed.
+
+
+## Unreleased — YE-03 Chapter 8 proofread and reader sync (26 December 2026)
+
+- Completed the Chapter 8 detailed Urdu sentence-level proofread and aligned its separate teacher answer key; commit: [19933d9](https://github.com/AshfaqAIML/Muslim-Character/commit/19933d9491eb49245354944bf802c81f5e6946e8).
+- Chapter 8 now distinguishes Qur'anic Isra from Hadith-based Mi'raj details, avoids presenting 27 Rajab as a unanimously established date, and separates the first Aqabah pledge from the later protection pledge.
+- YE-03 detailed proofreading is now **8/12**, with Chapter 9 next. Canonical completion and course README records have been updated.
+- Reader sync workflow [run #67](https://github.com/AshfaqAIML/Muslim-Character/actions/runs/51917809752) passed seed regeneration, lint, build and test-database migration/seed, TypeScript, reader startup, database/chapter-route/image verification and regenerated-seed commit. This was a CI test database; production deployment is not confirmed.
+- Printed-edition collation, qualified Seerah/Hadith review, child-pedagogy and safeguarding review remain open; this is not scholarly approval or publication clearance.
