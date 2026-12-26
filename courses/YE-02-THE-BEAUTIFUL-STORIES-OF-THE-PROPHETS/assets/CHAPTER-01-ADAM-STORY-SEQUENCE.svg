@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+<title id="title">حضرت آدم علیہ السلام کے واقعے کی ترتیب</title>
+<desc id="desc">غیر تصویری تعلیمی خاکہ: علم کی عطا، اللہ کا حکم، ابلیس کا تکبر، درخت سے متعلق ہدایت، رجوع اور ہدایت۔ اس میں کسی نبی یا فرشتے کی تصویر نہیں۔</desc>
+<rect width="1600" height="1000" fill="#fbfaf6"/>
+<text x="800" y="88" text-anchor="middle" font-family="Noto Nastaliq Urdu, Noto Naskh Arabic, serif" font-size="47" fill="#183247">حضرت آدم علیہ السلام کے واقعے کی ترتیب</text>
+<text x="800" y="145" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" fill="#52616b">Selected Qur'anic narrative · non-depictive learning map</text>
+<g font-family="Noto Nastaliq Urdu, Noto Naskh Arabic, serif" text-anchor="middle">
+ <rect x="100" y="235" width="400" height="190" rx="28" fill="#e6f0f2" stroke="#37677a" stroke-width="4"/>
+ <text x="300" y="300" font-size="35" fill="#183247">علم کی عطا</text><text x="300" y="355" font-size="25" fill="#334b59">اللہ تعالیٰ نے آدم علیہ السلام</text><text x="300" y="395" font-size="25" fill="#334b59">کو ناموں کا علم سکھایا</text>
+ <rect x="600" y="235" width="400" height="190" rx="28" fill="#f4eddb" stroke="#8c6b2e" stroke-width="4"/>
+ <text x="800" y="300" font-size="35" fill="#5a431d">اللہ کا حکم</text><text x="800" y="355" font-size="25" fill="#5a431d">فرشتوں کو حکم دیا گیا</text><text x="800" y="395" font-size="25" fill="#5a431d">اور انہوں نے تعمیل کی</text>
+ <rect x="1100" y="235" width="400" height="190" rx="28" fill="#f6e6e2" stroke="#9c5142" stroke-width="4"/>
+ <text x="1300" y="300" font-size="35" fill="#6b3028">ابلیس کا انکار</text><text x="1300" y="355" font-size="25" fill="#6b3028">اس نے تکبر کیا اور</text><text x="1300" y="395" font-size="25" fill="#6b3028">حکم ماننے سے انکار کیا</text>
+ <rect x="350" y="600" width="400" height="190" rx="28" fill="#f4eddb" stroke="#8c6b2e" stroke-width="4"/>
+ <text x="550" y="665" font-size="35" fill="#5a431d">آزمائش اور لغزش</text><text x="550" y="720" font-size="25" fill="#5a431d">درخت سے متعلق ہدایت</text><text x="550" y="760" font-size="25" fill="#5a431d">کی خلاف ورزی ہوئی</text>
+ <rect x="850" y="600" width="400" height="190" rx="28" fill="#e5efe5" stroke="#47734d" stroke-width="4"/>
+ <text x="1050" y="665" font-size="35" fill="#285332">توبہ اور ہدایت</text><text x="1050" y="720" font-size="25" fill="#285332">اللہ تعالیٰ نے توبہ</text><text x="1050" y="760" font-size="25" fill="#285332">قبول فرمائی اور ہدایت دی</text>
+</g>
+<g stroke="#52616b" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M500 330 H585 M575 315 L595 330 L575 345"/>
+ <path d="M1000 330 H1085 M1075 315 L1095 330 L1075 345"/>
+ <path d="M1300 430 V520 H550 V585 M535 570 L550 595 L565 570"/>
+ <path d="M750 695 H835 M825 680 L845 695 L825 710"/>
+</g>
+<text x="800" y="880" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#4b5961">Qur'an locators: 2:30–39 · 7:11–27 · 20:115–123 · 18:50</text>
+<text x="800" y="930" text-anchor="middle" font-family="Noto Nastaliq Urdu, Noto Naskh Arabic, serif" font-size="23" fill="#52616b">یہ خاکہ بنیادی مراحل دکھاتا ہے، مکمل زمانی تاریخ نہیں۔</text>
+</svg>
