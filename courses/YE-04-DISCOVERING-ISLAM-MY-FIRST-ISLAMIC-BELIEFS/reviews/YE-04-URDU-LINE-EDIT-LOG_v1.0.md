@@ -5,7 +5,7 @@
 **Primary language:** Urdu  
 **Log version:** 1.0  
 **Last updated:** 26 December 2026  
-**Status:** PASS 1 IN PROGRESS — CHAPTERS 1–6 / 12 LINE-EDITED
+**Status:** PASS 1 IN PROGRESS — CHAPTERS 1–7 / 12 LINE-EDITED
 
 ## Purpose and limits
 
@@ -23,9 +23,10 @@ A completed line-edit pass is not printed-source collation, Hadith authenticatio
 | 04 — فرشتوں پر ایمان | Complete — 26 December 2026 | Rechecked against the separate answer key and SVG | PASS 1 COMPLETE |
 | 05 — آسمانی کتابوں پر ایمان | Complete — 26 December 2026 | Rechecked against the separate answer key and SVG | PASS 1 COMPLETE |
 | 06 — انبیاء اور رسولوں پر ایمان | Complete — 26 December 2026 | Rechecked against the separate answer key and SVG | PASS 1 COMPLETE |
-| 07–12 | Not started | Pending | OPEN |
+| 07 — حضرت محمد ﷺ اللہ تعالیٰ کے آخری نبی ہیں | Complete — 26 December 2026 | Rechecked against the separate answer key and non-depictive SVG | PASS 1 COMPLETE |
+| 08–12 | Not started | Pending | OPEN |
 
-**Progress:** 6 / 12 chapters line-edited in pass 1 (50%).
+**Progress:** 7 / 12 chapters line-edited in pass 1 (58.3%).
 
 ## Chapter 1 — detailed edit record
 
@@ -218,6 +219,36 @@ These online pages are locator aids for this editorial pass. They do not close t
 - Qur'an 33:40 — https://quran.com/33/40
 - Sahih Muslim 8a — https://sunnah.com/muslim:8a
 - Sunnah Global — Hadith 10858 — https://sunnah.global/hadeeth/en/show/10858
+
+These online pages are locator aids for this editorial pass. They do not close the printed-edition register or independently constitute scholarly approval.
+
+## Chapter 7 — حضرت محمد ﷺ اللہ تعالیٰ کے آخری نبی ہیں
+
+**Manuscript:** `chapters/CHAPTER-07-FINALITY-OF-PROPHETHOOD.md`  
+**Separate key:** `chapters/answer-keys/CHAPTER-07-ANSWER-KEY.md`  
+**Visual:** `assets/YE04-CH07-FINALITY-OF-PROPHETHOOD.svg`
+
+### Changes made
+
+1. Simplified the Urdu and kept the main teaching focused on the finality of Prophethood for ages 7–10.
+2. Retained Qur'an 33:40 as the central Qur'anic proof and kept the quoted Arabic visibly identified as a portion of the ayah.
+3. Used only the relevant clause from Sahih al-Bukhari 3455 and added a learner-friendly note that the wider narration discusses the succession of Prophets among Bani Israel.
+4. Checked the wording of Jami' al-Tirmidhi 2219 and preserved Imam al-Tirmidhi's own grading “Hasan Sahih”; it is not replaced by a secondary website grade.
+5. Clarified that the Qur'an's final-book status is an Islamic belief explained through finality of Prophethood, not a sentence quoted verbatim from Qur'an 33:40.
+6. Added teacher-only guidance for a possible question about the return of Prophet 'Isa عليه السلام, distinguishing the return of an earlier Prophet from the appointment of a new Prophet after Muhammad ﷺ; detailed explanation remains subject to qualified Sunni scholarly review.
+7. Kept Sahih Muslim 2286b as optional supplementary reading, not the principal proof.
+8. Preserved a positive, non-polemical child-level approach: no contemporary group is named and children are not asked to judge anyone's faith.
+9. Rechecked the separate answer key, matching activity, true/false answers, SVG labels, and the learner Markdown's relative SVG embed path.
+10. Kept all Quran/Hadith Urdu explanations labelled as child-friendly meanings rather than Kanz-ul-Iman or printed Hadith translation quotations.
+
+### Online locators consulted (navigation only)
+
+- Qur'an 33:40 — https://quran.com/al-ahzab/40
+- Sahih al-Bukhari 3455 — https://sunnah.com/bukhari:3455
+- Jami' al-Tirmidhi 2219 — https://sunnah.com/tirmidhi:2219
+- Sahih Muslim 2286b — https://sunnah.com/muslim/43/23
+- Sahih al-Bukhari 3448 — https://sunnah.com/bukhari:3448
+- Sahih Muslim 155a — https://sunnah.com/muslim:155a
 
 These online pages are locator aids for this editorial pass. They do not close the printed-edition register or independently constitute scholarly approval.
 
