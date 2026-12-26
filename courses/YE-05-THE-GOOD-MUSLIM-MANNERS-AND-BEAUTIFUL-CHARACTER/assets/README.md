@@ -16,6 +16,7 @@
 
 | [YE05-CH06-GREETING-SPEECH-GUARDING-TONGUE.svg](./YE05-CH06-GREETING-SPEECH-GUARDING-TONGUE.svg) | 6 | Shows salam, thoughtful speech, attentive listening and avoiding hurtful talk; includes a safety reminder. | Original project-created SVG. |
 | [YE05-CH07-FRIENDS-NEIGHBOURS-GUESTS-VISITING.svg](./YE05-CH07-FRIENDS-NEIGHBOURS-GUESTS-VISITING.svg) | 7 | Summarises fair friendship, neighbourly kindness, guest hospitality and permission before visiting; includes a child-safety reminder. | Original project-created SVG. |
+| [YE05-CH08-MERCY-CARE-CREATION.svg](./YE05-CH08-MERCY-CARE-CREATION.svg) | 8 | Summarises kindness to people, safe animal care, plant protection and avoiding waste of resources. | Original project-created SVG. |
 
 ## Visual quality notes
 
