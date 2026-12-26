@@ -468,3 +468,34 @@ All eight comprehension questions, seven true/false statements, four activity sc
 - Exact printed-edition collation, full historical-report variant assessment and qualified Seerah/Hadith review remain open. This is not scholarly approval or publication clearance.
 
 **Detailed proofreading status: COMPLETE — 9/12. Chapter 10 is next.**
+
+
+## Chapter 10 — مدینہ میں زندگی اور اسلامی معاشرہ — detailed sentence-level proofread (26 December 2026)
+
+**Files:**
+- `chapters/CHAPTER-10-LIFE-IN-MADINAH-AND-ISLAMIC-SOCIETY.md`
+- `chapters/answer-keys/CHAPTER-10-ANSWER-KEY.md`
+
+### Detailed editorial changes
+
+1. Tightened the mosque section to the functions directly supported by Sahih al-Bukhari 428: prayer, the mosque site and construction, and the companions’ participation. Removed the unsupported attribution of formal teaching, Qur'an recitation and wider administrative guidance to that single narration.
+2. Rephrased the Muhajirun–Ansar section in simpler Urdu and added a cautious child-level paraphrase of Qur'an 59:9 on loving those who migrate and giving them preference. The verse is treated as general Qur'anic guidance, not as the specific source of the Sa'd ibn al-Rabi' episode.
+3. Kept the Bukhari 3780 example within its narration: the bond between Sa'd ibn al-Rabi' and ʿAbd al-Rahman ibn ʿAwf, Sa'd's offer of property, ʿAbd al-Rahman's prayer for blessing and request for the market, and his subsequent work there. The marriage-related details are not brought into the child lesson.
+4. Recast the treaty introduction as a general lesson about rights, responsibility and trust. Preserved the explicit warning that Qur'an 5:1 is a general command and does not reproduce a particular Madinah agreement or establish the exact text of a “Constitution of Madinah”.
+5. Added the general unity teaching of Qur'an 3:103 to the social-values section without presenting it as an eyewitness account of a specific Madinah event.
+6. Rechecked the Adhan passage against Muslim 377: it covers the need for a call, the discussion of bell/horn options, ʿUmar's suggestion and the Prophet's ﷺ instruction to Bilal. The chapter does not attribute the separate dream account to this narration.
+7. Rechecked the Qiblah passage against Bukhari 399 and Qur'an 2:144. The child text correctly omits the sixteen/seventeen-month variant and preserves the change from Bait al-Maqdis to the Ka'bah without turning the report into an exact date claim.
+8. Improved Urdu flow, reduced interpretive overstatement and maintained the distinction between Qur'anic text, child-friendly paraphrase and historical explanation. No verbatim Kanz-ul-Iman translation was introduced.
+
+### Answer-key alignment
+
+Question 2 was narrowed to match the mosque paragraph. Teacher guidance now explicitly limits Bukhari 428 to the mosque's site/construction and companions' participation. The guidance on Muslim 377, Bukhari 399, Qur'an 59:9 and Qur'an 5:1 remains aligned with the claim limits in the learner text. All eight comprehension questions, seven true/false statements, the activity and teacher notes were checked against the revised manuscript.
+
+### Source and editorial controls
+
+- Online full-context locator rereads were made for Sahih al-Bukhari 428, 3780 and 399, and Sahih Muslim 377 on 26 December 2026.
+- Qur'anic online locators were checked for Al-Baqarah 2:144, Al-Hashr 59:9, Aal-e-Imran 3:103 and Al-Ma'idah 5:1. Verses 59:9, 3:103 and 5:1 are used for general guidance, not as direct reports of individual historical events or a specific treaty text.
+- The existing symbolic mosque SVG remains embedded with its chapter-relative path. It is explicitly described as a symbolic reference, not a reconstruction of the original buildings.
+- Printed-edition collation, Arabic/translation comparison against the selected physical editions, qualified Seerah/Hadith assessment, educational review, safeguarding and publication approval remain open. This is not scholarly approval or publication clearance.
+
+**Proofread status: CHAPTER 10 — DETAILED LANGUAGE PASS COMPLETE. Detailed Urdu proofreading: 10/12. Chapter 11 is next.**
