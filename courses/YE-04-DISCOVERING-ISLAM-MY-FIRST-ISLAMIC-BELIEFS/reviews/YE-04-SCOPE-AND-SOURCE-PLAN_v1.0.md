@@ -30,11 +30,11 @@ These are online locators only. The exact Arabic text, context, numbering, selec
 
 ## Primary locators for Chapter 2
 
-1. **Qur'an 3:18** — Allah's testimony, together with the angels and people of knowledge, that there is no deity except Him. Online locator: [Qur'an 3:18](https://quran.com/ali-imran/18). It supports the first testimony's Tawhid meaning; it is not a verbatim formula for the complete Shahadah.
-2. **Qur'an 48:29** — begins with the statement “Muhammad is the Messenger of Allah.” Online locator: [Qur'an 48:29](https://quran.com/al-fath/29). It supports the second testimony that Muhammad ﷺ is Allah's Messenger; the verse's full context includes the description of the believers.
-3. **Sahih Muslim 16c, Book of Faith, Hadith 21** — explicitly includes the testimony that none is worthy of worship except Allah and that Muhammad is His servant and Messenger among the five pillars of Islam. Online locator: [Sahih Muslim 16c](https://sunnah.com/muslim:16c). This is the direct Hadith locator used for the two components of the Shahadah.
+1. **Qur'an 3:18** — records Allah's testimony that there is no deity except Him, together with the testimony of the angels and people of knowledge. Online locator: [Qur'an 3:18](https://quran.com/ali-imran/18). It supports the Tawhid meaning of the first testimony; it is not the complete recited Shahadah formula.
+2. **Qur'an 48:29** — begins with the words **مُحَمَّدٌ رَّسُولُ اللّٰهِ** (“Muhammad is the Messenger of Allah”). Online locator: [Qur'an 48:29](https://quran.com/al-fath/29). The quoted words are the opening of a longer verse; its remainder describes the Prophet's ﷺ Companions. The chapter must not present the full verse as though it were only a formula of Shahadah.
+3. **Sahih Muslim 16c, Book of Faith, in-book reference: Book 1, Hadith 21** — includes the five pillars and the wording **شَهَادَةِ أَنْ لَا إِلَهَ إِلَّا اللّٰهِ وَأَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ**. Online locator: [Sahih Muslim 16c](https://sunnah.com/muslim:16c). The report directly supports the two declarations and the words “His servant and Messenger”.
 
-**Editorial decision:** The Chapter 2 lesson uses the standard recited form of the Shahadah and gives a child-friendly Urdu meaning. The Urdu meaning is not a quoted Kanz-ul-Iman translation. Bukhari 25 is not used as the introductory teaching excerpt because its wording and legal/historical context require a wider explanation that is not needed for this age-level lesson.
+**Editorial decision:** The chapter prints the familiar first-person recitation form **أَشْهَدُ... وَأَشْهَدُ...** as the Shahadah teaching formula. Sahih Muslim 16c expresses the same two declarations within the Hadith's sentence; it is not identical word-for-word to that first-person recitation form. Keep the teaching formula, the Hadith's original wording and the Qur'anic excerpt visibly distinct. The child-friendly Urdu meaning is an editorial explanation, not a Kanz-ul-Iman quotation.
 
 These are online locators only. Printed Mushaf, Kanz-ul-Iman and Hadith edition collation remains open.
 
