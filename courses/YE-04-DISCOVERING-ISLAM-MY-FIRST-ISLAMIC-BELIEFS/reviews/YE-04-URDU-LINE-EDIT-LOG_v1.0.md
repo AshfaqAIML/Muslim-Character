@@ -5,7 +5,7 @@
 **Primary language:** Urdu  
 **Log version:** 1.0  
 **Last updated:** 26 December 2026  
-**Status:** PASS 1 IN PROGRESS — CHAPTERS 1–8 / 12 LINE-EDITED
+**Status:** PASS 1 IN PROGRESS — CHAPTERS 1–9 / 12 LINE-EDITED
 
 ## Purpose and limits
 
@@ -25,9 +25,10 @@ A completed line-edit pass is not printed-source collation, Hadith authenticatio
 | 06 — انبیاء اور رسولوں پر ایمان | Complete — 26 December 2026 | Rechecked against the separate answer key and SVG | PASS 1 COMPLETE |
 | 07 — حضرت محمد ﷺ اللہ تعالیٰ کے آخری نبی ہیں | Complete — 26 December 2026 | Rechecked against the separate answer key and non-depictive SVG | PASS 1 COMPLETE |
 | 08 — آخرت اور قیامت پر ایمان | Complete — 26 December 2026 | Rechecked against the separate answer key and non-depictive SVG | PASS 1 COMPLETE |
-| 09–12 | Not started | Pending | OPEN |
+| 09 — جنت، جہنم اور اللہ تعالیٰ کا انصاف | Complete — 26 December 2026 | Rechecked against the separate answer key and non-depictive SVG | PASS 1 COMPLETE |
+| 10–12 | Not started | Pending | OPEN |
 
-**Progress:** 8 / 12 chapters line-edited in pass 1 (66.7%).
+**Progress:** 9 / 12 chapters line-edited in pass 1 (75%).
 
 ## Chapter 1 — detailed edit record
 
@@ -250,6 +251,36 @@ These online pages are locator aids for this editorial pass. They do not close t
 - Qur'an 21:47 — https://quran.com/21/47
 - Qur'an 7:187 — https://quran.com/7/187
 - Sahih Muslim 8a — https://sunnah.com/muslim:8a
+
+These online pages are locator aids for this editorial pass. They do not close the printed-edition register or independently constitute scholarly approval.
+
+## Chapter 9 — جنت، جہنم اور اللہ تعالیٰ کا انصاف
+
+**Manuscript:** `chapters/CHAPTER-09-JANNAH-JAHANNAM-MERCY-JUSTICE.md`  
+**Separate key:** `chapters/answer-keys/CHAPTER-09-ANSWER-KEY.md`  
+**Visual:** `assets/YE04-CH09-JANNAH-JAHANNAM-MERCY-JUSTICE.svg`
+
+### Changes made
+
+1. Simplified the Urdu while preserving the chapter's balanced introduction to Jannah, Jahannam, divine mercy and justice for ages 7–10.
+2. Connected Qur'an 3:133 with the descriptions of the Muttaqin in 3:134–135: generosity, controlling anger, forgiving others and seeking forgiveness after wrongdoing.
+3. Kept Qur'an 3:131 as a warning to avoid the Fire and linked it to 3:132's instruction to obey Allah and the Messenger; strengthened guidance that no child should label another person as a disbeliever or destined for Hell.
+4. Kept Qur'an 39:53–54 together so that hope in mercy is taught with repentance and turning back to Allah, not as permission to persist in wrongdoing.
+5. Rechecked Sahih al-Bukhari 5999 and made the child-level lead-in refer to the woman in the narration rather than generalising it as an abstract example of any mother.
+6. Rechecked Sahih al-Bukhari 5673 and clarified in the teacher key that Allah's grace and mercy do not make righteous deeds irrelevant; the narration also encourages measured worship and action within capacity.
+7. Reaffirmed Qur'an 4:40 as the basis for Allah's perfect justice and not wronging anyone even by an atom's weight.
+8. Preserved a hopeful, non-graphic, non-depictive teaching approach; no child is asked to judge anyone's final outcome or to assess their own faith by marks.
+9. Rechecked the nine comprehension answers, true/false answers, matching table, practical repentance activity, teacher notes and source caution against the learner manuscript.
+10. Preserved and checked the SVG's relative Markdown embed for GitHub and later website rendering.
+
+### Online locators consulted (navigation only)
+
+- Qur'an 3:131–135 — https://quran.com/ali-imran/131-135
+- Qur'an 39:53–54 — https://quran.com/39/53-54
+- Qur'an 4:40 — https://quran.com/4/40
+- Qur'an 7:42 — https://quran.com/7/42
+- Sahih al-Bukhari 5999 — https://sunnah.com/bukhari:5999
+- Sahih al-Bukhari 5673 — https://sunnah.com/bukhari:5673
 
 These online pages are locator aids for this editorial pass. They do not close the printed-edition register or independently constitute scholarly approval.
 
