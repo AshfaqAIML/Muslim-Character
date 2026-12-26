@@ -16,7 +16,7 @@ Legend: ✅ complete · 🔶 partial · — not applicable
 ## Parent courses
 
 | Course | Course architecture | Book specifications | Chapter blueprints | Manuscript | Scholarly review | Educational review | Editorial review | Publication |
-|---|---|---|---|---|---|---|---|---|
+|---|---|---|---|---|---|---|---|---|---|
 | A01 | ✅ | ✅ (1) | ✅ (10) | 10/10 initial editorial drafts | None | OPEN | OPEN | OPEN | OPEN |
 | A02 | ✅ (reconciliation) | ✅ (existing) | ✅ (existing manuscripts) | — | 12/12 first drafts | OPEN | OPEN | OPEN | OPEN |
 | A03 | ✅ (reconciliation) | ✅ (generated + owner workspace) | ✅ (generated; 12 outlines) | 12/12 initial editorial drafts | None | OPEN | OPEN | OPEN | OPEN |
@@ -61,9 +61,9 @@ publication gates remain OPEN until the responsible human reviewers record decis
 
 ## Pathway editions
 
-| Edition | Specification | Chapter outline | Manuscript | Publication |
+| Edition | Specification | Chapter outline | Manuscript | Publication | Review gates |
 |---|---|---|---|---|
-| YE-02 | ✅ (honest placeholder spec) | — | None | — | OPEN |
+| YE-02 | ✅ (commissioned working specification) | ✅ (12 proposed chapters) | 1/12 first learner draft; 1 key; 1 source register; 2 SVGs | HOLD | OPEN — D-05 and all review gates |
 | YE-06 | ✅ (honest placeholder spec) | — | None | — | OPEN |
 | YE-07 | ✅ (honest placeholder spec) | — | None | — | OPEN |
 | YE-08 | ✅ (honest placeholder spec) | — | None | — | OPEN |
@@ -119,7 +119,7 @@ publication gates remain OPEN until the responsible human reviewers record decis
 | AF-13 | ✅ (honest placeholder spec) | — | None | — | OPEN |
 | AF-14 | ✅ (honest placeholder spec) | — | None | — | OPEN |
 
-Manuscript editions YE-01, YE-03 and YE-04 are tracked in the central pending-work
+Manuscript editions YE-01, YE-02, YE-03 and YE-04 are tracked in the central pending-work
 tracker with their own gates; they are not duplicated here.
 
 ## Outstanding architecture decisions
