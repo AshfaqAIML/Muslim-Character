@@ -218,7 +218,7 @@ These headings are the current first draft's own structure. They remain subject 
 
 **Key questions**
 
-No separate planning-level key-question list is recorded for this chapter in the workspace sources. The current draft's own comprehension questions (with the separate teacher answer key) govern assessment; new key questions may be developed only when the chapter is formally commissioned or reviewed — they may not be invented here.
+No separate planning-level key-question list is recorded in the specification. The learner manuscript now includes age-level comprehension questions, with model answers in the separate teacher key; these are draft-level formative prompts and do not create new approved course-wide outcomes.
 
 **Evidence and sources**
 
@@ -619,7 +619,7 @@ Why it belongs here: the chapter carries the book's purpose at its own level wit
 
 **Learning objectives**
 
-No learning objectives are recorded yet for this chapter in the workspace sources; the specification's standard chapter structure requires them when the chapter is drafted. None may be invented here.
+The first editorial draft records age-level objectives in the learner manuscript and separate teacher key: distinguish anger as a feeling from harmful action; identify safe ways to pause and seek help; explain a basic apology and repair process; distinguish forgiveness from forced reconciliation; and identify a safe adult when harmed. These are draft-level chapter objectives, not formally approved course-wide learning outcomes.
 
 **Content structure**
 
