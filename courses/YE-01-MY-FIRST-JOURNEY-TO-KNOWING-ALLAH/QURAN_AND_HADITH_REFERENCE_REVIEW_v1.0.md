@@ -1,3 +1,7 @@
+## Chapter 12 v0.2 reference-scope note — 26 December 2026
+
+The closing Chapter 12 manuscript introduces no new Qur'anic quotation, Hadith quotation, narrator claim or religious-source locator. It is an integrated educational recap of the subjects already treated in Chapters 1–11; each primary-text reference remains in its teaching chapter and under that chapter's existing review entry. The chapter's short closing du'a is explicitly labelled as an original educational supplication, not as Qur'anic or Hadith wording. No reference is promoted to VERIFIED. Printed Mushaf and Kanz-ul-Iman collation, Hadith edition/matn/variant/grading review and qualified Sunni Hanafi/Ahl-e-Sunnat scholarly review remain outstanding.
+
 
 
 ## Chapter 04 v0.2 reference-scope note — 26 December 2026
