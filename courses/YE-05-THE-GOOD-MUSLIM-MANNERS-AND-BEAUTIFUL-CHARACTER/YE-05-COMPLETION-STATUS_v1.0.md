@@ -6,7 +6,7 @@
 **Placement:** Year One · Term Four  
 **Proposed parent-course alignment:** B01 — Akhlaq; B02 — Adab  
 **Last updated:** 26 December 2026  
-**Overall status:** IN PROGRESS — CHAPTERS 1–10 FIRST DRAFTS CREATED
+**Overall status:** IN PROGRESS — CHAPTERS 1–11 FIRST DRAFTS CREATED
 
 ## Deliverable status
 
@@ -46,15 +46,19 @@
 | Chapter 10 separate answer key | FIRST DRAFT | chapters/answer-keys/CHAPTER-10-ANSWER-KEY.md |
 | Chapter 10 preliminary source register | CREATED — UNVERIFIED | reviews/CHAPTER-10-SOURCE-REGISTER.md |
 | Chapter 10 visual | CREATED — ORIGINAL SVG | assets/YE05-CH10-PATIENCE-GRATITUDE-HUMILITY.svg |
+| Chapter 11 manuscript | FIRST EDITORIAL DRAFT | chapters/CHAPTER-11-ANGER-FORGIVENESS-AND-REPAIR.md |
+| Chapter 11 separate answer key | FIRST DRAFT | chapters/answer-keys/CHAPTER-11-ANSWER-KEY.md |
+| Chapter 11 preliminary source register | CREATED — UNVERIFIED | reviews/CHAPTER-11-SOURCE-REGISTER.md |
+| Chapter 11 visual | CREATED — ORIGINAL SVG | assets/YE05-CH11-ANGER-FORGIVENESS-REPAIR.svg |
 | Chapter 1 visual | CREATED — ORIGINAL SVG | assets/YE05-CH01-AKHLAQ-AND-ADAB.svg |
 | Chapter 2 visual | CREATED — ORIGINAL SVG | assets/YE05-CH02-PROPHET-EXCELLENT-CHARACTER.svg |
 | Chapter 3 visual | CREATED — ORIGINAL SVG | assets/YE05-CH03-TRUTHFULNESS-PROMISES-TRUST.svg |
 | Chapter 4 visual | CREATED — ORIGINAL SVG | assets/YE05-CH04-RESPECT-PARENTS-ELDERS-FAMILY.svg |
 | Chapter 5 visual | CREATED — ORIGINAL SVG | assets/YE05-CH05-TEACHERS-KNOWLEDGE-SCHOOL-MANNERS.svg |
 | Visual asset register | CREATED | assets/README.md |
-| Chapters 11–12 | PLANNED | See proposed TOC |
-| Separate answer keys 7–12 | PLANNED | One teacher-facing key per chapter |
-| Remaining original visuals | PLANNED | Add where visuals improve understanding |
+| Chapter 12 | PLANNED | See proposed TOC |
+| Separate answer key 12 | PLANNED | One teacher-facing key for the final chapter |
+| Chapter 12 original visual | PLANNED | Add where the final chapter visual improves understanding |
 | Printed-source selection | NOT STARTED | Exact Mushaf, Kanz-ul-Iman and Hadith editions not selected |
 | Qualified scholarly review | NOT STARTED | Requires qualified reviewer and recorded decisions |
 | Urdu line-edit and child-suitability review | NOT STARTED | Required after draft set |
@@ -63,12 +67,12 @@
 
 ## Content count
 
-**10 / 12** chapter manuscripts drafted; **10 / 12** separate answer keys present; **10** original non-depictive SVG visuals created. Chapters 6–10 have preliminary source registers. Two chapters remain planned.
+**11 / 12** chapter manuscripts drafted; **11 / 12** separate answer keys present; **11** original non-depictive SVG visuals created. Chapters 6–11 have preliminary source registers. One chapter remains planned.
 
 ## Next production sequence
 
-1. Draft Chapter 11 — غصہ، معافی اور غلطی کی اصلاح — with a complete Urdu lesson, separate answer key, preliminary source register and original non-depictive visual.
-2. Continue the 12-chapter sequence while recording exact online source locators and unresolved source checks.
+1. Draft Chapter 12 — روزمرہ آداب، آن لائن اخلاق اور میرا عملی منصوبہ — with a complete Urdu lesson, separate answer key, preliminary source register and original non-depictive visual.
+2. Complete the 12-chapter sequence while recording exact online source locators and unresolved source checks.
 3. Complete a child-level Urdu consistency pass, then collate every Qur'anic and Hadith quotation against selected printed editions.
 4. Obtain qualified scholarly review, age-suitability and safeguarding review, and assessment review.
 5. Do not mark the book publication-ready until all review gates are documented as complete.
