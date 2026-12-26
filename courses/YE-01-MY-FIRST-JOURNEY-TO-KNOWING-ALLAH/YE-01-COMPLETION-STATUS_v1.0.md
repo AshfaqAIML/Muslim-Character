@@ -98,3 +98,9 @@ YE-01 can be considered ready for the next course after:
 6. The final book files are published with a completion report that accurately records any remaining limitations.
 
 **This file records project status; it is not a scholarly certificate or a declaration that the textbook is complete.**
+
+## Chapter 05 v0.2 refinement — 26 December 2026
+
+Chapter 05 — **اللہ تعالیٰ کے خوبصورت نام اور صفات** — has received a v0.2 editorial refinement in its existing learner manuscript, with a separately aligned answer key. The nine selected Names remain an age-appropriate teaching sample rather than a complete or exclusive 99-Name list. The revision clarifies the introductory distinction between a Name and a related perfection/Attribute, and strengthens the principle that Allah's perfect Attributes are not like the created and their modality is not imagined or explained by the child. Knowledge, hearing and seeing discussion is kept concise to avoid duplication with Chapter 07. Personal reflection is explicitly optional and private.
+
+Two original, non-depictive SVGs are embedded through relative Markdown paths for GitHub and future website imports: a selected-Names concept map and a name/meaning/action table. Online Qur'anic and Hadith locator pages were reopened on 26 December 2026; this is locator checking only. Printed Mushaf and Kanz-ul-Iman collation, Hadith printed-edition/matn/variant/grading review, qualified Aqeedah review, Urdu RTL and accessibility QA, and child-pilot review remain open. No source is promoted to VERIFIED and no scholarly approval or publication clearance is claimed.
