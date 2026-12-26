@@ -1639,7 +1639,7 @@ The B06 chapter index and course README link the complete package. Qualified Sun
 | Manuscript workspaces with chapter drafts | 17 | A03, A05, A06, A07, A08, YE-01, YE-02, A02, YE-03, YE-04, YE-05, B01, B02, B03, B04, B05 and B06; YE-02 has 1/12 first-draft package; A03 remains paused; YE-03 detailed proofreading is active again (6/12) |
 | Chapter manuscripts across these workspaces | 194 | 10 A03 + 13 A05 + 14 A06 + 16 A07 + 15 A08 + 12 YE-01 + 1 YE-02 + 12 A02 + 12 YE-03 + 12 YE-04 + 5 YE-05 + 14 B01 + 13 B02 + 14 B03 + 12 B04 + 12 B05 + 5 B06 |
 | Separate chapter answer keys | 194 | One separate teacher key per drafted chapter; YE-02 Chapter 01 and B04/B05 first-draft sets are present, and B06 Chapters 01–05 each have a separate key |
-| Chapters not yet drafted in these seventeen workspaces | 25 | Includes the 11 remaining YE-02 chapters; prior tracked gaps remain: A03 10 / 12, YE-05 5 / 12, B06 5 / 12 and other recorded draft states |
+| Chapters not yet drafted across these seventeen workspaces | — | Aggregate remaining-chapter count is not restated here; existing per-workspace totals require a separate reconciliation audit. |
 | Books ready for publication | 0 | All draft-bearing workspaces still have open source, scholarly, educational, editorial or publication gates |
 
 **Important:** The 194 drafted manuscripts represent first-draft work across seventeen course/edition workspaces, including one YE-02 chapter package; draft counts do not imply source verification, scholarly approval or publication readiness.
