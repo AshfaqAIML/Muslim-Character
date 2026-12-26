@@ -83,7 +83,7 @@ export default async function HomePage() {
   return (
     <>
       {/* 1 — Hero */}
-      <section aria-labelledby="hero-heading">
+      <section aria-labelledby="hero-heading" className="hero-atmosphere">
         <div className="mx-auto grid w-full max-w-(--container-wide) items-center gap-12 px-4 py-14 sm:px-6 md:py-20 lg:grid-cols-[1.05fr_0.95fr] lg:py-24">
           <div className="flex max-w-2xl animate-rise flex-col items-start gap-6">
             <p className="flex items-center gap-2.5 text-xs font-semibold uppercase tracking-[0.18em] text-primary text-balance">
@@ -159,7 +159,7 @@ export default async function HomePage() {
       </section>
 
       {/* 2 — Educational mission */}
-      <section aria-labelledby="mission-heading" className="border-y border-border">
+      <section aria-labelledby="mission-heading" className="border-y border-border reveal">
         <div className="mx-auto w-full max-w-(--container-wide) px-4 py-16 sm:px-6 md:py-24">
           <div className="grid gap-10 lg:grid-cols-[0.9fr_1.1fr] lg:gap-16">
             <SectionHeading
@@ -194,7 +194,7 @@ export default async function HomePage() {
       </section>
 
       {/* 3 — Learning pathways */}
-      <section aria-labelledby="pathways-heading" className="bg-muted/50">
+      <section aria-labelledby="pathways-heading" className="bg-muted/50 reveal">
         <div className="mx-auto w-full max-w-(--container-wide) px-4 py-16 sm:px-6 md:py-24">
           <div className="flex flex-col gap-4">
             <SectionHeading
@@ -224,7 +224,7 @@ export default async function HomePage() {
       </section>
 
       {/* 4 — Our schools */}
-      <section aria-labelledby="schools-heading">
+      <section aria-labelledby="schools-heading" className="reveal">
         <div className="mx-auto w-full max-w-(--container-wide) px-4 py-16 sm:px-6 md:py-24">
           <SectionHeading
             eyebrow={schoolsSectionContent.eyebrow}
@@ -253,7 +253,7 @@ export default async function HomePage() {
       </section>
 
       {/* 5 — Featured learning */}
-      <section aria-labelledby="featured-heading" className="bg-muted/50">
+      <section aria-labelledby="featured-heading" className="bg-muted/50 reveal">
         <div className="mx-auto w-full max-w-(--container-wide) px-4 py-16 sm:px-6 md:py-24">
           <SectionHeading
             eyebrow={featuredSectionContent.eyebrow}
@@ -298,7 +298,7 @@ export default async function HomePage() {
       </section>
 
       {/* 6 — Learning experience */}
-      <section aria-labelledby="experience-heading">
+      <section aria-labelledby="experience-heading" className="reveal">
         <div className="mx-auto w-full max-w-(--container-wide) px-4 py-16 sm:px-6 md:py-24">
           <SectionHeading
             eyebrow={experienceSectionContent.eyebrow}
@@ -330,7 +330,7 @@ export default async function HomePage() {
       </section>
 
       {/* 7 — Educational philosophy */}
-      <section aria-labelledby="philosophy-heading" className="bg-muted/50">
+      <section aria-labelledby="philosophy-heading" className="bg-muted/50 reveal">
         <div className="mx-auto w-full max-w-(--container-wide) px-4 py-16 sm:px-6 md:py-24">
           <SectionHeading
             eyebrow={philosophySectionContent.eyebrow}
@@ -354,7 +354,7 @@ export default async function HomePage() {
       </section>
 
       {/* 8 — Final call to action */}
-      <section aria-labelledby="cta-heading">
+      <section aria-labelledby="cta-heading" className="reveal">
         <div className="mx-auto w-full max-w-(--container-wide) px-4 py-16 sm:px-6 md:py-24">
           <div className="relative overflow-hidden rounded-xl bg-brand-900 px-6 py-14 text-center shadow-lg md:px-12 md:py-20">
             <div className="absolute inset-0 text-brand-300/10" aria-hidden="true">

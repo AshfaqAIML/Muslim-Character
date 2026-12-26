@@ -92,7 +92,7 @@ function ChapterRow({
     <li>
       <Link
         href={`/read/${bookSlug}/${chapter.slug}`}
-        className="flex items-center gap-2 rounded-lg px-3 py-2.5 transition-colors hover:bg-primary/[0.05] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
+        className="flex items-center gap-2 rounded-lg px-3 py-2.5 transition-all duration-200 hover:bg-primary/[0.05] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
       >
         {inner}
       </Link>
@@ -118,7 +118,7 @@ export default async function BookPage({ params }: BookPageProps) {
   return (
     <>
       {/* Book header */}
-      <header className="border-b border-border bg-background">
+      <header className="hero-atmosphere border-b border-border bg-background">
         <div className="mx-auto w-full max-w-(--container-content) px-4 py-12 sm:px-6 md:py-16">
           <div className="flex flex-col gap-8 md:flex-row md:items-start md:gap-12">
             <div className="mx-auto shrink-0 md:mx-0">
@@ -181,7 +181,7 @@ export default async function BookPage({ params }: BookPageProps) {
                 {draftedCount > 0 ? (
                   <Button asChild size="lg">
                     <Link
-                      href={`/read/${book.slug}/${
+                      href={`/read/${book.slug}/{
                         book.chapters.find((c) => readable.has(c.status))?.slug
                       }`}
                     >
@@ -278,7 +278,7 @@ export default async function BookPage({ params }: BookPageProps) {
           </section>
 
           {/* Sidebar */}
-          <aside className="flex flex-col gap-6" aria-label="About this book">
+          <aside className="flex flex-col gap-6 lg:sticky lg:top-24 lg:self-start" aria-label="About this book">
             {book.description ? (
               <div className="rounded-lg border border-border bg-card/50 p-5">
                 <h3 className="font-serif text-base font-semibold text-foreground">

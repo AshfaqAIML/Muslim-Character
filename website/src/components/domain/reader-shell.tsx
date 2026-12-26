@@ -337,7 +337,7 @@ export function ReaderShell({
         {prev ? (
           <Link
             href={prev.href}
-            className="group flex items-center gap-3 rounded-lg border border-border bg-card p-4 transition-colors hover:border-primary/40"
+            className="group flex items-center gap-3 rounded-lg border border-border bg-card p-4 transition-all duration-300 ease-out-expo hover:-translate-y-0.5 hover:border-primary/40 hover:shadow-md"
           >
             <ArrowRight className="size-4 shrink-0 text-muted-foreground transition-transform group-hover:translate-x-0.5" aria-hidden="true" />
             <span className="min-w-0">
@@ -353,7 +353,7 @@ export function ReaderShell({
         {next ? (
           <Link
             href={next.href}
-            className="group flex items-center justify-end gap-3 rounded-lg border border-primary/30 bg-primary/[0.05] p-4 text-end transition-colors hover:border-primary/50"
+            className="group flex items-center justify-end gap-3 rounded-lg border border-primary/30 bg-primary/[0.05] p-4 text-end transition-all duration-300 ease-out-expo hover:-translate-y-0.5 hover:border-primary/50 hover:shadow-md"
           >
             <span className="min-w-0">
               <span className="block font-sans text-xs text-muted-foreground">اگلا باب</span>

@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import { PageHeader } from "@/components/site/page-header";
 import { ContinueReading } from "@/components/domain/continue-reading";
 import { BookCard } from "@/components/domain/book-card";
+import { PatternDivider } from "@/components/domain/pattern";
 import { listBooks, titleLangFor } from "@/lib/library";
 
 export const metadata: Metadata = {
@@ -61,7 +62,7 @@ export default async function LibraryPage() {
                 </h3>
                 <ul className="grid grid-cols-1 gap-5 lg:grid-cols-2">
                   {readingNow.map((book) => (
-                    <li key={book.id}>
+                    <li key={book.id} className="library-card">
                       <BookCard
                         code={book.code}
                         title={book.title}
@@ -80,6 +81,7 @@ export default async function LibraryPage() {
 
               {inPreparation.length > 0 ? (
                 <div>
+                  <PatternDivider className="mb-8 max-w-sm" />
                   <div className="mb-5 flex flex-wrap items-baseline gap-x-3 gap-y-1">
                     <h3 className="text-sm font-semibold uppercase tracking-[0.14em] text-muted-foreground">
                       In preparation — the planned catalogue
@@ -91,7 +93,7 @@ export default async function LibraryPage() {
                   </div>
                   <ul className="grid grid-cols-1 gap-5 lg:grid-cols-2">
                     {inPreparation.map((book) => (
-                      <li key={book.id}>
+                      <li key={book.id} className="library-card">
                         <BookCard
                           code={book.code}
                           title={book.title}
@@ -112,7 +114,7 @@ export default async function LibraryPage() {
           ) : books.length > 0 ? (
             <ul className="grid grid-cols-1 gap-5 lg:grid-cols-2">
               {books.map((book) => (
-                <li key={book.id}>
+                <li key={book.id} className="library-card">
                   <BookCard
                     code={book.code}
                     title={book.title}
