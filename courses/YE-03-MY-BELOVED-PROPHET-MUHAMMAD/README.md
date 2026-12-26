@@ -8,7 +8,7 @@
 
 ## موجودہ حیثیت
 
-**IN PROGRESS — DETAILED PROOFREAD RESUMED.** بارہ ابواب اور بارہ الگ جوابی کلیدیں پہلے اداریاتی مسودے کی صورت میں موجود ہیں۔ ابتدائی Urdu line-edit اور cross-chapter consistency review درج ہیں؛ تفصیلی sentence-level proofread 6/12 مکمل ہے، اور اگلا کام باب ہفتم ہے۔ 78 source locators، Qur'an/Hadith/Seerah online audits، بارہ ابواب کے SVG visuals اور reader CI verification محفوظ ہیں۔ 17 دسمبر کا handover تاریخی pause record کے طور پر برقرار ہے؛ موجودہ پیش رفت completion status اور Urdu line-edit log میں درج ہے۔
+**IN PROGRESS — DETAILED PROOFREAD RESUMED.** بارہ ابواب اور بارہ الگ جوابی کلیدیں پہلے اداریاتی مسودے کی صورت میں موجود ہیں۔ ابتدائی Urdu line-edit اور cross-chapter consistency review درج ہیں؛ تفصیلی sentence-level proofread 7/12 مکمل ہے، اور اگلا کام باب ہشتم ہے۔ 78 source locators، Qur'an/Hadith/Seerah online audits، بارہ ابواب کے SVG visuals اور reader CI verification محفوظ ہیں۔ 17 دسمبر کا handover تاریخی pause record کے طور پر برقرار ہے؛ موجودہ پیش رفت completion status اور Urdu line-edit log میں درج ہے۔
 
 یہ ابتدائی مسودات ہیں۔ کتاب کو مکمل، مطبوعہ مصادر سے تصدیق شدہ، علماء سے منظور شدہ یا اشاعت کے لیے تیار قرار نہیں دیا گیا۔
 
