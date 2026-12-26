@@ -5,7 +5,7 @@
 **Primary language:** Urdu  
 **Log version:** 1.0  
 **Last updated:** 26 December 2026  
-**Status:** PASS 1 IN PROGRESS — CHAPTERS 1–7 / 12 LINE-EDITED
+**Status:** PASS 1 IN PROGRESS — CHAPTERS 1–8 / 12 LINE-EDITED
 
 ## Purpose and limits
 
@@ -24,9 +24,10 @@ A completed line-edit pass is not printed-source collation, Hadith authenticatio
 | 05 — آسمانی کتابوں پر ایمان | Complete — 26 December 2026 | Rechecked against the separate answer key and SVG | PASS 1 COMPLETE |
 | 06 — انبیاء اور رسولوں پر ایمان | Complete — 26 December 2026 | Rechecked against the separate answer key and SVG | PASS 1 COMPLETE |
 | 07 — حضرت محمد ﷺ اللہ تعالیٰ کے آخری نبی ہیں | Complete — 26 December 2026 | Rechecked against the separate answer key and non-depictive SVG | PASS 1 COMPLETE |
-| 08–12 | Not started | Pending | OPEN |
+| 08 — آخرت اور قیامت پر ایمان | Complete — 26 December 2026 | Rechecked against the separate answer key and non-depictive SVG | PASS 1 COMPLETE |
+| 09–12 | Not started | Pending | OPEN |
 
-**Progress:** 7 / 12 chapters line-edited in pass 1 (58.3%).
+**Progress:** 8 / 12 chapters line-edited in pass 1 (66.7%).
 
 ## Chapter 1 — detailed edit record
 
@@ -219,6 +220,36 @@ These online pages are locator aids for this editorial pass. They do not close t
 - Sahih Muslim 2286b — https://sunnah.com/muslim/43/23
 - Sahih al-Bukhari 3448 — https://sunnah.com/bukhari:3448
 - Sahih Muslim 155a — https://sunnah.com/muslim:155a
+
+These online pages are locator aids for this editorial pass. They do not close the printed-edition register or independently constitute scholarly approval.
+
+## Chapter 8 — آخرت اور قیامت پر ایمان
+
+**Manuscript:** `chapters/CHAPTER-08-BELIEF-IN-AKHIRAH.md`  
+**Separate key:** `chapters/answer-keys/CHAPTER-08-ANSWER-KEY.md`  
+**Visual:** `assets/YE04-CH08-BELIEF-IN-AKHIRAH.svg`
+
+### Changes made
+
+1. Simplified the language and preserved the chapter's scope as a child-level introduction to belief in the Last Day.
+2. Rechecked the excerpt from Qur'an 3:185 on death and the Resurrection; retained the partial-verse label.
+3. Rechecked Qur'an 22:7 on the coming Hour and resurrection of those in graves.
+4. Rechecked Qur'an 99:6–8 as the source for deeds being shown and even very small good or bad deeds being seen; retained the full 6–8 locator while quoting the specific clauses from 7–8.
+5. Rechecked Qur'an 21:47 for the scales of justice and the assurance that no soul will be wronged.
+6. Rechecked Sahih Muslim 8a for belief in the Last Day among the articles of Iman.
+7. Added Qur'an 7:187 to support the statement that the Hour's exact time is known to Allah alone; added the Arabic excerpt and its child-friendly explanatory meaning.
+8. Changed assessment question 3 to ask clearly what will happen to people on the Day of Resurrection and aligned the answer key.
+9. Added teacher safeguards for bereavement: do not force children to share personal loss, do not use frightening imagery, and do not blame illness or death on a child's sins or presume divine displeasure.
+10. Preserved the original non-depictive SVG and its relative Markdown embed for GitHub and later website rendering; checked the teacher key, references, activity and assessment against the learner manuscript.
+
+### Online locators consulted (navigation only)
+
+- Qur'an 3:185 — https://quran.com/3/185
+- Qur'an 22:7 — https://quran.com/22/7
+- Qur'an 99:6–8 — https://quran.com/99/6-8
+- Qur'an 21:47 — https://quran.com/21/47
+- Qur'an 7:187 — https://quran.com/7/187
+- Sahih Muslim 8a — https://sunnah.com/muslim:8a
 
 These online pages are locator aids for this editorial pass. They do not close the printed-edition register or independently constitute scholarly approval.
 
