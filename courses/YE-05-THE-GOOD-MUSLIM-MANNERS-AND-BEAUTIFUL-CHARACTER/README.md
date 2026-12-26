@@ -5,13 +5,13 @@
 **Placement:** Year One · Term Four  
 **Proposed parent-course alignment:** B01 — Akhlaq and B02 — Adab (child-level pathway edition)  
 **Primary language:** Urdu  
-**Current stage:** 11 / 12 chapter first drafts created
+**Current stage:** 12 / 12 chapter first drafts created
 
 ## موجودہ حیثیت
 
 YE-05 کا الگ child-level workspace قائم کیا گیا ہے۔ اس کتاب کا مقصد بچوں کو اچھے اخلاق، روزمرہ آداب، احترام، سچائی، امانت داری، انصاف، رحم اور ذمہ دارانہ رویے کی بنیادی تعلیم دینا ہے۔
 
-باب اوّل سے باب یازدہم تک کے اداریاتی مسودے، الگ استاد کی جوابی کلیدیں اور اصل غیر تصویری SVG خاکے شامل ہیں۔ باب ششم تا یازدہم کے ابتدائی ماخذی رجسٹر بھی شامل ہیں۔ بارہ ابواب کے ابتدائی نصاب میں اب صرف باب دوازدہم تیار ہونا باقی ہے۔
+باب اوّل سے باب دوازدہم تک کے ابتدائی اداریاتی مسودے اور الگ استاد کی جوابی کلیدیں مکمل ہیں۔ تمام بارہ ابواب کے لیے اصل غیر تصویری SVG خاکے شامل ہیں۔ ابواب ششم تا دوازدہم کے ابتدائی ماخذی رجسٹر بھی شامل ہیں۔ تمام ابواب کی ابتدائی مسودہ نویسی مکمل ہے؛ علمی، لسانی، حفاظتی اور اشاعتی جائزے ابھی باقی ہیں۔
 
 یہ کتاب ابتدائی مسودہ ہے؛ اسے اہلِ علم یا ماہرینِ تعلیم سے منظور شدہ یا اشاعت کے لیے تیار قرار نہیں دیا گیا۔
 
@@ -25,48 +25,24 @@ YE-05 کا الگ child-level workspace قائم کیا گیا ہے۔ اس کت�
 - [Completion status](./YE-05-COMPLETION-STATUS_v1.0.md)
 - [Scope and source plan](./reviews/YE-05-SCOPE-AND-SOURCE-PLAN_v1.0.md)
 - [Chapter index](./chapters/README.md)
-- [Chapter 1 — اخلاق اور آداب کیا ہیں؟](./chapters/CHAPTER-01-AKHLAQ-AND-ADAB.md)
-- [Chapter 1 answer key](./chapters/answer-keys/CHAPTER-01-ANSWER-KEY.md)
-- [Chapter 1 visual — Akhlaq and Adab](./assets/YE05-CH01-AKHLAQ-AND-ADAB.svg)
-- [Chapter 2 — رسول اللہ ﷺ کا بہترین کردار](./chapters/CHAPTER-02-PROPHET-EXCELLENT-CHARACTER.md)
-- [Chapter 2 answer key](./chapters/answer-keys/CHAPTER-02-ANSWER-KEY.md)
-- [Chapter 2 visual — Excellent Character](./assets/YE05-CH02-PROPHET-EXCELLENT-CHARACTER.svg)
-- [Chapter 3 — سچائی، وعدہ اور امانت](./chapters/CHAPTER-03-TRUTHFULNESS-PROMISES-TRUST.md)
-- [Chapter 3 answer key](./chapters/answer-keys/CHAPTER-03-ANSWER-KEY.md)
-- [Chapter 3 visual — Truthfulness, Promises and Trust](./assets/YE05-CH03-TRUTHFULNESS-PROMISES-TRUST.svg)
-- [Chapter 4 — والدین، بزرگوں اور گھر والوں کا احترام](./chapters/CHAPTER-04-RESPECT-PARENTS-ELDERS-FAMILY.md)
-- [Chapter 4 answer key](./chapters/answer-keys/CHAPTER-04-ANSWER-KEY.md)
-- [Chapter 4 visual — Respect for Parents, Elders and Family](./assets/YE05-CH04-RESPECT-PARENTS-ELDERS-FAMILY.svg)
-- [Chapter 5 — استاد، علم اور اسکول کے آداب](./chapters/CHAPTER-05-TEACHERS-KNOWLEDGE-SCHOOL-MANNERS.md)
-- [Chapter 5 answer key](./chapters/answer-keys/CHAPTER-05-ANSWER-KEY.md)
-- [Chapter 5 visual — Teachers, Knowledge and School Manners](./assets/YE05-CH05-TEACHERS-KNOWLEDGE-SCHOOL-MANNERS.svg)
-- [Chapter 6 — گفتگو، سلام اور زبان کی حفاظت](./chapters/CHAPTER-06-GREETING-SPEECH-AND-GUARDING-THE-TONGUE.md)
-- [Chapter 6 answer key](./chapters/answer-keys/CHAPTER-06-ANSWER-KEY.md)
-- [Chapter 6 preliminary source register](./reviews/CHAPTER-06-SOURCE-REGISTER.md)
-- [Chapter 6 visual — Greetings, Speech and Guarding the Tongue](./assets/YE05-CH06-GREETING-SPEECH-GUARDING-TONGUE.svg)
-- [Chapter 7 — دوست، پڑوسی، مہمان اور ملاقات کے آداب](./chapters/CHAPTER-07-FRIENDS-NEIGHBOURS-GUESTS-VISITING-MANNERS.md)
-- [Chapter 7 answer key](./chapters/answer-keys/CHAPTER-07-ANSWER-KEY.md)
-- [Chapter 7 preliminary source register](./reviews/CHAPTER-07-SOURCE-REGISTER.md)
-- [Chapter 7 visual — Friends, Neighbours, Guests and Visiting](./assets/YE05-CH07-FRIENDS-NEIGHBOURS-GUESTS-VISITING.svg)
-- [Chapter 8 — رحم، مہربانی اور مخلوق کا خیال](./chapters/CHAPTER-08-MERCY-KINDNESS-CARE-FOR-CREATION.md)
-- [Chapter 8 answer key](./chapters/answer-keys/CHAPTER-08-ANSWER-KEY.md)
-- [Chapter 8 preliminary source register](./reviews/CHAPTER-08-SOURCE-REGISTER.md)
-- [Chapter 8 visual — Mercy and Care for Creation](./assets/YE05-CH08-MERCY-CARE-CREATION.svg)
-- [Chapter 9 — انصاف، برابری اور دوسروں کے حقوق](./chapters/CHAPTER-09-JUSTICE-EQUALITY-AND-RIGHTS.md)
-- [Chapter 9 answer key](./chapters/answer-keys/CHAPTER-09-ANSWER-KEY.md)
-- [Chapter 9 preliminary source register](./reviews/CHAPTER-09-SOURCE-REGISTER.md)
-- [Chapter 9 visual — Justice, Equality and Rights](./assets/YE05-CH09-JUSTICE-EQUALITY-RIGHTS.svg)
-- [Chapter 10 — صبر، شکر اور عاجزی](./chapters/CHAPTER-10-PATIENCE-GRATITUDE-HUMILITY.md)
-- [Chapter 10 answer key](./chapters/answer-keys/CHAPTER-10-ANSWER-KEY.md)
-- [Chapter 10 preliminary source register](./reviews/CHAPTER-10-SOURCE-REGISTER.md)
-- [Chapter 10 visual — Patience, Gratitude and Humility](./assets/YE05-CH10-PATIENCE-GRATITUDE-HUMILITY.svg)
-
-- [Chapter 11 — غصہ، معافی اور غلطی کی اصلاح](./chapters/CHAPTER-11-ANGER-FORGIVENESS-AND-REPAIR.md)
-- [Chapter 11 answer key](./chapters/answer-keys/CHAPTER-11-ANSWER-KEY.md)
-- [Chapter 11 preliminary source register](./reviews/CHAPTER-11-SOURCE-REGISTER.md)
-- [Chapter 11 visual — Anger, Forgiveness and Repair](./assets/YE05-CH11-ANGER-FORGIVENESS-REPAIR.svg)
-
 - [Visual assets and credits](./assets/README.md)
+
+## Chapter resources
+
+| Chapter | Learner manuscript | Teacher key | Source register | Visual |
+|---:|---|---|---|---|
+| 01 | [Chapter 1](./chapters/CHAPTER-01-AKHLAQ-AND-ADAB.md) | [Answer key](./chapters/answer-keys/CHAPTER-01-ANSWER-KEY.md) | — | [SVG](./assets/YE05-CH01-AKHLAQ-AND-ADAB.svg) |
+| 02 | [Chapter 2](./chapters/CHAPTER-02-PROPHET-EXCELLENT-CHARACTER.md) | [Answer key](./chapters/answer-keys/CHAPTER-02-ANSWER-KEY.md) | — | [SVG](./assets/YE05-CH02-PROPHET-EXCELLENT-CHARACTER.svg) |
+| 03 | [Chapter 3](./chapters/CHAPTER-03-TRUTHFULNESS-PROMISES-TRUST.md) | [Answer key](./chapters/answer-keys/CHAPTER-03-ANSWER-KEY.md) | — | [SVG](./assets/YE05-CH03-TRUTHFULNESS-PROMISES-TRUST.svg) |
+| 04 | [Chapter 4](./chapters/CHAPTER-04-RESPECT-PARENTS-ELDERS-FAMILY.md) | [Answer key](./chapters/answer-keys/CHAPTER-04-ANSWER-KEY.md) | — | [SVG](./assets/YE05-CH04-RESPECT-PARENTS-ELDERS-FAMILY.svg) |
+| 05 | [Chapter 5](./chapters/CHAPTER-05-TEACHERS-KNOWLEDGE-SCHOOL-MANNERS.md) | [Answer key](./chapters/answer-keys/CHAPTER-05-ANSWER-KEY.md) | — | [SVG](./assets/YE05-CH05-TEACHERS-KNOWLEDGE-SCHOOL-MANNERS.svg) |
+| 06 | [Chapter 6](./chapters/CHAPTER-06-GREETING-SPEECH-AND-GUARDING-THE-TONGUE.md) | [Answer key](./chapters/answer-keys/CHAPTER-06-ANSWER-KEY.md) | [Sources](./reviews/CHAPTER-06-SOURCE-REGISTER.md) | [SVG](./assets/YE05-CH06-GREETING-SPEECH-GUARDING-TONGUE.svg) |
+| 07 | [Chapter 7](./chapters/CHAPTER-07-FRIENDS-NEIGHBOURS-GUESTS-VISITING-MANNERS.md) | [Answer key](./chapters/answer-keys/CHAPTER-07-ANSWER-KEY.md) | [Sources](./reviews/CHAPTER-07-SOURCE-REGISTER.md) | [SVG](./assets/YE05-CH07-FRIENDS-NEIGHBOURS-GUESTS-VISITING.svg) |
+| 08 | [Chapter 8](./chapters/CHAPTER-08-MERCY-KINDNESS-CARE-FOR-CREATION.md) | [Answer key](./chapters/answer-keys/CHAPTER-08-ANSWER-KEY.md) | [Sources](./reviews/CHAPTER-08-SOURCE-REGISTER.md) | [SVG](./assets/YE05-CH08-MERCY-CARE-CREATION.svg) |
+| 09 | [Chapter 9](./chapters/CHAPTER-09-JUSTICE-EQUALITY-AND-RIGHTS.md) | [Answer key](./chapters/answer-keys/CHAPTER-09-ANSWER-KEY.md) | [Sources](./reviews/CHAPTER-09-SOURCE-REGISTER.md) | [SVG](./assets/YE05-CH09-JUSTICE-EQUALITY-RIGHTS.svg) |
+| 10 | [Chapter 10](./chapters/CHAPTER-10-PATIENCE-GRATITUDE-HUMILITY.md) | [Answer key](./chapters/answer-keys/CHAPTER-10-ANSWER-KEY.md) | [Sources](./reviews/CHAPTER-10-SOURCE-REGISTER.md) | [SVG](./assets/YE05-CH10-PATIENCE-GRATITUDE-HUMILITY.svg) |
+| 11 | [Chapter 11](./chapters/CHAPTER-11-ANGER-FORGIVENESS-AND-REPAIR.md) | [Answer key](./chapters/answer-keys/CHAPTER-11-ANSWER-KEY.md) | [Sources](./reviews/CHAPTER-11-SOURCE-REGISTER.md) | [SVG](./assets/YE05-CH11-ANGER-FORGIVENESS-REPAIR.svg) |
+| 12 | [Chapter 12](./chapters/CHAPTER-12-DAILY-MANNERS-ONLINE-ETHICS-PRACTICAL-PLAN.md) | [Answer key](./chapters/answer-keys/CHAPTER-12-ANSWER-KEY.md) | [Sources](./reviews/CHAPTER-12-SOURCE-REGISTER.md) | [SVG](./assets/YE05-CH12-DAILY-MANNERS-ONLINE-ETHICS-PLAN.svg) |
 
 ## Editorial rules
 
@@ -79,8 +55,9 @@ YE-05 کا الگ child-level workspace قائم کیا گیا ہے۔ اس کت�
 - Respect does not mean obeying an unsafe instruction, accepting abuse, or keeping harmful secrets. Children should be encouraged to tell a trusted and safe adult when worried or harmed.
 - Avoid duplicating YE-03 Seerah, YE-04 Aqeedah, YE-06 detailed worship practice, YE-07 family education and YE-08 community service.
 - Every chapter must have a separate teacher-facing answer key and a source note.
+- Embed each learner-facing SVG with descriptive alt text and a relative path so GitHub can render it and the future Vercel importer can resolve it. The website renderer must preserve relative asset paths or copy assets to a corresponding public location.
 - Do not mark the book publication-ready until source collation, qualified scholarly review, Urdu proofreading, child-suitability, safeguarding and assessment checks are complete.
 
-## Next production sequence
+## Editorial next steps
 
-Continue Chapter 11 — غصہ، معافی اور غلطی کی اصلاح — with its complete Urdu lesson, separate answer key, preliminary source register and original non-depictive visual.
+The first-draft chapter sequence is complete. The next phase is a consolidated review: printed-source collation, qualified scholarly review, Urdu line-edit, age-suitability and safeguarding review, assessment alignment, SVG/browser/RTL/mobile/print QA, and verification of the Vercel importer’s relative asset handling.
