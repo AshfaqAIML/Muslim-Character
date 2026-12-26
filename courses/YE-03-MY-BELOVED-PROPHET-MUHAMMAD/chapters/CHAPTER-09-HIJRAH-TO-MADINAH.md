@@ -18,10 +18,6 @@
 
 ## بصری حوالہ — ہجرت کا راستہ اور غارِ ثور
 
-![مکہ سے مدینہ تک ہجرت کے راستے کا تاریخی نقشہ](https://upload.wikimedia.org/wikipedia/commons/a/ac/Map_of_the_Hijrah_route_from_Mecca_to_Medina.svg)
-
-*نقشہ: Wikimedia Commons کا روایتی/تقریبی راستہ دکھانے والا خاکہ۔ اسے قطعی یا پیمائشی راستہ نہ سمجھیں۔*
-
 ![ہجرت کے راستے کی سمتیں سمجھانے والا سادہ خاکہ](../assets/CHAPTER-09-HIJRAH-ROUTE-SCHEMATIC.svg)
 
 *یہ ہماری تیار کردہ غیر پیمائشی تعلیمی تصویر ہے؛ اصل سفر کے ہر موڑ کی تاریخی تعیین نہیں۔*
