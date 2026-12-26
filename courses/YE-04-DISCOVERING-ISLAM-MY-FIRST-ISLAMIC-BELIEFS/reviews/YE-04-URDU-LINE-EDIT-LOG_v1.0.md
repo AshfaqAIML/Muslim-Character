@@ -5,7 +5,7 @@
 **Primary language:** Urdu  
 **Log version:** 1.0  
 **Last updated:** 26 December 2026  
-**Status:** PASS 1 IN PROGRESS — CHAPTERS 1–11 / 12 LINE-EDITED
+**Status:** PASS 1 COMPLETE — CHAPTERS 1–12 / 12 LINE-EDITED
 
 ## Purpose and limits
 
@@ -28,9 +28,9 @@ A completed line-edit pass is not printed-source collation, Hadith authenticatio
 | 09 — جنت، جہنم اور اللہ تعالیٰ کا انصاف | Complete — 26 December 2026 | Rechecked against the separate answer key and non-depictive SVG | PASS 1 COMPLETE |
 | 10 — تقدیر پر ایمان اور ہماری کوشش | Complete — 26 December 2026 | Rechecked against the separate answer key and non-depictive SVG | PASS 1 COMPLETE |
 | 11 — اسلام کے پانچ ستون | Complete — 26 December 2026 | Rechecked against the separate answer key and non-depictive SVG | PASS 1 COMPLETE |
-| 12 | Not started | Pending | OPEN |
+| 12 — ایمان کے چھ بنیادی عقائد — دہرائی اور میرا تعلیمی منصوبہ | Complete — 26 December 2026 | Rechecked against the separate answer key and embedded non-depictive SVG | PASS 1 COMPLETE |
 
-**Progress:** 11 / 12 chapters line-edited in pass 1 (91.7%).
+**Progress:** 12 / 12 chapters line-edited in pass 1 (100%).
 
 ## Chapter 1 — detailed edit record
 
@@ -347,6 +347,34 @@ These online pages are locator aids for this editorial pass. They do not close t
 
 These online pages are locator aids for this editorial pass. They do not close the printed-edition register or independently constitute scholarly approval.
 
+## Chapter 12 — ایمان کے چھ بنیادی عقائد — دہرائی اور میرا تعلیمی منصوبہ
+
+**Manuscript:** `chapters/CHAPTER-12-IMAN-REVISION-LEARNING-PLAN.md`  
+**Separate key:** `chapters/answer-keys/CHAPTER-12-ANSWER-KEY.md`  
+**Visual:** `assets/YE04-CH12-IMAN-REVISION-AND-FIVE-PILLARS.svg`
+
+### Changes made
+
+1. Refined the concluding review so the complete six-article list is clearly anchored in the Hadith of Jibril, Sahih Muslim 8a; Qur'an 2:285 and 4:136 remain supporting reminders, not substitute complete lists.
+2. Made the Islam/Iman/Ihsan comparison more precise: the learner-facing Islam summary now recalls the five acts listed in the Hadith of Jibril, while Ihsan remains a separate question and answer.
+3. Explicitly stated that Ihsan is not a seventh article of Iman; it is treated separately in the Hadith of Jibril.
+4. Preserved the distinction between the six articles of Iman and the five pillars of Islam and rechecked all list items against the Chapter 11 lesson.
+5. Rechecked the meaning of Ihsan against both parts of the Hadith: worship Allah as though seeing Him, while knowing that Allah sees the worshipper.
+6. Added the original Chapter 12 revision SVG as an embedded relative Markdown image, with descriptive Urdu alt text for GitHub and the future website importer.
+7. Rechecked all 16 assessment questions, the 20-mark scheme, reflective question, learner self-check and separate answer key; retained the rule that marks never measure faith, sincerity or standing before Allah.
+8. Added teacher guidance that the five-pillar memorisation order differs between Sahih Muslim 8a and Sahih al-Bukhari 8; the chapter's list follows Muslim 8a and is not presented as a universal verbatim order.
+9. Shortened the learner source-caution note to remain below the reader's 1,000-character citation limit.
+10. Kept Qur'anic and Hadith Urdu explanations labelled as child-friendly meanings rather than literal Kanz-ul-Iman or printed Hadith-translation quotations.
+
+### Online locators consulted (navigation only)
+
+- Sahih Muslim 8a — https://sunnah.com/muslim:8a
+- Sahih al-Bukhari 8 — https://sunnah.com/bukhari:8
+- Qur'an 2:285 — https://quran.com/2/285
+- Qur'an 4:136 — https://quran.com/4/136
+
+These online pages are locator aids for this editorial pass. They do not close the printed-edition register or independently constitute scholarly approval.
+
 ## Open review gates
 
 - [ ] Identify and lock the actual Arabic Mushaf edition; inspect its title/imprint and cited ayah pages.
@@ -359,4 +387,4 @@ These online pages are locator aids for this editorial pass. They do not close t
 
 ## Next sequence
 
-Continue the same pass with Chapter 7, then proceed in syllabus order through Chapter 12. Keep every chapter labelled as a first editorial draft until the complete review and approval evidence is recorded.
+The detailed Urdu line-edit pass 1 is complete for Chapters 1–12. The next stage is a full cross-chapter consistency review, printed-source collation, qualified scholarly review, independent Urdu proofreading, child-suitability and safeguarding review, followed by an assessment pilot. Keep every chapter labelled as a first editorial draft until all separate review and approval evidence is recorded.
