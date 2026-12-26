@@ -5,13 +5,13 @@
 **Placement:** Year One · Term Four  
 **Proposed parent-course alignment:** B01 — Akhlaq and B02 — Adab (child-level pathway edition)  
 **Primary language:** Urdu  
-**Current stage:** 6 / 12 chapter first drafts created
+**Current stage:** 7 / 12 chapter first drafts created
 
 ## موجودہ حیثیت
 
 YE-05 کا الگ child-level workspace قائم کیا گیا ہے۔ اس کتاب کا مقصد بچوں کو اچھے اخلاق، روزمرہ آداب، احترام، سچائی، امانت داری، انصاف، رحم اور ذمہ دارانہ رویے کی بنیادی تعلیم دینا ہے۔
 
-باب اوّل سے باب ششم تک کے اداریاتی مسودے، الگ استاد کی جوابی کلیدیں اور اصل غیر تصویری SVG خاکے شامل ہیں۔ باب ششم کا ابتدائی ماخذی رجسٹر بھی شامل ہے۔ بارہ ابواب کا ابتدائی نصاب درج ہے؛ باقی چھ ابواب تیار ہونا ہیں۔
+باب اوّل سے باب ہفتم تک کے اداریاتی مسودے، الگ استاد کی جوابی کلیدیں اور اصل غیر تصویری SVG خاکے شامل ہیں۔ باب ششم اور ہفتم کے ابتدائی ماخذی رجسٹر بھی شامل ہیں۔ بارہ ابواب کا ابتدائی نصاب درج ہے؛ باقی پانچ ابواب تیار ہونا ہیں۔
 
 یہ کتاب ابتدائی مسودہ ہے؛ اسے اہلِ علم یا ماہرینِ تعلیم سے منظور شدہ یا اشاعت کے لیے تیار قرار نہیں دیا گیا۔
 
@@ -44,6 +44,10 @@ YE-05 کا الگ child-level workspace قائم کیا گیا ہے۔ اس کت�
 - [Chapter 6 answer key](./chapters/answer-keys/CHAPTER-06-ANSWER-KEY.md)
 - [Chapter 6 preliminary source register](./reviews/CHAPTER-06-SOURCE-REGISTER.md)
 - [Chapter 6 visual — Greetings, Speech and Guarding the Tongue](./assets/YE05-CH06-GREETING-SPEECH-GUARDING-TONGUE.svg)
+- [Chapter 7 — دوست، پڑوسی، مہمان اور ملاقات کے آداب](./chapters/CHAPTER-07-FRIENDS-NEIGHBOURS-GUESTS-VISITING-MANNERS.md)
+- [Chapter 7 answer key](./chapters/answer-keys/CHAPTER-07-ANSWER-KEY.md)
+- [Chapter 7 preliminary source register](./reviews/CHAPTER-07-SOURCE-REGISTER.md)
+- [Chapter 7 visual — Friends, Neighbours, Guests and Visiting](./assets/YE05-CH07-FRIENDS-NEIGHBOURS-GUESTS-VISITING.svg)
 - [Visual assets and credits](./assets/README.md)
 
 ## Editorial rules
@@ -61,4 +65,4 @@ YE-05 کا الگ child-level workspace قائم کیا گیا ہے۔ اس کت�
 
 ## Next production sequence
 
-Continue Chapter 7 — دوست، پڑوسی، مہمان اور ملاقات کے آداب — with its complete Urdu lesson, separate answer key, preliminary source register and original non-depictive visual.
+Continue Chapter 8 — رحم، مہربانی اور مخلوق کا خیال — with its complete Urdu lesson, separate answer key, preliminary source register and original non-depictive visual.
