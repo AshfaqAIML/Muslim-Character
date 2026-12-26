@@ -3,7 +3,7 @@
 **Book:** *The Good Muslim: Manners and Beautiful Character*  
 **Urdu working title:** اچھا مسلمان: اخلاق اور بہترین آداب  
 **Pathway:** Young Explorers · Ages 7–10  
-**Status:** 7 / 12 first editorial drafts
+**Status:** 8 / 12 first editorial drafts
 
 | Chapter | Title | Manuscript | Answer key | Status |
 |---:|---|---|---|---|
@@ -14,7 +14,7 @@
 | 05 | استاد، علم اور اسکول کے آداب | [Chapter 5](./CHAPTER-05-TEACHERS-KNOWLEDGE-SCHOOL-MANNERS.md) | [Answer key](./answer-keys/CHAPTER-05-ANSWER-KEY.md) | First editorial draft |
 | 06 | گفتگو، سلام اور زبان کی حفاظت | [Chapter 6](./CHAPTER-06-GREETING-SPEECH-AND-GUARDING-THE-TONGUE.md) | [Answer key](./answer-keys/CHAPTER-06-ANSWER-KEY.md) | First editorial draft; source register and original SVG added |
 | 07 | دوست، پڑوسی، مہمان اور ملاقات کے آداب | [Chapter 7](./CHAPTER-07-FRIENDS-NEIGHBOURS-GUESTS-VISITING-MANNERS.md) | [Answer key](./answer-keys/CHAPTER-07-ANSWER-KEY.md) | First editorial draft; source register and original SVG added |
-| 08 | رحم، مہربانی اور مخلوق کا خیال | Planned | Planned | Not started |
+| 08 | رحم، مہربانی اور مخلوق کا خیال | [Chapter 8](./CHAPTER-08-MERCY-KINDNESS-CARE-FOR-CREATION.md) | [Answer key](./answer-keys/CHAPTER-08-ANSWER-KEY.md) | First editorial draft; source register and original SVG added |
 | 09 | انصاف، برابری اور دوسروں کے حقوق | Planned | Planned | Not started |
 | 10 | صبر، شکر اور عاجزی | Planned | Planned | Not started |
 | 11 | غصہ، معافی اور غلطی کی اصلاح | Planned | Planned | Not started |
