@@ -61,11 +61,12 @@ These are age-specific books mapped to parent courses; they are not extra perman
 | YE-03 | My Beloved Prophet Muhammad ﷺ | Year One · Term Three | 12/12 chapter drafts and answer keys; detailed proofread resumed, 6/12 complete |
 | YE-04 | Discovering Islam: My First Islamic Beliefs | Year One · Term Four | 12/12 first-draft chapters, answer keys and original SVGs; review pending |
 | YE-05 | The Good Muslim: Manners and Beautiful Character | Year One · Term Four | 5/12 first-draft chapters, 5/12 answer keys and five original SVGs; active production |
-| YE-02, YE-06–08 | Other Young Explorers titles | As listed in pathway plan | Planned / no workspace in this snapshot |
+| YE-02 | The Beautiful Stories of the Prophets | Year One · Term Two | 1/12 learner draft, 1 separate answer key, 1 preliminary source register and 2 SVGs; Chapters 02–12 planned; D-05 and review gates open |
+| YE-06–08 | Other Young Explorers titles | As listed in pathway plan | Planned / no workspace in this snapshot |
 
 ## Current production
 
-[Open the live course status dashboard](../progress-status/09-progress-tracking/course-status.md) for the chapter-by-chapter inventory of YE-01, A02, YE-03, YE-04 and YE-05, including separate answer-key links and the remaining review gates.
+[Open the live course status dashboard](../progress-status/09-progress-tracking/course-status.md) for the chapter-by-chapter inventory of YE-01, YE-02, A02, YE-03, YE-04 and YE-05, including separate answer-key links and the remaining review gates.
 
 ## Content-status definitions
 
