@@ -22,11 +22,11 @@ This folder contains original, repository-hosted SVG teaching diagrams created f
 
 The twelve chapter SVG diagrams listed above are original project assets and may be adapted within this project. They are educational symbols, not historical reconstructions.
 
-## External photographic and map references embedded in the chapter manuscripts
+## External photographic and source-reference resources
 
 | Asset | Author / source | Licence | Used in |
 |---|---|---|---|
-| [Map of the Hijrah route from Mecca to Medina.svg](https://commons.wikimedia.org/wiki/File:Map_of_the_Hijrah_route_from_Mecca_to_Medina.svg) | SPQR10; map metadata cites SRTM elevation data, public geographic datasets and traditional historical sources | CC0 1.0 | Chapter 9 |
+| [Map of the Hijrah route from Mecca to Medina.svg](https://commons.wikimedia.org/wiki/File:Map_of_the_Hijrah_route_from_Mecca_to_Medina.svg) | SPQR10; map metadata cites SRTM elevation data, public geographic datasets and traditional historical sources | CC0 1.0 | Chapter 9 source reference (not embedded; the chapter displays the repository-hosted schematic) |
 | [Jabl e Thawr.jpg](https://commons.wikimedia.org/wiki/File:Jabl_e_Thawr.jpg) | King Eliot | CC BY-SA 4.0 | Chapter 9 |
 | [Exterior of Masjid al-Nabawi in 2024.jpg](https://commons.wikimedia.org/wiki/File:Exterior_of_Masjid_al-Nabawi_in_2024.jpg) | Bjelica | CC0 1.0 | Chapters 10 and 11 |
 | [Quba Masjid.jpg](https://commons.wikimedia.org/wiki/File:Quba_Masjid.jpg) | MrSalmon2 | CC BY-SA 4.0 | Chapter 10 |
@@ -38,9 +38,19 @@ The twelve chapter SVG diagrams listed above are original project assets and may
 ### Important historical and visual notes
 
 - Photographs of Masjid an-Nabawi and Masjid Quba show their present-day buildings and surroundings. They are not images of the original seventh-century structures.
-- The Hijrah route map is explicitly approximate/traditional. It must not be presented as a surveyed, turn-by-turn reconstruction of the exact historic journey.
+- The Wikimedia Hijrah route map listed above is retained as a source reference, not embedded in Chapter 9. The chapter displays the repository-hosted SVG schematic instead; that schematic is also explicitly non-scale and must not be presented as a surveyed, turn-by-turn reconstruction of the exact historic journey.
 - The Cave of Thawr photograph shows the present-day mountain/cave site, not the Prophet ﷺ or his companions.
 - The Kaaba and Al-Aqsa photographs show present-day sacred sites, not a visual reconstruction of the Night Journey.
 - The Jabal-e-Rehmat photograph shows the present-day hill in Arafat. Sahih Muslim 1218a mentions the sermon at Arafat; the photo does not establish the exact historical speaking point.
 - No image in this folder or the linked visual references depicts the Prophet Muhammad ﷺ or any other Prophet.
 - The actual external photos remain hosted by Wikimedia Commons. The chapter manuscripts link directly to those originals and provide this credit register so that attribution and licensing are not lost.
+
+
+## Markdown image and future website-import contract
+
+- Each chapter embeds its original course SVG using ordinary Markdown image syntax and a path relative to the chapter file, for example: `![متبادل متن](../assets/CHAPTER-07-MIGRATION-TO-ABYSSINIA-SCHEMATIC.svg)`.
+- Keep the SVG file in the repository and keep the Markdown image reference. GitHub can resolve this relative path from the chapter location.
+- A future Vercel importer must resolve each relative image path against the directory containing its source Markdown file **before** moving or transforming that content. It should then copy or publish the asset and render the resolved URL.
+- Preserve the alt text and the explanatory caption that follows each image. Do not strip SVG image references during Markdown sanitisation.
+- Prefer loading repository SVGs as image assets (for example, an image element with an SVG source) rather than injecting untrusted raw SVG markup into the page.
+- External Wikimedia photographs remain external references and still require network access and the appropriate remote-image handling in the website. Their provenance and licence details are listed above.
