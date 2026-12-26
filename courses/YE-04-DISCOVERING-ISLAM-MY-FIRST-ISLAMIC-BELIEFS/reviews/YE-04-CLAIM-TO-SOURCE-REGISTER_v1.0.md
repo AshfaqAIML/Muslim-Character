@@ -172,8 +172,8 @@ The descriptions below are short identifiers of what each chapter currently clai
 | Inventory item | Count / result |
 |---|---:|
 | Chapter reference entries inventoried | 71 |
-| Qur'anic reference entries | 47 |
-| Hadith/report entries | 22 |
+| Qur'anic reference entries | 49 |
+| Hadith/report entries | 20 |
 | Internal course-reference entries | 2 |
 | Rows with online locators recorded | 69 external rows |
 | Rows with primary print source not identified | 1 — YE04-C06-009 |
