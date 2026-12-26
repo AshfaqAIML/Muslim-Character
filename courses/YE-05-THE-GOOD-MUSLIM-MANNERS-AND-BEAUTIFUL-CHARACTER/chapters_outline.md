@@ -1,3 +1,9 @@
+# YE-05 — Chapter 07 production record — 26 December 2026
+
+Chapter 07 — **دوست، پڑوسی، مہمان اور ملاقات کے آداب** — now has an Urdu-first learner manuscript, separate teacher answer key, preliminary source register and an original non-depictive SVG visual. The learner Markdown embeds the SVG by a chapter-relative path. The lesson covers fair friendship and boundaries, neighbourly kindness, host and guest conduct, permission before entering another household, household privacy and child-safety guidance. Online Quran.com locators were checked for An-Nisa 4:36 and An-Nur 24:27–28; Sunnah.com was checked for Sahih al-Bukhari 6018. Bukhari 6018 is reused for its neighbour and guest clauses after Chapter 06 introduced the same report for good speech; it is not counted as a separate report. All source claims remain UNVERIFIED pending printed-source collation, full Hadith review and qualified scholarly review. The SVG is committed and linked; independent browser/RTL/mobile/print/accessibility QA and the Vercel importer test remain pending.
+
+**Current production count:** 7/12 learner manuscripts, 7/12 separate answer keys, 7 original SVGs; Chapters 06 and 07 have preliminary source registers. **Next:** Chapter 08 — رحم، مہربانی اور مخلوق کا خیال. Printed-source collation, qualified scholarly review, Urdu proofreading, child-suitability, safeguarding, assessment and reader integration remain OPEN.
+
 ## Chapter 06 production record — 26 December 2026
 
 Chapter 06 — **گفتگو، سلام اور زبان کی حفاظت** — now has a complete Urdu-first learner manuscript, separate teacher answer key, preliminary claim-to-source register and an original non-depictive SVG visual. The manuscript embeds the SVG using a relative Markdown path. The lesson covers salam and returning greetings, speaking thoughtfully, listening, avoiding ridicule/offensive nicknames, rumours and backbiting, respectful disagreement, and the distinction between gossip and reporting danger to a safe adult. Online Quran.com locators were checked for An-Nisa 4:86, Al-Isra 17:53 and Al-Hujurat 49:11–12. The hadith locators are Sahih al-Bukhari 6018 and Sahih Muslim 47a; these are parallel collection locations for closely related wording, not two separate incidents. All references remain UNVERIFIED pending printed-source collation, full hadith review and qualified scholarly review. No publication readiness is claimed.
@@ -631,61 +637,93 @@ No separate planning-level key-question list is recorded for this chapter in the
 
 - Working chapter number: 7 (the sequence is the book specification's editorial proposal, not curriculum-owner approved).
 - Working chapter title: "دوست، پڑوسی، مہمان اور ملاقات کے آداب" (verbatim from the specification's proposed chapter table).
-- Current draft: none yet (planned; see the status line below).
-- Separate answer key: none yet (produced with the manuscript).
+- Learner manuscript: `chapters/CHAPTER-07-FRIENDS-NEIGHBOURS-GUESTS-VISITING-MANNERS.md`.
+- Separate answer key: `chapters/answer-keys/CHAPTER-07-ANSWER-KEY.md`.
+- Preliminary source register: `reviews/CHAPTER-07-SOURCE-REGISTER.md`.
+- Original visual: `assets/YE05-CH07-FRIENDS-NEIGHBOURS-GUESTS-VISITING.svg`.
 - Edition assignment: single-book edition — *The Good Muslim: Manners and Beautiful Character (Urdu working title: اچھا مسلمان: اخلاق اور بہترین آداب)*.
 - Target learner: 7–10 years.
-- Current chapter status: Planned — no manuscript yet (see the proposed chapter sequence in the book specification).
+- Current chapter status: First Urdu-first editorial draft, separate answer key, preliminary source register and original SVG created; all remain subject to source, educational, language, safeguarding and scholarly review.
 
 **Educational purpose**
 
-Friendship, visiting, hospitality and neighbourly conduct. (verbatim from the specification's proposed chapter table).
-Follows Chapter 6 ("گفتگو، سلام اور زبان کی حفاظت"); prepares the ground for Chapter 8 ("رحم، مہربانی اور مخلوق کا خیال").
-Why it belongs here: the chapter carries the book's purpose at its own level within the parent discipline (B01 — Akhlaq; B02 — Adab (child-level pathway edition; the completion record requires the final parent-course crosswalk to be confirmed)).
+Friendship, visiting, hospitality and neighbourly conduct (verbatim from the specification's proposed chapter table). Follows Chapter 6 ("گفتگو، سلام اور زبان کی حفاظت"); prepares the ground for Chapter 8 ("رحم، مہربانی اور مخلوق کا خیال"). Preserve the boundary with Chapter 4 (parents and family respect), Chapter 6 (speech and greeting), and Chapter 12 (detailed online manners).
 
-**Learning objectives**
+**Learning objectives (as implemented in the current draft)**
 
-No learning objectives are recorded yet for this chapter in the workspace sources; the specification's standard chapter structure requires them when the chapter is drafted. None may be invented here.
+- اچھی دوستی کی چند نشانیاں بیان کر سکیں گے۔
+- دوستوں کے ساتھ انصاف، تعاون اور مناسب حدود کی مثالیں دے سکیں گے۔
+- پڑوسیوں کے ساتھ بھلائی کی اہمیت سمجھ سکیں گے۔
+- میزبان اور مہمان کے اچھے آداب پہچان سکیں گے۔
+- کسی کے گھر داخل ہونے سے پہلے اجازت لینے اور نجی جگہ کا احترام کرنے کی وجہ سمجھ سکیں گے۔
+- ملاقات کے دوران اپنی حفاظت اور مناسب حدود کا خیال رکھنے کے بنیادی طریقے بیان کر سکیں گے۔
 
-**Content structure**
+**Content structure (as implemented in the current draft)**
 
-No chapter content structure exists yet for this chapter; it must be developed under the specification's standard chapter structure when the chapter is drafted. Nothing may be invented here.
+- اچھے تعلقات کی بنیاد
+- دوست — ساتھ بھی، انصاف بھی
+- کھیل میں انصاف
+- دوست کی بات اور حفاظت
+- پڑوسی — قریب رہنے والوں کے حقوق
+- پڑوسی کے ساتھ بھلائی کی مثالیں
+- مہمان — عزت اور آسانی
+- میزبان کے آداب
+- مہمان کے آداب
+- کسی کے گھر جانا — اجازت اور نجی جگہ کا احترام
+- گھر جاتے وقت یاد رکھو
+- مہمان نوازی کے بارے میں رسول اللہ ﷺ کی تعلیم
+- ہماری حفاظت اور مناسب حدود
+- بصری خاکہ — چار تعلق، چار آداب
+- اپنی سمجھ جانچیں
+- سرگرمی — اچھا تعلق کیسے بنے؟
+- چھوٹا سا عملی قدم
+- اہم الفاظ
+- اس باب کا خلاصہ
+- حوالہ جات اور مزید مطالعہ
 
-**Key questions**
+**Key questions (as implemented in the learner manuscript)**
 
-No separate planning-level key-question list is recorded for this chapter in the workspace sources. The current draft's own comprehension questions (with the separate teacher answer key) govern assessment; new key questions may be developed only when the chapter is formally commissioned or reviewed — they may not be invented here.
+- اچھے دوست کی کون سی نشانیاں ہیں؟
+- سورۃ النساء 4:36 پڑوسیوں کے بارے میں کیا رہنمائی دیتی ہے؟
+- مہمان اور میزبان کے آداب میں کیا فرق ہے؟
+- کسی کے گھر میں داخل ہونے سے پہلے اجازت کیوں ضروری ہے؟
+- اجازت نہ ملے یا واپس جانے کو کہا جائے تو کیا کرنا چاہیے؟
+- غیر محفوظ یا پریشان کن صورتِ حال میں بچہ کس سے مدد لے؟
 
 **Evidence and sources**
 
-- Qur'anic anchors (course-level leads, not verified chapter citations): Primary Qur'anic references expected across the book (specification): Qur'an 16:90; 17:23–24; 24:27–28; 31:18–19; 33:21; 49:11–13; 68:4. Individual reports must be checked separately for wording, reference, context and grading where relevant.
-- Hadith source areas (course-level leads): Hadith selection will draw from established collections such as Sahih al-Bukhari, Sahih Muslim, Riyad al-Salihin and Al-Adab al-Mufrad (specification); individual reports must be checked separately for wording, reference, context and grading where relevant.
-- Classical and academic leads: The initial course mapping draws on the Master Curriculum Catalogue's B01 and B02 outlines; no book-level scholar list is defined for this child edition. The child edition must not present itself as a completed or approved adult Akhlaq or Adab textbook.
-- These are **source leads, not verified citations**. Before any quotation: select the exact passage, verify against the chosen printed Mushaf and Urdu translation (for the Qur'an), record collection, book/chapter, number, wording and grading (for Hadith), and register the item with an honest evidence-status label. No quotation, hadith number, grading, edition or page reference may be supplied from memory or invented.
+- Qur'an 4:36 — kindness to near and distant neighbours and others.
+- Qur'an 24:27–28 — permission and greeting before entering another household; returning when asked.
+- Sahih al-Bukhari 6018 — neighbour and guest conduct. This is a deliberate cross-reference to the same report introduced in Chapter 6, not a second report or separate incident.
+- The preliminary source register records online locators and all evidence states. It does not claim print collation, full hadith review, grading confirmation or scholarly verification.
+- Practical examples and child-safeguarding advice are editorial/educational applications, not presented as literal verse or hadith wording.
 
 **Teaching method**
 
-- Teach through the current draft's own sequence: introduce the question, define terms in simple Urdu, explain with the recorded evidence and context, apply through everyday examples, clarify misunderstandings, summarise and assess.
-- Examples must suit the target learner (7–10 years); use realistic home, school and community scenarios and label any fictional scenario as a composite teaching example.
-- The chapter's own activity (in the draft) is the applied activity; where it involves personal reflection it remains optional and private.
-- Reflection prompts must invite thought, never shame.
+- Explain friendship through fairness, cooperation and safe boundaries.
+- Use simple, fictional home, school and neighbourhood situations; do not ask children to reveal private family experiences.
+- Teach neighbourliness without encouraging unsolicited entry, intrusion or gossip.
+- Teach both host and guest responsibilities without demanding expensive food, gifts or physical affection.
+- Distinguish religious evidence from child-friendly explanatory meanings and safeguarding advice.
+- Provide oral, visual, written and accessible response options.
 
 **Assessment**
 
-- Knowledge, understanding and application questions come from the current draft's own comprehension questions and the separate teacher answer key; acceptable alternatives are recorded there.
-- One optional reflection prompt connecting the chapter to the learner's life (private; never graded for sincerity).
-- Weightings follow the Master Curriculum Catalogue Part XII recommended model, adjusted for the learner's age by the educational reviewer; do not invent new weightings. A learner's sincerity or spiritual worth is never assessed numerically.
+The separate answer key provides model answers and acceptable alternatives for all comprehension questions and scenarios. Assess knowledge and safe application only. Do not score a child's sincerity, piety, personal relationships, private reflection or willingness to disclose.
 
 **Visual resources**
 
-- No visual exists yet for this chapter. Original non-depictive visuals remain to be commissioned per the standard (non-depictive of Allah, the Prophets, angels or the unseen; original or properly licensed; accessibility-checked with Urdu labels and alt-text).
+- Original visual: `assets/YE05-CH07-FRIENDS-NEIGHBOURS-GUESTS-VISITING.svg`; embedded in the learner Markdown with `../assets/YE05-CH07-FRIENDS-NEIGHBOURS-GUESTS-VISITING.svg`.
+- The SVG has a title and description and does not depict Prophets, angels or unseen beings. Independent browser, Urdu/RTL, mobile, print and accessibility review remains pending.
 
 **Chapter production requirements**
 
-- Urdu-first chapter manuscript (Arabic only for verified revealed texts, with the Urdu translation underneath; English sparingly and explained at first use).
-- Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
-- Chapter references registered with honest evidence-status labels (`UNVERIFIED` until checked); printed-source collation before any quotation.
-- Cross-references to preserve: parent-course alignment (B01 — Akhlaq; B02 — Adab (child-level pathway edition; the completion record requires the final parent-course crosswalk to be confirmed)); Young Explorers neighbours per the specification's relationship table.
-- Current production state: Planned — no manuscript yet (see the proposed chapter sequence in the book specification).
+- Urdu-first manuscript with Arabic only for selected source excerpts and child-friendly Urdu explanations underneath.
+- Separate teacher answer key and preliminary claim-to-source register.
+- Original non-depictive SVG embedded via a relative Markdown path.
+- Keep all source claims UNVERIFIED until printed-source collation and qualified review are evidenced.
+- Preserve safeguarding: respect does not mean unsafe obedience, forced physical contact or keeping harmful secrets; children may report danger to a safe adult.
+- Current production state: first editorial draft and working files created; all review gates remain open.
 
 ---
 
