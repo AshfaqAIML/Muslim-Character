@@ -19,14 +19,15 @@ export function PageHeader({ eyebrow, title, lede, children, className }: PageHe
   return (
     <header
       className={cn(
-        "border-b border-border bg-background",
+        "hero-atmosphere border-b border-border bg-background",
         className,
       )}
     >
       <div className="mx-auto w-full max-w-(--container-content) px-4 py-12 sm:px-6 md:py-16">
         <div className="flex max-w-3xl flex-col gap-4">
           {eyebrow ? (
-            <p className="text-xs font-semibold uppercase tracking-[0.18em] text-primary">
+            <p className="flex items-center gap-2.5 text-xs font-semibold uppercase tracking-[0.18em] text-primary">
+              <span aria-hidden="true" className="h-px w-6 shrink-0 bg-gold-500/80" />
               {eyebrow}
             </p>
           ) : null}

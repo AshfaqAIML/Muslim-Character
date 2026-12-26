@@ -43,7 +43,7 @@
 
   /* ---- Typography -------------------------------------------------------- */
   /* Urdu first: Nastaliq for Urdu; Amiri (naskh) for Arabic original texts;
-     Geist for Latin UI; Source Serif 4 for Latin display/editorial headings. */
+     Geist for Latin UI; Source Serif 4 for Latin display/editorial heading. */
   --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
   --font-serif: var(--font-source-serif), georgia, "Times New Roman", serif;
   --font-mono: var(--font-geist-mono), ui-monospace, sfmono-regular, monospace;
@@ -268,5 +268,115 @@
       animation-iteration-count: 1 !important;
       transition-duration: 0.01ms !important;
     }
+  }
+}
+
+/* ==========================================================================
+   Final UI/UX pass — "the manuscript standard" (2026-12-26)
+   Atmosphere, motion and polish layered on the Phase 4 token system. Every
+   addition is progressive: unsupported engines, reduced-motion users and
+   print simply get the fully rendered page.
+   ========================================================================== */
+@layer base {
+  /* Editorial wrapping: balanced display headings, rag-improved paragraphs */
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  /* Refined, brand-tinted scrollbar (WebKit) */
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    border: 2px solid transparent;
+    border-radius: 999px;
+    background-color: var(--color-brand-300);
+    background-clip: content-box;
+  }
+
+  .dark ::-webkit-scrollbar-thumb {
+    background-color: var(--color-brand-700);
+  }
+}
+
+@layer components {
+  /*
+   * Hero / page-header atmosphere: emerald depth at the top-left, a
+   * restrained brass glow at the right — both under ~14% opacity so the
+   * ivory paper keeps its verified contrast.
+   */
+  .hero-atmosphere {
+    position: relative;
+    isolation: isolate;
+  }
+
+  .hero-atmosphere::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background:
+      radial-gradient(55% 60% at 12% 0%, rgb(81 132 113 / 0.12), transparent 70%),
+      radial-gradient(38% 42% at 88% 12%, rgb(176 138 62 / 0.12), transparent 72%);
+  }
+
+  .dark .hero-atmosphere::before {
+    background:
+      radial-gradient(55% 60% at 12% 0%, rgb(85 151 122 / 0.14), transparent 70%),
+      radial-gradient(38% 42% at 88% 12%, rgb(202 167 87 / 0.1), transparent 72%);
+  }
+
+  /*
+   * Scroll reveal — CSS-only progressive enhancement (view-timeline).
+   * Sections rise gently as they enter the viewport; the animation follows
+   * scroll position, so it never runs ahead of the reader.
+   */
+  @media (prefers-reduced-motion: no-preference) {
+    @supports (animation-timeline: view()) {
+      .reveal {
+        animation: reveal-up both;
+        animation-range: entry 5% entry 40%;
+        animation-timeline: view();
+      }
+    }
+  }
+
+  @media print {
+    .reveal {
+      animation: none !important;
+      opacity: 1 !important;
+      transform: none !important;
+    }
+  }
+
+  /* Long catalogue grids — skip off-screen rendering work */
+  .library-card {
+    content-visibility: auto;
+    contain-intrinsic-size: auto 180px;
+  }
+}
+
+@keyframes reveal-up {
+  from {
+    opacity: 0;
+    transform: translateY(1.25rem);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
   }
 }

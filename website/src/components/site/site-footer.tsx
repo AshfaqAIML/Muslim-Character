@@ -2,6 +2,7 @@ import Link from "next/link";
 import { Mail } from "lucide-react";
 
 import { Logo } from "@/components/site/logo";
+import { PatternLattice } from "@/components/domain/pattern";
 import { siteConfig } from "@/config/site";
 
 export interface FooterLink {
@@ -39,8 +40,15 @@ export function SiteFooter({ schools, pathways }: SiteFooterProps) {
   const year = new Date().getFullYear();
 
   return (
-    <footer className="bg-brand-900 text-brand-100">
-      <div className="mx-auto w-full max-w-(--container-wide) px-4 py-14 sm:px-6 lg:py-16">
+    <footer className="relative overflow-hidden bg-brand-900 text-brand-100">
+      {/* Masked lattice watermark — the manuscript pattern, fading downward */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-x-0 top-0 h-72 text-brand-300/[0.08] [mask-image:linear-gradient(to_bottom,black,transparent)]"
+      >
+        <PatternLattice />
+      </div>
+      <div className="relative mx-auto w-full max-w-(--container-wide) px-4 py-14 sm:px-6 lg:py-16">
         <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1fr]">
           {/* Brand */}
           <div className="flex max-w-sm flex-col gap-4">
@@ -114,7 +122,7 @@ export function SiteFooter({ schools, pathways }: SiteFooterProps) {
       </div>
 
       {/* Bottom bar */}
-      <div className="border-t border-brand-700/60">
+      <div className="relative border-t border-brand-700/60">
         <div className="mx-auto flex w-full max-w-(--container-wide) flex-col gap-4 px-4 py-6 sm:px-6 md:flex-row md:items-center md:justify-between">
           <p className="text-xs text-brand-200">
             © {year} {siteConfig.name}. All rights reserved.

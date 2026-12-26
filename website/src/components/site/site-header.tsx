@@ -21,6 +21,11 @@ export interface SiteHeaderProps {
 export function SiteHeader({ navItems = [], cta = null, className }: SiteHeaderProps) {
   return (
     <header className={cn("sticky top-0 z-40 border-b border-border bg-background", className)}>
+      {/* Gold hairline — the brand thread along the top of every page */}
+      <span
+        aria-hidden="true"
+        className="absolute inset-x-0 top-0 h-px bg-[linear-gradient(to_right,transparent,var(--color-gold-400),transparent)] opacity-80"
+      />
       <div className="mx-auto flex h-16 w-full max-w-(--container-wide) items-center justify-between gap-6 px-4 sm:px-6">
         <Link href="/" aria-label="The Muslim Generation — home" className="shrink-0">
           <Logo />
@@ -33,7 +38,7 @@ export function SiteHeader({ navItems = [], cta = null, className }: SiteHeaderP
                 <li key={item.href}>
                   <Link
                     href={item.href}
-                    className="rounded-md px-3 py-2 text-sm font-medium text-muted-foreground transition-colors hover:bg-muted hover:text-foreground"
+                    className="relative rounded-md px-3 py-2 text-sm font-medium text-muted-foreground transition-colors hover:bg-muted hover:text-foreground after:absolute after:inset-x-3 after:bottom-1 after:h-px after:origin-left after:scale-x-0 after:bg-gold-500 after:content-[''] after:transition-transform after:duration-300 after:ease-out-expo hover:after:scale-x-100"
                   >
                     {item.label}
                   </Link>
