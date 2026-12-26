@@ -1,3 +1,15 @@
+## 26 December 2026 — YE-03 Chapter 07 detailed Urdu proofreading
+
+- Completed the detailed Urdu sentence-level editorial pass for **باب ہفتم — مکہ میں آزمائشیں اور ہجرتِ حبشہ** for Young Explorers learners aged 7–10; retained the twelve-chapter sequence and existing non-depictive migration schematic.
+- Refined the language describing early Muslims' differing social circumstances, family pressure, migration for safety, the ruler's title al-Najashi, and the justice/hospitality theme.
+- Clarified a significant source distinction: Ibn Hisham's account describes Ja'far ibn Abi Talib's recitation as an opening portion of Surah Maryam. The chapter's separate reading range, verses 19:16–36, is now presented as a related study selection, not as the exact complete passage recited in that historical report.
+- Kept Ja'far's speech as a cautious summary, not a verbatim quotation; the Seerah account remains a historical report, not an unspecified Sahih al-Bukhari or Sahih Muslim hadith. No source was promoted to VERIFIED.
+- Updated the separate teacher answer key with the same Surah Maryam distinction and revised safeguarding/teaching guidance. Corrected the Master Seerah/Hadith Source Register's Chapter 07 online-locator count to six.
+- Updated the detailed Urdu proofread log, completion record, course README, chapter index, consolidated outline, course directory, manuscript catalogue, progress dashboard, A07 architecture data, master architecture, outline generator and changelog.
+- YE-03 detailed sentence-level proofreading is now **7/12**; **Chapter 08 — اسراء و معراج اور مدینہ کی طرف دعوت** is next. All twelve chapter manuscripts and separate answer keys remain first editorial drafts.
+- Reader sync workflow [#64](https://github.com/AshfaqAIML/Muslim-Character/actions/runs/51914988319) regenerated the reader seed and passed lint (0 errors, 4 warnings), build, PostgreSQL test migration/seed, TypeScript check and Phase 7 reader verification. YE-03 contains 1,320 matching database/seed blocks, 21 image blocks with alt text/captions and 163 resolving internal links. The run used a CI test database; no production deployment is claimed.
+- Printed-source collation, Arabic/translation comparison, qualified Seerah/Hadith assessment, child pedagogy, safeguarding, accessibility, assessment and publication approval remain OPEN.
+
 ## 26 December 2026 — YE-01 Chapter 04 v0.2 editorial refinement
 
 - Refined **اللہ تعالیٰ ہمارے مالک اور پروردگار ہیں** in place to v0.2; aligned the separate answer key with the learner activities.
