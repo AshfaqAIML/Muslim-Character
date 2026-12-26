@@ -522,7 +522,7 @@ No separate planning-level key-question list is recorded for this chapter in the
 - Separate answer key: `courses/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/edition-drafts/answer-keys/CHAPTER-05-ANSWER-KEY.md`.
 - Edition assignment: single-book edition — *میرا پہلا سفر: اللہ تعالیٰ کی معرفت (My First Journey to Knowing Allah)*.
 - Target learner: 7–10 years.
-- Current chapter status: First editorial draft (in `edition-drafts/`) with separate answer key; first whole-book consistency pass recorded; full proofread, printed-source collation, translation collation, age-suitability review and qualified scholarly review pending.
+- Current chapter status: v0.2 learner manuscript and aligned separate answer key refined on 26 December 2026; two relative-path SVG visuals embedded. Independent proofread, printed-source collation, translation collation, age-suitability, accessibility and qualified scholarly review remain pending.
 
 **Educational purpose**
 
@@ -598,7 +598,7 @@ No separate planning-level key-question list is recorded for this chapter in the
 
 **Visual resources**
 
-- No visual exists yet for this chapter. Original non-depictive visuals remain to be commissioned per the standard (non-depictive of Allah, the Prophets, angels or the unseen; original or properly licensed; accessibility-checked with Urdu labels and alt-text).
+- Two original non-depictive SVG visuals are embedded: `edition-drafts/visuals/CHAPTER-05-SELECTED-NAMES-CONCEPT-MAP.svg` and `edition-drafts/visuals/CHAPTER-05-NAMES-MEANINGS-DUA-AND-ACTION.svg`. Urdu labels and SVG title/description are present; independent RTL, screen-reader and accessibility checks remain pending.
 
 **Chapter production requirements**
 
@@ -606,7 +606,7 @@ No separate planning-level key-question list is recorded for this chapter in the
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter references registered with honest evidence-status labels (`UNVERIFIED` until checked); printed-source collation before any quotation.
 - Cross-references to preserve: parent-course alignment (A01 — Knowing Allah (child edition; the A01 architecture records YE-01 as an existing manuscript edition)); Young Explorers neighbours per the specification's relationship table.
-- Current production state: First editorial draft (in `edition-drafts/`) with separate answer key; first whole-book consistency pass recorded; full proofread, printed-source collation, translation collation, age-suitability review and qualified scholarly review pending.
+- Current production state: v0.2 refinement committed to learner manuscript and separate answer key; two relative-path SVGs embedded. Independent proofread, printed-source collation, translation collation, age-suitability, accessibility and qualified scholarly review remain pending.
 
 ---
 
