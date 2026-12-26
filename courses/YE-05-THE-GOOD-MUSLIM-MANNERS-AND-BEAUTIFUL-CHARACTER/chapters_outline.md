@@ -160,7 +160,7 @@ The working chapter numbering follows the book specification's proposed table; i
 | 08 | رحم، مہربانی اور مخلوق کا خیال | Planned — no manuscript yet (see the proposed chapter sequence in the book specification) |
 | 09 | انصاف، برابری اور دوسروں کے حقوق | Planned — no manuscript yet (see the proposed chapter sequence in the book specification) |
 | 10 | صبر، شکر اور عاجزی | Planned — no manuscript yet (see the proposed chapter sequence in the book specification) |
-| 11 | غصہ، معافی اور غلطی کی اصلاح | Planned — no manuscript yet (see the proposed chapter sequence in the book specification) |
+| 11 | غصہ، معافی اور غلطی کی اصلاح | First editorial draft with separate answer key, preliminary UNVERIFIED source register and original SVG; printed-source collation and review gates remain open |
 | 12 | روزمرہ آداب، آن لائن اخلاق اور میرا عملی منصوبہ | Planned — no manuscript yet (see the proposed chapter sequence in the book specification) |
 
 ## F. Complete chapter-by-chapter outline
