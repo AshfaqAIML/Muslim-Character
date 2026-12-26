@@ -97,7 +97,8 @@
 - [ ] Confirm the final parent-course crosswalk for the child-level B01/B02 edition.
 - [ ] Select and record exact Mushaf and Kanz-ul-Iman editions.
 - [ ] Select and record exact Hadith editions.
-- [x] Create separate preliminary source registers for all twelve chapters; entries remain UNVERIFIED.\n- [ ] Verify each citation and claim against selected printed sources.
+- [x] Create separate preliminary source registers for all twelve chapters; entries remain UNVERIFIED.
+- [ ] Verify each citation and claim against selected printed sources.
 - [ ] Obtain qualified scholarly review.
 - [ ] Complete Urdu proofreading and child-suitability review.
 - [ ] Standardise answer-key structure and complete answer-key, assessment and safeguarding checks.
