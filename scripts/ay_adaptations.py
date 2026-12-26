@@ -208,30 +208,34 @@ CFG = {
     },
     "YE-02": {
         "dir": "YE-02-THE-BEAUTIFUL-STORIES-OF-THE-PROPHETS",
-        "book_title": "The Beautiful Stories of the Prophets (pathways-document title; no Urdu working title exists yet)",
+        "book_title": "The Beautiful Stories of the Prophets (Urdu working title: انبیائے کرام کے خوبصورت قصے)",
         "school": "Pathway edition — Young Explorers (7–10), The Muslim Generation programme",
         "level": "Young Explorers child edition (Year One, Term Two)",
         "age": "7–10 years",
         "prereq": "Follows YE-01 in the Young Explorers Year One sequence",
-        "discipline": "Prophetic stories and lessons (child level)",
-        "parent": "Prophetic stories and lessons (as recorded in the edition specification and the pathways document); no parent-course code has been confirmed for this edition",
-        "status": "Planned — no manuscript and no chapter outline exists. Only the catalogue entry exists: the age-based pathways document supplies the title, focus and placement, and the edition specification records that no specification, manuscript, chapter list or answer key exists yet.",
-        "identity_src": "edition-spec",
-        "desc_src": "edition-spec",
-        "obj_src": "none",
+        "discipline": "Selected Qur'anic stories of Prophets before Prophet Muhammad ﷺ (child level)",
+        "parent": "No permanent parent-course ID assigned — D-05 unresolved because current and legacy catalogues contain conflicting A05/A06/A07 references",
+        "status": "Chapter 01 initial Urdu editorial draft committed with separate instructor answer key, preliminary source register, chapter pending-work record and two SVG assets; Chapters 02–12 remain outline-only. Printed-source collation, qualified scholarly review, child pedagogy, Urdu/Arabic proofreading, safeguarding and production QA remain open.",
+        "identity_src": "working-book-specification",
+        "desc_src": "working-book-specification",
+        "obj_src": "working-book-specification",
         "source_areas": {
-            "quran": "None recorded. No specification exists; nothing may be invented here.",
-            "hadith": "None recorded. No specification exists; nothing may be invented here.",
-            "scholars": "None recorded. No specification exists; nothing may be invented here.",
-            "supplementary": "None recorded. No specification exists; nothing may be invented here.",
+            "quran": "Primary story framework: Al-Baqarah 2:30–39; Al-A'raf 7:11–27; Taha 20:115–123; Al-Kahf 18:50, with further chapter locators in the preliminary source plan. All online locators remain UNVERIFIED pending printed Mushaf and Urdu translation collation.",
+            "hadith": "No Hadith is used in Chapter 01. Add a report only when needed and after claim-specific takhrij, exact collection/numbering-edition selection and qualified grading review.",
+            "scholars": "Candidate tafsir leads: Khaza'in al-Irfan associated with Na'im al-Din Muradabadi and Tafsir Na'imi associated with Mufti Ahmad Yar Khan Na'imi. Exact editions and verse/page contexts remain to be identified.",
+            "supplementary": "Select and collate the printed Mushaf, Urdu translation and inspectable tafsir editions before any exact quotation or translation is reproduced."
         },
-        "practical": "None recorded. The commissioning requirements in the edition specification are the only guidance that exists.",
-        "final": "None recorded. The commissioning requirements in the edition specification are the only guidance that exists.",
-        "ms_note": "No workspace existed before this document. This directory was created to hold the course-level planning reference requested for the Young Explorers series; it contains no content claims beyond the edition specification and the pathways entry.",
+        "practical": "Prepare a story-sequence map, identify the Qur'anic source layer, explain a simple lesson such as humility or repentance, and complete an optional private reflection without personal disclosure.",
+        "final": "A cumulative story map, child-level comprehension assessment, source-awareness exercise and optional private learning portfolio; never assess sincerity, piety or private worship.",
+        "ms_note": "The workspace contains a proposed twelve-chapter specification and source map plus Chapter 01 learner manuscript, separate instructor key, preliminary source register, pending-work record and two original SVGs. All content and source review gates remain open.",
         "extra_sources": [
-            "progress-status/02-books-and-learning-content/pathway-editions/YE-02-EDITION-SPECIFICATION_v1.0.md (the only existing record for this edition)",
-            "progress-status/01-curriculum-architecture/pathways/AGE_BASED_ISLAMIC_LEARNING_PATHWAYS_v1.0.md (title, focus and placement)",
-        ],
+            "courses/YE-02-THE-BEAUTIFUL-STORIES-OF-THE-PROPHETS/BOOK_SPECIFICATION_AND_PROPOSED_TOC_v1.0.md (working book specification and proposed twelve-chapter sequence)",
+            "courses/YE-02-THE-BEAUTIFUL-STORIES-OF-THE-PROPHETS/YE-02-SCOPE-AND-SOURCE-PLAN_v1.0.md (preliminary source plan; all online Qur'anic locators UNVERIFIED)",
+            "courses/YE-02-THE-BEAUTIFUL-STORIES-OF-THE-PROPHETS/YE-02-PENDING-WORK_v1.0.md (owner decisions and review gates)",
+            "courses/YE-02-THE-BEAUTIFUL-STORIES-OF-THE-PROPHETS/chapters/CHAPTER-01-ADAM-KNOWLEDGE-TRIAL-AND-REPENTANCE.md and its separate answer key, preliminary source register and two original SVG assets",
+            "progress-status/02-books-and-learning-content/pathway-editions/YE-02-EDITION-SPECIFICATION_v1.0.md (current workspace pointer; former placeholder superseded)",
+            "progress-status/01-curriculum-architecture/pathways/AGE_BASED_ISLAMIC_LEARNING_PATHWAYS_v1.0.md (title, focus and placement)"
+        ]
     },
     "YE-03": {
         "dir": "YE-03-MY-BELOVED-PROPHET-MUHAMMAD",
@@ -480,27 +484,38 @@ ADAPT_AY = {
     },
     "YE-02": {
         "discipline_note": (
-            "YE-02 is the planned Young Explorers child edition for Prophetic stories and "
-            "lessons (Year One, Term Two). Only its catalogue entry exists: the age-based "
-            "pathways document supplies the title, focus and placement, and the edition "
-            "specification records that no specification, manuscript, chapter list or answer "
-            "key exists yet. This planning document deliberately claims nothing further."
+            "YE-02 is an original Urdu-first Young Explorers edition for ages 7–10 (Year One, "
+            "Term Two), presenting selected Qur'anic stories of Prophets before Prophet Muhammad ﷺ. "
+            "It is not a shortened adult manuscript and does not claim a complete biography of every "
+            "Prophet. YE-03 retains the detailed Seerah and Shama'il of Prophet Muhammad ﷺ."
         ),
         "sensitive": [
-            ("Whole book (when commissioned)", "prophetic narratives must follow the verified sources; no invented dialogue may be attributed to Prophets; the pathway editorial rule requires original age-appropriate books, not shortened adult manuscripts."),
+            ("Chapter 01 — Adam عليه السلام", "the commanded prostration, Iblis's status and repentance wording require qualified review; do not supply a tree/fruit species or invented dialogue."),
+            ("Chapter 05 — Ibrahim, Ismail and Ishaq عليهم السلام", "As-Saffat 37:101–107 does not explicitly name the son; do not present an identity as explicit Qur'anic wording without tafsir collation and qualified review."),
+            ("Chapter 06 — Lut عليه السلام", "keep the narrative non-graphic and age-appropriate; do not introduce explicit or sensational detail."),
+            ("Chapter 10 — Ayyub and Yunus عليهما السلام", "do not teach that illness or hardship is necessarily punishment; avoid invented medical details or creature species."),
+            ("Chapter 12 — Zakariya, Yahya, Maryam and Isa عليهم السلام", "use careful scholarly wording for Maryam's classification and the Qur'anic account of Isa; no Prophet depiction."),
+            ("Whole book", "no invented dialogue or details, no humiliation or fear-based teaching, no forced personal disclosure and no grading of piety or sincerity.")
         ],
         "specialist_reviews": [
-            "None assignable yet: no specification exists. When commissioned, a qualified specification must be derived from the parent course's architecture, and the full publication gates of the Books & Manuscript Catalogue §8 apply (edition specification).",
+            "Qualified Qur'an/tafsir and Sunni Hanafi/Ahl-e-Sunnat review of the sequence and each chapter's interpretive claims.",
+            "Exact printed Mushaf and Urdu translation selection, Arabic collation and translation attribution before quotation.",
+            "Inspectable edition-level collation of Khaza'in al-Irfan and Tafsir Na'imi; no volume/page or quotation may be guessed.",
+            "Hadith takhrij and grading only where a specific Hadith is introduced; Chapter 01 currently uses no Hadith.",
+            "Child-pedagogy, safeguarding, Urdu/Arabic, accessibility, visual and editorial reviews before publication."
         ],
         "source_warnings": [
-            "Nothing exists to verify. No title beyond the pathways entry, no chapter list, no sources and no dates may be invented in any future specification; the library already carries this title as a placeholder with no readable chapters (edition specification).",
+            "All online Qur'anic locators in the source plan remain UNVERIFIED until the chosen printed Mushaf and Urdu translation are collated.",
+            "The twelve-chapter contents list is a fresh editorial proposal and remains subject to owner review; it is not a recovered or approved list.",
+            "D-05 remains unresolved across current and legacy catalogues; no A05/A06/A07 parent-course code is assigned to YE-02."
         ],
         "pending": [
-            "D-05 — the parent-course crosswalk for the Prophetic-stories edition (A07 in the Master Curriculum Catalogue versus A05 in the legacy Book Catalogue) is unresolved for the Seerah family; no parent-course code has been confirmed for this edition.",
-            "A qualified specification defining audience, outcomes and scope, derived from the parent course's architecture (edition-specification commissioning requirement 1).",
-            "An original chapter outline appropriate to the pathway age band — pathway editions are new books, not shortened adult manuscripts (edition-specification commissioning requirement 2).",
-            "The full publication gates of the Books & Manuscript Catalogue §8 (edition-specification commissioning requirement 3).",
-        ],
+            "D-05 — resolve YE-02 parent-course crosswalk; the current and legacy catalogues contain conflicting A05/A06/A07 references, so no code is assigned.",
+            "Curriculum-owner decision on the proposed twelve-chapter sequence before it becomes the controlling table of contents.",
+            "Lock printed Mushaf, Urdu translation and tafsir editions, then complete claim-level collation.",
+            "Complete qualified scholarly review of Chapter 01's prostration/Iblis wording and Chapter 05's sacrifice-test wording.",
+            "Complete child-pedagogy, safeguarding, Urdu/Arabic, accessibility, visual and editorial review for each chapter."
+        ]
     },
     "YE-03": {
         "discipline_note": (
