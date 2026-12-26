@@ -3,7 +3,7 @@
 **Book:** *My Beloved Prophet Muhammad ﷺ — میرے محبوب نبی حضرت محمد ﷺ*  
 **Pathway:** Young Explorers · Ages 7–10  
 **Version:** 1.0  
-**Status:** INITIAL LANGUAGE-EDIT PASS COMPLETE — CHAPTERS 1–12; DETAILED PROOFREAD COMPLETE 11/12  
+**Status:** INITIAL LANGUAGE-EDIT PASS COMPLETE — CHAPTERS 1–12; DETAILED PROOFREAD COMPLETE 12/12  
 **Related:** [Whole-Book Structural and Editorial Audit](./YE-03-WHOLE-BOOK-EDITORIAL-AUDIT_v1.0.md) · [Claim-Level Collation Tracker](./YE-03-CLAIM-LEVEL-COLLATION-TRACKER_v1.0.md)
 
 ## Scope
@@ -467,7 +467,7 @@ All eight comprehension questions, seven true/false statements, four activity sc
 - Ibn Hisham remains a separate Seerah locator; the incompletely named transmitter in the displayed report is still flagged for source-critical review.
 - Exact printed-edition collation, full historical-report variant assessment and qualified Seerah/Hadith review remain open. This is not scholarly approval or publication clearance.
 
-**Detailed proofreading status: COMPLETE — 9/12. Chapter 10 is next.**
+**Detailed proofreading status: COMPLETE — 12/12. No chapter remains. Whole-book scholarly, source, educational and safeguarding review gates remain open.**
 
 
 ## Chapter 10 — مدینہ میں زندگی اور اسلامی معاشرہ — detailed sentence-level proofread (26 December 2026)
