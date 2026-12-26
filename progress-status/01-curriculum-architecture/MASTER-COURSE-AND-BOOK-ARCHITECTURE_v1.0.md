@@ -85,7 +85,7 @@ Planned-edition specifications (honest "no manuscript yet" documents):
 `progress-status/02-books-and-learning-content/pathway-editions/`. Manuscript editions:
 
 - **YE-01 — My First Journey to Knowing Allah** (A01 child edition) — 12/12 editorial drafts; workspace `courses/YE-01-MY-FIRST-JOURNEY-TO-KNOWING-ALLAH/`
-- **YE-03 — My Beloved Prophet Muhammad ﷺ** (A07 child edition) — 12/12 first drafts, paused; workspace `courses/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/`
+- **YE-03 — My Beloved Prophet Muhammad ﷺ** (A07 child edition) — 12/12 first drafts; detailed Urdu proofreading 6/12, resumed with Chapter 7 next; workspace `courses/YE-03-MY-BELOVED-PROPHET-MUHAMMAD/`
 - **YE-04 — Discovering Islam: My First Islamic Beliefs** (A02 child-level pathway edition) — 12/12 first drafts; workspace `courses/YE-04-DISCOVERING-ISLAM-MY-FIRST-ISLAMIC-BELIEFS/`
 - **YE-05 — The Good Muslim: Manners and Beautiful Character** (B01/B02 child-level pathway edition) — active production workspace `courses/YE-05-THE-GOOD-MUSLIM-MANNERS-AND-BEAUTIFUL-CHARACTER/` (its own specification and completion records live there)
 
