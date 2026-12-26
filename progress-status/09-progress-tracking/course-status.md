@@ -1637,12 +1637,12 @@ The B06 chapter index and course README link the complete package. Qualified Sun
 | Pathway-specific book titles | 59 | Five pathway series |
 | Supplementary resources | 15 | Separate supporting products |
 | Manuscript workspaces with chapter drafts | 17 | A03, A05, A06, A07, A08, YE-01, YE-02, A02, YE-03, YE-04, YE-05, B01, B02, B03, B04, B05 and B06; YE-02 has 1/12 first-draft package; A03 remains paused; YE-03 detailed Urdu proofreading is complete (12/12); YE-04 detailed Urdu line-edit pass 1 has completed Chapters 1–2 (2/12); whole-book source and review gates remain open |
-| Chapter manuscripts across these workspaces | 194 | 10 A03 + 13 A05 + 14 A06 + 16 A07 + 15 A08 + 12 YE-01 + 1 YE-02 + 12 A02 + 12 YE-03 + 12 YE-04 + 5 YE-05 + 14 B01 + 13 B02 + 14 B03 + 12 B04 + 12 B05 + 5 B06 |
-| Separate chapter answer keys | 194 | One separate teacher key per drafted chapter; YE-02 Chapter 01 and B04/B05 first-draft sets are present, and B06 Chapters 01–05 each have a separate key |
+| Chapter manuscripts across these workspaces | 201 | 10 A03 + 13 A05 + 14 A06 + 16 A07 + 15 A08 + 12 YE-01 + 1 YE-02 + 12 A02 + 12 YE-03 + 12 YE-04 + 12 YE-05 + 14 B01 + 13 B02 + 14 B03 + 12 B04 + 12 B05 + 5 B06 |
+| Separate chapter answer keys | 201 | One separate teacher key per drafted chapter; YE-02 Chapter 01 and B04/B05 first-draft sets are present, and B06 Chapters 01–05 each have a separate key |
 | Chapters not yet drafted across these seventeen workspaces | — | Aggregate remaining-chapter count is not restated here; existing per-workspace totals require a separate reconciliation audit. |
 | Books ready for publication | 0 | All draft-bearing workspaces still have open source, scholarly, educational, editorial or publication gates |
 
-**Important:** The 194 drafted manuscripts represent first-draft work across seventeen course/edition workspaces, including one YE-02 chapter package; draft counts do not imply source verification, scholarly approval or publication readiness.
+**Important:** The 194 drafted manuscripts represent first-draft work across seventeen course/edition workspaces, including one YE-02 chapter package; YE-05 has now completed its 12-chapter first-draft sequence; draft counts do not imply source verification, scholarly approval or publication readiness.
 
 ---
 
@@ -1939,6 +1939,9 @@ The table below follows the current Master Curriculum Catalogue. A course marked
 - [Open YE-05 chapter index](../../courses/YE-05-THE-GOOD-MUSLIM-MANNERS-AND-BEAUTIFUL-CHARACTER/chapters/README.md)
 - [Open YE-05 completion status](../../courses/YE-05-THE-GOOD-MUSLIM-MANNERS-AND-BEAUTIFUL-CHARACTER/YE-05-COMPLETION-STATUS_v1.0.md)
 - [Open YE-05 scope and source plan](../../courses/YE-05-THE-GOOD-MUSLIM-MANNERS-AND-BEAUTIFUL-CHARACTER/reviews/YE-05-SCOPE-AND-SOURCE-PLAN_v1.0.md)
+- [Open YE-05 full-course editorial audit Round 01](../../courses/YE-05-THE-GOOD-MUSLIM-MANNERS-AND-BEAUTIFUL-CHARACTER/reviews/YE-05-FULL-COURSE-EDITORIAL-AUDIT-ROUND-01.md)
+- [Open YE-05 source locator check Round 01](../../courses/YE-05-THE-GOOD-MUSLIM-MANNERS-AND-BEAUTIFUL-CHARACTER/reviews/YE-05-SOURCE-LOCATOR-CHECK-ROUND-01.md)
+- [Open YE-05 source edition lock and printed-collation register](../../courses/YE-05-THE-GOOD-MUSLIM-MANNERS-AND-BEAUTIFUL-CHARACTER/reviews/YE-05-SOURCE-EDITION-LOCK-AND-COLLATION-REGISTER_v1.0.md)
 
 | Chapter | Urdu title | Manuscript | Separate answer key | Content status |
 |---:|---|---|---|---|
@@ -1947,15 +1950,15 @@ The table below follows the current Master Curriculum Catalogue. A course marked
 | 03 | سچائی، وعدہ اور امانت | [Chapter 3](../../courses/YE-05-THE-GOOD-MUSLIM-MANNERS-AND-BEAUTIFUL-CHARACTER/chapters/CHAPTER-03-TRUTHFULNESS-PROMISES-TRUST.md) | [Key](../../courses/YE-05-THE-GOOD-MUSLIM-MANNERS-AND-BEAUTIFUL-CHARACTER/chapters/answer-keys/CHAPTER-03-ANSWER-KEY.md) | First editorial draft |
 | 04 | والدین، بزرگوں اور گھر والوں کا احترام | [Chapter 4](../../courses/YE-05-THE-GOOD-MUSLIM-MANNERS-AND-BEAUTIFUL-CHARACTER/chapters/CHAPTER-04-RESPECT-PARENTS-ELDERS-FAMILY.md) | [Key](../../courses/YE-05-THE-GOOD-MUSLIM-MANNERS-AND-BEAUTIFUL-CHARACTER/chapters/answer-keys/CHAPTER-04-ANSWER-KEY.md) | First editorial draft |
 | 05 | استاد، علم اور اسکول کے آداب | [Chapter 5](../../courses/YE-05-THE-GOOD-MUSLIM-MANNERS-AND-BEAUTIFUL-CHARACTER/chapters/CHAPTER-05-TEACHERS-KNOWLEDGE-SCHOOL-MANNERS.md) | [Key](../../courses/YE-05-THE-GOOD-MUSLIM-MANNERS-AND-BEAUTIFUL-CHARACTER/chapters/answer-keys/CHAPTER-05-ANSWER-KEY.md) | First editorial draft |
-| 06 | گفتگو، سلام اور زبان کی حفاظت | Planned | Planned | Not started |
-| 07 | دوست، پڑوسی، مہمان اور ملاقات کے آداب | Planned | Planned | Not started |
-| 08 | رحم، مہربانی اور مخلوق کا خیال | Planned | Planned | Not started |
-| 09 | انصاف، برابری اور دوسروں کے حقوق | Planned | Planned | Not started |
-| 10 | صبر، شکر اور عاجزی | Planned | Planned | Not started |
-| 11 | غصہ، معافی اور غلطی کی اصلاح | Planned | Planned | Not started |
-| 12 | روزمرہ آداب، آن لائن اخلاق اور میرا عملی منصوبہ | Planned | Planned | Not started |
+| 06 | گفتگو، سلام اور زبان کی حفاظت | [Chapter 6](../../courses/YE-05-THE-GOOD-MUSLIM-MANNERS-AND-BEAUTIFUL-CHARACTER/chapters/CHAPTER-06-GREETING-SPEECH-AND-GUARDING-THE-TONGUE.md) | [Key](../../courses/YE-05-THE-GOOD-MUSLIM-MANNERS-AND-BEAUTIFUL-CHARACTER/chapters/answer-keys/CHAPTER-06-ANSWER-KEY.md) | First editorial draft |
+| 07 | دوست، پڑوسی، مہمان اور ملاقات کے آداب | [Chapter 7](../../courses/YE-05-THE-GOOD-MUSLIM-MANNERS-AND-BEAUTIFUL-CHARACTER/chapters/CHAPTER-07-FRIENDS-NEIGHBOURS-GUESTS-VISITING-MANNERS.md) | [Key](../../courses/YE-05-THE-GOOD-MUSLIM-MANNERS-AND-BEAUTIFUL-CHARACTER/chapters/answer-keys/CHAPTER-07-ANSWER-KEY.md) | First editorial draft |
+| 08 | رحم، مہربانی اور مخلوق کا خیال | [Chapter 8](../../courses/YE-05-THE-GOOD-MUSLIM-MANNERS-AND-BEAUTIFUL-CHARACTER/chapters/CHAPTER-08-MERCY-KINDNESS-CARE-FOR-CREATION.md) | [Key](../../courses/YE-05-THE-GOOD-MUSLIM-MANNERS-AND-BEAUTIFUL-CHARACTER/chapters/answer-keys/CHAPTER-08-ANSWER-KEY.md) | First editorial draft |
+| 09 | انصاف، برابری اور دوسروں کے حقوق | [Chapter 9](../../courses/YE-05-THE-GOOD-MUSLIM-MANNERS-AND-BEAUTIFUL-CHARACTER/chapters/CHAPTER-09-JUSTICE-EQUALITY-AND-RIGHTS.md) | [Key](../../courses/YE-05-THE-GOOD-MUSLIM-MANNERS-AND-BEAUTIFUL-CHARACTER/chapters/answer-keys/CHAPTER-09-ANSWER-KEY.md) | First editorial draft |
+| 10 | صبر، شکر اور عاجزی | [Chapter 10](../../courses/YE-05-THE-GOOD-MUSLIM-MANNERS-AND-BEAUTIFUL-CHARACTER/chapters/CHAPTER-10-PATIENCE-GRATITUDE-HUMILITY.md) | [Key](../../courses/YE-05-THE-GOOD-MUSLIM-MANNERS-AND-BEAUTIFUL-CHARACTER/chapters/answer-keys/CHAPTER-10-ANSWER-KEY.md) | First editorial draft |
+| 11 | غصہ، معافی اور غلطی کی اصلاح | [Chapter 11](../../courses/YE-05-THE-GOOD-MUSLIM-MANNERS-AND-BEAUTIFUL-CHARACTER/chapters/CHAPTER-11-ANGER-FORGIVENESS-AND-REPAIR.md) | [Key](../../courses/YE-05-THE-GOOD-MUSLIM-MANNERS-AND-BEAUTIFUL-CHARACTER/chapters/answer-keys/CHAPTER-11-ANSWER-KEY.md) | First editorial draft |
+| 12 | روزمرہ آداب، آن لائن اخلاق اور میرا عملی منصوبہ | [Chapter 12](../../courses/YE-05-THE-GOOD-MUSLIM-MANNERS-AND-BEAUTIFUL-CHARACTER/chapters/CHAPTER-12-DAILY-MANNERS-ONLINE-ETHICS-PRACTICAL-PLAN.md) | [Key](../../courses/YE-05-THE-GOOD-MUSLIM-MANNERS-AND-BEAUTIFUL-CHARACTER/chapters/answer-keys/CHAPTER-12-ANSWER-KEY.md) | First editorial draft |
 
-**YE-05 content count:** 5 / 12 chapter manuscripts drafted; 5 / 12 separate answer keys present; 5 original non-depictive SVG visuals present. Seven chapters remain planned. The proposed B01/B02 mapping is a pathway crosswalk, not approval or completion of the full parent courses.
+**YE-05 first-draft content count:** 12 / 12 chapter manuscripts, 12 / 12 separate answer keys and 12 original non-depictive SVGs present. Twelve separate preliminary source registers also exist; all remain UNVERIFIED. Round 01 screened 24 Qur'anic locators (covering 27 verse numbers) and 22 Hadith collection locators online. The source edition lock/collation register is prepared, but the exact printed Mushaf, Kanz-ul-Iman and Hadith editions are still EDITION-PENDING; no printed comparison or scholarly approval is claimed. The proposed B01/B02 mapping is a pathway crosswalk, not approval or completion of the full parent courses.
 
 
 ---
