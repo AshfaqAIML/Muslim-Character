@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+<title id="title">انصاف، برابری اور دوسروں کے حقوق</title>
+<desc id="desc">چار حصوں پر مشتمل تعلیمی خاکہ: سب کی عزت، منصفانہ اصول، دوسروں کے حقوق اور حدود کا احترام، اور ناانصافی کی صورت میں محفوظ بڑے سے مدد لینا۔</desc>
+<defs>
+  <style>
+    .urdu{font-family:"Noto Nastaliq Urdu","Noto Naskh Arabic","Arial",serif;direction:rtl;unicode-bidi:plaintext}
+    .head{font-size:35px;font-weight:700;fill:#ffffff}
+    .sub{font-size:21px;fill:#dbeafe}
+    .cardhead{font-size:31px;font-weight:700;fill:#17324d}
+    .body{font-size:23px;fill:#25384b}
+    .small{font-size:20px;fill:#334b60}
+  </style>
+</defs>
+<rect width="1200" height="820" rx="32" fill="#f2f6fa"/>
+<rect x="28" y="28" width="1144" height="142" rx="26" fill="#17324d"/>
+<text x="600" y="91" text-anchor="middle" class="urdu head">انصاف اور حقوق کا خیال</text>
+<text x="600" y="132" text-anchor="middle" class="urdu sub">عزت • اصول • حقوق • محفوظ مدد</text>
+
+<!-- Dignity -->
+<rect x="55" y="205" width="530" height="235" rx="24" fill="#e2f1ef" stroke="#9fcac4" stroke-width="2"/>
+<circle cx="142" cy="278" r="25" fill="#287c76"/>
+<circle cx="198" cy="278" r="25" fill="#4e9d94"/>
+<circle cx="254" cy="278" r="25" fill="#80b7ae"/>
+<path d="M105 363 Q108 319 142 319 Q178 319 180 363 Z" fill="#287c76"/>
+<path d="M161 363 Q164 319 198 319 Q232 319 235 363 Z" fill="#4e9d94"/>
+<path d="M217 363 Q220 319 254 319 Q288 319 291 363 Z" fill="#80b7ae"/>
+<text x="430" y="275" text-anchor="middle" class="urdu cardhead">سب کی عزت</text>
+<text x="430" y="325" text-anchor="middle" class="urdu body">فرق کا احترام</text>
+<text x="430" y="366" text-anchor="middle" class="urdu small">مذاق اور تحقیر سے بچو</text>
+
+<!-- Fair rules -->
+<rect x="615" y="205" width="530" height="235" rx="24" fill="#e8edf9" stroke="#b4c2e2" stroke-width="2"/>
+<circle cx="752" cy="302" r="70" fill="#5576b7"/>
+<path d="M752 248 V355 M697 277 H807" stroke="#ffffff" stroke-width="9" stroke-linecap="round"/>
+<path d="M704 277 L681 324 H727 Z M800 277 L777 324 H823 Z" fill="#dbeafe" stroke="#ffffff" stroke-width="4"/>
+<path d="M715 361 H789" stroke="#35558e" stroke-width="10" stroke-linecap="round"/>
+<text x="1000" y="275" text-anchor="middle" class="urdu cardhead">منصفانہ اصول</text>
+<text x="1000" y="325" text-anchor="middle" class="urdu body">سب کے لیے واضح قاعدہ</text>
+<text x="1000" y="366" text-anchor="middle" class="urdu small">ضرورت کے مطابق مدد</text>
+
+<!-- Rights and boundaries -->
+<rect x="55" y="465" width="530" height="235" rx="24" fill="#fff1dc" stroke="#e7c58e" stroke-width="2"/>
+<rect x="125" y="520" width="130" height="130" rx="18" fill="#c88736"/>
+<path d="M150 550 H230 M150 580 H230 M150 610 H215" stroke="#fff7e9" stroke-width="11" stroke-linecap="round"/>
+<path d="M267 555 L292 580 L267 605" fill="none" stroke="#9c682c" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="420" y="535" text-anchor="middle" class="urdu cardhead">حقوق کا احترام</text>
+<text x="420" y="585" text-anchor="middle" class="urdu body">سامان اور باری</text>
+<text x="420" y="626" text-anchor="middle" class="urdu body">نجی جگہ اور حدود</text>
+<text x="420" y="665" text-anchor="middle" class="urdu small">اجازت اور عزت</text>
+
+<!-- Safe help -->
+<rect x="615" y="465" width="530" height="235" rx="24" fill="#f4e8f5" stroke="#d4b5d9" stroke-width="2"/>
+<path d="M684 548 L754 500 L824 548 V655 H684 Z" fill="#79528c"/>
+<rect x="735" y="583" width="40" height="72" rx="5" fill="#f9f2fb"/>
+<path d="M704 555 H804" stroke="#f9f2fb" stroke-width="9" stroke-linecap="round"/>
+<path d="M754 537 V573 M736 555 H772" stroke="#79528c" stroke-width="7" stroke-linecap="round"/>
+<text x="1000" y="535" text-anchor="middle" class="urdu cardhead">محفوظ مدد</text>
+<text x="1000" y="585" text-anchor="middle" class="urdu body">بدلہ نہ لو</text>
+<text x="1000" y="626" text-anchor="middle" class="urdu body">بڑے کو بتاؤ</text>
+<text x="1000" y="665" text-anchor="middle" class="urdu small">اکیلے مسئلہ حل نہ کرو</text>
+
+<rect x="55" y="730" width="1090" height="62" rx="18" fill="#17324d"/>
+<text x="600" y="770" text-anchor="middle" class="urdu" font-size="25" font-weight="700" fill="#ffffff">انصاف کا مطلب سب کو عزت اور مناسب موقع دینا ہے</text>
+</svg>
