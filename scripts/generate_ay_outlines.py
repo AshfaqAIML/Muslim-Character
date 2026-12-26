@@ -502,7 +502,13 @@ def section_a(cid, e):
         lines.append(f"- `courses/{e['dir']}/README.md`")
         lines.append(f"- `courses/{e['dir']}/books/VOLUME-01/BOOK-SPECIFICATION-AND-TOC_v1.0.md` (reconciliation specification)")
     elif cid == "YE-02":
-        lines.append("- No workspace documents exist for this edition beyond the records listed below; this planning document creates no content claims.")
+        lines.append(f"- `courses/{e['dir']}/BOOK_SPECIFICATION_AND_PROPOSED_TOC_v1.0.md` (working specification and proposed chapter sequence)")
+        lines.append(f"- `courses/{e['dir']}/YE-02-SCOPE-AND-SOURCE-PLAN_v1.0.md` (preliminary source map)")
+        lines.append(f"- `courses/{e['dir']}/YE-02-PENDING-WORK_v1.0.md` (owner and review gates)")
+        lines.append(f"- `courses/{e['dir']}/chapters/CHAPTER-01-ADAM-KNOWLEDGE-TRIAL-AND-REPENTANCE.md` (first learner draft)")
+        lines.append(f"- `courses/{e['dir']}/chapters/answer-keys/CHAPTER-01-ANSWER-KEY.md` (separate instructor guide)")
+        lines.append(f"- `courses/{e['dir']}/chapters/source-registers/CHAPTER-01-SOURCE-REGISTER.md` (preliminary claim-level register)")
+        lines.append(f"- `courses/{e['dir']}/assets/CHAPTER-01-ADAM-STORY-SEQUENCE.svg` and `CHAPTER-01-QURAN-EVIDENCE-LAYERS.svg` (original non-depictive visuals)")
     else:
         if os.path.exists(os.path.join(REPO, "courses", e["dir"], "README.md")):
             lines.append(f"- `courses/{e['dir']}/README.md`")
@@ -563,9 +569,10 @@ def section_b(cid, e):
     elif cid in ("A02", "A03"):
         desc = e["cat"]["description"]
     elif cid == "YE-02":
-        desc = ("The age-based pathways document records the purpose of this edition as "
-                "'Prophetic stories and lessons' for Young Explorers (7–10), Year One, Term Two. "
-                "No further description exists; none may be invented here.")
+        desc = ("This original Young Explorers edition presents selected Qur'anic stories of Prophets "
+                "in age-appropriate Urdu for ages 7–10 (Year One, Term Two). Its working scope, proposed "
+                "outcomes and chapter sequence are recorded in the current book specification; the "
+                "sequence remains an editorial proposal pending owner review.")
     elif cid == "YE-01":
         desc = ("یہ کتاب 7–10 سال کے بچوں کو اللہ تعالیٰ کی معرفت، توحید، ربوبیت، منتخب اسماء و صفات، "
                 "تخلیق میں نشانیوں، دعا، محبت، امید، توکل، عبادت اور اچھے اعمال کا بنیادی فہم آسان اردو "
@@ -1659,22 +1666,19 @@ def generate(cid, e):
     return "\n".join(parts)
 
 
-YE02_README = """# YE-02 — The Beautiful Stories of the Prophets (planned)
+YE02_README = """# YE-02 — The Beautiful Stories of the Prophets
 
-**Status: Planned — no manuscript and no chapter outline exists.**
+**Young Explorers · Ages 7–10 · Year One · Term Two**
+**Status:** Working specification and proposed twelve-chapter sequence; review pending.
 
-This workspace holds the course-level planning reference for the Young Explorers
-Year One, Term Two edition (Prophetic stories and lessons, ages 7–10). The only
-existing records for this edition are the pathways-document entry and the
-placeholder edition specification:
-
-- [Edition specification](../../progress-status/02-books-and-learning-content/pathway-editions/YE-02-EDITION-SPECIFICATION_v1.0.md)
-- [Age-Based Learning Pathways](../../progress-status/01-curriculum-architecture/pathways/AGE_BASED_ISLAMIC_LEARNING_PATHWAYS_v1.0.md)
+- [Book specification and proposed table of contents](./BOOK_SPECIFICATION_AND_PROPOSED_TOC_v1.0.md)
 - [Consolidated chapters outline](./chapters_outline.md)
+- [Preliminary source plan](./YE-02-SCOPE-AND-SOURCE-PLAN_v1.0.md)
+- [Pending work and review record](./YE-02-PENDING-WORK_v1.0.md)
+- [Chapter index](./chapters/README.md)
+- [Age-based pathway](../../progress-status/01-curriculum-architecture/pathways/AGE_BASED_ISLAMIC_LEARNING_PATHWAYS_v1.0.md)
 
-No chapter list, specification, manuscript or answer key exists yet; nothing may
-be invented until a qualified specification is commissioned. This README claims
-nothing further.
+Chapter 01 has an initial learner manuscript, separate instructor answer key, preliminary source register, chapter pending-work record and two original non-depictive SVGs. Chapters 02–12 remain planned. All sources and review gates remain open. The parent-course crosswalk is unresolved (D-05); no A05/A06/A07 code is assigned.
 """
 
 
