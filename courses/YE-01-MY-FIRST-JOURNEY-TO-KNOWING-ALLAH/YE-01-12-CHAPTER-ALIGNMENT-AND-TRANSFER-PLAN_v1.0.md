@@ -1,3 +1,7 @@
+## Chapter 12 closing-synthesis refinement — 26 December 2026
+
+The Chapter 12 title and integrated-review placement remain unchanged. The updated child manuscript uses “عہد” only in the educational sense of a flexible personal intention; it does not create or request a formal oath, vow, bay'ah or additional religious obligation. This clarification preserves the alignment plan's intended scope: integrated review and personal intention, not new religious content. The separate answer key assesses knowledge only. Independent educational and qualified scholarly review remains pending.
+
 # YE-01 — 12-Chapter Alignment and Transfer Plan
 
 **Version:** 1.0  
