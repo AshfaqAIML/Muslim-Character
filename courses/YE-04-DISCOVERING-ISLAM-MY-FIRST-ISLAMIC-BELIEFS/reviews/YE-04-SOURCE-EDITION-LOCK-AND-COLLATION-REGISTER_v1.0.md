@@ -16,6 +16,8 @@ No publisher, printing, edition, volume, page, Hadith variant, chain assessment 
 The source plan remains the chapter-level locator authority:
 [YE-04 Scope and Source Plan](./YE-04-SCOPE-AND-SOURCE-PLAN_v1.0.md).
 
+The full numbered chapter-reference inventory is now maintained separately in the [YE-04 Claim-to-Source Register](./YE-04-CLAIM-TO-SOURCE-REGISTER_v1.0.md). It contains 71 entries from Chapters 1–12: 49 Qur'anic reference entries, 20 Hadith/report entries and 2 internal-course references. It assigns stable claim IDs and the current online locator to each. It is an inventory only: no printed source has been collated and no row is marked source-verified. Use that file as the row-level index and this document for exact edition metadata, printed-page evidence and sign-off.
+
 ## Current source lock
 
 <text>All entries below remain UNSELECTED / BLOCKED until a physical copy or verifiable scan and its bibliographic details are supplied and recorded.</text>
@@ -40,11 +42,11 @@ This list is a transcription of the current YE-04 source plan, not a claim that 
 | 03 | 6:102; 112:1–4; 42:11 |
 | 04 | 66:6; 21:19–20; 2:97–98; 82:10–12 |
 | 05 | 2:285; 3:3; 5:44; 5:46; 5:48; 17:55; 87:18–19; 33:40 |
-| 06 | 16:36; 21:25; 4:164; 2:136; 2:285; 33:40 |
+| 06 | 16:36; 21:25; 4:163–164; 2:136; 2:285; 33:40 |
 | 07 | 33:40 |
 | 08 | 3:185; 22:7; 99:6–8; 21:47 |
 | 09 | 3:131; 3:133; 39:53–54; 4:40; 7:42 |
-| 10 | 54:49; 76:3; 53:39 |
+| 10 | 54:49; 76:3; 53:39–40 |
 | 11 | 2:43; 2:183–185; 2:187; 3:97; 9:60 |
 | 12 | 2:285; 4:136 |
 
@@ -114,6 +116,12 @@ Add one row for every quoted or source-dependent claim, not merely one row per c
 | YE04-C11-001 | 11 | Five daily prayers | Sahih Muslim 11a | HAD-01 | PENDING | NO | NO | NO | PENDING | BLOCKED — edition not selected |
 
 **Important:** The table above seeds the Hadith items that have specific direct printed locators in the source plan. It is not an exhaustive row list for every Qur'anic verse or every use of a repeated Hadith across chapters. Expand it during collation. Do not mark an entire chapter source-checked until every source-dependent claim in that chapter has a completed row.
+
+## Relationship to the full claim inventory
+
+The older sample rows in the “Claim-level printed-collation log” below are selected examples only; they do not constitute the complete inventory. The [Claim-to-Source Register](./YE-04-CLAIM-TO-SOURCE-REGISTER_v1.0.md) is now the authoritative list of the 71 numbered references in the learner chapters. When printed collation starts, copy each stable claim ID into this register's claim-level evidence log or maintain a linked collation worksheet with the same ID. Do not duplicate or renumber claims without recording the reason.
+
+The Chapter 06 Qur'anic locator map now explicitly includes both 4:163 and 4:164. The Chapter 10 map now includes the full range 53:39–40, matching the learner manuscript and teacher key.
 
 ## Qur'an / Urdu translation collation rules
 
