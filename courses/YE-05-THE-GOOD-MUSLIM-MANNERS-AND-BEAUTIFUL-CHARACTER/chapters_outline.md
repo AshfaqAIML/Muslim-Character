@@ -1,3 +1,7 @@
+## Chapter 06 production record — 26 December 2026
+
+Chapter 06 — **گفتگو، سلام اور زبان کی حفاظت** — now has a complete Urdu-first learner manuscript, separate teacher answer key, preliminary claim-to-source register and an original non-depictive SVG visual. The manuscript embeds the SVG using a relative Markdown path. The lesson covers salam and returning greetings, speaking thoughtfully, listening, avoiding ridicule/offensive nicknames, rumours and backbiting, respectful disagreement, and the distinction between gossip and reporting danger to a safe adult. Online Quran.com locators were checked for An-Nisa 4:86, Al-Isra 17:53 and Al-Hujurat 49:11–12. The hadith locators are Sahih al-Bukhari 6018 and Sahih Muslim 47a; these are parallel collection locations for closely related wording, not two separate incidents. All references remain UNVERIFIED pending printed-source collation, full hadith review and qualified scholarly review. No publication readiness is claimed.
+
 # YE-05 — Consolidated Chapters Outline
 
 ## The Good Muslim: Manners and Beautiful Character (Urdu working title: اچھا مسلمان: اخلاق اور بہترین آداب)
@@ -563,11 +567,11 @@ No separate planning-level key-question list is recorded for this chapter in the
 
 - Working chapter number: 6 (the sequence is the book specification's editorial proposal, not curriculum-owner approved).
 - Working chapter title: "گفتگو، سلام اور زبان کی حفاظت" (verbatim from the specification's proposed chapter table).
-- Current draft: none yet (planned; see the status line below).
-- Separate answer key: none yet (produced with the manuscript).
+- Current draft: `courses/YE-05-THE-GOOD-MUSLIM-MANNERS-AND-BEAUTIFUL-CHARACTER/chapters/CHAPTER-06-GREETING-SPEECH-AND-GUARDING-THE-TONGUE.md`.
+- Separate answer key: `courses/YE-05-THE-GOOD-MUSLIM-MANNERS-AND-BEAUTIFUL-CHARACTER/chapters/answer-keys/CHAPTER-06-ANSWER-KEY.md`.
 - Edition assignment: single-book edition — *The Good Muslim: Manners and Beautiful Character (Urdu working title: اچھا مسلمان: اخلاق اور بہترین آداب)*.
 - Target learner: 7–10 years.
-- Current chapter status: Planned — no manuscript yet (see the proposed chapter sequence in the book specification).
+- Current chapter status: First editorial draft with separate answer key, preliminary source register and original SVG; source, language, age-suitability and scholarly review remain pending.
 
 **Educational purpose**
 
@@ -609,7 +613,7 @@ No separate planning-level key-question list is recorded for this chapter in the
 
 **Visual resources**
 
-- No visual exists yet for this chapter. Original non-depictive visuals remain to be commissioned per the standard (non-depictive of Allah, the Prophets, angels or the unseen; original or properly licensed; accessibility-checked with Urdu labels and alt-text).
+- Original visual: `courses/YE-05-THE-GOOD-MUSLIM-MANNERS-AND-BEAUTIFUL-CHARACTER/assets/YE05-CH06-GREETING-SPEECH-GUARDING-TONGUE.svg`; embedded in the learner Markdown with a relative path. XML/browser, Urdu/RTL and accessibility review remain pending.
 
 **Chapter production requirements**
 
@@ -617,7 +621,7 @@ No separate planning-level key-question list is recorded for this chapter in the
 - Separate teacher answer key with model answers, acceptable alternatives and marking guidance.
 - Chapter references registered with honest evidence-status labels (`UNVERIFIED` until checked); printed-source collation before any quotation.
 - Cross-references to preserve: parent-course alignment (B01 — Akhlaq; B02 — Adab (child-level pathway edition; the completion record requires the final parent-course crosswalk to be confirmed)); Young Explorers neighbours per the specification's relationship table.
-- Current production state: Planned — no manuscript yet (see the proposed chapter sequence in the book specification).
+- Current production state: First editorial draft, separate answer key, preliminary source register and original SVG created; all remain subject to source, educational, language and scholarly review.
 
 ---
 
