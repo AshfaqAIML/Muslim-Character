@@ -768,6 +768,7 @@ Evidence states: `UNVERIFIED`, `NEEDS-SCHOLAR-REVIEW`, `VERIFIED`, `REJECTED`, `
 ## J. Religious and factual accuracy requirements
 
 - Never fabricate Qur'anic/Hadith wording, names, dialogue, dates, locations, motives, miracles or page numbers.
+- If a detail is absent from the verified source, none may be invented or attributed to a Prophet.
 - Do not treat weak reports, Isra'iliyyat or popular retellings as established facts.
 - Do not identify the tree/fruit in Adam's story beyond what the cited passage supports.
 - Do not claim that As-Saffat 37:101–107 explicitly names the son in the sacrifice-test account.
