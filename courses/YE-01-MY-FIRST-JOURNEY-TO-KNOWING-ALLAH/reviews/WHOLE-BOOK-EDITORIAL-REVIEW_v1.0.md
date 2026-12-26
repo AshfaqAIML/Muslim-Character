@@ -1,3 +1,9 @@
+## Chapter 12 v0.2 closing-chapter refinement — 26 December 2026
+
+Chapter 12 — **میرا عہد: اللہ تعالیٰ کے ساتھ میرا تعلق** — has been refined as the closing synthesis of the twelve-chapter Young Explorers book. The learner text now recaps the prior learning sequence, makes the educational (non-legal) meaning of the title explicit, and does not ask the child to swear, make a vow, sign or publicly recite a pledge. The “personal plan” is optional, flexible and distinct from prescribed worship; a learner may change or pause it and seek adult support. The chapter does not introduce new Qur'anic or Hadith quotations. Its original closing supplication is labelled as an editorial educational dua, not a transmitted text.
+
+The aligned answer key tests recall and applied understanding only. It explicitly prohibits grading sincerity, iman, worship, private intentions or spiritual worth, and allows oral, visual, hypothetical and accessible response formats. Two chapter-relative SVGs are embedded in the manuscript. File structure and relative references have been updated; independent browser/RTL rendering, screen-reader/accessibility, age-suitability and educational review remain outstanding. The twelve-chapter writing sequence is now at v0.2 for Chapters 11 and 12, but this does not close the whole-book publication gates.
+
 
 
 ## Chapter 04 v0.2 editorial refinement — 26 December 2026
