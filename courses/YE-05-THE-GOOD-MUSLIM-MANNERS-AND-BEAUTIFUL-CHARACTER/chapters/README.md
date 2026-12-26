@@ -3,7 +3,7 @@
 **Book:** *The Good Muslim: Manners and Beautiful Character*  
 **Urdu working title:** اچھا مسلمان: اخلاق اور بہترین آداب  
 **Pathway:** Young Explorers · Ages 7–10  
-**Status:** 11 / 12 first editorial drafts
+**Status:** 12 / 12 first editorial drafts
 
 | Chapter | Title | Manuscript | Answer key | Status |
 |---:|---|---|---|---|
@@ -18,8 +18,13 @@
 | 09 | انصاف، برابری اور دوسروں کے حقوق | [Chapter 9](./CHAPTER-09-JUSTICE-EQUALITY-AND-RIGHTS.md) | [Answer key](./answer-keys/CHAPTER-09-ANSWER-KEY.md) | First editorial draft; source register and original SVG added |
 | 10 | صبر، شکر اور عاجزی | [Chapter 10](./CHAPTER-10-PATIENCE-GRATITUDE-HUMILITY.md) | [Answer key](./answer-keys/CHAPTER-10-ANSWER-KEY.md) | First editorial draft; source register and original SVG added |
 | 11 | غصہ، معافی اور غلطی کی اصلاح | [Chapter 11](./CHAPTER-11-ANGER-FORGIVENESS-AND-REPAIR.md) | [Answer key](./answer-keys/CHAPTER-11-ANSWER-KEY.md) | First editorial draft; source register and original SVG added |
-| 12 | روزمرہ آداب، آن لائن اخلاق اور میرا عملی منصوبہ | Planned | Planned | Not started |
+| 12 | روزمرہ آداب، آن لائن اخلاق اور میرا عملی منصوبہ | [Chapter 12](./CHAPTER-12-DAILY-MANNERS-ONLINE-ETHICS-PRACTICAL-PLAN.md) | [Answer key](./answer-keys/CHAPTER-12-ANSWER-KEY.md) | First editorial draft; preliminary source register and original SVG added |
+
+## Chapter 12 resources
+
+- [Chapter 12 preliminary source register](../reviews/CHAPTER-12-SOURCE-REGISTER.md)
+- [Chapter 12 visual — Daily Manners, Online Ethics and Practical Plan](../assets/YE05-CH12-DAILY-MANNERS-ONLINE-ETHICS-PLAN.svg)
 
 ## Chapter production rule
 
-Each chapter must be a complete Urdu lesson with a separate teacher-facing answer key and references/source note. Add an original non-depictive visual when it improves comprehension. A chapter remains a first draft until its sources, language, age suitability and teaching treatment have been reviewed.
+Each chapter must be a complete Urdu lesson with a separate teacher-facing answer key and references/source note. Add an original non-depictive visual when it improves comprehension. Embed visuals in learner Markdown using descriptive alt text and portable relative paths. A chapter remains a first draft until its sources, language, age suitability and teaching treatment have been reviewed.
